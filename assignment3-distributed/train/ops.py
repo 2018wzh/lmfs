@@ -1,0 +1,622 @@
+import math
+from functools import lru_cache
+
+import torch
+
+from ..parallel.attention_kernels import flash_backward, flash_forward
+
+
+def _work_dtype(x):
+    return torch.float64 if x.dtype == torch.float64 else torch.float32
+
+
+def linear(x, weight):
+    """Bias-free [out,in] projection. CUDA uses BF16 products and FP32 dW."""
+    if x.is_cuda:
+        return _BF16Linear.apply(x.to(torch.bfloat16), weight)
+    return x @ weight.T
+
+
+class _BF16Linear(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, weight):
+        w = weight.to(torch.bfloat16)
+        ctx.save_for_backward(x, w)
+        return x @ w.T
+
+    @staticmethod
+    def backward(ctx, dy):
+        x, w = ctx.saved_tensors
+        dx = dy @ w if ctx.needs_input_grad[0] else None
+        dw = None
+        if ctx.needs_input_grad[1]:
+            dw = torch.empty(w.shape, device=w.device, dtype=torch.float32)
+            _bf16_mm(dy.reshape(-1, w.shape[0]).T, x.reshape(-1, w.shape[1]), dw, add=False)
+        return dx, dw
+
+
+def rms_norm(x, weight=None, eps=1e-5):
+    """Normalize the last axis, with optional [D] or [..., H, D] per-head gain [H,D]."""
+    if x.is_cuda:
+        x = x.contiguous()
+        return _RMS.apply(x, weight, eps)
+    xf = x.to(_work_dtype(x))
+    y = xf * torch.rsqrt(xf.square().mean(dim=-1, keepdim=True) + eps)
+    if weight is not None:
+        y = y * weight
+    return y.to(x.dtype)
+
+
+class _RMS(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, weight, eps):
+        fwd, _, _ = _training_jit()['rms']
+        d = x.shape[-1]
+        rows = x.numel() // d
+        heads = weight.shape[0] if weight is not None and weight.ndim == 2 else 1
+        out = torch.empty_like(x)
+        rstd = torch.empty(rows, dtype=torch.float32, device=x.device)
+        with torch.cuda.device(x.device):
+            fwd[(rows,)](x, weight if weight is not None else x, out, rstd,
+                         D=d, HEADS=heads, WEIGHT=weight is not None, EPS=eps, BLOCK=_pow2(d))
+        ctx.save_for_backward(x, weight, rstd)
+        ctx.heads = heads
+        return out
+
+    @staticmethod
+    def backward(ctx, dy):
+        x, weight, rstd = ctx.saved_tensors
+        _, bwd, gain = _training_jit()['rms']
+        dy = dy.contiguous()
+        d, heads = x.shape[-1], ctx.heads
+        rows = x.numel() // d
+        dw, dx = None, None
+        with torch.cuda.device(x.device):
+            if ctx.needs_input_grad[0]:
+                dx = torch.empty_like(x)
+                bwd[(rows,)](x, weight if weight is not None else x, dy, rstd, dx,
+                             D=d, HEADS=heads, WEIGHT=weight is not None, BLOCK=_pow2(d))
+            if ctx.needs_input_grad[1]:
+                groups = rows // heads
+                partial = torch.empty((_ceil(groups, 32), heads, d), dtype=torch.float32, device=x.device)
+                gain[(_ceil(groups, 32), heads, _ceil(d, 64))](x, dy, rstd, partial,
+                                                              D=d, HEADS=heads, GROUPS=groups)
+                dw = partial.sum(0).reshape_as(weight)
+        return dx, dw, None
+
+
+def rope(x, cos, sin):
+    """Rotate interleaved pairs in [B,T,H,D], using [T,D/2] trig tables."""
+    if x.is_cuda:
+        return _RoPE.apply(x.contiguous(), cos, sin)
+    cos, sin = cos[:, None, :], sin[:, None, :]
+    xe, xo = x[..., ::2], x[..., 1::2]
+    return torch.stack((xe * cos - xo * sin, xe * sin + xo * cos), dim=-1).flatten(-2).to(x.dtype)
+
+
+class _RoPE(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, cos, sin):
+        ctx.save_for_backward(cos, sin)
+        return _rotate(x, cos, sin, inverse=False)
+
+    @staticmethod
+    def backward(ctx, dy):
+        return _rotate(dy.contiguous(), *ctx.saved_tensors, inverse=True), None, None
+
+
+def _rotate(x, cos, sin, *, inverse):
+    kernel = _training_jit()['rope']
+    _, t, h, d = x.shape
+    out = torch.empty_like(x)
+    with torch.cuda.device(x.device):
+        kernel[(_ceil(x.numel(), 256),)](x, cos, sin, out, x.numel(), T=t, H=h, D=d, INVERSE=inverse)
+    return out
+
+
+def swiglu(gate, value):
+    if gate.is_cuda:
+        return _Activation.apply(gate.contiguous(), value.contiguous(), 'swiglu')
+    x, v = gate.to(_work_dtype(gate)), value.to(_work_dtype(value))
+    return (x * x.sigmoid() * v).to(gate.dtype)
+
+
+def relu2(x):
+    if x.is_cuda:
+        return _Activation.apply(x.contiguous(), None, 'relu2')
+    return x.clamp_min(0).square()
+
+
+def gelu(x):
+    if x.is_cuda:
+        return _Activation.apply(x.contiguous(), None, 'gelu')
+    return x * 0.5 * (1 + torch.erf(x / math.sqrt(2)))
+
+
+class _Activation(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, value, kind):
+        ctx.save_for_backward(x, value)
+        ctx.kind = kind
+        out = torch.empty_like(x)
+        kernel = _training_jit()['activation']
+        with torch.cuda.device(x.device):
+            kernel[(_ceil(x.numel(), 256),)](x, value if value is not None else x, x, out, out,
+                                           x.numel(), KIND=kind, BACKWARD=False)
+        return out
+
+    @staticmethod
+    def backward(ctx, dy):
+        x, value = ctx.saved_tensors
+        dx = torch.empty_like(x)
+        dv = torch.empty_like(value) if value is not None else None
+        kernel = _training_jit()['activation']
+        with torch.cuda.device(x.device):
+            kernel[(_ceil(x.numel(), 256),)](x, value if value is not None else x, dy.contiguous(), dx,
+                                           dv if dv is not None else dx, x.numel(), KIND=ctx.kind, BACKWARD=True)
+        return dx, dv, None
+
+
+def causal_conv(x, weight, docs=None, *, dilation=1):
+    """Causal depthwise filtering of [B,T,D], with [lag,D] coefficients."""
+    return _CausalConv.apply(x, weight, docs, dilation)
+
+
+class _CausalConv(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, weight, docs, dilation):
+        ctx.save_for_backward(x, weight, docs)
+        ctx.dilation = dilation
+        xf = x.to(_work_dtype(x))
+        y = xf * weight[0]
+        taps = min(weight.shape[0], (x.shape[1] - 1) // dilation + 1)
+        for tap in range(1, taps):
+            lag = tap * dilation
+            source = xf[:, :-lag]
+            if docs is not None:
+                source = source.masked_fill((docs[:, lag:] != docs[:, :-lag])[..., None], 0)
+            y[:, lag:].addcmul_(source, weight[tap])
+        return y.to(x.dtype)
+
+    @staticmethod
+    def backward(ctx, dy):
+        x, weight, docs = ctx.saved_tensors
+        xf, dy = x.to(_work_dtype(x)), dy.to(_work_dtype(x))
+        dx = dy * weight[0]
+        dw = torch.zeros_like(weight)
+        dw[0] = (dy * xf).sum(dim=(0, 1))
+        taps = min(weight.shape[0], (x.shape[1] - 1) // ctx.dilation + 1)
+        for tap in range(1, taps):
+            lag = tap * ctx.dilation
+            local = dy[:, lag:]
+            if docs is not None:
+                local = local.masked_fill((docs[:, lag:] != docs[:, :-lag])[..., None], 0)
+            dx[:, :-lag].addcmul_(local, weight[tap])
+            dw[tap] = (local * xf[:, :-lag]).sum(dim=(0, 1))
+        return dx.to(x.dtype), dw, None, None
+
+
+def attention(q, k, v, *, window=0, docs=None, scale=None):
+    """Causal [B,Hq,T,D] attention with contiguous groups sharing one KV head."""
+    if q.is_cuda:
+        return _Flash.apply(q, k, v, docs, window, scale)
+    if q.ndim != 4 or k.ndim != 4 or k.shape != v.shape:
+        raise ValueError('expected q [B,Hq,T,D], k and v [B,Hkv,T,D]')
+    b, hq, t, d = q.shape
+    hk = k.shape[1]
+    if min(b, hq, hk, t, d) <= 0 or hq % hk or (k.shape[0], *k.shape[2:]) != (b, t, d):
+        raise ValueError('incompatible attention dimensions (require Hq divisible by Hkv)')
+    if not isinstance(window, int) or window < 0:
+        raise ValueError('attention window must be a nonnegative integer')
+    if docs is not None and (docs.shape != (b, t) or docs.dtype not in (torch.int32, torch.int64)):
+        raise ValueError('attention document IDs must be int32 or int64 [B,T]')
+    groups = hq // hk
+    q = q.reshape(b, hk, groups, t, d)
+    scale = d ** -0.5 if scale is None else scale
+    positions = torch.arange(t, device=q.device)
+    out = []
+    for start in range(0, t, 128):
+        end = min(start + 128, t)
+        begin_k = max(0, start + 1 - window) if window else 0
+        delta = positions[start:end, None] - positions[None, begin_k:end]
+        keep = delta >= 0
+        if window:
+            keep &= delta < window
+        if docs is not None:
+            keep = (keep & (docs[:, start:end, None] == docs[:, None, begin_k:end]))[:, None, None]
+        scores = torch.einsum('bhgtd,bhsd->bhgts', q[..., start:end, :], k[..., begin_k:end, :]) * scale
+        scores = scores.to(_work_dtype(scores)).masked_fill(~keep, -torch.inf)
+        p = (scores - scores.amax(-1, keepdim=True)).exp()
+        p = (p / p.sum(-1, keepdim=True)).to(v.dtype)
+        out.append(torch.einsum('bhgts,bhsd->bhgtd', p, v[..., begin_k:end, :]))
+    result = out[0] if len(out) == 1 else torch.cat(out, dim=-2)
+    return result.reshape(b, hq, t, d)
+
+
+class _Flash(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, q, k, v, docs, window, scale):
+        out, tape = flash_forward(q, k, v, causal=True, window=window, docs=docs, scale=scale)
+        *tensors, ctx.meta = tape
+        ctx.save_for_backward(*tensors)
+        return out
+
+    @staticmethod
+    def backward(ctx, dy):
+        return *flash_backward(dy, (*ctx.saved_tensors, ctx.meta)), None, None, None
+
+
+def _cap(raw, cap, scale):
+    raw = raw.to(_work_dtype(raw))
+    if scale != 1:
+        raw = raw * scale
+    if cap:
+        tanh = (raw / cap).tanh()
+        return tanh * cap, tanh
+    return raw, None
+
+
+def _ce_rows(raw, targets, start, cap, scale):
+    z, _ = _cap(raw, cap, scale)
+    max_z = z.amax(-1)
+    denom = (z - max_z[:, None]).exp().sum(-1)
+    relative = targets - start
+    present = (relative >= 0) & (relative < z.shape[1])
+    picked = z.gather(1, relative.clamp(0, z.shape[1] - 1)[:, None]).squeeze(1)
+    return max_z, denom, picked, present
+
+
+def _ce_gradient(raw, targets, dy, max_z, denom, start, cap, scale):
+    z, tanh = _cap(raw, cap, scale)
+    classes = torch.arange(start, start + z.shape[1], device=z.device)
+    p = (z - max_z[:, None]).exp() / denom[:, None]
+    p = p - (targets[:, None] == classes).to(p.dtype)
+    if tanh is not None:
+        p = p * (1 - tanh.square())
+    dy = torch.where(targets >= 0, dy, 0)
+    return (p * (dy[:, None] * scale)).to(raw.dtype)
+
+
+def linear_nll(x, weight, targets, *, cap=0., scale=1., cce=False, token_tile=512, vocab_tile=2048):
+    """Per-token exact NLL; ignored targets are represented by -1.
+
+    CCE materializes at most token_tile*vocab_tile logits and recomputes them in
+    backward. Both modes use the same projection and softcap semantics.
+    """
+    if (x.ndim == 0 or x.shape[:-1] != targets.shape or weight.ndim != 2
+            or x.shape[-1] != weight.shape[1] or min(weight.shape) == 0 or targets.numel() == 0):
+        raise ValueError('linear CE expects nonempty hidden [..., D], weight [V, D], targets [...]')
+    if targets.dtype not in (torch.int32, torch.int64):
+        raise ValueError('linear CE targets must be integer class IDs')
+    h = x.reshape(-1, x.shape[-1])
+    target = targets.reshape(-1).to(torch.int64).contiguous()
+    if cce:
+        if token_tile <= 0 or vocab_tile <= 0:
+            raise ValueError('CE tile sizes must be positive')
+        if x.is_cuda:
+            h = h.to(torch.bfloat16)
+        out = _StreamingCE.apply(h, weight, target, cap, scale, token_tile, vocab_tile)
+    else:
+        logits = linear(h, weight)
+        out = _MaterializedCE.apply(logits, target, cap, scale)
+    return out.reshape(targets.shape)
+
+
+def _ce_update(raw, targets, max_z, denom, picked, start, cap, scale, *, initial=False):
+    if raw.is_cuda:
+        fwd, _ = _training_jit()['ce']
+        m, n = raw.shape
+        with torch.cuda.device(raw.device):
+            fwd[(m,)](raw, targets, max_z, denom, picked, N=n, START=start, CAP=cap, SCALE=scale,
+                      INITIAL=initial, BLOCK=_pow2(n), num_warps=16 if n > 8192 else 4)
+        return
+    local_m, local_d, target, present = _ce_rows(raw, targets, start, cap, scale)
+    if initial:
+        max_z.copy_(local_m)
+        denom.copy_(local_d)
+        picked.copy_(torch.where(present, target, 0))
+    else:
+        maximum = torch.maximum(max_z, local_m)
+        denom.mul_((max_z - maximum).exp()).addcmul_(local_d, (local_m - maximum).exp())
+        max_z.copy_(maximum)
+        picked.copy_(torch.where(present, target, picked))
+
+
+def _ce_backward(raw, target, dy, max_z, denom, start, cap, scale):
+    if raw.is_cuda:
+        _, bwd = _training_jit()['ce']
+        m, n = raw.shape
+        out = torch.empty_like(raw)
+        with torch.cuda.device(raw.device):
+            bwd[(_ceil(raw.numel(), 256),)](raw, target, dy, max_z, denom, out, m*n,
+                                           N=n, START=start, CAP=cap, SCALE=scale)
+        return out
+    return _ce_gradient(raw, target, dy, max_z, denom, start, cap, scale)
+
+
+def _ce_state(like):
+    rows = like.shape[0]
+    opts = dict(device=like.device, dtype=_work_dtype(like))
+    return tuple(torch.empty(rows, **opts) for _ in range(3))
+
+
+def _ce_result(max_z, denom, picked, targets):
+    return torch.where(targets >= 0, (max_z - picked) + denom.log(), 0)
+
+
+class _MaterializedCE(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, raw, target, cap, scale):
+        max_z, denom, picked = _ce_state(raw)
+        _ce_update(raw, target, max_z, denom, picked, 0, cap, scale, initial=True)
+        ctx.save_for_backward(raw, target, max_z, denom)
+        ctx.meta = cap, scale
+        return _ce_result(max_z, denom, picked, target)
+
+    @staticmethod
+    def backward(ctx, dy):
+        raw, target, max_z, denom = ctx.saved_tensors
+        return _ce_backward(raw, target, dy.contiguous(), max_z, denom, 0, *ctx.meta), None, None, None
+
+
+class _StreamingCE(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, h, w, target, cap, scale, tm, tn):
+        max_z, denom, picked = _ce_state(h)
+        for n in range(0, w.shape[0], tn):
+            w_tile = w[n:n + tn].to(h.dtype)
+            for m in range(0, h.shape[0], tm):
+                rows = slice(m, m + tm)
+                raw = h[rows] @ w_tile.T
+                _ce_update(raw, target[rows], max_z[rows], denom[rows], picked[rows], n, cap, scale, initial=n == 0)
+        ctx.save_for_backward(h, w, target, max_z, denom)
+        ctx.meta = cap, scale, tm, tn
+        return _ce_result(max_z, denom, picked, target)
+
+    @staticmethod
+    def backward(ctx, dy):
+        h, w, target, max_z, denom = ctx.saved_tensors
+        cap, scale, tm, tn = ctx.meta
+        dy = dy.contiguous()
+        dh = torch.zeros(h.shape, device=h.device, dtype=_work_dtype(h)) if ctx.needs_input_grad[0] else None
+        dw = torch.zeros_like(w) if ctx.needs_input_grad[1] else None
+        for n in range(0, w.shape[0], tn):
+            cols = slice(n, n + tn)
+            w_tile = w[cols].to(h.dtype)
+            for m in range(0, h.shape[0], tm):
+                rows = slice(m, m + tm)
+                h_tile = h[rows]
+                raw = h_tile @ w_tile.T
+                dz = _ce_backward(raw, target[rows], dy[rows], max_z[rows], denom[rows], n, cap, scale)
+                if h.is_cuda:
+                    if dh is not None:
+                        _bf16_mm(dz, w_tile, dh[rows], add=True)
+                    if dw is not None:
+                        _bf16_mm(dz.T, h_tile, dw[cols], add=True)
+                else:
+                    if dh is not None:
+                        dh[rows].addmm_(dz, w_tile)
+                    if dw is not None:
+                        dw[cols].addmm_(dz.T, h_tile)
+        return dh, dw, None, None, None, None, None
+
+
+def _ceil(n, d):
+    return (n + d - 1) // d
+
+
+def _pow2(n):
+    return 1 << (n - 1).bit_length()
+
+
+def _bf16_mm(a, b, c, *, add):
+    m, k = a.shape
+    n = b.shape[1]
+    kernel = _training_jit()['mm']
+    with torch.cuda.device(a.device):
+        kernel[(_ceil(m, 32), _ceil(n, 64))](a, b, c, m, n, k, *a.stride(), *b.stride(), *c.stride(),
+                                            add, num_warps=4, num_stages=3)
+
+
+@lru_cache(maxsize=1)
+def _training_jit():
+    # Keep Triton and its CUDA dependencies out of CPU imports.
+    global _train_tl, _train_libdevice
+    import triton
+    import triton.language as _train_tl
+    from triton.language.extra.cuda import libdevice as _train_libdevice
+
+    @triton.jit
+    def rms_forward(X, W, Y, U, D: _train_tl.constexpr, HEADS: _train_tl.constexpr,
+                    WEIGHT: _train_tl.constexpr, EPS: _train_tl.constexpr, BLOCK: _train_tl.constexpr):
+        row = _train_tl.program_id(0)
+        d = _train_tl.arange(0, BLOCK)
+        x = _train_tl.load(X + row * D + d, d < D, 0).to(_train_tl.float32)
+        u = _train_tl.rsqrt(_train_tl.sum(x * x, 0) / D + EPS)
+        y = x * u
+        if WEIGHT:
+            y *= _train_tl.load(W + (row % HEADS) * D + d, d < D, 0)
+        _train_tl.store(Y + row * D + d, y, d < D)
+        _train_tl.store(U + row, u)
+
+    @triton.jit
+    def rms_backward(X, W, DY, U, DX, D: _train_tl.constexpr, HEADS: _train_tl.constexpr,
+                     WEIGHT: _train_tl.constexpr, BLOCK: _train_tl.constexpr):
+        row = _train_tl.program_id(0)
+        d = _train_tl.arange(0, BLOCK)
+        u = _train_tl.load(U + row)
+        xn = _train_tl.load(X + row * D + d, d < D, 0).to(_train_tl.float32) * u
+        v = _train_tl.load(DY + row * D + d, d < D, 0).to(_train_tl.float32)
+        if WEIGHT:
+            v *= _train_tl.load(W + (row % HEADS) * D + d, d < D, 0)
+        dx = (v - xn * (_train_tl.sum(v * xn, 0) / D)) * u
+        _train_tl.store(DX + row * D + d, dx, d < D)
+
+    @triton.jit
+    def rms_gain(X, DY, U, PARTIAL, D: _train_tl.constexpr, HEADS: _train_tl.constexpr,
+                 GROUPS: _train_tl.constexpr):
+        chunk, head, part = _train_tl.program_id(0), _train_tl.program_id(1), _train_tl.program_id(2)
+        r = chunk * 32 + _train_tl.arange(0, 32)
+        d = part * 64 + _train_tl.arange(0, 64)
+        row = r * HEADS + head
+        offset = row[:, None] * D + d[None, :]
+        mask = (r[:, None] < GROUPS) & (d[None, :] < D)
+        x = _train_tl.load(X + offset, mask, 0).to(_train_tl.float32)
+        dy = _train_tl.load(DY + offset, mask, 0).to(_train_tl.float32)
+        u = _train_tl.load(U + row, r < GROUPS, 0)
+        dw = _train_tl.sum((x * u[:, None]) * dy, 0)
+        _train_tl.store(PARTIAL + (chunk * HEADS + head) * D + d, dw, d < D)
+
+    @triton.jit
+    def rotate(X, COS, SIN, Y, COUNT, T: _train_tl.constexpr, H: _train_tl.constexpr,
+               D: _train_tl.constexpr, INVERSE: _train_tl.constexpr):
+        i = _train_tl.program_id(0) * 256 + _train_tl.arange(0, 256)
+        angle = (i // (H * D) % T) * (D // 2) + (i % D) // 2
+        c = _train_tl.load(COS + angle, i < COUNT, 0)
+        s = _train_tl.load(SIN + angle, i < COUNT, 0)
+        x = _train_tl.load(X + i, i < COUNT, 0).to(_train_tl.float32)
+        pair = _train_tl.load(X + (i ^ 1), i < COUNT, 0).to(_train_tl.float32)
+        sign = _train_tl.where(i % 2 == 0, -1., 1.)
+        if INVERSE:
+            sign = -sign
+        _train_tl.store(Y + i, x * c + sign * pair * s, i < COUNT)
+
+    @triton.jit
+    def activation(X, V, DY, Y, DV, COUNT, KIND: _train_tl.constexpr, BACKWARD: _train_tl.constexpr):
+        i = _train_tl.program_id(0) * 256 + _train_tl.arange(0, 256)
+        valid = i < COUNT
+        x = _train_tl.load(X + i, valid, 0).to(_train_tl.float32)
+        if BACKWARD:
+            dy = _train_tl.load(DY + i, valid, 0).to(_train_tl.float32)
+        if KIND == 'swiglu':
+            v = _train_tl.load(V + i, valid, 0).to(_train_tl.float32)
+            s = _train_tl.sigmoid(x)
+            a = x * s
+            if BACKWARD:
+                y = dy * v * (s + a * (1 - s))
+                _train_tl.store(DV + i, dy * a, valid)
+            else:
+                y = a * v
+        elif KIND == 'relu2':
+            a = _train_tl.maximum(x, 0.)
+            if BACKWARD:
+                y = dy * 2 * a
+            else:
+                y = a * a
+        else:
+            cdf = 0.5 * (1 + _train_libdevice.erf(x * 0.7071067811865476))
+            if BACKWARD:
+                y = dy * (cdf + x * 0.3989422804014327 * _train_tl.exp(-0.5 * x * x))
+            else:
+                y = x * cdf
+        _train_tl.store(Y + i, y, valid)
+
+    @triton.jit
+    def ce_update(Z, TARGET, MAX_Z, DENOM, PICKED, N: _train_tl.constexpr, START: _train_tl.constexpr,
+                  CAP: _train_tl.constexpr, SCALE: _train_tl.constexpr, INITIAL: _train_tl.constexpr,
+                  BLOCK: _train_tl.constexpr):
+        row = _train_tl.program_id(0)
+        col = _train_tl.arange(0, BLOCK)
+        z = _train_tl.load(Z + row * N + col, col < N, 0).to(_train_tl.float32) * SCALE
+        target = _train_tl.load(TARGET + row) - START
+        take = (target >= 0) & (target < N)
+        picked = _train_tl.load(Z + row * N + target, take, 0).to(_train_tl.float32) * SCALE
+        if CAP > 0:
+            z = _train_libdevice.tanh(z / CAP) * CAP
+            picked = _train_libdevice.tanh(picked / CAP) * CAP
+        z = _train_tl.where(col < N, z, -float('inf'))
+        local = _train_tl.max(z, 0)
+        if INITIAL:
+            maximum = local
+            denom = _train_tl.sum(_train_tl.exp(z - maximum), 0)
+        else:
+            prior = _train_tl.load(MAX_Z + row)
+            maximum = _train_tl.maximum(prior, local)
+            denom = (_train_tl.load(DENOM + row) * _train_tl.exp(prior - maximum)
+                     + _train_tl.sum(_train_tl.exp(z - maximum), 0))
+            picked = _train_tl.where(take, picked, _train_tl.load(PICKED + row))
+        _train_tl.store(MAX_Z + row, maximum)
+        _train_tl.store(DENOM + row, denom)
+        _train_tl.store(PICKED + row, picked)
+
+    @triton.jit
+    def ce_gradient(Z, TARGET, DY, MAX_Z, DENOM, DZ, COUNT, N: _train_tl.constexpr,
+                    START: _train_tl.constexpr, CAP: _train_tl.constexpr, SCALE: _train_tl.constexpr):
+        i = _train_tl.program_id(0) * 256 + _train_tl.arange(0, 256)
+        valid = i < COUNT
+        row, col = i // N, i % N + START
+        target = _train_tl.load(TARGET + row, valid, -1)
+        z = _train_tl.load(Z + i, valid, 0).to(_train_tl.float32) * SCALE
+        if CAP > 0:
+            tanh = _train_libdevice.tanh(z / CAP)
+            z = tanh * CAP
+        maximum = _train_tl.load(MAX_Z + row, valid, 0)
+        denom = _train_tl.load(DENOM + row, valid, 1)
+        dz = _train_tl.exp(z - maximum) / denom - (target == col).to(_train_tl.float32)
+        if CAP > 0:
+            dz *= 1 - tanh * tanh
+        dy = _train_tl.load(DY + row, valid & (target >= 0), 0)
+        _train_tl.store(DZ + i, dz * (dy * SCALE), valid)
+
+    @triton.jit
+    def bf16_mm(A, B, C, M: _train_tl.constexpr, N: _train_tl.constexpr, K: _train_tl.constexpr,
+                A0: _train_tl.constexpr, A1: _train_tl.constexpr, B0: _train_tl.constexpr, B1: _train_tl.constexpr,
+                C0: _train_tl.constexpr, C1: _train_tl.constexpr, ADD: _train_tl.constexpr):
+        r = _train_tl.program_id(0) * 32 + _train_tl.arange(0, 32)
+        c = _train_tl.program_id(1) * 64 + _train_tl.arange(0, 64)
+        k = _train_tl.arange(0, 32)
+        acc = _train_tl.full((32, 64), 0, _train_tl.float32)
+        for block in range(_train_tl.cdiv(K, 32)):
+            p = block * 32 + k
+            a = _train_tl.load(A + r[:, None] * A0 + p[None, :] * A1,
+                               (r[:, None] < M) & (p[None, :] < K), 0)
+            b = _train_tl.load(B + p[:, None] * B0 + c[None, :] * B1,
+                               (p[:, None] < K) & (c[None, :] < N), 0)
+            acc = _train_tl.dot(a, b, acc)
+        ptr = C + r[:, None] * C0 + c[None, :] * C1
+        mask = (r[:, None] < M) & (c[None, :] < N)
+        if ADD:
+            acc += _train_tl.load(ptr, mask, 0)
+        _train_tl.store(ptr, acc, mask)
+
+    return dict(rms=(rms_forward, rms_backward, rms_gain), rope=rotate, activation=activation,
+                ce=(ce_update, ce_gradient), mm=bf16_mm)
+
+
+def training_sm80_specs():
+    """Yield (JIT function, signature, constants, options) for offline Triton 3.1 compilation."""
+    jit = _training_jit()
+    fwd, bwd, gain = jit['rms']
+    for d, heads, dtype in ((1600, 1, '*fp32'), (2560, 1, '*fp32'), (80, 32, '*bf16')):
+        rms = dict(D=d, HEADS=heads, WEIGHT=True, BLOCK=_pow2(d))
+        yield fwd, dict(X=dtype, W='*fp32', Y=dtype, U='*fp32'), dict(rms, EPS=1e-5), {}
+        yield bwd, dict(X=dtype, W='*fp32', DY=dtype, U='*fp32', DX=dtype), rms, {}
+        yield gain, dict(X=dtype, DY=dtype, U='*fp32', PARTIAL='*fp32'), dict(D=d, HEADS=heads, GROUPS=4096), {}
+    rms = dict(D=80, HEADS=1, WEIGHT=False, BLOCK=128)
+    yield fwd, dict(X='*bf16', W='*bf16', Y='*bf16', U='*fp32'), dict(rms, EPS=1e-5), {}
+    yield bwd, dict(X='*bf16', W='*bf16', DY='*bf16', U='*fp32', DX='*bf16'), rms, {}
+    for d, h in ((64, 25), (80, 32)):
+        for inverse in (False, True):
+            yield jit['rope'], dict(X='*bf16', COS='*fp32', SIN='*fp32', Y='*bf16', COUNT='i32'), dict(
+                T=4096, H=h, D=d, INVERSE=inverse), {}
+    for kind in ('swiglu', 'relu2', 'gelu'):
+        for backward in (False, True):
+            yield jit['activation'], dict(X='*bf16', V='*bf16', DY='*bf16', Y='*bf16', DV='*bf16', COUNT='i32'), dict(
+                KIND=kind, BACKWARD=backward), {}
+    fwd, bwd = jit['ce']
+    for n, start, cap, scale in (
+        (32000, 0, 0., 1.), (32000, 0, 30., .5), (2048, 0, 30., 1.),
+        (2048, 2048, 30., 1.), (1280, 30720, 30., 1.),
+    ):
+        meta = dict(N=n, START=start, CAP=cap, SCALE=scale)
+        yield fwd, dict(Z='*bf16', TARGET='*i64', MAX_Z='*fp32', DENOM='*fp32', PICKED='*fp32'), dict(
+            meta, INITIAL=start == 0, BLOCK=_pow2(n)), dict(num_warps=16 if n > 8192 else 4)
+        yield bwd, dict(Z='*bf16', TARGET='*i64', DY='*fp32', MAX_Z='*fp32', DENOM='*fp32', DZ='*bf16', COUNT='i32'), meta, {}
+    for m, n, k, a_s, b_s, add in (
+        (6400, 1600, 4096, (1, 6400), (1600, 1), False),
+        (512, 1600, 2048, (2048, 1), (1600, 1), True),
+        (1283, 1600, 511, (1, 1283), (1600, 1), True),
+    ):
+        yield jit['mm'], dict(A='*bf16', B='*bf16', C='*fp32'), dict(
+            M=m, N=n, K=k, A0=a_s[0], A1=a_s[1], B0=b_s[0], B1=b_s[1], C0=n, C1=1, ADD=add
+        ), dict(num_warps=4, num_stages=3)

@@ -1,0 +1,11 @@
+/data/
+/dist/
+/runs/
+/.venv/
+/.pytest_cache/
+__pycache__/
+*.so
+*.pyd
+*.cubin
+*.part
+.env
