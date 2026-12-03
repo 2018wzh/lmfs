@@ -31,8 +31,7 @@ def _checkpoints(trainer, run, identity, clock, *, validate_once):
 def _recipe_run(recipe_id, p, rank, device, settings, run):
     import torch
 
-    from wandb_config import init_wandb, log_training_metrics, log_validation_metrics
-
+    from .wandb_config import init_wandb, log_training_metrics, log_validation_metrics
     from .owt import Corpus
     from .train.loop import TinyCorpus, Trainer, _max_seconds
     from .train.schedule import TrainingClock, accum_at, lr_ratio

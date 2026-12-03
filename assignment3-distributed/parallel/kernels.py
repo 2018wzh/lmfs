@@ -3,6 +3,10 @@ import torch
 from .attention_kernels import flash_backward, flash_forward
 from .gemm_kernels import (cuda_dgelu_transposed, cuda_gelu, cuda_gelu_backward, cuda_gemm,
                            cuda_gemm_with_preactivation)
+from .int8_gemm import int8_apply_rhs, int8_encode_rhs, int8_slicing
+from .math_ops import ReferenceOps
+from .ozaki2 import ozaki2_gemm
+from .precision import BLOCK_GEMMS, FLOAT_GEMMS, OZAKI_BITS, SLICING_TERMS, projection_roles
 
 FROZEN_POLICY = 'ieee'
 FROZEN_ROW_CHUNKS = 1
@@ -12,39 +16,96 @@ FROZEN_GELU_EPILOGUE = False
 FROZEN_DGELU_LAYOUT = False
 FROZEN_ROW_BACKEND = 'nccl'
 FROZEN_GRAPH = False
-POLICIES = ('ieee', 'tf32x3', 'fp16_acc32', 'fp16_compensated', 'tf32x3_ieee_dw')
 
 
-class CUDAOps:
+class _SlicedRHS:
+    """Scoped to one PP invocation and one orientation of an immutable weight."""
+    def __init__(self, weight, terms):
+        self.encoding = int8_encode_rhs(weight, terms)
+
+
+class _BlockedRHS:
+    def __init__(self, weight, terms, block):
+        self.parts = tuple(_SlicedRHS(b, terms) for b in weight.split(block, 0))
+
+
+class _ProjectionOps:
+    def prepare_rhs(self, weight, role):
+        mode = self.roles[role]
+        if mode in BLOCK_GEMMS:
+            base, block = BLOCK_GEMMS[mode]
+            return _BlockedRHS(weight, SLICING_TERMS[base], block) if base in SLICING_TERMS else weight
+        terms = SLICING_TERMS.get(mode)
+        return _SlicedRHS(weight, terms) if terms is not None else weight
+
+    @staticmethod
+    def _integer_mm(a, b, mode):
+        if isinstance(b, _SlicedRHS):
+            return int8_apply_rhs(a, b.encoding)
+        if mode in SLICING_TERMS:
+            return int8_slicing(a, b, SLICING_TERMS[mode])
+        return ozaki2_gemm(a, b, OZAKI_BITS[mode])
+
+    def _gemm(self, a, b, role, out=None, accumulate=False):
+        mode = self.roles[role]
+        if mode in FLOAT_GEMMS:
+            return self._float_mm(a, b, mode, out, accumulate)
+        if mode in BLOCK_GEMMS:
+            base, block = BLOCK_GEMMS[mode]
+            # Each K group owns its scales; combine dequantized products in FP32.
+            parts = b.parts if isinstance(b, _BlockedRHS) else b.split(block, 0)
+            products = (self._integer_mm(left, right, base) for left, right in zip(a.split(block, 1), parts, strict=True))
+            result = next(products)
+            for partial in products:
+                result.add_(partial)
+        else:
+            result = self._integer_mm(a, b, mode)
+        if out is None:
+            return result
+        return out.add_(result) if accumulate else out.copy_(result)
+
+    def mm(self, a, b, role):
+        return self._gemm(a, b, role)
+
+    def mm_into(self, out, a, b, role):
+        return self._gemm(a, b, role, out)
+
+    def addmm(self, dst, a, b, role):
+        self._gemm(a, b, role, dst, accumulate=True)
+
+
+class CPUProjectionOps(_ProjectionOps, ReferenceOps):
+    """Numerical oracle for integer policies; no emulation of CUDA float modes."""
+    def __init__(self, policy):
+        self.roles = projection_roles(policy)
+        if any(mode in FLOAT_GEMMS and mode != 'ieee' for mode in self.roles.values()):
+            raise ValueError(f'{policy} requires the CUDA route')
+
+    @staticmethod
+    def _float_mm(a, b, mode, out, accumulate):
+        return out.addmm_(a, b) if accumulate else torch.mm(a, b, out=out)
+
+
+class CUDAOps(_ProjectionOps):
     def __init__(self, policy=FROZEN_POLICY, *, gelu_epilogue=FROZEN_GELU_EPILOGUE,
                  dgelu_layout=FROZEN_DGELU_LAYOUT, graph=FROZEN_GRAPH):
-        if policy not in POLICIES:
-            raise ValueError(f'Unknown precision policy: {policy}')
-        self.policy = policy
+        self.roles = projection_roles(policy)
+        if gelu_epilogue and self.roles['forward'] not in FLOAT_GEMMS:
+            raise ValueError('Fused GeLU epilogue requires a floating-point forward GEMM')
         self.gelu_epilogue = gelu_epilogue
         self.dgelu_layout = dgelu_layout
         self._linear_graphs = {} if graph else None
 
-    def _matmul_policy(self, role):
-        if self.policy == 'tf32x3_ieee_dw':
-            return 'ieee' if role == 'dw' else 'tf32x3'
-        return self.policy
-
-    def mm(self, a, b, role):
-        return cuda_gemm(a, b, self._matmul_policy(role))
-
-    def mm_into(self, out, a, b, role):
-        return cuda_gemm(a, b, self._matmul_policy(role), out=out)
-
-    def addmm(self, dst, a, b, role):
-        cuda_gemm(a, b, self._matmul_policy(role), out=dst, accumulate=True)
+    @staticmethod
+    def _float_mm(a, b, mode, out, accumulate):
+        return cuda_gemm(a, b, mode, out=out, accumulate=accumulate)
 
     gelu = staticmethod(cuda_gelu)
     gelu_backward = staticmethod(cuda_gelu_backward)
 
     def _linear_gelu_eager(self, a, b):
         if self.gelu_epilogue:
-            return cuda_gemm_with_preactivation(a, b, self._matmul_policy('forward'))
+            return cuda_gemm_with_preactivation(a, b, self.roles['forward'])
         z = self.mm(a, b, 'forward')
         return z, self.gelu(z)
 
@@ -52,7 +113,8 @@ class CUDAOps:
     def linear_gelu(self, a, b):
         if self._linear_graphs is None:
             return self._linear_gelu_eager(a, b)
-        key = (a.shape, a.stride(), b.data_ptr(), b.shape, b.stride())
+        rhs = id(b) if isinstance(b, (_SlicedRHS, _BlockedRHS)) else (b.data_ptr(), b.shape, b.stride())
+        key = (a.shape, a.stride(), rhs)
         entry = self._linear_graphs.get(key)
         if entry is None:
             static_a = torch.empty_like(a, memory_format=torch.contiguous_format)

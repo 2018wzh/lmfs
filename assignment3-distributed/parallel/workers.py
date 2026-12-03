@@ -12,7 +12,7 @@ import torch
 import torch.distributed as dist
 
 from .ipc import ipc_row_sum
-from .kernels import (CUDAOps, FROZEN_OVERLAP, FROZEN_POLICY, FROZEN_PP_SCHEDULE,
+from .kernels import (CPUProjectionOps, CUDAOps, FROZEN_OVERLAP, FROZEN_POLICY, FROZEN_PP_SCHEDULE,
                       FROZEN_ROW_BACKEND, FROZEN_ROW_CHUNKS)
 from .math_ops import ReferenceOps
 from .pp import PP_NAMES, pp_forward_backward
@@ -173,9 +173,12 @@ def run_parallel(task, rank, world_size, data, config, *, microbatches=4, n_head
     check_finite = os.environ.get('A3_CHECK_FINITE') == '1'
     with parallel_group(rank, world_size, backend) as device:
         generator = torch.Generator(device=device).manual_seed(2026 * rank)
-        if ops is None and backend == 'gloo' and FROZEN_POLICY != 'ieee':
-            raise RuntimeError(f'{FROZEN_POLICY} requires the CUDA route')
-        selected_ops = ops if ops is not None else (ReferenceOps() if backend == 'gloo' else CUDAOps())
+        selected_ops = ops
+        if selected_ops is None:
+            if backend == 'gloo':
+                selected_ops = ReferenceOps() if FROZEN_POLICY == 'ieee' else CPUProjectionOps(FROZEN_POLICY)
+            else:
+                selected_ops = CUDAOps()
         previous_tf32 = torch.backends.cuda.matmul.allow_tf32 if backend == 'nccl' else None
         if previous_tf32 is not None:
             torch.backends.cuda.matmul.allow_tf32 = False

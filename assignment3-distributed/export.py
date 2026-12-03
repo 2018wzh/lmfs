@@ -6,9 +6,10 @@ import tempfile
 from pathlib import Path
 
 from .assets import atomic_json, sha256
+from .parallel.precision import FLOAT_GEMMS, projection_roles
 
-PARALLEL_SOURCES = ('math_ops', 'gemm_kernels', 'attention_kernels', 'kernels', 'ipc', 'tp', 'pp', 'workers')
-EXPORT_POLICIES = ('ieee', 'tf32x3', 'fp16_acc32', 'fp16_compensated', 'tf32x3_ieee_dw')
+PARALLEL_SOURCES = ('precision', 'math_ops', 'gemm_kernels', 'int8_gemm', 'ozaki2',
+                    'attention_kernels', 'kernels', 'ipc', 'tp', 'pp', 'workers')
 
 
 def _inline_module(path, settings):
@@ -37,7 +38,10 @@ def export_submission(*, group, policy, out, row_chunks=1, overlap=False, pp_sch
                       gelu_epilogue=False, dgelu_layout=False, graph=False, row_backend='nccl'):
     if not re.fullmatch('[A-Za-z0-9_]+', group):
         raise ValueError('Invalid group name')
-    if policy not in EXPORT_POLICIES or row_chunks not in (1, 2, 4) or pp_schedule not in ('gpipe', '1f1b', 'bw_priority'):
+    roles = projection_roles(policy)
+    if gelu_epilogue and roles['forward'] not in FLOAT_GEMMS:
+        raise ValueError('Fused GeLU epilogue requires a floating-point forward GEMM')
+    if row_chunks not in (1, 2, 4) or pp_schedule not in ('gpipe', '1f1b', 'bw_priority'):
         raise ValueError('Invalid frozen parallel policy')
     if row_backend not in ('nccl', 'ipc', 'auto'):
         raise ValueError('Invalid TP row backend')

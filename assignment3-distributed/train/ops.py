@@ -4,6 +4,7 @@ from functools import lru_cache
 import torch
 
 from ..parallel.attention_kernels import flash_backward, flash_forward
+from .int8_gemm import grouped_int8_mm, grouped_int8_sm80_specs
 
 
 def _work_dtype(x):
@@ -33,6 +34,39 @@ class _BF16Linear(torch.autograd.Function):
             dw = torch.empty(w.shape, device=w.device, dtype=torch.float32)
             _bf16_mm(dy.reshape(-1, w.shape[0]).T, x.reshape(-1, w.shape[1]), dw, add=False)
         return dx, dw
+
+
+def int8_linear(x, weight, *, int8_dw=False):
+    """Block INT8 forward and dX, with BF16 or block INT8 products for FP32 dW."""
+    return _BlockInt8Linear.apply(x, weight, int8_dw)
+
+
+class _BlockInt8Linear(torch.autograd.Function):
+    @staticmethod
+    def forward(ctx, x, weight, int8_dw):
+        x2 = x.reshape(-1, weight.shape[1])
+        ctx.save_for_backward(x2 if ctx.needs_input_grad[1] else None,
+                              weight if ctx.needs_input_grad[0] else None)
+        ctx.input_shape, ctx.int8_dw = x.shape, int8_dw
+        return grouped_int8_mm(x2, weight, out_dtype=x.dtype).reshape(*x.shape[:-1], weight.shape[0])
+
+    @staticmethod
+    def backward(ctx, dy):
+        x, weight = ctx.saved_tensors
+        dy2 = dy.reshape(-1, dy.shape[-1])
+        dx = dw = None
+        if weight is not None:
+            dx = grouped_int8_mm(dy2, weight.T, out_dtype=dy.dtype).reshape(ctx.input_shape)
+        if x is not None:
+            if ctx.int8_dw:
+                dw = grouped_int8_mm(dy2.T, x.T, out_dtype=torch.float32)
+            elif x.is_cuda:
+                dw = torch.empty((dy2.shape[1], x.shape[1]), device=x.device, dtype=torch.float32)
+                _bf16_mm(dy2.to(torch.bfloat16).T, x.to(torch.bfloat16), dw, add=False)
+            else:
+                # CPU reference: round operands to BF16 without rounding the FP32 result.
+                dw = dy2.bfloat16().float().T @ x.bfloat16().float()
+        return dx, dw, None
 
 
 def rms_norm(x, weight=None, eps=1e-5):
@@ -585,6 +619,7 @@ def _training_jit():
 
 def training_sm80_specs():
     """Yield (JIT function, signature, constants, options) for offline Triton 3.1 compilation."""
+    yield from grouped_int8_sm80_specs()
     jit = _training_jit()
     fwd, bwd, gain = jit['rms']
     for d, heads, dtype in ((1600, 1, '*fp32'), (2560, 1, '*fp32'), (80, 32, '*bf16')):

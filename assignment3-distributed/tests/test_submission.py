@@ -109,7 +109,7 @@ assert 'a3' not in sys.modules
 assert list(inspect.signature(module.tensor_parallelism_main).parameters) == ['rank','world_size','input','config']
 assert inspect.signature(module.pipeline_parallelism_main).parameters['num_micro_batches'].default == 4
 ''', str(target)], cwd=empty, check=True)
-    training = Path(__file__).resolve().parents[1] / 'a3' / 'train'
+    training = Path(__file__).resolve().parents[1] / 'train'
     banned = ('torch.nn.Module', 'torch.nn.Parameter', 'torch.nn.init', 'torch.nn.functional',
               'torch.nn.GELU', 'torch.nn.LayerNorm', 'torch.nn.Linear', 'torch.optim', 'torch.gelu',
               'torch.layer_norm', 'torch._C._nn.gelu', 'torch.scaled_dot_product_attention')

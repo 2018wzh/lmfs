@@ -17,7 +17,7 @@ from a3.presets import get_preset
 from a3.train.checkpoint import Checkpoints
 from a3.train.loop import TinyCorpus, Trainer, validate
 from a3.train.schedule import BUDGET_SECONDS, TrainingClock, last8
-from wandb_config import init_wandb, log_training_metrics, log_validation_metrics
+from a3.wandb_config import init_wandb, log_training_metrics, log_validation_metrics
 
 
 def _compare(left, right):

@@ -195,6 +195,8 @@ class Model:
         return self._matrix(name, fan_in, fan_out, residual=residual, project_axis=self._axis(projection))
 
     def _project(self, x, weight):
+        if self.preset.projection_precision != 'baseline':
+            return ops.int8_linear(x, weight, int8_dw=self.preset.projection_precision == 'int8_dw')
         return weight(x) if isinstance(weight, CoLA) else ops.linear(x, weight)
 
     def _attention(self, index, x, docs, first_value, value_embedding):

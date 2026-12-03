@@ -51,6 +51,37 @@ def _inputs(path, members, task):
     return {k: tensor(k) for k in ('x', *names)}
 
 
+def _worker_workload(module, rank, task, data, config, microbatches, result_path, backend, repeats, *, align=False):
+    """Time complete submission entrypoints, including any operand preparation."""
+    import torch
+    import torch.distributed as dist
+
+    if result_path is None:
+        os.environ.pop('TPPP_RESULT_PATH', None)
+    else:
+        os.environ['TPPP_RESULT_PATH'] = str(result_path)
+    call = module.tensor_parallelism_main if task == 'tp' else module.pipeline_parallelism_main
+    kwargs = dict(rank=rank, world_size=2, input=data, config=config)
+    if task == 'pp':
+        kwargs['num_micro_batches'] = microbatches
+    elapsed, memory = [], []
+    for _ in range(repeats):
+        if align:
+            dist.barrier()
+            if backend == 'nccl':
+                torch.cuda.synchronize()
+        if backend == 'nccl':
+            torch.cuda.reset_peak_memory_stats()
+        before = time.perf_counter()
+        call(**kwargs)
+        if backend == 'nccl':
+            torch.cuda.synchronize()
+        elapsed.append(time.perf_counter() - before)
+        if backend == 'nccl':
+            memory.append({'allocated': torch.cuda.max_memory_allocated(), 'reserved': torch.cuda.max_memory_reserved()})
+    return {'seconds': elapsed, 'cuda_peak_bytes': memory}
+
+
 def _rank_eval(rank, settings):
     import torch
 
@@ -68,36 +99,19 @@ def _rank_eval(rank, settings):
         if settings['mode'] == 'accuracy':
             key = settings['archives'].get(task)
             data = _inputs(*key, task) if key is not None else _tiny(task)
-            os.environ['TPPP_RESULT_PATH'] = str(run / f'{task}.npz')
         else:
             config = (BENCH if settings['shapes'] == 'official' else TINY)[task]
-            os.environ.pop('TPPP_RESULT_PATH', None)
-        call = module.tensor_parallelism_main if task == 'tp' else module.pipeline_parallelism_main
-        kwargs = dict(rank=rank, world_size=2, input=data, config=config)
-        if task == 'pp':
-            kwargs['num_micro_batches'] = settings['microbatches']
-        elapsed, memory = [], []
-        for _ in range(settings['repeats']):
-            if backend == 'nccl':
-                torch.cuda.reset_peak_memory_stats()
-            before = time.perf_counter()
-            call(**kwargs)
-            if backend == 'nccl':
-                torch.cuda.synchronize()
-            elapsed.append(time.perf_counter() - before)
-            if backend == 'nccl':
-                memory.append({'allocated': torch.cuda.max_memory_allocated(), 'reserved': torch.cuda.max_memory_reserved()})
-        report[task] = {'seconds': elapsed, 'cuda_peak_bytes': memory}
+        path = run / f'{task}.npz' if data is not None else None
+        report[task] = _worker_workload(module, rank, task, data, config, settings['microbatches'], path,
+                                        backend, settings['repeats'])
         del data
     atomic_json(run / f'rank-{rank}.json', report)
 
 
 def _tiny_expected(task):
-    path = Path(__file__).resolve().parents[2] / 'tests' / 'reference_models.py'
-    spec = importlib.util.spec_from_file_location('_a3_independent_tiny_reference', path)
-    oracle = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(oracle)
-    expected, _ = oracle.result_arrays(task, _tiny(task))
+    from ..tests.reference_models import result_arrays
+
+    expected, _ = result_arrays(task, _tiny(task))
     return {k: t.numpy() for k, t in expected.items()}
 
 
@@ -113,9 +127,13 @@ def _summarize(settings, archives):
     flags = ('POLICY', 'ROW_CHUNKS', 'OVERLAP', 'PP_SCHEDULE', 'GELU_EPILOGUE', 'DGELU_LAYOUT', 'ROW_BACKEND', 'GRAPH')
     report['frozen_settings'] = {key.lower(): getattr(module, 'FROZEN_' + key, None) for key in flags}
     report['environment'] = environment()
-    report['numeric_implementation'] = ('torch_cpu_fp32' if settings['backend'] == 'gloo'
-                                        else 'triton_sm80_projection_and_tiled_attention')
     report['policy'] = report['frozen_settings']['policy']
+    if settings['backend'] == 'gloo':
+        atoms = (report['policy'] or '').split(':')
+        integer = any(p.startswith(('int8_slicing', 'ozaki2_')) for p in atoms)
+        report['numeric_implementation'] = 'cpu_integer_reference' if integer else 'torch_cpu_fp32'
+    else:
+        report['numeric_implementation'] = 'triton_sm80_projection_and_tiled_attention'
     report['reference_sha256'] = {task: NPZ_FILES[task][2] for task in archives}
     report['seed_by_rank'] = [0, 2026] if settings['mode'] == 'bench' else None
     report['grading'] = 'diagnostic only; official tolerance and timing unverified — confirm first'

@@ -83,6 +83,11 @@ def pp_forward_backward(
     finite = torch.ones((), dtype=torch.int32, device=device) if check_finite else None
     weights_t = tuple(w.T for w in weights)
     grads = tuple(torch.zeros_like(w) for w in weights)
+    if count > 1:
+        # A column scale of W.T is a row scale of W. Encode each orientation
+        # separately; reuse across microbatches, never across worker calls.
+        weights_t = tuple(ops.prepare_rhs(wt, 'forward') for wt in weights_t)
+        weights = tuple(ops.prepare_rhs(w, 'dx') for w in weights)
     out = torch.empty((batch, width), **tensor_kwargs) if rank == 1 and collect else None
     dx = torch.empty((batch, width), **tensor_kwargs) if rank == 0 and collect else None
     upstream = torch.full((max_rows, width), 1000., **tensor_kwargs) if rank == 1 else None

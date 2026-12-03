@@ -43,6 +43,10 @@ def reference_softmax_backward(dp, probs):
 class ReferenceOps:
     """CPU IEEE FP32 operations; explicit attention derivatives for small blocks."""
 
+    @staticmethod
+    def prepare_rhs(weight, role):
+        return weight
+
     def mm(self, a, b, role):
         return a @ b
 

@@ -35,7 +35,7 @@ def main():
     preflight.add_argument('--run', type=Path)
     export = commands.add_parser('export', help='freeze both parallel entrypoints in one standalone file')
     export.add_argument('--group', required=True)
-    export.add_argument('--policy', default='ieee')
+    export.add_argument('--policy', default='ieee', help='one GEMM or a frozen forward:dx:dw triple')
     export.add_argument('--out', type=Path, required=True)
     export.add_argument('--row-chunks', type=int, default=1)
     export.add_argument('--pp-schedule', choices=('gpipe', '1f1b', 'bw_priority'), default='1f1b')
@@ -45,6 +45,8 @@ def main():
 
     train = commands.add_parser('train', help='run or resume an independent data-parallel training run')
     train.add_argument('--preset', choices=PRESETS, default='xl')
+    train.add_argument('--projection-precision', choices=('baseline', 'int8', 'int8_dw'), default='baseline',
+                       help='experimental blockwise INT8 forward/dX; int8_dw also quantizes dW')
     train.add_argument('--run', type=Path, required=True)
     train.add_argument('--data', type=Path, default=Path('data'))
     train.add_argument('--backend', choices=('gloo', 'nccl'), default='nccl')
@@ -114,10 +116,11 @@ def main():
         from .train.loop import launch_train
 
         p = get_preset(args.preset, tiny=args.scale == 'tiny')
+        p = replace(p, projection_precision=args.projection_precision)
         if args.scale == 'tiny' and not args.tiny_data:
             p = replace(p, vocab=32000)
         options = vars(args)
-        for key in ('command', 'preset', 'scale'):
+        for key in ('command', 'preset', 'scale', 'projection_precision'):
             del options[key]
         print(launch_train(p, entry_clock=_ENTRY_CLOCK, **options))
     elif args.command == 'matrix':
@@ -146,7 +149,7 @@ def main():
 
         gpu_preflight(args.run, args.probe)
     elif args.command == 'wandb-sync':
-        from wandb_config import sync_metrics
+        from .wandb_config import sync_metrics
 
         print(sync_metrics(args.run))
 

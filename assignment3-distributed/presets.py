@@ -45,6 +45,7 @@ class Preset:
     attnres_block: int = 6
     moe_width: int | None = None
     peer_side: int = 64
+    projection_precision: str = 'baseline'
 
     @property
     def n_kv(self):
@@ -65,6 +66,10 @@ class Preset:
             raise ValueError('Need even head dimension and integer Q/KV grouping')
         if self.variant == 'looped_moe' and self.layers % 2:
             raise ValueError('Looped MoE requires even effective depth')
+        if self.projection_precision not in ('baseline', 'int8', 'int8_dw'):
+            raise ValueError(f'Unknown projection precision {self.projection_precision!r}')
+        if self.projection_precision != 'baseline' and self.variant != 'dense':
+            raise ValueError('Block INT8 projections require the dense model variant')
 
 
 PRESETS = {model.name: model for model in (
@@ -142,6 +147,9 @@ RECIPES = {
     'graph_compute': Recipe('p1', {'graph': 'compute'}, True),
     'graph_optim': Recipe('p1', {'graph': 'optim'}, True),
     'graph_full': Recipe('p1', {'graph': 'full'}, True),
+    # Opt in by ID or tier; leave the default p0,p1,p2 matrix unchanged.
+    'jetfire': Recipe('int8', {'projection_precision': 'int8'}),
+    'jetfire_int8_dw': Recipe('int8', {'projection_precision': 'int8_dw'}),
     'cola': Recipe('p2', {'variant': 'cola'}),
     'attnres_full': Recipe('p2', {'variant': 'attnres_full'}),
     'attnres_block': Recipe('p2', {'variant': 'attnres_block'}),

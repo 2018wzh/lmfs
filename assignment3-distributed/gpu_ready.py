@@ -50,7 +50,8 @@ def gpu_preflight(run, probe='required'):
 
     from .parallel.attention_kernels import flash_backward, flash_forward
     from .parallel.ipc import IPC_CHUNK_ELEMENTS, ipc_row_sum
-    from .parallel.kernels import CUDAOps, POLICIES
+    from .parallel.kernels import CUDAOps
+    from .parallel.precision import OZAKI_BITS, POLICIES, SLICING_TERMS
     from .parallel.workers import parallel_group
 
     rank, size = int(os.environ['RANK']), int(os.environ['WORLD_SIZE'])
@@ -84,6 +85,10 @@ def gpu_preflight(run, probe='required'):
             gen = torch.Generator(device=device).manual_seed(12)
             a = torch.randn((19, 33), generator=gen, device=device)
             b = torch.randn((27, 33), generator=gen, device=device).T
+            # Test the integer product independently of quantization quality;
+            # end-to-end search measures errors on unrounded model tensors.
+            if policy in SLICING_TERMS or policy in OZAKI_BITS:
+                a, b = a.sign(), b.sign()
             expected = (a.double() @ b.double()).float()
             result = CUDAOps(policy).mm(a, b, 'forward')
             atol, rtol = (0.007, 0.004) if policy == 'fp16_acc32' else (1e-4, 3e-5)

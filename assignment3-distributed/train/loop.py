@@ -10,12 +10,11 @@ import torch
 import torch.distributed as dist
 import torch.multiprocessing as mp
 
-from wandb_config import finish_wandb, init_wandb, log_training_metrics, log_validation_metrics
-
 from ..assets import atomic_json, environment, sha256
 from ..owt import Corpus, SEQ, VALID_NUM, SlotSampler, document_ids, verify_manifest
 from ..parallel.workers import parallel_group
 from ..presets import FORMAL_PRESETS, Preset
+from ..wandb_config import finish_wandb, init_wandb, log_training_metrics, log_validation_metrics
 from .checkpoint import Checkpoints, code_identity
 from .distributed import GradientReducer
 from .model import Model

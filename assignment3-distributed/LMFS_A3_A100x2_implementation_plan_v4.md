@@ -10,6 +10,21 @@
 
 ---
 
+## 运行整数精度实验
+
+以下命令从仓库根目录运行。提交默认仍是 `ieee`；`--policy` 可以指定一种 GEMM，也可以按 `forward:dx:dw` 固定三种。`int8_slicing1` 至 `int8_slicing4` 依次保留 HH、HL、LH、LL；`ozaki2_7/9/10/12/13/16` 的后缀是整数幅值位数。整数策略可加 `@32`、`@64` 或 `@128`，让各个 K 分块独立量化，再以 FP32 累加分块结果。
+
+```bash
+python -m assignment3-distributed.benchmarks.gemm --device cpu --shape 17 129 48 --policy int8_slicing3:ieee:ozaki2_13@64
+python -m assignment3-distributed.parallel.precision_search --backend nccl --shapes official --policies ieee,tf32x3,fp16_compensated,int8_slicing3,int8_slicing4,fp16_acc32:int8_slicing4:ozaki2_16 --run runs/precision-a100
+```
+
+搜索只启动一个父进程，自行派生两个 rank。每个候选导出一个独立提交文件；先检查多组随机输入、异常值和相消样本，`official` 还检查官方 NPZ。所有输出和权重梯度均按 `atol=rtol=1e-3` 检查，这是本地筛选标准。通过后才计时：每次 TP、PP 调用各取较慢 rank 的墙钟时间，再将两项的中位数相加。权重编码计入调用，PP 的 `W` 和 `W.T` 分别编码，仅在本次调用的微批次间复用。`search.json` 记录每个候选、失败原因和通过者的耗时。
+
+训练另用 `train --projection-precision int8`（BF16 dW）或 `int8_dw`（INT8 dW）。两个开关只改变投影，不替换 Attention；与 `baseline` 比较时保持数据、训练时长和验证集一致。
+
+测试及 `scripts/a100.sh` 使用包名 `a3`。在课程 Python 环境运行 `python -m pip install --no-deps -e ./assignment3-distributed` 后，可从仓库根目录执行 `python -m pytest assignment3-distributed/tests/test_precision_policy.py`。
+
 ## 1. 两条评分赛道与不可改变的边界
 
 ### 1.1 训练：15 分

@@ -29,8 +29,9 @@ def _compile_specs(providers):
 def offline_parallel_compile():
     from .parallel.attention_kernels import attention_sm80_specs
     from .parallel.gemm_kernels import gemm_sm80_specs
+    from .parallel.int8_gemm import int8_sm80_specs
 
-    return _compile_specs((gemm_sm80_specs, attention_sm80_specs))
+    return _compile_specs((gemm_sm80_specs, int8_sm80_specs, attention_sm80_specs))
 
 
 def offline_training_compile():

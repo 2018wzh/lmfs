@@ -12,11 +12,12 @@ from ..assets import atomic_json, fingerprint
 
 
 def code_identity():
-    root = Path(__file__).resolve().parents[2]
+    root = Path(__file__).resolve().parents[1]
     digest = hashlib.sha256()
-    files = [p for p in (root / 'a3').rglob('*') if p.suffix in ('.py', '.cu')]
+    files = list(root.glob('*.py'))
+    for directory in ('train', 'research', 'parallel'):
+        files.extend(p for p in (root / directory).rglob('*') if p.suffix in ('.py', '.cu'))
     files.extend(p for p in (root / 'scripts').glob('*.sh'))
-    files.append(root / 'wandb_config.py')
     for path in sorted(files):
         digest.update(path.relative_to(root).as_posix().encode())
         digest.update(b'\0')
