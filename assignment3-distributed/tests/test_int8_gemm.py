@@ -106,6 +106,29 @@ def test_long_sliced_reduction_preserves_last_unit_after_cancellation():
     torch.testing.assert_close(int8_slicing(a[:, :half], b[:half], 1), torch.tensor([[float(half)]]), rtol=0, atol=0)
 
 
+@pytest.mark.parametrize('device', (
+    'cpu', pytest.param('cuda', marks=pytest.mark.skipif(
+        os.environ.get('A3_GPU_TESTS') != '1', reason='requires an allocated SM80 CUDA device')),
+))
+def test_float64_slices_combine_extreme_exponents_and_preserve_zero_products(device):
+    big, small, subnormal = float(2**1023), 2.**-1022, 2.**-1074
+    cases = (
+        ((big, 0.), (small, 0.), 1, 2.),
+        ((subnormal, 0.), (big, 0.), 1, 2.**-51),
+        ((big, 0.), (0., big), 1, 0.),
+        ((big, 0., subnormal), (0., big, big), 3, 2.**-51),
+        ((2 * subnormal, subnormal), (0., big), 3, 2.**-51),
+        ((0., 0.), (big, 0.), 4, 0.),
+    )
+    for left, right, terms, value in cases:
+        expected = torch.tensor([[value]], device=device)
+        a = torch.tensor([left], dtype=torch.float64, device=device)
+        b = torch.tensor([right], dtype=torch.float64, device=device)
+        for x, y, count in ((a, b, terms), (b, a, 2 if terms == 3 else terms)):
+            encoded = int8_encode_rhs(y.T, count)
+            torch.testing.assert_close(int8_apply_rhs(x, encoded), expected, rtol=1e-7, atol=0)
+
+
 @pytest.mark.parametrize('m,k,n', ((2, 0, 3), (0, 4, 3), (2, 4, 0)))
 def test_empty_shapes_return_zero_fp32_and_int32(m, k, n):
     a, b = torch.zeros(m, k), torch.zeros(k, n)

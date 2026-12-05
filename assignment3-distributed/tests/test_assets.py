@@ -1,3 +1,5 @@
+import hashlib
+import json
 import shutil
 import zipfile
 from pathlib import Path
@@ -5,9 +7,28 @@ from pathlib import Path
 import numpy as np
 import pytest
 
+from a3 import assets
 from a3.assets import StoredArrays, atomic_json, fingerprint, official_arrays
 from a3.owt import (EOS, FILES, SCHEMA, SEED, SEQ, SOURCE_SHA, TOKENIZER, TOKENIZER_SHA, VALID_NUM, VOCAB,
                     SlotSampler, document_ids, encode_file, load_tokenizer, validation_offsets, verify_manifest)
+
+
+@pytest.mark.parametrize('payload', [b'', bytes(range(256)) * 8192 + b'tail'], ids=['empty', 'two-blocks-and-tail'])
+def test_sha256_streams_blocks_and_tail(tmp_path, payload):
+    path = tmp_path / 'blob'
+    path.write_bytes(payload)
+    assert assets.sha256(path) == hashlib.sha256(payload).hexdigest()
+
+
+def test_contract_uses_packaged_pdf_from_other_cwd(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(assets, 'NPZ_FILES', {})
+    report = json.loads(assets.contract(tmp_path).read_text(encoding='utf-8'))
+    assert report['pdf']['sha256'] == assets.PDF_SHA256
+    wrong = tmp_path / 'wrong.pdf'
+    wrong.write_bytes(b'wrong')
+    with pytest.raises(ValueError, match='SHA-256 mismatch'):
+        assets.contract(tmp_path, pdf=wrong)
 
 
 def test_stored_zip64_and_shape(tmp_path):

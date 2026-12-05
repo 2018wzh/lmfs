@@ -1,3 +1,4 @@
+import hashlib
 import importlib.util
 import json
 import os
@@ -7,21 +8,40 @@ import time
 from pathlib import Path
 
 from ..assets import ACCURACY, BENCH, NPZ_FILES, PP_NAMES, TP_NAMES, StoredArrays, atomic_json, environment, official_arrays, sha256
+from ..export import verified_submission
 from .diagnostics import compare_arrays
 
 TINY = {'tp': {'B': 2, 'T': 5, 'd_model': 32, 'd_ff': 40, 'n_heads': 16}, 'pp': {'B': 5, 'D': 7}}
 
 
-def _load_submission(path):
+def _load_submission(path, digest=None):
     if path is None:
         from . import workers
 
         return workers
+    if digest is None:
+        path, digest = verified_submission(path, optional_manifest=True)
+    raw = Path(path).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != digest:
+        raise ValueError(f'Submission changed: {path}')
     spec = importlib.util.spec_from_file_location('_a3_evaluated_submission', path)
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
+    exec(compile(raw, str(path), 'exec'), module.__dict__)
     return module
+
+
+def frozen_settings(module):
+    flags = ('POLICY', 'ROW_CHUNKS', 'OVERLAP', 'PP_SCHEDULE', 'GELU_EPILOGUE', 'DGELU_LAYOUT',
+             'ROW_BACKEND', 'GRAPH')
+    settings = {key.lower(): getattr(module, 'FROZEN_' + key, None) for key in flags}
+    settings['pp_policy'] = getattr(module, 'FROZEN_PP_POLICY', settings['policy'])
+    settings['row_overlap'] = getattr(module, 'FROZEN_ROW_OVERLAP', False)
+    for key in ('pp_dw_group', 'pp_dw_ordered', 'tp_pack_qkv', 'tp_sum_ffn_backward'):
+        flag = 'FROZEN_' + key.upper()
+        if hasattr(module, flag):
+            settings[key] = getattr(module, flag)
+    return settings
 
 
 def _tiny(task):
@@ -90,7 +110,7 @@ def _rank_eval(rank, settings):
     os.environ['A3_PARALLEL_BACKEND'] = backend
     os.environ['A3_CHECK_FINITE'] = '1'
     torch.set_num_threads(int(os.environ.get('OMP_NUM_THREADS', '1')))
-    module = _load_submission(settings['module'])
+    module = _load_submission(settings['module'], settings['submission_sha256'])
     if backend == 'nccl':
         torch.cuda.set_device(int(os.environ.get('LOCAL_RANK', rank)))
     report = {}
@@ -101,7 +121,7 @@ def _rank_eval(rank, settings):
             data = _inputs(*key, task) if key is not None else _tiny(task)
         else:
             config = (BENCH if settings['shapes'] == 'official' else TINY)[task]
-        path = run / f'{task}.npz' if data is not None else None
+        path = run / f'{task}.npz' if data is not None and rank == 0 else None
         report[task] = _worker_workload(module, rank, task, data, config, settings['microbatches'], path,
                                         backend, settings['repeats'])
         del data
@@ -119,24 +139,31 @@ def _summarize(settings, archives):
     run = Path(settings['run'])
     ranks = [json.loads((run / f'rank-{i}.json').read_text(encoding='utf-8')) for i in range(2)]
     report = {k: v for k, v in settings.items() if k != 'archives'}
-    report['submission_sha256'] = sha256(settings['module']) if settings['module'] is not None else None
+    if settings['module'] is not None and sha256(settings['module']) != settings['submission_sha256']:
+        raise ValueError(f"Submission changed while evaluating: {settings['module']}")
     if settings['module'] is None:
         from . import kernels as module
     else:
-        module = _load_submission(settings['module'])
-    flags = ('POLICY', 'ROW_CHUNKS', 'OVERLAP', 'PP_SCHEDULE', 'GELU_EPILOGUE', 'DGELU_LAYOUT', 'ROW_BACKEND', 'GRAPH')
-    report['frozen_settings'] = {key.lower(): getattr(module, 'FROZEN_' + key, None) for key in flags}
+        module = _load_submission(settings['module'], settings['submission_sha256'])
+    frozen = report['frozen_settings'] = frozen_settings(module)
     report['environment'] = environment()
-    report['policy'] = report['frozen_settings']['policy']
-    if settings['backend'] == 'gloo':
-        atoms = (report['policy'] or '').split(':')
-        integer = any(p.startswith(('int8_slicing', 'ozaki2_')) for p in atoms)
-        report['numeric_implementation'] = 'cpu_integer_reference' if integer else 'torch_cpu_fp32'
-    else:
-        report['numeric_implementation'] = 'triton_sm80_projection_and_tiled_attention'
+    policies = report['policy'] = {task: frozen['policy' if task == 'tp' else 'pp_policy']
+                                   for task in settings['tasks']}
+    implementations = report['numeric_implementation'] = {}
+    for task, policy in policies.items():
+        if settings['backend'] == 'gloo':
+            integer = any(p.startswith(('int8_slicing', 'ozaki2_')) for p in (policy or '').split(':'))
+            implementations[task] = 'cpu_integer_reference' if integer else 'torch_cpu_fp32'
+        else:
+            implementations[task] = 'triton_sm80_projection_and_tiled_attention'
     report['reference_sha256'] = {task: NPZ_FILES[task][2] for task in archives}
     report['seed_by_rank'] = [0, 2026] if settings['mode'] == 'bench' else None
     report['grading'] = 'diagnostic only; official tolerance and timing unverified — confirm first'
+    report['timing_protocol'] = {'aligned': False, 'finite_check_every_call': True, 'ranking_eligible': False}
+    if 'pp' in settings['tasks']:
+        shape = ((BENCH if settings['mode'] == 'bench' else ACCURACY) if settings['shapes'] == 'official' else TINY)['pp']
+        report['pp_microbatches'] = {'requested': settings['microbatches'],
+                                     'effective': min(settings['microbatches'], shape['B'])}
     report['timing'] = {}
     valid = True
     for task in settings['tasks']:
@@ -166,7 +193,7 @@ def _summarize(settings, archives):
 
 def evaluate_parallel(*, mode, tasks, shapes, data, run, module, backend, repeats=3, microbatches=None):
     import torch.distributed as dist
-    import torch.multiprocessing as mp
+    from .workers import parallel_group, spawn_parallel
 
     tasks = tuple(tasks.split(',')) if isinstance(tasks, str) else tuple(tasks)
     if not tasks or len(set(tasks)) != len(tasks) or set(tasks) - {'tp', 'pp'}:
@@ -183,6 +210,7 @@ def evaluate_parallel(*, mode, tasks, shapes, data, run, module, backend, repeat
     if repeats <= 0:
         raise ValueError('Repeats must be positive')
     run = Path(run).resolve()
+    module, digest = verified_submission(module, optional_manifest=True) if module else (None, None)
     rank = int(os.environ.get('RANK', '0'))
     external = 'RANK' in os.environ
     if rank == 0:
@@ -192,18 +220,16 @@ def evaluate_parallel(*, mode, tasks, shapes, data, run, module, backend, repeat
     archives = {task: official_arrays(data, task) for task in tasks} if mode == 'accuracy' and shapes == 'official' else {}
     settings = {
         'mode': mode, 'tasks': tasks, 'shapes': shapes, 'run': str(run), 'backend': backend,
-        'module': str(Path(module).resolve()) if module else None,
+        'module': str(module) if module else None, 'submission_sha256': digest,
         'microbatches': microbatches or pp_count, 'repeats': repeats if mode == 'bench' else 1,
         'archives': {task: (str(array.path.resolve()), array.members) for task, array in archives.items()},
     }
     if external:
-        from .workers import parallel_group
-
         size = int(os.environ['WORLD_SIZE'])
         with parallel_group(rank, size, backend):
             _rank_eval(rank, settings)
             dist.barrier()
     else:
-        mp.spawn(_rank_eval, args=(settings,), nprocs=2)
+        spawn_parallel(_rank_eval, args=(settings,))
     if rank == 0:
         _summarize(settings, archives)

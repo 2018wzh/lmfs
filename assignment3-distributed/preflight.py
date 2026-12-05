@@ -1,3 +1,4 @@
+import inspect
 import os
 import tempfile
 from pathlib import Path
@@ -11,12 +12,20 @@ def _compile_specs(providers):
     from triton.compiler import ASTSource
 
     target = GPUTarget('cuda', 80, 32)
+    named_arguments = 'constexprs' in inspect.signature(ASTSource).parameters
     report = []
     for provide in providers:
         for fn, signature, constants, options in provide():
-            # ASTSource 3.1 accepts numeric argument indices for signatures.
-            norm = {fn.arg_names.index(k) if isinstance(k, str) else k: v for k, v in signature.items()}
-            src = ASTSource(fn, norm, constants)
+            if named_arguments:
+                name = lambda key: fn.arg_names[key] if isinstance(key, int) else key
+                constexprs = {name(k): v for k, v in constants.items()}
+                args = {name(k): v for k, v in signature.items()}
+                args.update(dict.fromkeys(constexprs, 'constexpr'))
+                src = ASTSource(fn, args, constexprs)
+            else:
+                # Triton 3.1's ASTSource uses positions for runtime arguments.
+                args = {fn.arg_names.index(k) if isinstance(k, str) else k: v for k, v in signature.items()}
+                src = ASTSource(fn, args, constants)
             kernel = triton.compile(src, target=target, options=options)
             cubin = kernel.asm['cubin']
             if not cubin.startswith(b'\x7fELF'):

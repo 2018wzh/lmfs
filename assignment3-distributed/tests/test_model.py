@@ -183,11 +183,11 @@ def test_v1_first_value_receives_every_later_grouped_value_gradient():
         y, _ = model._attention(i, x[i], None, first, None)
         actual = actual + (y * upstream).sum()
         raw = _rms_ref(x[i], block['attn_norm']) @ block['v'].T
-        mix = block['v1_logit'].sigmoid()
+        mix = model.v1_gates[i].sigmoid()
         v_mixed = (1 - mix) * raw + mix * expected_first
         v_grouped = v_mixed.unflatten(-1, (p.n_kv, p.head_dim)).repeat_interleave(p.heads // p.n_kv, dim=-2)
         expected = expected + ((v_grouped.flatten(-2) @ block['o'].T) * upstream).sum()
-        leaves += [block['v'], block['v1_logit']]
+        leaves += [block['v'], model.v1_gates[i]]
     torch.testing.assert_close(actual, expected, rtol=2e-6, atol=2e-6)
     expected_grads = _grads(expected, leaves)
     assert expected_grads[0].norm() > .1
@@ -198,7 +198,7 @@ def test_skip_gates_have_identity_initial_function_and_recompute_keeps_boundarie
     p = _preset(layers=5, v1=.5, kv_heads=2, value_embedding=True, x0=True, unet=True)
     eager = Model(p, 'cpu')
     no_skips = Model(replace(p, x0=False, unet=False), 'cpu')
-    recompute = Model(replace(p, recompute=True), 'cpu')
+    recompute = Model(replace(p, recompute=True, recompute_every=2), 'cpu')
     ids = torch.tensor([[1, 6, 9, 6, 3, 2], [6, 3, 4, 1, 7, 7]])
 
     def loss(model):
@@ -208,8 +208,8 @@ def test_skip_gates_have_identity_initial_function_and_recompute_keeps_boundarie
     for model in (eager, recompute):
         with torch.no_grad():
             model.blocks[0]['x0_b'].fill_(.21)
-            model.blocks[3]['unet_alpha'].fill_(.13)
-            model.blocks[4]['unet_alpha'].fill_(-.37)
+            model.unet_gates[3].fill_(.13)
+            model.unet_gates[4].fill_(-.37)
     a, b = loss(eager), loss(recompute)
     torch.testing.assert_close(a, b)
     leaves_a = tuple(record.tensor for record in eager.params.values())
@@ -305,3 +305,74 @@ def test_shape_contract_rejects_missing_docs_wrong_axes_or_too_long():
         model.hidden(torch.zeros(2, 10, dtype=torch.long))
     with pytest.raises(ValueError, match='linear CE expects'):
         ops.linear_nll(torch.zeros(2, 3, 4), torch.zeros(7, 4), torch.zeros(3, 2, dtype=torch.long))
+
+
+@pytest.mark.parametrize('last', [-1, 19])
+def test_main_target_cannot_be_ignored_or_outside_vocabulary(last):
+    model = Model(_preset(), 'cpu')
+    ids = torch.tensor([[1, 2, last]])
+    with pytest.raises(ValueError):
+        model.losses(ids, training=True)
+    with pytest.raises(ValueError):
+        model.hidden(ids)
+
+
+def test_mtp_requires_three_tokens_in_the_same_continuous_run():
+    model = Model(_preset(mtp_head=True), 'cpu')
+    ids = torch.tensor([[1, 2, 3]])
+    docs = torch.tensor([[0, 1, 0]])
+    with torch.no_grad():
+        model.mtp_readout.fill_(torch.nan)
+    _, aux, count, _ = model.losses(ids, docs, training=True)
+    assert count == 0 and aux.item() == 0
+
+
+def test_ngpt_gain_scales_logits_and_uses_same_projection_for_training():
+    p = _preset(layers=1, variant='ngpt', cap=2.)
+    model = Model(p, 'cpu')
+    ids = torch.tensor([[2, 3, 5, 7]])
+    h, _ = model.hidden(ids[:, :-1])
+    raw = h @ model.readout.T
+    torch.testing.assert_close(model.logits(h), raw)
+    with torch.no_grad():
+        model.readout_gain.add_(.03)
+    logits = model.logits(h)
+    torch.testing.assert_close(logits, raw * (1. + .03 * math.sqrt(p.width)))
+    gain_grad, = torch.autograd.grad(logits.sum(), model.readout_gain)
+    torch.testing.assert_close(gain_grad, raw.sum((0, 1)) * math.sqrt(p.width))
+    nll = model.losses(ids, training=True)[0]
+    target = F.cross_entropy((p.cap * (logits / p.cap).tanh()).transpose(1, 2), ids[:, 1:], reduction='none')
+    torch.testing.assert_close(nll, target)
+    with pytest.raises(ValueError, match='materialized CE'):
+        replace(p, cce=True)
+
+
+def test_looped_moe_effective_attention_and_gates_match_expanded_gradients(monkeypatch):
+    p = _preset(variant='looped_moe', local=3, v1=.1, unet=True)
+    looped, unrolled = Model(p, 'cpu'), Model(replace(p, variant='moe'), 'cpu')
+    with torch.no_grad():
+        looped.unet_gates[2].fill_(.17)
+        looped.unet_gates[3].fill_(-.24)
+        for name, record in unrolled.params.items():
+            source = name
+            if name.startswith('layers.') and not name.endswith(('.v1_logit', '.unet_alpha')):
+                _, layer, param = name.split('.', 2)
+                source = f'layers.{int(layer) % 2}.{param}'
+            record.tensor.copy_(looped.params[source].tensor)
+    windows = []
+    attention = ops.attention
+
+    def record_window(q, k, v, **options):
+        windows.append(options['window'])
+        return attention(q, k, v, **options)
+
+    monkeypatch.setattr(ops, 'attention', record_window)
+    ids = torch.tensor([[2, 3, 5, 7, 10, 7, 2]])
+    a, _, _, router_a = looped.losses(ids, training=True)
+    b, _, _, router_b = unrolled.losses(ids, training=True)
+    assert windows == [3, 3, 3, 0] * 2
+    torch.testing.assert_close(a, b)
+    torch.testing.assert_close(router_a, router_b)
+    ag, = torch.autograd.grad(a.sum() + router_a, looped.blocks[0]['q'])
+    b0, b2 = torch.autograd.grad(b.sum() + router_b, (unrolled.blocks[0]['q'], unrolled.blocks[2]['q']))
+    torch.testing.assert_close(ag, b0 + b2, rtol=3e-5, atol=3e-6)

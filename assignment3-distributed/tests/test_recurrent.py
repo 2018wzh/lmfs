@@ -5,6 +5,7 @@ import pytest
 import torch
 
 from a3.presets import get_preset
+from a3.segments import continuous_segments
 from a3.research.recurrent import RecurrentBlock, delta_scan, selective_scan
 from a3.train.model import Model
 
@@ -104,6 +105,66 @@ def test_delta_overwrites_one_key_without_changing_orthogonal_key(device, rewrit
 
 
 @pytest.mark.parametrize('device', _DEVICES)
+@pytest.mark.parametrize('variant', ('selective', 'delta'))
+def test_empty_scan_returns_zero_state_and_vjp(device, variant):
+    device = _device(device)
+    docs = torch.empty((2, 0), dtype=torch.int32, device=device)
+    token = torch.empty((2, 0, 3, 4), device=device)
+    value = torch.empty((2, 0, 3, 5), device=device)
+    if variant == 'selective':
+        scan = selective_scan
+        args = token, value, value, token, torch.ones((3, 4, 5), device=device)
+        output_shape = token.shape
+    else:
+        scan = delta_scan
+        args = token, token, value, token[..., 0]
+        output_shape = value.shape
+    inputs = tuple(x.detach().requires_grad_() for x in args)
+    y, last = scan(*inputs, docs)
+    assert y.shape == output_shape
+    torch.testing.assert_close(last, token.new_zeros((2, 3, 4, 5)))
+    for grad, x in zip(torch.autograd.grad(y.sum() + last.sum(), inputs), inputs, strict=True):
+        torch.testing.assert_close(grad, torch.zeros_like(x))
+
+
+@pytest.mark.parametrize('device', _DEVICES)
+@pytest.mark.parametrize('variant,boundary', [('selective', 4), ('selective', 64), ('delta', 4), ('delta', 32)])
+def test_forward_and_vjp_isolate_an_overflowing_document(device, variant, boundary):
+    device = _device(device)
+    docs = torch.full((1, boundary + 1), 8, dtype=torch.long, device=device)
+    docs[:, 0] = docs[:, -1] = 7
+    one = torch.ones((1, boundary + 1, 1, 1), device=device)
+    limit = torch.finfo(one.dtype).max
+    if variant == 'selective':
+        scan, oracle = selective_scan, _serial_ssm
+        x, b = one.clone(), one.clone()
+        x[:, boundary-1], b[:, boundary-1] = limit, 2.
+        args = x, b, one, one, torch.zeros((1, 1, 1), device=device)
+        shared = 4
+    else:
+        scan, oracle = delta_scan, _serial_delta
+        v = one.clone()
+        v[:, boundary-2], v[:, boundary-1] = -limit, limit
+        args = one, one, v, one.squeeze(-1)
+        shared = len(args)
+    inputs = tuple(x.detach().requires_grad_() for x in args)
+    refs = tuple((x if i == shared else x[:, -1:]).detach().double().requires_grad_()
+                 for i, x in enumerate(args))
+    y, last = scan(*inputs, docs)
+    assert torch.isinf(y[0, boundary-1, 0, 0])
+    torch.testing.assert_close(y[:, -1:], torch.ones_like(y[:, -1:]))
+    torch.testing.assert_close(last, torch.ones_like(last))
+    expected_y, expected_last = oracle(*refs, None)
+    grads = torch.autograd.grad(y[:, -1:].sum() + last.sum(), inputs)
+    ref_grads = torch.autograd.grad(expected_y.sum() + expected_last.sum(), refs)
+    for i, (grad, ref_grad) in enumerate(zip(grads, ref_grads, strict=True)):
+        if i != shared:
+            torch.testing.assert_close(grad[:, :-1], torch.zeros_like(grad[:, :-1]))
+            grad = grad[:, -1:]
+        torch.testing.assert_close(grad, ref_grad.to(grad))
+
+
+@pytest.mark.parametrize('device', _DEVICES)
 @pytest.mark.parametrize('steps', [1, 64, 69])
 def test_selective_reads_final_state_and_vjp_against_serial_fp64(device, steps):
     device = _device(device)
@@ -118,7 +179,9 @@ def test_selective_reads_final_state_and_vjp_against_serial_fp64(device, steps):
     refs = tuple(x.requires_grad_() for x in data)
     inputs = tuple(x.detach().to(device, torch.float32).requires_grad_() for x in data)
     docs = None if steps == 1 else _seq_docs(steps)
-    actual = selective_scan(*inputs, None if docs is None else docs.to(device))
+    presegmented = steps == 69
+    given = continuous_segments(docs) if presegmented else docs
+    actual = selective_scan(*inputs, None if given is None else given.to(device), presegmented=presegmented)
     expected = _serial_ssm(*refs, docs)
     _compare_vjp(actual, expected, inputs, refs, gen, atol=1e-4, rtol=3e-5)
 
@@ -136,7 +199,9 @@ def test_delta_reads_block_end_and_vjp_against_serial_fp64(device, steps):
     refs = tuple(x.requires_grad_() for x in data)
     inputs = tuple(x.detach().to(device, torch.float32).requires_grad_() for x in data)
     docs = None if steps == 1 else _seq_docs(steps)
-    actual = delta_scan(*inputs, None if docs is None else docs.to(device))
+    presegmented = steps == 69
+    given = continuous_segments(docs) if presegmented else docs
+    actual = delta_scan(*inputs, None if given is None else given.to(device), presegmented=presegmented)
     expected = _serial_delta(*refs, docs)
     _compare_vjp(actual, expected, inputs, refs, gen, atol=4e-5, rtol=3e-5)
 
@@ -181,7 +246,7 @@ def test_recurrent_block_tiny_matches_all_fp64_weight_and_input_gradients(varian
     weights = {k: v.detach().double().requires_grad_() for k, v in vals.items()}
     inputs = (x.float().requires_grad_(), *vals.values())
     refs = (x.requires_grad_(), *weights.values())
-    got = block(inputs[0], docs)
+    got = block(inputs[0], continuous_segments(docs), presegmented=True)
     want = _reference_branch(refs[0], weights, p.heads, docs, variant)
     _compare_vjp((got,), (want,), inputs, refs, gen, atol=8e-6, rtol=5e-5)
     # Reusing label 0 after 1 must not reconnect either convolution or recurrent state.

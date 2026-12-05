@@ -24,8 +24,12 @@ BENCH = {'tp': {'B': 16, 'T': 2048, 'd_model': 8192, 'd_ff': 32768, 'n_heads': 3
 
 
 def sha256(path):
+    digest = hashlib.sha256()
+    buffer = memoryview(bytearray(1 << 20))
     with open(path, 'rb') as f:
-        return hashlib.file_digest(f, 'sha256').hexdigest()
+        while count := f.readinto(buffer):
+            digest.update(buffer[:count])
+    return digest.hexdigest()
 
 
 def fingerprint(path):
@@ -115,7 +119,7 @@ def official_arrays(data, task):
 
 def environment():
     versions = {}
-    for name in ('torch', 'triton', 'numpy', 'wandb', 'bpe-rs'):
+    for name in ('torch', 'triton', 'numpy', 'swanlab', 'wandb', 'bpe-rs'):
         try:
             versions[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
@@ -125,11 +129,12 @@ def environment():
 
 def contract(data, pdf=None):
     data = Path(data)
-    pdf = Path(pdf) if pdf else Path(__file__).resolve().parent.parent / PDF_NAME
-    if sha256(pdf) != PDF_SHA256:
+    pdf = Path(pdf) if pdf is not None else Path(__file__).resolve().with_name(PDF_NAME)
+    pdf_info = fingerprint(pdf)
+    if pdf_info['sha256'] != PDF_SHA256:
         raise ValueError(f'{pdf}: SHA-256 mismatch')
     result = {
-        'pdf': {'name': PDF_NAME, **fingerprint(pdf)}, 'environment': environment(), 'world_size': 2,
+        'pdf': {'name': PDF_NAME, **pdf_info}, 'environment': environment(), 'world_size': 2,
         'result_path_env': 'TPPP_RESULT_PATH', 'result_dtype': 'float32',
         'mode': 'exactly one non-null argument: input or config',
         'timing_and_official_tolerance': 'unverified — confirm first', 'tasks': {},

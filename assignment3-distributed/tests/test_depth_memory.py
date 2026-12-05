@@ -19,8 +19,8 @@ def _leaf64(value):
 class _Weights:
     """Build isolated FP32 leaves without initializing the rest of a model."""
 
-    def __init__(self, *, width=6, layers=2, vocab=41):
-        self.device = torch.device('cpu')
+    def __init__(self, *, width=6, layers=2, vocab=41, device='cpu'):
+        self.device = torch.device(device)
         self.preset = SimpleNamespace(width=width, layers=layers, vocab=vocab)
         self.rng = torch.Generator().manual_seed(316)
         self.records = {}
@@ -115,6 +115,54 @@ def test_depth_full_block_one_forward_and_backward_match():
             _assert(got, ref)
 
 
+@pytest.mark.skipif(not torch.cuda.is_available(), reason='CUDA required')
+@pytest.mark.parametrize('block_size', [None, 3])
+def test_cuda_depth_streaming_matches_full_reference_vjp(block_size):
+    width, layers = 17, 3
+    model = _Weights(width=width, layers=layers, device='cuda')
+    mix = AttentionResiduals(model, block_size=block_size)
+    queries = tuple(torch.randn(width, generator=model.rng) * .25 for _ in mix.queries)
+    with torch.no_grad():
+        for target, source in zip(mix.queries, queries, strict=True):
+            target.copy_(source)
+    backing = torch.randn(2, 5, 2 * width, generator=model.rng)
+    x = backing.cuda()[..., ::2].requires_grad_()
+    scales = torch.randn(2 * layers, width, generator=model.rng)
+    shifts = torch.randn(2 * layers, *x.shape, generator=model.rng)
+    probe = torch.randn(*x.shape, generator=model.rng)
+    dx = _leaf64(backing[..., ::2])
+    dq = tuple(map(_leaf64, queries))
+    ref = _depth_reference(dq, dx, scales.double(), shifts.double(), block_size or 1)
+    actual = _depth_forward(mix, x, scales.cuda(), shifts.cuda())
+    _assert(actual.cpu(), ref)
+    for got, want in zip(torch.autograd.grad(actual, (x, *mix.queries), probe.cuda()),
+                         torch.autograd.grad(ref, (dx, *dq), probe.double()), strict=True):
+        _assert(got.cpu(), want)
+
+
+@pytest.mark.skipif(not torch.cuda.is_available(), reason='CUDA required')
+def test_cuda_depth_bfloat16_vjp_with_a_frozen_source():
+    model = _Weights(width=11, device='cuda')
+    mix = AttentionResiduals(model, block_size=None)
+    query = torch.randn(11, generator=model.rng) * .25
+    with torch.no_grad():
+        mix.queries[0].copy_(query)
+    fixed = torch.randn(3, 11, generator=model.rng).bfloat16()
+    live = torch.randn(3, 11, generator=model.rng).bfloat16()
+    variable = live.cuda().requires_grad_()
+    actual = mix.mix((fixed.cuda(), variable), 0)
+    ref_live, ref_q = map(_leaf64, (live, query))
+    sources = torch.stack((fixed.double(), ref_live))
+    score = (sources @ ref_q) / (sources.square().mean(-1) + 1e-5).sqrt()
+    expected = (sources * score.softmax(0).unsqueeze(-1)).sum(0).bfloat16()
+    torch.testing.assert_close(actual.cpu(), expected, atol=2e-3, rtol=8e-3)
+    probe = torch.randn(live.shape, generator=model.rng).bfloat16()
+    got_live, got_q = torch.autograd.grad(actual, (variable, mix.queries[0]), probe.cuda())
+    want_live, want_q = torch.autograd.grad(expected, (ref_live, ref_q), probe)
+    torch.testing.assert_close(got_live.cpu(), want_live.bfloat16(), atol=2e-3, rtol=8e-3)
+    _assert(got_q.cpu(), want_q)
+
+
 def test_ngpt_normalized_residual_is_invariant_to_positive_branch_scale():
     h = unit_norm(torch.tensor([[2., 1., -3.], [-4., 3., 5.]]))
     branch = torch.tensor([[0.4, 3., -0.1], [4., -1., 2.]], requires_grad=True)
@@ -144,6 +192,19 @@ def test_ngpt_matrix_projection_normalizes_the_logical_vectors(projections, axis
         _assert(lengths, torch.ones_like(lengths))
 
 
+def test_unit_norm_handles_large_tiny_and_zero_vectors():
+    x = torch.tensor([[1e20, -1e20], [1e-30, -1e-30], [0., 0.]], requires_grad=True)
+    actual = unit_norm(x)
+    ref = _leaf64(x)
+    nonzero = ref[:2] / ref[:2].square().sum(-1, keepdim=True).sqrt()
+    expected = torch.cat((nonzero, ref[2:]))
+    _assert(actual, expected)
+    probe = torch.tensor([[2., 3.], [2., 3.], [2., 3.]])
+    got, = torch.autograd.grad(actual, x, probe)
+    want, = torch.autograd.grad(expected, ref, probe.double())
+    torch.testing.assert_close(got, want.float(), atol=0., rtol=3e-5)
+
+
 def _hash_reference(tokens, docs, vocab):
     expected = []
     for n in (2, 3):
@@ -152,8 +213,10 @@ def _hash_reference(tokens, docs, vocab):
             for ids, segments in zip(tokens.tolist(), docs.tolist()):
                 row = []
                 for t in range(len(ids)):
-                    suffix = [ids[j] if j >= 0 and segments[j] == segments[t] else vocab
-                              for j in range(t + 1 - n, t + 1)]
+                    suffix = [
+                        ids[j] if j >= 0 and all(doc == segments[t] for doc in segments[j:t]) else vocab
+                        for j in range(t + 1 - n, t + 1)
+                    ]
                     row.append(sum(token * base**power for power, token in enumerate(reversed(suffix))) % 4093)
                 rows.append(row)
             expected.append(torch.tensor(rows))
@@ -173,7 +236,7 @@ def _memory_reference(hidden, docs, retrieved, key, value, conv):
             gated = gate * v
             previous.append(rms(gated))
             filtered = sum(conv[lag] * previous[t - 3 * lag] for lag in range(4)
-                           if t >= 3 * lag and segments[t] == segments[t - 3 * lag])
+                           if t >= 3 * lag and all(doc == segments[t] for doc in segments[t - 3 * lag:t]))
             tokens.append(gated + filtered / (1 + (-filtered).exp()))
         batches.append(torch.stack(tokens))
     return torch.stack(batches)
@@ -183,7 +246,7 @@ def test_engram_hashes_memory_gate_convolution_and_sparse_lookup_gradients():
     model = _Weights(width=4)
     memory = Engram(model, 'memory')
     tokens = torch.tensor([[5, 1, 7, 4, 5, 1, 7, 4, 5, 1, 7, 4, 5, 1]] * 2)
-    docs = torch.tensor([[0] * 4 + [1] * 10, [2] * 4 + [3] * 10])
+    docs = torch.tensor([[0] * 4 + [1] * 4 + [0] * 6, [2] * 4 + [3] * 4 + [2] * 6])
     addresses = _hash_reference(tokens, docs, model.preset.vocab)
     for got, ref in zip(memory.hash_addresses(tokens, docs), addresses, strict=True):
         torch.testing.assert_close(got, ref)
@@ -219,3 +282,22 @@ def test_engram_hashes_memory_gate_convolution_and_sparse_lookup_gradients():
     with torch.no_grad():
         _assert(memory(h, changed, docs)[:, 4:9], result[:, 4:9])
         _assert(memory(h[:, :1], tokens[:, :1]), result[:, :1])
+
+
+def test_engram_repeated_doc_label_does_not_read_an_earlier_run():
+    model = _Weights(width=4)
+    memory = Engram(model, 'memory')
+    docs = torch.tensor([[7, 8, 8, 7]])
+    tokens = torch.tensor([[1, 2, 3, 4]])
+    hidden = torch.randn(1, 4, 4, generator=model.rng).requires_grad_()
+    last = memory(hidden, tokens, docs)[:, -1]
+    segments = torch.tensor([[0, 1, 1, 2]])
+    _assert(memory(hidden, tokens, segments, presegmented=True)[:, -1], last)
+    changed_ids = tokens.clone()
+    changed_ids[:, 0] = 10
+    changed_hidden = hidden.detach().clone()
+    changed_hidden[:, 0] *= -1
+    with torch.no_grad():
+        _assert(memory(changed_hidden, changed_ids, docs)[:, -1], last)
+    dh, = torch.autograd.grad(last.sum(), hidden)
+    assert torch.count_nonzero(dh[:, :3]) == 0

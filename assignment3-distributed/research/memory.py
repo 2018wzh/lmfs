@@ -4,6 +4,7 @@ import math
 
 import torch
 
+from ..segments import continuous_segments
 from ..train.ops import _work_dtype, causal_conv, linear, rms_norm
 
 
@@ -51,7 +52,8 @@ class Engram:
         )
         return (*bigrams, *trigrams)
 
-    def __call__(self, hidden, tokens, docs=None):
+    def __call__(self, hidden, tokens, docs=None, *, presegmented=False):
+        docs = docs if presegmented else continuous_segments(docs)
         addresses = self.hash_addresses(tokens, docs)
         retrieved = torch.cat([table[address] for table, address in zip(self.tables, addresses)], dim=-1)
         dtype = _work_dtype(hidden)
@@ -59,5 +61,5 @@ class Engram:
         key = rms_norm(linear(retrieved, self.key).to(dtype))
         gate = ((query * key).sum(dim=-1, keepdim=True) / math.sqrt(hidden.shape[-1])).sigmoid()
         gated = gate * linear(retrieved, self.value).to(dtype)
-        filtered = causal_conv(rms_norm(gated), self.conv, docs, dilation=3)
+        filtered = causal_conv(rms_norm(gated), self.conv, docs, dilation=3, presegmented=True)
         return torch.addcmul(gated, filtered, filtered.sigmoid()).to(hidden.dtype)

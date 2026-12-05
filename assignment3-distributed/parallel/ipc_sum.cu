@@ -8,7 +8,8 @@ constexpr int Slots = 2;
 struct Slot {
     float *local = nullptr, *remote = nullptr;
     cudaEvent_t ready = nullptr, remote_ready = nullptr, done = nullptr;
-    bool read_started = false;
+    cudaStream_t publish_stream = nullptr, unchecked_stream = nullptr;
+    bool ready_recorded = false, done_recorded = false, unchecked = false;
 };
 struct Context { Slot slot[Slots]; };
 static_assert(sizeof(cudaIpcMemHandle_t) == 64 && sizeof(cudaIpcEventHandle_t) == 64);
@@ -31,12 +32,17 @@ void drop_local(Context *ctx) {
 extern "C" {
 const char *a3_ipc_error(int error) { return cudaGetErrorString(cudaError_t(error)); }
 
-int a3_ipc_capable(int local, int peer, char *bus, int len) {
-    int can = 0;
-    auto err = cudaDeviceCanAccessPeer(&can, local, peer);
+int a3_ipc_bus_id(int device, char *bus, int len) {
+    return cudaDeviceGetPCIBusId(bus, len, device);
+}
+
+int a3_ipc_capable(int local, const char *peer_bus) {
+    int peer, can = 0;
+    auto err = cudaDeviceGetByPCIBusId(&peer, peer_bus);
     if (err != cudaSuccess) return err;
-    if (!can) return cudaErrorPeerAccessUnsupported;
-    return cudaDeviceGetPCIBusId(bus, len, local);
+    err = cudaDeviceCanAccessPeer(&can, local, peer);
+    if (err != cudaSuccess) return err;
+    return can ? cudaSuccess : cudaErrorPeerAccessUnsupported;
 }
 
 int a3_ipc_create(void **result, void *handles) {
@@ -83,13 +89,25 @@ int a3_ipc_publish(void *ptr, int slot, const void *input, int n, void *stream) 
     auto &s = static_cast<Context *>(ptr)->slot[slot];
     auto cs = static_cast<cudaStream_t>(stream);
     if (n <= 0 || size_t(n) > Capacity / sizeof(float)) return cudaErrorInvalidValue;
+    s.unchecked_stream = cs;
+    s.unchecked = true;
     auto err = cudaMemcpyAsync(s.local, input, n*sizeof(float), cudaMemcpyDeviceToDevice, cs);
-    return err == cudaSuccess ? cudaEventRecord(s.ready, cs) : err;
+    if (err != cudaSuccess) return err;
+    err = cudaEventRecord(s.ready, cs);
+    if (err == cudaSuccess) {
+        s.publish_stream = cs;
+        s.ready_recorded = true;
+        s.unchecked = false;
+    }
+    return err;
 }
 
 int a3_ipc_read(void *ptr, int slot, int rank, void *out, int n, void *stream) {
     auto &s = static_cast<Context *>(ptr)->slot[slot];
     auto cs = static_cast<cudaStream_t>(stream);
+    if (n <= 0 || size_t(n) > Capacity / sizeof(float)) return cudaErrorInvalidValue;
+    s.unchecked_stream = cs;
+    s.unchecked = true;
     auto err = cudaStreamWaitEvent(cs, s.remote_ready);
     if (err != cudaSuccess) return err;
     const float *rank0 = rank == 0 ? s.local : s.remote;
@@ -97,13 +115,35 @@ int a3_ipc_read(void *ptr, int slot, int rank, void *out, int n, void *stream) {
     peer_sum<<<(n + 255)/256, 256, 0, cs>>>(rank0, rank1, static_cast<float *>(out), n);
     err = cudaGetLastError();
     if (err != cudaSuccess) return err;
-    s.read_started = true;
-    return cudaEventRecord(s.done, cs);
+    err = cudaEventRecord(s.done, cs);
+    if (err == cudaSuccess) {
+        s.done_recorded = true;
+        if (s.publish_stream == cs) s.ready_recorded = false;
+        s.unchecked = false;
+    }
+    return err;
 }
 
 int a3_ipc_wait(void *ptr, int slot) {
     auto &s = static_cast<Context *>(ptr)->slot[slot];
-    return s.read_started ? cudaEventSynchronize(s.done) : cudaSuccess;
+    // An enqueue can succeed before recording its event fails. Synchronize
+    // that stream, not an event that was never recorded for this operation.
+    if (s.unchecked) {
+        auto err = cudaStreamSynchronize(s.unchecked_stream);
+        if (err != cudaSuccess) return err;
+        s.unchecked = false;
+    }
+    if (s.done_recorded) {
+        auto err = cudaEventSynchronize(s.done);
+        if (err != cudaSuccess) return err;
+        s.done_recorded = false;
+    }
+    if (s.ready_recorded) {
+        auto err = cudaEventSynchronize(s.ready);
+        if (err != cudaSuccess) return err;
+        s.ready_recorded = false;
+    }
+    return cudaSuccess;
 }
 
 int a3_ipc_close(void *ptr) {
@@ -112,14 +152,14 @@ int a3_ipc_close(void *ptr) {
     for (auto &s : slots) {
         if (s.remote_ready) {
             auto err = cudaEventDestroy(s.remote_ready);
+            if (err == cudaSuccess) s.remote_ready = nullptr;
             if (first == cudaSuccess) first = err;
         }
         if (s.remote) {
             auto err = cudaIpcCloseMemHandle(s.remote);
+            if (err == cudaSuccess) s.remote = nullptr;
             if (first == cudaSuccess) first = err;
         }
-        s.remote_ready = nullptr;
-        s.remote = nullptr;
     }
     return first;
 }

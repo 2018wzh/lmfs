@@ -4,11 +4,20 @@ umask 077
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 
 usage() {
-    printf '%s\n' 'Usage: a100.sh ready | sweep EXPERIMENT_IDS [tiny|full] | sweep parallel tp|pp|tp,pp tiny|official [export flags] | formal {xl|2p7b} [--resume PATH/manifest.json]' >&2
+    printf '%s\n' 'Usage: a100.sh ready | sweep EXPERIMENT_IDS [tiny|full] | sweep parallel tp|pp|tp,pp tiny|official [export flags] | formal PRESET {--from-run DIR|--config FILE} WANDB_REFERENCE' >&2
     exit 2
 }
 mode=${1:-}
 case "$mode" in ready|sweep|formal) shift;; *) usage;; esac
+if [[ $mode == formal ]]; then
+    (($# == 4)) || usage
+    preset=$1
+    case "$2" in
+        --from-run) [[ -f $3/run.json ]] || usage;;
+        --config) [[ -f $3 ]] || usage;;
+        *) usage;;
+    esac
+fi
 source /env/a3/bin/activate
 python -c 'from a3.gpu_ready import require_allocated_a100; print(require_allocated_a100())'
 export OMP_NUM_THREADS=${OMP_NUM_THREADS:-4}
@@ -36,10 +45,12 @@ ready)
         fi
     done
     python -m a3 contract --data data
-    test -f dist/wzhgjz.py
-    "${runner[@]}" parallel --mode accuracy --shapes official --tasks tp,pp --data data --module dist/wzhgjz.py --run "$job/accuracy"
-    "${runner[@]}" parallel --mode bench --shapes official --tasks tp,pp --data data --module dist/wzhgjz.py --run "$job/bench"
-    "${runner[@]}" train --preset xl --backend nccl --data data --validation official --steps 2 --run "$job/xl"
+    python -m a3 export --group wzhgjz --policy ieee --pp-policy ieee --row-chunks 1 --row-backend nccl \
+        --pp-schedule 1f1b --publish-dir "$job/submission"
+    publication="$job/submission/current.json"
+    "${runner[@]}" parallel --mode accuracy --shapes official --tasks tp,pp --data data --module "$publication" --run "$job/accuracy"
+    "${runner[@]}" parallel --mode bench --shapes official --tasks tp,pp --data data --module "$publication" --run "$job/bench"
+    "${runner[@]}" train --preset xl --backend nccl --data data --validation official --steps 2 --logger local --run "$job/xl"
     manifest=$(python - "$job/xl" <<'PY'
 import json
 import sys
@@ -48,7 +59,7 @@ base = Path(sys.argv[1]) / 'checkpoints'
 print(base / json.loads((base / 'current.json').read_text())['generation'] / 'manifest.json')
 PY
 )
-    "${runner[@]}" train --preset xl --backend nccl --data data --validation official --steps 1 --run "$job/xl" --resume "$manifest"
+    "${runner[@]}" train --preset xl --backend nccl --data data --validation official --steps 1 --logger local --run "$job/xl" --resume "$manifest"
     printf '%s\n' "$job"
     ;;
 sweep)
@@ -64,7 +75,7 @@ sweep)
         common=(--tasks "$tasks" --shapes "$shapes" --data data --module "$job/candidate.py")
         "${runner[@]}" parallel --mode accuracy "${common[@]}" --run "$job/accuracy"
         if [[ $shapes == tiny && $tasks == *pp* ]]; then
-            for m in 1 2 4 8 16; do
+            for m in 1 2 4 5; do
                 "${runner[@]}" parallel --mode bench "${common[@]}" --microbatches "$m" --run "$job/bench-m$m"
             done
         else
@@ -76,16 +87,9 @@ sweep)
     "${runner[@]}" matrix --ids "$1" --scale "${2:-tiny}" --backend nccl --steps 2 --data data --run "$root/sweep-$stamp"
     ;;
 formal)
-    (($# == 1 || $# == 3)) || usage
-    case "$1" in xl|2p7b) preset=$1;; *) usage;; esac
     run="$root/formal-$preset-$stamp"
-    args=()
-    if (($# == 3)); then
-        [[ $2 == --resume && -f $3 ]] || usage
-        manifest=$(realpath -- "$3")
-        run=$(dirname -- "$(dirname -- "$(dirname -- "$manifest")")")
-        args=(--resume "$manifest")
-    fi
-    "${runner[@]}" train --preset "$preset" --backend nccl --data data --validation official --formal --wandb --run "$run" "${args[@]}"
+    source_path=$(realpath -- "$3")
+    "${runner[@]}" train --expected-architecture "$preset" --backend nccl --data data --validation official \
+        --formal --wandb-verified-run "$4" --run "$run" "$2" "$source_path"
     ;;
 esac

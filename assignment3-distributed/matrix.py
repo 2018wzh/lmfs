@@ -31,7 +31,7 @@ def _checkpoints(trainer, run, identity, clock, *, validate_once):
 def _recipe_run(recipe_id, p, rank, device, settings, run):
     import torch
 
-    from .wandb_config import init_wandb, log_training_metrics, log_validation_metrics
+    from .tracking import init_tracking, log_training_metrics, log_validation_metrics
     from .owt import Corpus
     from .train.loop import TinyCorpus, Trainer, _max_seconds
     from .train.schedule import TrainingClock, accum_at, lr_ratio
@@ -45,7 +45,7 @@ def _recipe_run(recipe_id, p, rank, device, settings, run):
         train, valid = (TinyCorpus(p, s) for s in ('train', 'valid'))
     ident = {'recipe': recipe_id, 'preset': asdict(p), 'code': settings['code'], 'assets': settings['assets'],
              'seed': settings['seed'], 'rank_count': 2, 'backend': settings['backend']}
-    writer = init_wandb(run, config=ident, enabled=False) if rank == 0 else None
+    writer = init_tracking(run, config=ident, provider='local') if rank == 0 else None
     clock = TrainingClock(time.time(), time.monotonic())
     trainer = Trainer(p, train, valid, rank=rank, size=2, device=device, seed=settings['seed'])
     last = None
@@ -55,13 +55,15 @@ def _recipe_run(recipe_id, p, rank, device, settings, run):
             # within a short matrix run; never feeds this clock into formal runs.
             progress = 0.01 + 0.89 * i / (settings['steps'] - 1)
             before = time.monotonic()
-            last = trainer.update(lr=p.lr * lr_ratio(progress, p.schedule), accum=accum_at(p, progress), progress=progress)
+            last = trainer.update(lr=p.lr * lr_ratio(progress, p.schedule, p.wsd_start),
+                                  accum=accum_at(p, progress), progress=progress)
             step_seconds = _max_seconds(time.monotonic()-before, device)
             if writer is not None:
                 log_training_metrics(writer, trainer.step_count, clock.elapsed(), step_seconds=step_seconds, **last)
             if i == 0:
                 state = _checkpoints(trainer, run, ident, clock, validate_once=True)
                 trainer.close()
+                trainer = None
                 trainer = Trainer(p, train, valid, rank=rank, size=2, device=device, seed=settings['seed'])
                 trainer.load_state_dict(state)
         state = _checkpoints(trainer, run, ident, clock, validate_once=settings['steps'] > 1)
@@ -71,13 +73,15 @@ def _recipe_run(recipe_id, p, rank, device, settings, run):
                 log_validation_metrics(writer, valid['step'], valid['elapsed_seconds'], **event)
         result = {'state': 'ok', 'config': ident, 'resumed': True, 'tokens': trainer.tokens,
                   'steps': trainer.step_count, 'elapsed_seconds': clock.elapsed(), 'final_train_nll': last['main_loss'],
-                  'final_validation_nll': trainer.history[-1]['loss'], 'dp_backend': trainer.reducer.backend}
+                  'final_validation_nll': trainer.history[-1]['loss'], 'validation': trainer.history,
+                  'dp_backend': trainer.reducer.backend}
         if device.type == 'cuda':
             result.update(peak_allocated_bytes=torch.cuda.max_memory_allocated(device),
                           peak_reserved_bytes=torch.cuda.max_memory_reserved(device))
         return result
     finally:
-        trainer.close()
+        if trainer is not None:
+            trainer.close()
 
 
 def _run_rank(rank, settings):
@@ -140,7 +144,7 @@ def _run_rank(rank, settings):
 
 
 def run_matrix(*, tiers, ids, scale, backend, steps, run, data, width=None, depth=None, lr_scale=1., seed=336):
-    import torch.multiprocessing as mp
+    from .parallel.workers import spawn_parallel
 
     from .owt import verify_manifest
     from .train.checkpoint import code_identity
@@ -168,15 +172,31 @@ def run_matrix(*, tiers, ids, scale, backend, steps, run, data, width=None, dept
     if external:
         _run_rank(rank, settings)
     else:
-        mp.spawn(_run_rank, args=(settings,), nprocs=2)
+        spawn_parallel(_run_rank, args=(settings,))
     return run / 'matrix.json'
 
 
+def _validation_history(run):
+    result_path = run / 'result.json'
+    result = json.loads(result_path.read_text(encoding='utf-8')) if result_path.is_file() else {}
+    branch, history = 0, []
+    metrics = run / 'metrics.jsonl'
+    if metrics.is_file():
+        with metrics.open(encoding='utf-8') as f:
+            for line in f:
+                row = json.loads(line)
+                if row['kind'] == 'branch':
+                    branch = row['branch_id']
+                    history = row['parent_validation']
+                elif row['kind'] == 'valid' and row.get('branch_id', 0) == branch:
+                    history.append(row)
+    if result.get('branch_id', 0) == branch and 'validation' in result:
+        history = result['validation']
+    return list({row['step']: row for row in history if row.get('timely', True)}.values())
+
+
 def compare_curves(runs):
-    histories = {}
-    for run in map(Path, runs):
-        rows = [json.loads(line) for line in (run / 'metrics.jsonl').read_text(encoding='utf-8').splitlines()]
-        histories[str(run)] = [r for r in rows if r['kind'] == 'valid']
+    histories = {str(run): _validation_history(run) for run in map(Path, runs)}
     if not all(histories.values()):
         raise ValueError('Each run must contain validation points')
     result = {}
@@ -211,21 +231,28 @@ def estimate(p):
     physical_depth = p.layers // 2 if p.variant == 'looped_moe' else p.layers
     active = unique
     if p.variant in ('moe', 'looped_moe'):
-        expert_width = p.moe_width or p.ff // 2
+        expert_width = p.moe_width if p.moe_width is not None else max(1, p.ff // 2)
         active -= physical_depth * (8 - 2) * 3 * p.width * expert_width
     if p.variant == 'peer':
         active -= max(0, p.peer_side**2 - min(32, p.peer_side**2)) * 2 * p.width
     if p.variant == 'engram':
         active -= (4093 - 1) * 32 * 4
-    global_pairs = p.seq * (p.seq + 1) // 2
-    n_local = p.layers - p.layers // 4 if p.local else 0
-    width = min(p.local, p.seq) if p.local else p.seq
-    window_pairs = p.seq * width - width * (width - 1) // 2
-    pairs = (p.layers - n_local) * global_pairs + n_local * window_pairs
-    if p.variant in ('selective_ssm', 'deltanet'):
-        pairs -= max(1, (p.layers + 1) // 8) * global_pairs
+    def attention_pairs(window):
+        if window is None:
+            return 0
+        width = min(window, p.seq) if window else p.seq
+        return p.seq * width - width * (width - 1) // 2
+
+    pairs = sum(attention_pairs(window) for _, window in model.sites)
+    repeat_compute = 0
+    if p.variant == 'looped_moe':
+        for name, record in model.params.items():
+            if name.startswith('layers.') and not name.endswith(('.v1_logit', '.unet_alpha')):
+                repeat_compute += record.tensor.numel()
+        repeat_compute -= physical_depth * (8 - 2) * 3 * p.width * expert_width
+    recompute_blocks = (p.layers + p.recompute_every - 1) // p.recompute_every if p.recompute and not model.moe else 0
     updates = p.tokens_per_update
-    flops = 6 * max(0, active - embed) * updates + 12 * p.width * pairs * (updates // p.seq)
+    flops = 6 * max(0, active - embed + repeat_compute) * updates + 12 * p.width * pairs * (updates // p.seq)
     return {'preset': p.name, 'unique_params': unique, 'active_parameter_proxy': active,
             'tokens_per_update': updates, 'attention_pairs_per_sequence_before_document_masks': pairs,
             'parameter_groups': [dict(zip(('role', 'init_std', 'lr_scale', 'eps_scale', 'decay_scale'), row, strict=True))
@@ -233,5 +260,6 @@ def estimate(p):
             'flops_proxy_per_update': flops, 'physical_depth': physical_depth, 'effective_depth': p.layers,
             'fp32_master_bytes_per_rank': 4 * unique, 'fp32_gradient_bytes_per_rank': 4 * unique,
             'adam_moments_bytes_per_rank': 8 * unique // (2 if p.sharded else 1),
-            'bf16_block_boundary_bytes': 2 * p.microbatch * p.seq * p.width * p.layers,
+            'recompute_blocks': recompute_blocks,
+            'fp32_checkpoint_boundary_bytes_per_microbatch': 4 * p.microbatch * p.seq * p.width * recompute_blocks,
             'bf16_materialized_logits_bytes': 0 if p.cce else 2 * p.microbatch * p.seq * p.vocab}

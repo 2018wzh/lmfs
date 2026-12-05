@@ -4,39 +4,50 @@ import torch
 import torch.distributed as dist
 
 from ..train.ops import gelu, linear, swiglu
+from .expert_kernels import grouped_experts, pointer_table
 
 
 _MOE_EXPERTS = 8
 _MOE_TOP = 2
 _PEER_HEADS = 4
 _PEER_TOP = 8
+_PEER_BLOCK = 8
 
 
 def _top_ids(scores, k):
-    # Columns are in ascending ID order. Stability gives exact lexicographic
-    # selection without perturbing scores or gradients at near-ties.
+    # Tied scores enter in ascending ID order. Stability keeps their exact
+    # lexicographic order without perturbing scores or near-ties.
     return scores.argsort(dim=-1, descending=True, stable=True)[..., :k]
 
 
-def _router_aux(logits, counts):
-    probability_sum = logits.softmax(dim=-1).sum(dim=0)
-    z_sum = logits.logsumexp(dim=-1).square().sum()
+def router_auxiliary(route_stats):
+    """Sum the layer objectives using one statistics reduction per microbatch."""
+    if not route_stats:
+        return None
+    counts, probabilities, z = zip(*route_stats)
+    counts = torch.stack(counts)
+    probabilities = torch.stack(probabilities)
+    z = torch.stack(z)
+    local_dispatches = counts.sum(dim=-1)
+    local_tokens = (local_dispatches // _MOE_TOP).clamp_min(1)
+
+    def numerator(fraction, probability_sum, z_sum):
+        return 0.01 * _MOE_EXPERTS * (fraction * probability_sum).sum(dim=-1) + 0.001 * z_sum
+
     if dist.is_initialized() and dist.get_world_size() > 1:
-        stats = torch.cat((counts.float(), probability_sum.detach(), z_sum.detach().reshape(1)))
-        dist.all_reduce(stats, op=dist.ReduceOp.SUM)
-        global_counts, global_probabilities, global_z = stats.split((_MOE_EXPERTS, _MOE_EXPERTS, 1))
-        dispatches = global_counts.sum()
-        fraction = global_counts / dispatches.clamp_min(1)
-        tokens = (dispatches / _MOE_TOP).clamp_min(1)
-        global_aux = (0.01 * _MOE_EXPERTS * fraction.dot(global_probabilities) + 0.001 * global_z[0]) / tokens
-        # The trainer multiplies each rank's mean by its actual token count
-        # before gradient SUM / global tokens. Report the global objective,
-        # but carry only this rank's token gradient through the detached SUM.
-        local_aux = (0.01 * _MOE_EXPERTS * fraction.dot(probability_sum) + 0.001 * z_sum) / max(1, len(logits))
-        return global_aux + (local_aux - local_aux.detach())
-    tokens = max(1, len(logits))
-    fraction = counts.float() / (_MOE_TOP * tokens)
-    return (0.01 * _MOE_EXPERTS * fraction.dot(probability_sum) + 0.001 * z_sum) / tokens
+        packed = torch.cat((counts.float(), probabilities.detach(), z.detach()[:, None]), dim=-1)
+        dist.all_reduce(packed, op=dist.ReduceOp.SUM)
+        global_counts, global_probabilities, global_z = packed.split((_MOE_EXPERTS, _MOE_EXPERTS, 1), dim=-1)
+        global_dispatches = global_counts.sum(dim=-1)
+        fraction = global_counts / global_dispatches.clamp_min(1)[:, None]
+        global_tokens = (global_dispatches / _MOE_TOP).clamp_min(1)
+        global_aux = numerator(fraction, global_probabilities, global_z[:, 0]) / global_tokens
+        # Training multiplies each rank's mean by its local token count before
+        # gradient SUM / global tokens. The detached SUM sets only the value.
+        local_aux = (numerator(fraction, probabilities, z) / local_tokens).sum()
+        return global_aux.sum() + (local_aux - local_aux.detach())
+    fraction = counts.float() / local_dispatches.clamp_min(1)[:, None]
+    return (numerator(fraction, probabilities, z) / local_tokens).sum()
 
 
 class SparseExperts:
@@ -51,19 +62,37 @@ class SparseExperts:
             m._matrix(f'{prefix}.experts.{i}.up', p.width, hidden),
             m._matrix(f'{prefix}.experts.{i}.down', hidden, p.width, residual=True),
         ) for i in range(_MOE_EXPERTS))
+        self._leaves = tuple(leaf for projection in zip(*self.experts) for leaf in projection)
+        self._pointers = pointer_table(self._leaves) if self.router.is_cuda else None
 
-    def __call__(self, x, *, training):
+    def __call__(self, x, *, training, route_stats=None):
         flat = x.reshape(-1, x.size(-1))
         logits = flat.float() @ self.router.T
         ids = _top_ids(logits, _MOE_TOP)
         weights = logits.gather(-1, ids).softmax(dim=-1).flatten()
 
-        # Group the 2*T routes once; only the eight small range boundaries
-        # cross to the host for variable-sized GEMMs (one CUDA synchronization).
         sorted_ids, routes = ids.flatten().sort(stable=True)
-        boundaries = torch.searchsorted(sorted_ids, torch.arange(_MOE_EXPERTS + 1, device=x.device))
-        offsets = boundaries.tolist()
-        output = torch.zeros_like(flat, dtype=torch.float32) if len(flat) else flat
+        boundaries = torch.searchsorted(sorted_ids, torch.arange(_MOE_EXPERTS + 1, device=x.device),
+                                        out_int32=True)
+        if not len(flat):
+            output = flat
+        elif x.is_cuda:
+            output = grouped_experts(flat, routes, boundaries, weights, self._pointers, self._leaves)
+        else:
+            output = self._cpu_forward(flat, routes, boundaries.tolist(), weights)
+        if training:
+            stats = (boundaries.diff(), logits.softmax(dim=-1).sum(dim=0), logits.logsumexp(dim=-1).square().sum())
+            if route_stats is None:
+                aux = router_auxiliary([stats])
+            else:
+                route_stats.append(stats)
+                aux = None
+        else:
+            aux = logits.new_zeros(()) if route_stats is None else None
+        return output.reshape(x.shape).to(x.dtype), aux
+
+    def _cpu_forward(self, flat, routes, offsets, weights):
+        output = torch.zeros_like(flat, dtype=torch.float32)
         for i, (gate, up, down) in enumerate(self.experts):
             start, stop = offsets[i:i + 2]
             if start == stop:
@@ -73,8 +102,7 @@ class SparseExperts:
             active = flat.index_select(0, rows)
             branch = linear(swiglu(linear(active, gate), linear(active, up)), down)
             output.index_add_(0, rows, branch.float() * weights.index_select(0, slots)[:, None])
-        aux = _router_aux(logits, boundaries.diff()) if training else logits.new_zeros(())
-        return output.reshape(x.shape).to(x.dtype), aux
+        return output
 
 
 class PEER:
@@ -94,15 +122,25 @@ class PEER:
         queries = linear(flat, self.query).reshape(len(flat), _PEER_HEADS, 2, self.key_width).float()
         left, right = queries.unbind(dim=2)
         left, right = left @ self.left.T, right @ self.right.T
-        k = min(_PEER_TOP, self.side)
-        # Put sub-key IDs back into ascending order so that the flattened
-        # Cartesian product is in product-ID order before stable reranking.
-        i = _top_ids(left, k).sort(dim=-1).values
-        j = _top_ids(right, k).sort(dim=-1).values
-        candidate_scores = (left.gather(-1, i)[..., :, None] + right.gather(-1, j)[..., None, :]).flatten(-2)
-        ranks = _top_ids(candidate_scores, min(_PEER_TOP, k * k))
-        ids = i.gather(-1, ranks // k) * self.side + j.gather(-1, ranks % k)
-        return ids, candidate_scores.gather(-1, ranks)
+        # Rank the actual rounded FP32 sums, so sub-key scores that become
+        # tied only after addition can still win by global product ID.
+        # Only the final winners need an autograd edge to their two keys.
+        with torch.no_grad():
+            scores = ids = None
+            for start in range(0, self.side, _PEER_BLOCK):
+                block = (left[..., start:start + _PEER_BLOCK, None] + right[..., None, :]).flatten(-2)
+                ranks = _top_ids(block, min(_PEER_TOP, block.size(-1)))
+                candidate_scores, candidate_ids = block.gather(-1, ranks), ranks + start * self.side
+                if scores is None:
+                    scores, ids = candidate_scores, candidate_ids
+                else:
+                    # All earlier block IDs precede the current ones, so a
+                    # stable score merge also preserves the ID tie-break.
+                    candidates = torch.cat((scores, candidate_scores), dim=-1)
+                    ranks = _top_ids(candidates, _PEER_TOP)
+                    scores = candidates.gather(-1, ranks)
+                    ids = torch.cat((ids, candidate_ids), dim=-1).gather(-1, ranks)
+        return ids, left.gather(-1, ids // self.side) + right.gather(-1, ids % self.side)
 
     def __call__(self, x):
         flat = x.reshape(-1, x.size(-1))

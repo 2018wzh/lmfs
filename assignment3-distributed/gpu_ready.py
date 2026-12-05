@@ -8,7 +8,8 @@ from pathlib import Path
 from .assets import atomic_json, environment
 
 OPTIONAL_PROBES = ('gemm_low', 'graph_compute', 'graph_collective', 'ipc', 'cce',
-                   'train_graph_compute', 'train_graph_optim', 'train_graph_full')
+                   'train_graph_compute', 'train_graph_optim', 'train_graph_full',
+                   'ddp_rescreen', 'ddp_rescreen_xl')
 
 
 def require_allocated_a100():
@@ -43,7 +44,7 @@ def require_allocated_a100():
     return records
 
 
-def gpu_preflight(run, probe='required'):
+def gpu_preflight(run, probe='required', *, data=None):
     devices = require_allocated_a100()
     import torch
     import torch.distributed as dist
@@ -56,13 +57,20 @@ def gpu_preflight(run, probe='required'):
 
     rank, size = int(os.environ['RANK']), int(os.environ['WORLD_SIZE'])
     run = Path(run)
-    if rank == 0:
-        run.mkdir(parents=True, exist_ok=False)
     report = {'rank': rank, 'probe': probe, 'devices': devices, 'environment': environment(), 'cuda': torch.version.cuda,
               'nccl': torch.cuda.nccl.version(), 'cpu_affinity': sorted(os.sched_getaffinity(0)), 'node': platform.node(),
               'required': {}, 'optional': {}}
     with parallel_group(rank, size, 'nccl') as device:
-        dist.barrier()
+        directory_error = [None]
+        if rank == 0:
+            try:
+                run.mkdir(parents=True, exist_ok=False)
+            except OSError as exc:
+                directory_error[0] = str(exc)
+        dist.broadcast_object_list(directory_error, src=0)
+        if directory_error[0] is not None:
+            raise RuntimeError(f'Cannot create preflight directory: {directory_error[0]}')
+
         def check(name, fn, required=True):
             torch.cuda.synchronize(device)
             before = time.monotonic()
@@ -71,7 +79,9 @@ def gpu_preflight(run, probe='required'):
             try:
                 metrics = fn()
                 torch.cuda.synchronize(device)
-            except (ValueError, RuntimeError, AssertionError) as exc:
+                if metrics is not None and metrics.get('passed') is False:
+                    error = 'Numerical gate failed; see metrics'
+            except (ValueError, RuntimeError, AssertionError, FloatingPointError, OSError) as exc:
                 error = f'{type(exc).__name__}: {exc}'
             statuses = [None] * size
             dist.all_gather_object(statuses, error)
@@ -123,7 +133,7 @@ def gpu_preflight(run, probe='required'):
             torch.testing.assert_close(out, torch.full_like(signal, 3 * (rank + 1)))
 
         def gather():
-            out = torch.empty(signal.numel() * 2, device=device)
+            out = signal.new_empty(signal.numel() * 2)
             dist.all_gather_into_tensor(out, signal)
             torch.testing.assert_close(out, torch.cat((torch.ones_like(signal), torch.full_like(signal, 2))))
 
@@ -208,11 +218,21 @@ def gpu_preflight(run, probe='required'):
             for policy in POLICIES:
                 if policy != 'ieee':
                     check('gemm_' + policy, lambda policy=policy: mm(policy), required=False)
+        elif probe == 'ddp_rescreen':
+            from .train.rescreen_probes import ddp_rescreen
+
+            check(probe, lambda: ddp_rescreen(device, rank, size), required=False)
+        elif probe == 'ddp_rescreen_xl':
+            from .train.rescreen_probes import ddp_rescreen_xl
+
+            check(probe, lambda: ddp_rescreen_xl(device, rank, size, run, data), required=False)
         else:
             checks = {'graph_compute': lambda: graph(False), 'graph_collective': lambda: graph(True), 'ipc': ipc, 'cce': cce}
             for mode in ('compute', 'optim', 'full'):
                 checks['train_graph_' + mode] = lambda mode=mode: train_graph(mode)
             check(probe, checks[probe], required=False)
+        report['passed'] = all(entry['passed'] for group in ('required', 'optional')
+                               for entry in report[group].values())
         atomic_json(run / f'rank-{rank}.json', report)
         dist.barrier()
     failed = [name for group in ('required', 'optional') for name, entry in report[group].items() if not entry['passed']]

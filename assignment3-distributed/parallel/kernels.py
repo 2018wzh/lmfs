@@ -2,30 +2,38 @@ import torch
 
 from .attention_kernels import flash_backward, flash_forward
 from .gemm_kernels import (cuda_dgelu_transposed, cuda_gelu, cuda_gelu_backward, cuda_gemm,
-                           cuda_gemm_with_preactivation)
+                           cuda_gemm_with_preactivation, cuda_ordered_dw)
 from .int8_gemm import int8_apply_rhs, int8_encode_rhs, int8_slicing
-from .math_ops import ReferenceOps
+from .math_ops import ReferenceOps, _projection_check_out
 from .ozaki2 import ozaki2_gemm
 from .precision import BLOCK_GEMMS, FLOAT_GEMMS, OZAKI_BITS, SLICING_TERMS, projection_roles
 
 FROZEN_POLICY = 'ieee'
+FROZEN_PP_POLICY = FROZEN_POLICY
 FROZEN_ROW_CHUNKS = 1
 FROZEN_OVERLAP = False
+FROZEN_ROW_OVERLAP = False
 FROZEN_PP_SCHEDULE = '1f1b'
 FROZEN_GELU_EPILOGUE = False
 FROZEN_DGELU_LAYOUT = False
 FROZEN_ROW_BACKEND = 'nccl'
 FROZEN_GRAPH = False
+FROZEN_PP_DW_GROUP = 1
+FROZEN_PP_DW_ORDERED = False
+FROZEN_TP_PACK_QKV = False
+FROZEN_TP_SUM_FFN_BACKWARD = False
 
 
 class _SlicedRHS:
     """Scoped to one PP invocation and one orientation of an immutable weight."""
     def __init__(self, weight, terms):
+        self.signature = (weight.shape, weight.device, weight.dtype)
         self.encoding = int8_encode_rhs(weight, terms)
 
 
 class _BlockedRHS:
     def __init__(self, weight, terms, block):
+        self.signature = (weight.shape, weight.device, weight.dtype)
         self.parts = tuple(_SlicedRHS(b, terms) for b in weight.split(block, 0))
 
 
@@ -48,6 +56,10 @@ class _ProjectionOps:
 
     def _gemm(self, a, b, role, out=None, accumulate=False):
         mode = self.roles[role]
+        if out is not None:
+            rhs_shape = b.signature[0] if isinstance(b, (_SlicedRHS, _BlockedRHS)) else b.shape
+            dtype = a.dtype if mode in FLOAT_GEMMS else torch.float32
+            _projection_check_out(out, (a.shape[0], rhs_shape[1]), a.device, dtype)
         if mode in FLOAT_GEMMS:
             return self._float_mm(a, b, mode, out, accumulate)
         if mode in BLOCK_GEMMS:
@@ -100,6 +112,10 @@ class CUDAOps(_ProjectionOps):
     def _float_mm(a, b, mode, out, accumulate):
         return cuda_gemm(a, b, mode, out=out, accumulate=accumulate)
 
+    @staticmethod
+    def accumulate_dw_window(dst, pairs):
+        cuda_ordered_dw(dst, pairs)
+
     gelu = staticmethod(cuda_gelu)
     gelu_backward = staticmethod(cuda_gelu_backward)
 
@@ -113,8 +129,15 @@ class CUDAOps(_ProjectionOps):
     def linear_gelu(self, a, b):
         if self._linear_graphs is None:
             return self._linear_gelu_eager(a, b)
-        rhs = id(b) if isinstance(b, (_SlicedRHS, _BlockedRHS)) else (b.data_ptr(), b.shape, b.stride())
-        key = (a.shape, a.stride(), rhs)
+        with torch.cuda.device(a.device):
+            return self._linear_gelu_graph(a, b)
+
+    def _linear_gelu_graph(self, a, b):
+        if isinstance(b, (_SlicedRHS, _BlockedRHS)):
+            rhs = (id(b), b.signature)
+        else:
+            rhs = (b.data_ptr(), b.shape, b.stride(), b.device, b.dtype)
+        key = (a.shape, a.stride(), a.device, a.dtype, rhs)
         entry = self._linear_graphs.get(key)
         if entry is None:
             static_a = torch.empty_like(a, memory_format=torch.contiguous_format)

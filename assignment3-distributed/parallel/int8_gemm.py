@@ -12,12 +12,13 @@ INT8_DOT_SAFE_K = ((1 << 31) - 1) // (128 * 128)
 
 @_int8_cache(maxsize=1)
 def _int8_load_triton():
-    global _int8_tl
+    global _int8_tl, _int8_libdevice
     import triton
     import triton.language as _int8_tl
+    from triton.language.extra.cuda import libdevice as _int8_libdevice
 
     @triton.jit
-    def _int8_mm(A, B, C, AS, BS, M: _int8_tl.constexpr, N: _int8_tl.constexpr, K: _int8_tl.constexpr,
+    def _int8_mm(A, B, C, AS, BS, AE, BE, M: _int8_tl.constexpr, N: _int8_tl.constexpr, K: _int8_tl.constexpr,
                  A0: _int8_tl.constexpr, A1: _int8_tl.constexpr, B0: _int8_tl.constexpr, B1: _int8_tl.constexpr,
                  SCALED: _int8_tl.constexpr, ADD: _int8_tl.constexpr, WIDE: _int8_tl.constexpr,
                  BM: _int8_tl.constexpr, BN: _int8_tl.constexpr, BK: _int8_tl.constexpr):
@@ -44,7 +45,10 @@ def _int8_load_triton():
         if SCALED:
             sa = _int8_tl.load(AS + i, i < M, other=0)
             sb = _int8_tl.load(BS + j, j < N, other=0)
-            value = dot.to(_int8_tl.float64) * sa[:, None] * sb[None, :]
+            ea = _int8_tl.load(AE + i, i < M, other=0)
+            eb = _int8_tl.load(BE + j, j < N, other=0)
+            mantissa = dot.to(_int8_tl.float64) * sa[:, None] * sb[None, :]
+            value = _int8_libdevice.ldexp(mantissa, ea[:, None] + eb[None, :])
             if ADD:
                 value += _int8_tl.load(dst, mask, other=0)
             _int8_tl.store(dst, value, mask)
@@ -76,9 +80,9 @@ def _int8_launch(a, b, out, scales=None, add=False):
     bm, bn, bk = 32, 64, 64
     wide = any(_gemm_wide_index(x.shape, x.stride()) for x in (a, b, out))
     grid = (((m + bm - 1) // bm) * ((n + bn - 1) // bn),)
-    sa, sb = (a, b) if scales is None else scales
+    sa, sb, ea, eb = (a, b, a, b) if scales is None else scales
     with torch.cuda.device(a.device):
-        _int8_load_triton()[grid](a, b, out, sa, sb, m, n, k, *a.stride(), *b.stride(),
+        _int8_load_triton()[grid](a, b, out, sa, sb, ea, eb, m, n, k, *a.stride(), *b.stride(),
                                    scales is not None, add, wide, bm, bn, bk, num_warps=4, num_stages=2)
 
 
@@ -112,11 +116,20 @@ def _int8_plane(x, axis):
     else:
         minimum, maximum = torch.aminmax(x, dim=axis, keepdim=True)
         peak = torch.maximum(minimum.neg_(), maximum)
-    # Normalize before multiplying by 127: neither large FP32 maxima nor very
-    # small ones have to admit a representable FP32 quantization multiplier.
+    # The quantization ratio is bounded by one without ever forming the
+    # reciprocal of a possibly subnormal peak.
     divisor = torch.where(peak == 0, 1., peak)
     quant = (x / divisor).mul_(127.).round_().to(torch.int8)
     return quant, peak
+
+
+def _int8_scaled_plane(quant, peak, lift=None):
+    import torch
+
+    mantissa, exponent = torch.frexp(peak.double())
+    if lift is not None:
+        exponent.sub_(lift)
+    return quant, mantissa.div_(127.), exponent
 
 
 def _int8_encode(x, axis, low):
@@ -129,13 +142,19 @@ def _int8_encode(x, axis, low):
     if x.dtype not in (torch.float32, torch.float64):
         x = x.float()
     hi, peak = _int8_plane(x, axis)
-    planes = ((hi, peak.double() / 127.),)
+    high = _int8_scaled_plane(hi, peak)
+    planes = (high,)
     if low:
-        # Residual stays in the original units. In particular a tiny value
-        # next to an exactly encoded outlier still gets its own low scale.
+        # Keep a tiny neighbor of a large, exactly encoded peak in the
+        # original units. For uniformly tiny FP64 groups, lift instead so
+        # a residual smaller than the least subnormal still has a scale.
+        lift = None
+        if x.dtype == torch.float64:
+            lift = (high[2] < -959).int().mul_(120)
+            x, peak = torch.ldexp(x, lift), torch.ldexp(peak, lift)
         residual = torch.addcmul(x, hi.to(x.dtype).div_(127.), peak, value=-1.)
         lo, low_peak = _int8_plane(residual, axis)
-        planes += ((lo, low_peak.double() / 127.),)
+        planes += (_int8_scaled_plane(lo, low_peak, lift),)
     return planes
 
 
@@ -144,6 +163,18 @@ def int8_encode_rhs(b, terms):
     if type(terms) is not int or not 1 <= terms <= 4:
         raise ValueError('terms must be an integer from 1 through 4')
     return terms, _int8_encode(b, 0, terms >= 2)
+
+
+def _int8_cpu_rescale(dot, sa, sb, ea, eb):
+    mantissa = dot.double().mul_(sa).mul_(sb)
+    exponent = ea + eb
+    # PyTorch ldexp can materialize the power of two before multiplying.
+    # Split the combined exponent into finite factors, so even a zero dot
+    # with two enormous peaks stays zero. A nonzero mantissa here is at
+    # least 1 / (4 * 127**2); any excess still outside the second range
+    # already saturates the FP64 result.
+    first = exponent.clamp(-1022, 1023)
+    return mantissa.ldexp_(first).ldexp_(exponent.sub_(first).clamp_(-1022, 1023))
 
 
 def int8_apply_rhs(a, encoded):
@@ -165,15 +196,15 @@ def int8_apply_rhs(a, encoded):
         dtype = torch.float32 if terms == 1 and k <= INT8_DOT_SAFE_K else torch.float64
         out = a.new_empty((m, n), dtype=dtype)
     for term in range(terms):  # HH, HL, LH, LL
-        left, sa = lhs[term // 2]
-        right, sb = rhs[term % 2]
+        left, sa, ea = lhs[term // 2]
+        right, sb, eb = rhs[term % 2]
         for start in range(0, k, INT8_DOT_SAFE_K):
             aa = left[:, start:start + INT8_DOT_SAFE_K]
             bb = right[start:start + INT8_DOT_SAFE_K, :]
             if a.is_cuda:
-                _int8_launch(aa, bb, out, (sa, sb), add)
+                _int8_launch(aa, bb, out, (sa, sb, ea, eb), add)
             else:
-                part = (aa.int() @ bb.int()).double().mul_(sa).mul_(sb)
+                part = _int8_cpu_rescale(aa.int() @ bb.int(), sa, sb, ea, eb)
                 if add:
                     out.add_(part)
                 else:
@@ -191,9 +222,10 @@ def int8_sm80_specs():
     """Triton 3.1 offline compile inputs for signed MMA, tails and scaled accumulation."""
     kernel = _int8_load_triton()
     for scaled, add, wide, out in ((False, False, False, '*i32'), (True, False, False, '*fp32'),
-                                   (True, True, True, '*fp64')):
+                                   (True, False, False, '*fp64'), (True, True, True, '*fp64')):
         scale = '*fp64' if scaled else '*i8'
-        yield kernel, dict(enumerate(('*i8', '*i8', out, scale, scale))), dict(
+        exponent = '*i32' if scaled else '*i8'
+        yield kernel, dict(enumerate(('*i8', '*i8', out, scale, scale, exponent, exponent))), dict(
             M=37, N=67, K=137, A0=1, A1=41, B0=137, B1=2, SCALED=scaled,
             ADD=add, WIDE=wide, BM=32, BN=64, BK=64,
         ), dict(num_warps=4, num_stages=2)

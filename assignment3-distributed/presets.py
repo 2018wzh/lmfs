@@ -1,3 +1,4 @@
+import math
 from dataclasses import dataclass, replace
 
 
@@ -46,10 +47,13 @@ class Preset:
     moe_width: int | None = None
     peer_side: int = 64
     projection_precision: str = 'baseline'
+    recompute_every: int = 1
+    muon_lr: float = .02
+    wsd_start: float = .60
 
     @property
     def n_kv(self):
-        return self.kv_heads or self.heads
+        return self.heads if self.kv_heads is None else self.kv_heads
 
     @property
     def head_dim(self):
@@ -59,17 +63,69 @@ class Preset:
     def tokens_per_update(self):
         return 2 * self.seq * self.microbatch * self.accum
 
+    @property
+    def has_aux(self):
+        return self.mtp_head or self.mtp > 0
+
     def __post_init__(self):
-        if min(self.layers, self.width, self.heads, self.ff, self.vocab, self.seq, self.microbatch, self.accum, self.n_kv) <= 0:
+        if self.ffn not in ('swiglu', 'gelu', 'relu2'):
+            raise ValueError(f'Unknown FFN {self.ffn!r}')
+        if self.init not in ('control', 'zero_residual', 'small_residual', 'zero_head'):
+            raise ValueError(f'Unknown initialization {self.init!r}')
+        if self.variant not in ('dense', 'cola', 'attnres_full', 'attnres_block', 'moe', 'looped_moe',
+                                'ngpt', 'engram', 'peer', 'selective_ssm', 'deltanet'):
+            raise ValueError(f'Unknown model variant {self.variant!r}')
+        if (not 0 <= self.v1 < 1 or not math.isfinite(self.cap) or not math.isfinite(self.mtp)
+                or min(self.cap, self.local, self.canon, self.mtp) < 0):
+            raise ValueError('Invalid attention, convolution, or loss settings')
+        if self.canon_bypass and not self.canon:
+            raise ValueError('Canon bypass requires a convolution')
+        dimensions = (self.layers, self.width, self.heads, self.ff, self.vocab, self.seq,
+                      self.microbatch, self.accum, self.n_kv, self.recompute_every)
+        if any(type(n) is not int or n <= 0 for n in dimensions):
             raise ValueError('Architecture dimensions must be positive')
         if self.width % self.heads or self.head_dim % 2 or self.heads % self.n_kv:
             raise ValueError('Need even head dimension and integer Q/KV grouping')
+        for name, rate in (('lr', self.lr), ('muon_lr', self.muon_lr)):
+            if not math.isfinite(rate) or rate <= 0:
+                raise ValueError(f'{name} must be finite and positive')
+        for name, allowed in (
+            ('schedule', ('cosine', 'wsd_end', 'wsd_early')),
+            ('batch_schedule', ('fixed', 'warm', 'grow')),
+            ('average', ('raw', 'ema', 'lawa', 'tail_ema', 'tail_lawa')),
+            ('graph', ('eager', 'compute', 'optim', 'full')),
+        ):
+            if getattr(self, name) not in allowed:
+                raise ValueError(f'Unknown {name}: {getattr(self, name)!r}')
+        if not .02 <= self.wsd_start < (.8 if self.schedule == 'wsd_early' else 1.):
+            raise ValueError('wsd_start must be at least .02 and precede the decay end')
+        if self.variant.startswith('attnres_') and (
+            self.recompute or self.x0 or self.unet or self.v1 or self.value_embedding or self.completep
+        ):
+            raise ValueError('AttnRes does not implement recompute, x0, U-Net, V1, value embedding or CompleteP')
+        if self.variant == 'ngpt' and self.cce:
+            raise ValueError('nGPT readout gain requires materialized CE')
         if self.variant == 'looped_moe' and self.layers % 2:
             raise ValueError('Looped MoE requires even effective depth')
+        sites = tuple(layer_sites(self))
+        if self.v1 and sum(window is not None for _, window in sites) < 2:
+            raise ValueError('V1 requires at least two attention sites')
+        if (self.canon or self.value_embedding) and all(window is None for _, window in sites):
+            raise ValueError('Canon and value embedding require an attention site')
         if self.projection_precision not in ('baseline', 'int8', 'int8_dw'):
             raise ValueError(f'Unknown projection precision {self.projection_precision!r}')
         if self.projection_precision != 'baseline' and self.variant != 'dense':
             raise ValueError('Block INT8 projections require the dense model variant')
+
+
+def layer_sites(preset):
+    """Effective layer order as (physical block, attention window or None for a scan)."""
+    physical = preset.layers // 2 if preset.variant == 'looped_moe' else preset.layers
+    recurrent = set()
+    if preset.variant in ('selective_ssm', 'deltanet'):
+        recurrent = set(range(6, preset.layers, 8)) or {preset.layers - 1}
+    for i in range(preset.layers):
+        yield i % physical, None if i in recurrent else preset.local if i % 4 != 3 else 0
 
 
 PRESETS = {model.name: model for model in (
@@ -80,7 +136,14 @@ PRESETS = {model.name: model for model in (
     Preset('xl', 48, 1600, 25, 6400, microbatch=1, accum=8, lr=2e-4, ffn='gelu', recompute=True),
     Preset('2p7b', 32, 2560, 32, 10240, microbatch=1, accum=8, lr=1.5e-4, ffn='gelu', recompute=True),
 )}
-FORMAL_PRESETS = ('xl', '2p7b')
+
+
+def matches_architecture(preset, name):
+    if name not in PRESETS:
+        return False
+    reference = PRESETS[name]
+    return all(getattr(preset, field) == getattr(reference, field)
+               for field in ('name', 'layers', 'width', 'heads', 'n_kv', 'ff', 'vocab', 'seq', 'variant'))
 
 
 def get_preset(name='xl', *, tiny=False):
@@ -132,6 +195,8 @@ RECIPES = {
     'microbatch4': Recipe('p1', {'microbatch': 4, 'accum': 2}),
     'ema': Recipe('p1', {'average': 'ema'}),
     'lawa': Recipe('p1', {'average': 'lawa'}),
+    'tail_ema': Recipe('tail', {'average': 'tail_ema'}),
+    'tail_lawa': Recipe('tail', {'average': 'tail_lawa'}),
     'muon': Recipe('p1', {'optimizer': 'muon'}),
     'polar3': Recipe('p1', {'optimizer': 'polar3'}),
     'polar4': Recipe('p1', {'optimizer': 'polar4'}),

@@ -6,6 +6,7 @@ import torch
 
 from a3.presets import get_recipe
 from a3.train.model import Model
+from a3.train.int8_gemm import grouped_int8_mm
 from a3.train.ops import int8_linear
 
 
@@ -14,8 +15,8 @@ def _dequantized_rows(x):
     rows = []
     for group in x.detach().cpu().float().split(64, dim=1):
         peak = group.abs().amax(1, keepdim=True)
-        scale = torch.where(peak == 0, 1., peak / 127.)
-        rows.append((group / scale).round().clamp(-127, 127).double() * scale.double())
+        quantized = (group / torch.where(peak == 0, 1., peak) * 127.).round().clamp(-127, 127)
+        rows.append(quantized.double() * (peak.double() / 127.))
     return torch.cat(rows, dim=1)
 
 
@@ -54,6 +55,20 @@ def test_projection_values_and_gradients_reencode_transposes_and_tails(device, i
         # FP32 group summation can land on the other side of a BF16 rounding boundary.
         rtol = .008 if expected.dtype == torch.bfloat16 else 2e-5
         torch.testing.assert_close(result.cpu(), expected, atol=2e-5, rtol=rtol)
+
+
+@pytest.mark.parametrize('device', ['cpu', pytest.param('cuda', marks=pytest.mark.skipif(
+    os.environ.get('A3_GPU_TESTS') != '1', reason='requires an allocated A100'))])
+@pytest.mark.parametrize('big,small', [(1e37, 1e-20), (2.**126, 2.**-149), (2.**-80, 2.**-69)])
+def test_int8_rescales_large_small_and_subnormal_groups(device, big, small):
+    if device == 'cuda':
+        assert torch.cuda.get_device_capability() == (8, 0)
+    a = torch.tensor([[big, 0.], [0., 0.]], dtype=torch.float32, device=device)
+    b = torch.tensor([[small, 0.]], dtype=torch.float32, device=device)
+    expected = (a.cpu().double() @ b.cpu().double().T).float()
+    for x, y, ref in ((a, b, expected), (b, a, expected.T)):
+        actual = grouped_int8_mm(x, y, out_dtype=torch.float32)
+        torch.testing.assert_close(actual.cpu(), ref, rtol=2e-7, atol=0)
 
 
 def test_int8_dw_accumulates_microbatches_in_fp32():

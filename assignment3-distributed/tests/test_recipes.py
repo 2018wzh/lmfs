@@ -1,5 +1,6 @@
 import json
 import math
+from dataclasses import replace
 from types import SimpleNamespace
 
 import pytest
@@ -8,6 +9,7 @@ import torch
 from a3.matrix import compare_curves, estimate
 from a3.presets import get_preset, get_recipe
 from a3.train.schedule import WeightAverage, accum_at, lr_ratio
+from a3.tracking import init_tracking, log_resume_metrics, log_validation_metrics
 
 
 @pytest.mark.parametrize('name,expected', [('d329', 373_867_520), ('xl', 1_577_115_200), ('2p7b', 2_680_588_800)])
@@ -83,3 +85,33 @@ def test_curves_align_at_shared_tokens_and_elapsed_seconds(tmp_path):
         points = report[axis]['points']
         assert points[str(parallel)] == {'loss': 3., 'observed': False, 'steps': [1, 2]}
         assert points[str(serial)] == {'loss': 3., 'observed': True, 'steps': [2]}
+
+
+def test_curve_rollback_ignores_the_abandoned_tail(tmp_path):
+    writer = init_tracking(tmp_path, config={}, provider='local')
+    point2 = log_validation_metrics(writer, 2, 10., tokens=20, loss=5.)
+    old = log_validation_metrics(writer, 4, 20., tokens=40, loss=4.)
+    target = tmp_path / 'result.json'
+    target.write_text(json.dumps({'branch_id': 0, 'validation': [point2, old]}), encoding='utf-8')
+    branch = log_resume_metrics(writer, 2, 21., parent_validation=[point2], checkpoint='generation-2')
+    new = log_validation_metrics(writer, 4, 25., tokens=40, loss=3.)
+    log_validation_metrics(writer, 5, 27., tokens=50, loss=0., timely=False)
+    for _ in range(2):
+        report = compare_curves([tmp_path])
+        assert report['tokens']['shared_cutoff'] == 40
+        assert report['tokens']['points'][str(tmp_path)]['loss'] == 3.
+        # The second comparison uses the current branch's authoritative results.
+        target.write_text(json.dumps({'branch_id': branch['branch_id'], 'validation': [point2, new]}),
+                          encoding='utf-8')
+    events = [json.loads(line) for line in writer['path'].read_text().splitlines()]
+    assert [event['event_id'] for event in events] == list(range(5))
+    assert events[1] == old and events[2]['parent_checkpoint_step'] == 2
+
+
+def test_estimate_counts_scan_and_checkpoint_boundaries_from_effective_sites():
+    p = get_preset('d329', tiny=True)
+    scan = estimate(replace(p, variant='deltanet', layers=1, local=1))
+    assert scan['attention_pairs_per_sequence_before_document_masks'] == 0
+    dense = estimate(replace(p, layers=5, recompute=True, recompute_every=2))
+    assert dense['recompute_blocks'] == 3
+    assert dense['fp32_checkpoint_boundary_bytes_per_microbatch'] == 4 * p.microbatch * p.seq * p.width * 3

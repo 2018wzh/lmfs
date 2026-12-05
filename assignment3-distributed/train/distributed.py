@@ -2,7 +2,9 @@
 
 from collections import deque
 from dataclasses import dataclass
-from functools import partial
+from functools import lru_cache, partial
+from math import isfinite
+from numbers import Real
 
 import torch
 import torch.distributed as dist
@@ -56,19 +58,79 @@ def _make_buckets(params, owners, lanes, limit):
         yield pack()
 
 
-def _square_sum(grad):
-    if grad.is_cuda:
-        if grad.is_contiguous():
-            flat = grad.view(-1)
-            return torch.dot(flat, flat)
-        return torch.linalg.vector_norm(grad).square()
-    # Bound the FP64 conversion to a chunk; torch.dot does not materialize squares.
-    flat = grad.reshape(-1)
+_NORM_BLOCK = 1024
+_NORM_CHUNK = 65536
+
+
+@lru_cache(maxsize=1)
+def _load_norm():
+    global _norm_tl
+    import triton
+    import triton.language as _norm_tl
+
+    @triton.jit(do_not_specialize=['INV', 'N', 'OFFSET'])
+    def _normalize_norm(G, PARTS, INV, N, OFFSET, BLOCK: _norm_tl.constexpr):
+        block = _norm_tl.program_id(0)
+        i = block.to(_norm_tl.int64) * BLOCK + _norm_tl.arange(0, BLOCK)
+        ok = i < N
+        g = _norm_tl.load(G + i, ok, other=0) * INV
+        _norm_tl.store(G + i, g, ok)
+        wide = g.to(_norm_tl.float64)
+        _norm_tl.store(PARTS + OFFSET + block, _norm_tl.sum(wide * wide, 0))
+
+    return _normalize_norm
+
+
+def _chunks(x):
+    """Bound FP64 conversion even when the logical gradient is strided."""
+    n = x.numel()
+    if x.is_contiguous():
+        flat = x.view(-1)
+        for i in range(0, n, _NORM_CHUNK):
+            yield flat.narrow(0, i, min(_NORM_CHUNK, n - i))
+    elif n <= _NORM_CHUNK:
+        yield x
+    else:
+        axis = max(range(x.ndim), key=x.size)
+        width = max(1, _NORM_CHUNK // (n // x.size(axis)))
+        for i in range(0, x.size(axis), width):
+            yield from _chunks(x.narrow(axis, i, min(width, x.size(axis) - i)))
+
+
+def _normalize_square_sum(grad, inv, wide_denominator):
+    # Most denominators use the ordinary FP32 reciprocal; a very small or
+    # large divisor can need FP64 scaling even when the quotient fits FP32.
+    if wide_denominator is None:
+        grad.mul_(inv)
     accum = torch.zeros((), dtype=torch.float64, device=grad.device)
-    for part in flat.split(65536):
-        part = part.to(torch.float64)
-        accum.add_(torch.dot(part, part))
+    for part in _chunks(grad):
+        wide = part.to(torch.float64, memory_format=torch.contiguous_format)
+        if wide_denominator is not None:
+            wide.div_(wide_denominator)
+            if wide is not part:
+                part.copy_(wide)
+                if part.dtype != torch.float64:
+                    wide.copy_(part)  # Measure the rounded gradient delivered to the optimizer.
+        flat = wide.reshape(-1)
+        accum.add_(torch.dot(flat, flat))
     return accum
+
+
+def _positive_denominator(value):
+    if isinstance(value, torch.Tensor):
+        if (value.ndim != 0 or value.layout != torch.strided or value.device.type not in ('cpu', 'cuda')
+                or value.is_complex() or value.is_quantized):
+            raise ValueError('Gradient denominator must be a finite positive scalar')
+        value = value.item()
+    if isinstance(value, bool) or not isinstance(value, Real):
+        raise ValueError('Gradient denominator must be a finite positive scalar')
+    try:
+        value = float(value)
+    except OverflowError:
+        raise ValueError('Gradient denominator must be a finite positive scalar') from None
+    if not isfinite(value) or value <= 0:
+        raise ValueError('Gradient denominator must be a finite positive scalar')
+    return value
 
 
 class GradientReducer:
@@ -99,6 +161,8 @@ class GradientReducer:
         self.owners = _owners(self.params, self.world_size) if self.sharded else {}
         self.owned = {name: record for name, record in self.params.items()
                       if not self.sharded or self.owners[name] == self.rank}
+        self._norm_tiles = sum((record.tensor.numel() + _NORM_BLOCK - 1) // _NORM_BLOCK
+                               for record in self.owned.values()) if self.device.type == 'cuda' else 0
         lanes = self.world_size if self.sharded else 1
         capacity = max(1, bucket_bytes // (4 * lanes))
         self._buckets = tuple(_make_buckets(self.params, self.owners, lanes, capacity))
@@ -211,27 +275,53 @@ class GradientReducer:
                 p.grad.copy_(view)
 
     @torch.no_grad()
+    def warmup(self):
+        """Load the CUDA norm kernel before capturing a finish in a graph."""
+        if not self._norm_tiles:
+            return
+        grad = torch.zeros(1, dtype=torch.float32, device=self.device)
+        part = torch.empty(1, dtype=torch.float64, device=self.device)
+        _load_norm()[(1,)](grad, part, 1.0, 1, 0, _NORM_BLOCK)
+
+    @torch.no_grad()
     def finish(self, denominator):
-        """Consume fresh eager or replayed gradients; denominator is already global."""
-        if not isinstance(denominator, torch.Tensor) and denominator <= 0:
-            raise ValueError('Gradient denominator must be positive')
+        """Consume fresh gradients; a captured finish requires a Python denominator."""
+        denominator = _positive_denominator(denominator)
+        inv = 1.0 / denominator
+        fp32 = torch.finfo(torch.float32)
+        wide_denominator = (None if fp32.tiny <= inv <= fp32.max else
+                            torch.full((), denominator, dtype=torch.float64, device=self.device))
         self._armed = False
         if self.world_size > 1:
             while self._next < len(self._buckets):
                 self._launch()
             while self._pending:
                 self._retire()
-        if isinstance(denominator, torch.Tensor):
-            inv = denominator.to(device=self.device, dtype=torch.float32).reciprocal()
+        cuda = self.device.type == 'cuda'
+        if cuda:
+            parts = torch.empty(self._norm_tiles, dtype=torch.float64, device=self.device)
+            offset = 0
         else:
-            inv = 1.0 / denominator
-        norm_dtype = torch.float32 if self.device.type == 'cuda' else torch.float64
-        square = torch.zeros((), dtype=norm_dtype, device=self.device)
+            square = torch.zeros((), dtype=torch.float64, device=self.device)
         grads = {}
         for name in self.owned:
             grad = grads[name] = self._gradient(name)
-            grad.mul_(inv)
-            square.add_(_square_sum(grad))
+            n = grad.numel()
+            if not n:
+                continue
+            if cuda and wide_denominator is None and grad.is_contiguous() and grad.dtype == torch.float32:
+                blocks = (n + _NORM_BLOCK - 1) // _NORM_BLOCK
+                _load_norm()[(blocks,)](grad, parts, inv, n, offset, _NORM_BLOCK)
+                offset += blocks
+            else:
+                subtotal = _normalize_square_sum(grad, inv, wide_denominator)
+                if cuda:
+                    parts[offset].copy_(subtotal)
+                    offset += 1
+                else:
+                    square.add_(subtotal)
+        if cuda:
+            square = parts[:offset].sum()
         if self.sharded:
             dist.all_reduce(square, op=dist.ReduceOp.SUM)
         self._next = 0

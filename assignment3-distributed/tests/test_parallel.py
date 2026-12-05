@@ -1,3 +1,5 @@
+import os
+
 import numpy as np
 import pytest
 import torch
@@ -25,6 +27,57 @@ def test_explicit_gelu_and_affine_norm(scale):
     torch.testing.assert_close(ln, ln64.float(), atol=2e-6, rtol=1e-5)
     for actual, exp in zip(layer_norm_backward(dy, w, tape), expected, strict=True):
         torch.testing.assert_close(actual, exp.float(), atol=2e-5, rtol=1e-5)
+
+
+@pytest.mark.parametrize('device', (
+    'cpu', pytest.param('cuda', marks=pytest.mark.skipif(
+        os.environ.get('A3_GPU_TESTS') != '1', reason='requires an allocated SM80 CUDA device')),
+))
+@pytest.mark.parametrize('width', (2, 4))
+def test_affine_layer_norm_extreme_magnitudes_and_vjp(device, width):
+    peak = float(2**64)
+    large = torch.finfo(torch.float32).max
+    x = torch.tensor([[peak, -peak, 0., 0.][:width], [large] * width], device=device)
+    w, b = x.new_ones(width), x.new_zeros(width)
+    dy = x.new_tensor([[1., 3., 4., -2.], [1., 3., 4., -2.]])[:, :width]
+    x64, w64, b64 = (item.double().requires_grad_() for item in (x, w, b))
+    centered = x64 - x64.mean(dim=-1, keepdim=True)
+    expected = centered * (centered.square().mean(dim=-1, keepdim=True) + 1e-5).rsqrt() * w64 + b64
+    expected_vjp = torch.autograd.grad(expected, (x64, w64, b64), dy.double())
+    y, tape = layer_norm(x, w, b)
+    torch.testing.assert_close(y, expected.float(), atol=0, rtol=2e-6)
+    for actual, exp in zip(layer_norm_backward(dy, w, tape), expected_vjp, strict=True):
+        torch.testing.assert_close(actual, exp.float(), atol=1e-25, rtol=2e-6)
+
+
+def test_reference_gqa_accumulates_shared_kv_gradients():
+    ops = ReferenceOps()
+    q = torch.zeros(1, 2, 2, 1)
+    k = torch.zeros(1, 1, 2, 1)
+    v = torch.tensor([[[[1.], [3.]]]])
+    y, tape = ops.attention(q, k, v)
+    torch.testing.assert_close(y, torch.full_like(q, 2.))
+    dq, dk, dv = ops.attention_backward(torch.ones_like(y), tape)
+    torch.testing.assert_close(dq, torch.zeros_like(q))
+    torch.testing.assert_close(dk, torch.zeros_like(k))
+    torch.testing.assert_close(dv, torch.full_like(v, 2.))
+
+
+def test_reference_gqa_strided_multihead_vjp_matches_unshared_oracle():
+    ops = ReferenceOps()
+    gen = torch.Generator().manual_seed(833)
+    q, k, v = (torch.randn(shape, generator=gen).transpose(1, 2)
+               for shape in ((2, 3, 4, 3), (2, 5, 2, 3), (2, 5, 2, 2)))
+    q64, k64, v64 = (item.double().requires_grad_() for item in (q, k, v))
+    expanded_k = k64.repeat_interleave(2, dim=1)
+    expanded_v = v64.repeat_interleave(2, dim=1)
+    expected = ((q64 @ expanded_k.transpose(-2, -1)) / 3**.5).softmax(-1) @ expanded_v
+    dy = torch.randn(expected.shape, generator=gen)
+    expected_vjp = torch.autograd.grad(expected, (q64, k64, v64), dy.double())
+    y, tape = ops.attention(q, k, v)
+    torch.testing.assert_close(y, expected.float())
+    for actual, exp in zip(ops.attention_backward(dy, tape), expected_vjp, strict=True):
+        torch.testing.assert_close(actual, exp.float())
 
 
 def test_ieee_noncontiguous_near_cancellation_and_addmm():

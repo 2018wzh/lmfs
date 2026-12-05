@@ -1,3 +1,4 @@
+import os
 from datetime import timedelta
 from math import sqrt
 from types import SimpleNamespace
@@ -7,34 +8,35 @@ import torch
 import torch.distributed as dist
 import torch.multiprocessing as mp
 
-from a3.research.experts import PEER, SparseExperts
+from a3.research.experts import PEER, SparseExperts, router_auxiliary
 from a3.train.distributed import GradientReducer
 
 
 class _Registry:
-    def __init__(self, *, peer_side=4):
-        self.preset = SimpleNamespace(width=8, ff=10, moe_width=None, peer_side=peer_side)
+    def __init__(self, *, peer_side=4, width=8, moe_width=None, device='cpu'):
+        self.preset = SimpleNamespace(width=width, ff=10, moe_width=moe_width, peer_side=peer_side)
+        self.device = device
         self.weights = {}
         self.rng = torch.Generator().manual_seed(729)
 
     def _matrix(self, name, fan_in, fan_out, **_):
-        weight = torch.randn(fan_out, fan_in, generator=self.rng).mul_(0.3).requires_grad_()
+        weight = torch.randn(fan_out, fan_in, generator=self.rng).mul_(0.3).to(self.device).requires_grad_()
         self.weights[name] = weight
         return weight
 
 
-def _moe():
-    registry = _Registry()
+def _moe(**registry_kwargs):
+    registry = _Registry(**registry_kwargs)
     layer = SparseExperts(registry, 'm')
     with torch.no_grad():
         layer.router.zero_()
-        layer.router[:, 0] = torch.tensor([1., 1., 1., -1., -1., -1., 0., 0.5])
+        layer.router[:, 0] = layer.router.new_tensor([1., 1., 1., -1., -1., -1., 0., 0.5])
         layer.router[0, 1] = 0.25
     return layer, registry.weights
 
 
 def _double_weights(weights):
-    return {name: value.detach().double().requires_grad_() for name, value in weights.items()}
+    return {name: value.detach().cpu().double().requires_grad_() for name, value in weights.items()}
 
 
 def _pick(scores, k):
@@ -44,13 +46,21 @@ def _pick(scores, k):
     return torch.tensor(selected, dtype=torch.long).reshape(*scores.shape[:-1], k)
 
 
-def _dense_moe(x, weights):
-    flat = x.reshape(-1, x.size(-1))
-    logits = flat @ weights['m.router'].T
+def _dense_routes(flat, router):
+    logits = flat @ router.T
     picked = _pick(logits, 2)
     selected = logits.gather(1, picked)
     selected = (selected - selected.logsumexp(dim=1, keepdim=True)).exp()
     coefficients = torch.zeros_like(logits).scatter(1, picked, selected)
+    fraction = torch.bincount(picked.flatten(), minlength=8).double() / picked.numel()
+    probability = (logits - logits.logsumexp(dim=1, keepdim=True)).exp().mean(dim=0)
+    aux = .08 * (fraction * probability).sum() + .001 * logits.logsumexp(dim=1).square().mean()
+    return coefficients, aux, picked
+
+
+def _dense_moe(x, weights):
+    flat = x.reshape(-1, x.size(-1))
+    coefficients, aux, picked = _dense_routes(flat, weights['m.router'])
     branches = []
     for i in range(8):
         prefix = f'm.experts.{i}'
@@ -58,10 +68,30 @@ def _dense_moe(x, weights):
         u = flat @ weights[f'{prefix}.up'].T
         branches.append((g * g.sigmoid() * u) @ weights[f'{prefix}.down'].T)
     output = (torch.stack(branches, dim=1) * coefficients.unsqueeze(-1)).sum(dim=1).reshape(x.shape)
-    fraction = torch.bincount(picked.flatten(), minlength=8).double() / picked.numel()
-    probability = (logits - logits.logsumexp(dim=1, keepdim=True)).exp().mean(dim=0)
-    aux = .08 * (fraction * probability).sum() + .001 * logits.logsumexp(dim=1).square().mean()
     return output, aux, picked
+
+
+def _bf16_stage(value):
+    # Round the primal, with an identity pullback through the internal cast.
+    return value.detach().bfloat16().to(value.dtype) + (value - value.detach())
+
+
+def _staged_moe(x, weights):
+    """Dense FP64 arithmetic with the grouped path's BF16 materializations."""
+    flat = x.reshape(-1, x.size(-1))
+    # Separate promotions model the two VJPs returned to the caller's dtype:
+    # router (including aux) and the already combined expert dX.
+    coefficients, aux, _ = _dense_routes(flat.double(), weights['m.router'])
+    source = _bf16_stage(flat.double())
+    branches = []
+    for i in range(8):
+        prefix = f'm.experts.{i}'
+        gate, up, down = (_bf16_stage(weights[f'{prefix}.{kind}']) for kind in ('gate', 'up', 'down'))
+        g, u = source @ gate.T, source @ up.T
+        activated = _bf16_stage(g * g.sigmoid() * u)
+        branches.append(_bf16_stage(activated @ down.T))
+    out = (torch.stack(branches, dim=1) * coefficients.unsqueeze(-1)).sum(dim=1).reshape(x.shape)
+    return out.to(x.dtype), aux
 
 
 def _close(actual, expected):
@@ -152,12 +182,18 @@ def _check_expert_rank(rank, path):
             try:
                 reducer.begin()
                 reducer.final_microbatch()
-                output, aux = moe(x, training=True)
+                stats = []
+                output, _ = moe(x, training=True, route_stats=stats)
+                second, _ = moe(-x, training=True, route_stats=stats)
+                aux = router_auxiliary(stats)
+                ref_second, ref_aux_second, _ = _dense_moe(-ref_full, ref)
                 _close(output, expected.split((split, 5))[rank])
-                _close(aux, reference_aux)
-                (output.square().sum() + len(x) * aux).backward()
+                _close(second, ref_second.split((split, 5))[rank])
+                _close(aux, reference_aux + ref_aux_second)
+                (output.square().sum() + .3 * second.square().sum() + len(x) * aux).backward()
                 grads, _ = reducer.finish(torch.tensor(len(full)))
-                (expected.square().sum() / len(full) + reference_aux).backward()
+                ((expected.square().sum() + .3 * ref_second.square().sum()) / len(full)
+                 + reference_aux + ref_aux_second).backward()
                 _close(x.grad / len(full), ref_full.grad.split((split, 5))[rank])
                 for name, grad in grads.items():
                     _close(grad, ref[name].grad)
@@ -170,6 +206,44 @@ def _check_expert_rank(rank, path):
 
 def test_expert_aux_and_gradients_use_global_token_weighted_gloo_sum(tmp_path):
     mp.spawn(_check_expert_rank, args=(str(tmp_path / 'experts-store'),), nprocs=2)
+
+
+@pytest.mark.skipif(os.environ.get('A3_GPU_TESTS') != '1', reason='requires explicitly allocated CUDA devices')
+def test_grouped_expert_tail_and_rerouting_match_dense_forward_and_vjp():
+    moe, weights = _moe(width=35, moe_width=37, device='cuda')
+    rng = torch.Generator().manual_seed(681)
+    for tokens, dtype in ((37, torch.bfloat16), (19, torch.float32)):
+        x = torch.randn(35, tokens, generator=rng).T * .2
+        x[:, 0].abs_().add_(.5)
+        x[:, 1].abs_().add_(.125)
+        x[:2, 0].neg_()
+        x = x.to(device='cuda', dtype=dtype).requires_grad_()
+        ref_x = x.detach().cpu().double().requires_grad_()
+        ref = _double_weights(weights)
+        expected, ref_aux, selected = _dense_moe(ref_x, ref)
+        assert set(selected.flatten().tolist()) == {0, 1, 3, 4}
+        y, aux = moe(x, training=True)
+        probe = torch.randn(y.shape, generator=rng)
+        actual_grads = torch.autograd.grad((y.float() * probe.cuda()).sum() + aux, (x, *weights.values()))
+        ref_grads = torch.autograd.grad((expected * probe).sum() + ref_aux, (ref_x, *ref.values()))
+        torch.testing.assert_close(y.float().cpu(), expected.float(), atol=.007, rtol=.025)
+        _close(aux.cpu(), ref_aux)
+        for name, grad, grad_ref in zip(('dX', *weights), actual_grads, ref_grads, strict=True):
+            torch.testing.assert_close(grad.float().cpu(), grad_ref.float(), atol=.007, rtol=.035,
+                                       msg=lambda msg: f'{dtype}, {tokens} tokens, {name}: {msg}')
+            if torch.count_nonzero(grad_ref) == 0:
+                assert torch.count_nonzero(grad) == 0
+
+        staged_x = x.detach().cpu().requires_grad_()
+        staged_y, staged_aux = _staged_moe(staged_x, ref)
+        staged_grads = torch.autograd.grad((staged_y.float() * probe).sum() + staged_aux,
+                                           (staged_x, *ref.values()))
+        for name, got, want in zip(('output', 'dX', *weights), (y, *actual_grads),
+                                   (staged_y, *staged_grads), strict=True):
+            # Allow last-bit BF16 store differences and FP32 reduction order.
+            rtol = 2**-7 if got.dtype == torch.bfloat16 else .001
+            torch.testing.assert_close(got.float().cpu(), want.float(), atol=.0005, rtol=rtol,
+                                       msg=lambda msg: f'staged {dtype}, {tokens} tokens, {name}: {msg}')
 
 
 def _dense_peer_scores(flat, weights):
@@ -225,13 +299,12 @@ def test_peer_product_keys_and_shared_gradients_match_exhaustive_fp64(tied):
         assert torch.count_nonzero(peer.v.grad[8:]) == 0
 
 
-def test_peer_shortlists_preserve_global_product_id_order_on_ties():
+def test_peer_block_merges_preserve_global_product_id_order_on_ties():
     registry = _Registry(peer_side=64)
     peer = PEER(registry, 'p')
     with torch.no_grad():
         peer.query.copy_(torch.eye(8))
-        # Ties span both score-sorted sublists. The largest scores need not
-        # come from the lowest subkey IDs, nor from the Cartesian first slot.
+        # Ties span several blocks and the highest scores can have large IDs.
         peer.left[:, 0] = torch.arange(64) % 11
         peer.right[:, 0] = torch.arange(64) % 13
     x = torch.tensor([[1., 1., -1., 1., 1., -1., 1., 0.],
@@ -241,3 +314,29 @@ def test_peer_shortlists_preserve_global_product_id_order_on_ties():
     picked = _pick(full_scores, 8)
     assert torch.equal(ids, picked)
     _close(scores, full_scores.gather(-1, picked))
+
+
+def test_peer_ranks_fp32_product_ties_created_by_rounding():
+    registry = _Registry(peer_side=9)
+    peer = PEER(registry, 'p')
+    with torch.no_grad():
+        peer.query.copy_(torch.eye(8))
+        peer.left.fill_(2. ** -26)
+        peer.left[0].zero_()
+        peer.right.zero_()
+        peer.right[0].fill_(1.)
+    x = torch.ones((1, 8), requires_grad=True)
+    ids, scores = peer._retrieve(x)
+    full_scores = _dense_peer_scores(x, registry.weights)
+    expected_ids = _pick(full_scores, 8)
+    assert expected_ids[0, 0].tolist() == [0, 9, 18, 27, 36, 45, 54, 63]
+    assert torch.equal(ids, expected_ids)
+    selected = full_scores.gather(-1, expected_ids)
+    torch.testing.assert_close(scores, selected, atol=0., rtol=0.)
+    probe = torch.arange(8, dtype=x.dtype)
+    inputs = (x, peer.left, peer.right)
+    for actual, expected in zip(torch.autograd.grad((scores * probe).sum(), inputs),
+                                torch.autograd.grad((selected * probe).sum(), inputs)):
+        torch.testing.assert_close(actual, expected)
+    expected, _ = _dense_peer(x, registry.weights)
+    _close(peer(x), expected)

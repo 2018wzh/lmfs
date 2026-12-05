@@ -1,13 +1,16 @@
 import math
+from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
 
 import torch
 from torch.utils.checkpoint import checkpoint
 
+from ..presets import layer_sites
 from ..research.depth import AttentionResiduals, CoLA, ngpt_project_axis, ngpt_residual, unit_norm
-from ..research.experts import PEER, SparseExperts
+from ..research.experts import PEER, SparseExperts, router_auxiliary
 from ..research.memory import Engram
 from ..research.recurrent import RecurrentBlock
+from ..segments import continuous_segments
 from . import ops
 
 
@@ -33,17 +36,6 @@ class Model:
     """Decoder-only language model with stable FP32 leaves and logical [out,in] matrices."""
 
     def __init__(self, preset, device, *, seed=336):
-        if preset.ffn not in ('swiglu', 'gelu', 'relu2'):
-            raise ValueError(f'unknown FFN {preset.ffn!r}')
-        if preset.init not in ('control', 'zero_residual', 'small_residual', 'zero_head'):
-            raise ValueError(f'unknown initialization {preset.init!r}')
-        if not 0 <= preset.v1 < 1 or min(preset.cap, preset.local, preset.canon, preset.mtp) < 0:
-            raise ValueError('invalid attention, convolution, or loss settings')
-        if preset.canon_bypass and not preset.canon:
-            raise ValueError('Canon bypass requires a convolution')
-        if preset.variant not in ('dense', 'cola', 'attnres_full', 'attnres_block', 'moe', 'looped_moe',
-                                  'ngpt', 'engram', 'peer', 'selective_ssm', 'deltanet'):
-            raise ValueError(f'unknown model variant {preset.variant!r}')
         self.preset = preset
         self.device = torch.device(device)
         self.compute_dtype = torch.bfloat16 if self.device.type == 'cuda' else torch.float32
@@ -61,14 +53,14 @@ class Model:
         self.embedding = self._matrix('embedding', d, p.vocab, role='embedding', project_axis=self._axis('embedding'))
         self.blocks = []
         canon_bypass = []
+        self.sites = tuple(layer_sites(p))
         physical = p.layers // 2 if p.variant == 'looped_moe' else p.layers
-        sites = {i for i in range(p.layers) if i % 8 == 6} or {p.layers - 1}
-        for i in range(physical):
+        for i, (_, window) in enumerate(self.sites[:physical]):
             name = f'layers.{i}'
             block = {}
             if not self.ngpt:
                 block['attn_norm'] = self._gain(f'{name}.attn_norm', d)
-            if p.variant in ('selective_ssm', 'deltanet') and i in sites:
+            if window is None:
                 block['recurrent'] = RecurrentBlock(self, f'{name}.{p.variant}', p.variant)
             else:
                 for short, out_dim in (('q', d), ('k', kv), ('v', kv), ('o', d)):
@@ -90,7 +82,7 @@ class Model:
                 block['down'] = self._projection(f'{name}.ffn_down', p.ff, d, 'down', residual=True)
                 if p.ffn == 'swiglu':
                     block['gate'] = self._projection(f'{name}.ffn_gate', d, p.ff, 'gate')
-            if p.canon:
+            if p.canon and window is not None:
                 kernel = torch.empty((p.canon, d), dtype=torch.float32, device=self.device)
                 if p.canon_bypass:
                     canon_bypass.append(kernel)
@@ -98,19 +90,25 @@ class Model:
                     kernel.zero_()
                     kernel[0].fill_(1)
                 block['canon'] = self._parameter(f'{name}.canon', kernel, 'convolution', p.canon, p.canon)
-            if p.v1 and i > 0:
-                block['v1_logit'] = self._gate(f'{name}.v1_logit', math.log(p.v1 / (1 - p.v1)))
             if p.x0:
                 block['x0_a'] = self._gate(f'{name}.x0_a', 1.)
                 block['x0_b'] = self._gate(f'{name}.x0_b', 0.)
-            if p.unet and i >= (p.layers + 1) // 2:
-                block['unet_alpha'] = self._gate(f'{name}.unet_alpha', 0.)
             self.blocks.append(block)
+        attention_sites = [i for i, (_, window) in enumerate(self.sites) if window is not None]
+        self.first_value_site = attention_sites[0] if p.v1 else None
+        self.v1_gates = {
+            i: self._gate(f'layers.{i}.v1_logit', math.log(p.v1 / (1 - p.v1)))
+            for i in attention_sites[1:]
+        } if p.v1 else {}
+        self.unet_gates = {
+            i: self._gate(f'layers.{i}.unet_alpha', 0.)
+            for i in range((p.layers + 1) // 2, p.layers)
+        } if p.unet else {}
         self.final_norm = None if self.ngpt else self._gain('final_norm', d, residual=False)
         self.readout = self._matrix('readout', d, p.vocab, role='readout', project_axis=self._axis('readout'))
-        self.readout_gain = self._channel_gate('readout_gain', p.vocab, 1.) if self.ngpt else None
+        self.readout_gain = self._channel_gate('readout_gain', p.vocab, d**-.5) if self.ngpt else None
         self.value_embedding = self._matrix('value_embedding', kv, p.vocab, role='embedding') if p.value_embedding else None
-        self.mtp_readout = self._matrix('mtp_readout', d, p.vocab, role='readout') if p.mtp or p.mtp_head else None
+        self.mtp_readout = self._matrix('mtp_readout', d, p.vocab, role='readout') if p.has_aux else None
         self.engram = Engram(self, f'layers.{min(2, p.layers - 1)}.engram') if p.variant == 'engram' else None
         self.attnres = (AttentionResiduals(self, block_size=None if p.variant == 'attnres_full' else p.attnres_block)
                         if p.variant in ('attnres_full', 'attnres_block') else None)
@@ -166,7 +164,7 @@ class Model:
             std = 0.
         self._init_normal(weight, std)
         if project_axis is not None and not weight.is_meta:
-            weight.div_(torch.linalg.vector_norm(weight, dim=project_axis, keepdim=True).clamp_min_(1e-30))
+            weight.copy_(unit_norm(weight, dim=project_axis))
         tensor = self._parameter(name, weight, role, fan_in, fan_out,
                                  residual=role not in ('embedding', 'readout'), project_axis=project_axis)
         self.params[name].init_std = std
@@ -200,14 +198,15 @@ class Model:
         return weight(x) if isinstance(weight, CoLA) else ops.linear(x, weight)
 
     def _attention(self, index, x, docs, first_value, value_embedding):
-        block, p = self.blocks[index], self.preset
+        physical, window = self.sites[index]
+        block, p = self.blocks[physical], self.preset
         batch, tokens, width = x.shape
         if not self.ngpt:
             x = ops.rms_norm(x, block['attn_norm'])
-        if 'recurrent' in block:
-            return block['recurrent'](x.to(self.compute_dtype), docs), None
+        if window is None:
+            return block['recurrent'](x.to(self.compute_dtype), docs, presegmented=True), None
         if p.canon:
-            filtered = ops.causal_conv(x, block['canon'], docs)
+            filtered = ops.causal_conv(x, block['canon'], docs, presegmented=True)
             x = torch.add(x, filtered, alpha=p.canon_bypass) if p.canon_bypass else filtered
         x = x.to(self.compute_dtype)
         q = self._project(x, block['q']).view(batch, tokens, p.heads, p.head_dim)
@@ -224,21 +223,20 @@ class Model:
         q, k = q.transpose(1, 2), k.transpose(1, 2)
         v = v_raw
         if first_value is not None:
-            v = torch.lerp(v, first_value, block['v1_logit'].sigmoid().to(v.dtype))
+            v = torch.lerp(v, first_value, self.v1_gates[index].sigmoid().to(v.dtype))
         if value_embedding is not None:
             v = v + value_embedding
-        window = p.local if index % 4 != 3 else 0
         if self.diagnostics is not None:
             self._record_qk(index, q, k, docs, window)
         attended = ops.attention(q, k, v.transpose(1, 2), window=window, docs=docs,
-                                 scale=math.sqrt(p.head_dim) if self.ngpt else None)
+                                 scale=math.sqrt(p.head_dim) if self.ngpt else None, presegmented=True)
         return self._project(attended.transpose(1, 2).reshape(batch, tokens, width), block['o']), v_raw
 
-    def _ffn(self, index, x, training):
-        block = self.blocks[index]
+    def _ffn(self, index, x, training, route_stats=None):
+        block = self.blocks[self.sites[index][0]]
         x = (x if self.ngpt else ops.rms_norm(x, block['ffn_norm'])).to(self.compute_dtype)
         if 'experts' in block:
-            return block['experts'](x, training=training)
+            return block['experts'](x, training=training, route_stats=route_stats)
         if 'peer' in block:
             return block['peer'](x), None
         up = self._project(x, block['up'])
@@ -256,18 +254,26 @@ class Model:
             act = ops.gelu(up)
         return self._project(act, block['down']), None
 
-    def _block(self, index, x, docs, first_value, value_embedding, training):
+    def _block(self, index, x, docs, first_value, value_embedding, training, route_stats=None):
         attended, v_raw = self._attention(index, x, docs, first_value, value_embedding)
-        block = self.blocks[index]
+        block = self.blocks[self.sites[index][0]]
         if self.ngpt:
             h = ngpt_residual(x, attended, block['attn_alpha'])
             ffn, auxiliary = self._ffn(index, h, training)
             h = ngpt_residual(h, ffn, block['ffn_alpha'])
         else:
             h = torch.add(x, attended, alpha=self.residual_scale)
-            ffn, auxiliary = self._ffn(index, h, training)
+            ffn, auxiliary = self._ffn(index, h, training, route_stats)
             h = torch.add(h, ffn, alpha=self.residual_scale)
-        return h, v_raw if self.preset.v1 and index == 0 else None, auxiliary
+        return h, v_raw if index == self.first_value_site else None, auxiliary
+
+    @contextmanager
+    def _skip_recompute_diagnostics(self):
+        saved, self.diagnostics = self.diagnostics, None
+        try:
+            yield
+        finally:
+            self.diagnostics = saved
 
     @torch.no_grad()
     def _record_qk(self, index, q, k, docs, window):
@@ -305,9 +311,12 @@ class Model:
     def hidden(self, tokens, docs=None, *, training=False):
         """Return final normalized [B,T,D] features and the router auxiliary scalar."""
         self._check_ids(tokens, docs, targets=False)
+        ops._check_targets(tokens, self.preset.vocab)
+        return self._hidden(tokens, docs, training=training)
+
+    def _hidden(self, tokens, docs, *, training):
         p = self.preset
-        if not p.doc:
-            docs = None
+        docs = continuous_segments(docs) if p.doc else None
         h = self.embedding[tokens]
         if self.ngpt:
             h = unit_norm(h)
@@ -325,23 +334,23 @@ class Model:
         values = (self.value_embedding[tokens].to(self.compute_dtype).unflatten(-1, (p.n_kv, p.head_dim))
                   if self.value_embedding is not None else None)
         shallow = []
-        router = None
-        for i in range(p.layers):
-            physical = i % len(self.blocks)
+        router_stats = [] if training and self.moe else None
+        checkpoint_options = {}
+        if self.diagnostics is not None:
+            checkpoint_options['context_fn'] = lambda: (nullcontext(), self._skip_recompute_diagnostics())
+        for i, (physical, _) in enumerate(self.sites):
             block = self.blocks[physical]
             if self.engram is not None and i == min(2, p.layers - 1):
-                h = h + self.engram(h.to(self.compute_dtype), tokens, docs)
+                h = h + self.engram(h.to(self.compute_dtype), tokens, docs, presegmented=True)
             if p.x0:
                 h = torch.addcmul(block['x0_a'] * h, block['x0_b'], x0)
-            if 'unet_alpha' in block:
-                h = torch.addcmul(h, block['unet_alpha'], shallow.pop())
-            if p.recompute and not self.moe and torch.is_grad_enabled():
-                h, new_value, aux = checkpoint(self._block, physical, h, docs, first_value, values, training,
-                                               use_reentrant=False, preserve_rng_state=False)
+            if i in self.unet_gates:
+                h = torch.addcmul(h, self.unet_gates[i], shallow.pop())
+            if p.recompute and not self.moe and i % p.recompute_every == 0 and torch.is_grad_enabled():
+                h, new_value, _ = checkpoint(self._block, i, h, docs, first_value, values, training,
+                                             use_reentrant=False, preserve_rng_state=False, **checkpoint_options)
             else:
-                h, new_value, aux = self._block(physical, h, docs, first_value, values, training)
-            if aux is not None:
-                router = aux if router is None else router + aux
+                h, new_value, _ = self._block(i, h, docs, first_value, values, training, router_stats)
             if new_value is not None:
                 first_value = new_value
                 if self.diagnostics is not None and first_value.requires_grad:
@@ -357,41 +366,43 @@ class Model:
             self.diagnostics['retained_value_elements'] = sum(v.numel() for v in (first_value, values) if v is not None)
         if not self.ngpt:
             h = ops.rms_norm(h, self.final_norm)
+        router = router_auxiliary(router_stats) if router_stats else None
         return h, _zero_connected(h) if router is None else router
 
     def logits(self, hidden):
         """Uncapped logits, including the parameterization's readout multiplier."""
-        raw = ops.linear(hidden, self._readout_weight())
+        raw = ops.linear(hidden, self.readout)
+        if self.readout_gain is not None:
+            return raw.float() * (self.readout_gain * math.sqrt(self.preset.width)) * self.readout_scale
         return raw if self.readout_scale == 1 else raw.float() * self.readout_scale
 
-    def _readout_weight(self):
-        return self.readout if self.readout_gain is None else self.readout * self.readout_gain[:, None]
-
-    def losses(self, ids, docs=None, *, training):
+    def losses(self, ids, docs=None, *, training, aux_count=None, _validated_ids=False):
         """Return main per-token NLL, unweighted t+2 NLL sum/count, and router loss."""
         self._check_ids(ids, docs, targets=True)
-        h, router = self.hidden(ids[:, :-1], docs[:, :-1] if docs is not None else None, training=training)
         p = self.preset
-        main = ops.linear_nll(h, self._readout_weight(), ids[:, 1:], cap=p.cap, scale=self.readout_scale, cce=p.cce)
+        if not _validated_ids:
+            ops._check_targets(ids, p.vocab)
+        h, router = self._hidden(ids[:, :-1], docs[:, :-1] if docs is not None else None, training=training)
+        target = ids[:, 1:]
+        if self.ngpt:
+            main = ops.nll_from_logits(self.logits(h), target, cap=p.cap, _validated_targets=True)
+        else:
+            main = ops.linear_nll(h, self.readout, target, cap=p.cap, scale=self.readout_scale, cce=p.cce,
+                                  _validated_targets=True)
         if not training or self.mtp_readout is None:
             return main, h.new_zeros((), dtype=torch.float32), 0, router
         h_aux, target = h[:, :-1], ids[:, 2:]
-        if target.numel() == 0:
+        if target.numel() == 0 or aux_count == 0:
             return main, _zero_connected(h), 0, router
         if docs is None:
             count = target.numel()
         else:
-            valid = docs[:, :-2] == docs[:, 2:]
-            if p.graph == 'eager':
-                # Compact visible targets only. The empty branch never touches the vocab matrix.
-                batch, token = valid.nonzero(as_tuple=True)
-                count = batch.numel()
-                if not count:
-                    return main, _zero_connected(h), 0, router
-                h_aux, target = h_aux[batch, token], target[batch, token]
-            else:
-                # Fixed shapes and a device count during graph capture.
-                count = valid.sum()
-                target = target.masked_fill(~valid, -1)
-        aux = ops.linear_nll(h_aux, self.mtp_readout, target, scale=self.readout_scale, cce=p.cce)
+            left = docs[:, :-2] == docs[:, 1:-1]
+            valid = left & (docs[:, 1:-1] == docs[:, 2:])
+            count = aux_count if aux_count is not None else int(valid.sum().item())
+            if not count:
+                return main, _zero_connected(h), 0, router
+            target = target.masked_fill(~valid, -1)
+        aux = ops.linear_nll(h_aux, self.mtp_readout, target, scale=self.readout_scale, cce=p.cce,
+                             _validated_targets=True)
         return main, aux.sum(), count, router

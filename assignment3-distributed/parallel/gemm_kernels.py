@@ -11,7 +11,7 @@ _GEMM_PACK_BLOCK = 1024
 @_gemm_cache(maxsize=1)
 def _gemm_load_triton():
     # Triton 3.1 lowers source against module globals, not closure variables.
-    global _gemm_tl, _gemm_libdevice, _gemm_exact
+    global _gemm_tl, _gemm_libdevice, _gemm_exact, _gemm_ordered_dw_kernel
     import triton
     import triton.language as _gemm_tl
     from triton.language.extra.cuda import libdevice as _gemm_libdevice
@@ -154,6 +154,37 @@ def _gemm_load_triton():
         offsets = j * M + i if TRANSPOSE else i * N + j
         _gemm_tl.store(OUT + offsets, value, valid)
 
+    @triton.jit
+    def _gemm_ordered_dw(A, B, Z, M: _gemm_tl.constexpr, N: _gemm_tl.constexpr,
+                         K: _gemm_tl.constexpr, WINDOW: _gemm_tl.constexpr,
+                         BM: _gemm_tl.constexpr, BN: _gemm_tl.constexpr, BK: _gemm_tl.constexpr):
+        pid = _gemm_tl.program_id(0)
+        tiles_m = _gemm_tl.cdiv(M, BM)
+        tiles_n = _gemm_tl.cdiv(N, BN)
+        first_m = (pid // (8 * tiles_n)) * 8
+        rows = _gemm_tl.minimum(tiles_m - first_m, 8)
+        local = pid % (8 * tiles_n)
+        mi = (first_m + local % rows) * BM + _gemm_tl.arange(0, BM)
+        ni = (local // rows) * BN + _gemm_tl.arange(0, BN)
+        lane_k = _gemm_tl.arange(0, BK)
+        zi = mi[:, None].to(_gemm_tl.int64) * N + ni[None, :]
+        valid = (mi[:, None] < M) & (ni[None, :] < N)
+        running = _gemm_tl.load(Z + zi, valid, other=0)
+        for micro in range(WINDOW):
+            # Preserve separate zero-initialized IEEE dots and FIFO additions.
+            part = _gemm_tl.full((BM, BN), 0, _gemm_tl.float32)
+            for tile in range(_gemm_tl.cdiv(K, BK)):
+                ki = tile * BK + lane_k
+                ai = (micro.to(_gemm_tl.int64) * K + ki[None, :]) * M + mi[:, None]
+                bi = (micro.to(_gemm_tl.int64) * K + ki[:, None]) * N + ni[None, :]
+                a = _gemm_tl.load(A + ai, (mi[:, None] < M) & (ki[None, :] < K), other=0)
+                b = _gemm_tl.load(B + bi, (ki[:, None] < K) & (ni[None, :] < N), other=0)
+                part = _gemm_tl.dot(a, b, part, input_precision='ieee')
+            running = part + running
+        _gemm_tl.store(Z + zi, running, valid)
+
+    _gemm_ordered_dw_kernel = _gemm_ordered_dw
+
     return _gemm_absmax, _gemm_pack, _gemm_matmul, _gemm_gelu_tile
 
 
@@ -272,6 +303,36 @@ def cuda_gemm(a, b, policy, *, out=None, accumulate=False, gelu_epilogue=False):
 def cuda_gemm_with_preactivation(a, b, policy):
     """Return the raw projection and its GeLU from the same GEMM launch."""
     return _gemm_dispatch(a, b, policy, None, False, 'pair')
+
+
+def cuda_ordered_dw(dst, pairs):
+    """Accumulate a FIFO window of equal-sized microbatches into one FP32 dW."""
+    import torch
+
+    m, k = pairs[0][0].shape
+    n = pairs[0][1].shape[1]
+    if m == 0 or n == 0 or k == 0:
+        return
+    _gemm_check_output(dst, (m, n), pairs[0][0].device)
+    if not dst.is_contiguous():
+        raise ValueError('ordered dW requires a contiguous destination')
+    _gemm_load_triton()
+    # Pack only the deferred activations/derivatives, never a full dW buffer.
+    with torch.cuda.device(dst.device):
+        a = torch.stack([dz_t.T for dz_t, _ in pairs], dim=0).contiguous()
+        b = torch.stack([x for _, x in pairs], dim=0).contiguous()
+        bm, bn, bk, _ = _gemm_tiles('ieee', m, k)
+        grid = (((m + bm - 1) // bm) * ((n + bn - 1) // bn),)
+        _gemm_ordered_dw_kernel[grid](a, b, dst, m, n, k, len(pairs), bm, bn, bk,
+                                     num_warps=4, num_stages=2)
+
+
+def ordered_dw_sm80_specs():
+    _gemm_load_triton()
+    for m, n, k, window in ((16384, 16384, 64, 4), (16384, 16384, 64, 16), (13, 17, 19, 3)):
+        bm, bn, bk, _ = _gemm_tiles('ieee', m, k)
+        yield _gemm_ordered_dw_kernel, dict.fromkeys(range(3), '*fp32'), dict(
+            M=m, N=n, K=k, WINDOW=window, BM=bm, BN=bn, BK=bk), dict(num_warps=4, num_stages=2)
 
 
 def _gemm_gelu_dispatch(z, dy, transpose):

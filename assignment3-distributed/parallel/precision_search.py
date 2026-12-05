@@ -11,9 +11,10 @@ from pathlib import Path
 
 import numpy as np
 
-from ..assets import BENCH, NPZ_FILES, PP_NAMES, TP_NAMES, StoredArrays, atomic_json, environment, official_arrays
+from ..assets import BENCH, NPZ_FILES, PP_NAMES, TP_NAMES, StoredArrays, atomic_json, environment, official_arrays, sha256
 from ..export import export_submission
 from ..tests.reference_models import result_arrays
+from .diagnostics import _fp32_isclose
 from .evaluate import TINY, _inputs, _load_submission, _worker_workload
 from .precision import POLICIES
 
@@ -26,9 +27,10 @@ _CASES = {
     'cancellation': {'tp': dict(B=2, T=7, d_model=64, d_ff=1026, n_heads=16), 'pp': dict(B=9, D=65)},
 }
 _TOL = 1e-3
+ALIGNED_TIMING = 'aligned_abi_checked_warmup_v1'
 
 
-def _search_inputs(task, profile, seed):
+def _search_inputs(task, profile, seed, *, batch=None):
     import torch
 
     generator = torch.Generator().manual_seed(seed)
@@ -50,7 +52,7 @@ def _search_inputs(task, profile, seed):
                 data[name] = rand(*shape).mul_(1 / math.sqrt(shape[1]))
     else:
         d = c['D']
-        data = {'x': rand(c['B'], d)}
+        data = {'x': rand(c['B'] if batch is None else batch, d)}
         for name in PP_NAMES:
             w = data[name] = rand(d, d).mul_(1 / math.sqrt(d))
             w.diagonal().add_(0.6)
@@ -81,22 +83,27 @@ def _search_cases(seeds, official):
     return cases
 
 
-def _search_accuracy_rank(rank, module_path, backend, cases, members, scratch):
+def _search_accuracy_rank(rank, module_path, backend, cases, members, scratch, tasks=_TASKS):
     import torch
 
     torch.set_num_threads(int(os.environ.get('OMP_NUM_THREADS', '1')))
     os.environ.update(A3_PARALLEL_BACKEND=backend, A3_CHECK_FINITE='1')
     module = _load_submission(module_path)
     with module.parallel_group(rank, 2, backend):
-        for label, profile, seed in cases:
-            for task in _TASKS:
-                data = _inputs(*members[task], task) if profile == 'official' else _search_inputs(task, profile, seed)
+        for label, profile, seed, *sweep in cases:
+            for task in tasks:
+                if sweep:
+                    batch, microbatches = sweep
+                else:
+                    batch, microbatches = None, 4
+                data = (_inputs(*members[task], task) if profile == 'official'
+                        else _search_inputs(task, profile, seed, batch=batch))
                 path = Path(scratch) / f'{label}-{task}.npz'
-                _worker_workload(module, rank, task, data, None, 4, path, backend, 1)
+                _worker_workload(module, rank, task, data, None, microbatches, path, backend, 1)
                 del data
 
 
-def _search_bench_rank(rank, module_path, backend, shapes, run, repeats):
+def _search_bench_rank(rank, module_path, backend, shapes, run, repeats, tasks=_TASKS):
     import torch
 
     torch.set_num_threads(int(os.environ.get('OMP_NUM_THREADS', '1')))
@@ -105,7 +112,7 @@ def _search_bench_rank(rank, module_path, backend, shapes, run, repeats):
     configs, batches = (BENCH, 1024) if shapes == 'official' else (TINY, 4)
     timings = {}
     with module.parallel_group(rank, 2, backend):
-        for task in _TASKS:
+        for task in tasks:
             # Check intermediates on the same config/seed in the warmup. Keep
             # diagnostic scans out of the measured calls. All calls construct
             # fresh operands via the public ABI, not pre-packed kernel inputs.
@@ -113,7 +120,9 @@ def _search_bench_rank(rank, module_path, backend, shapes, run, repeats):
             args = (module, rank, task, None, configs[task], batches, None, backend)
             cold = _worker_workload(*args, 1, align=True)
             os.environ['A3_CHECK_FINITE'] = '0'
-            timings[task] = {**_worker_workload(*args, repeats, align=True), 'checked_warmup_seconds': cold['seconds'][0]}
+            timings[task] = {**_worker_workload(*args, repeats, align=True),
+                             'checked_warmup_seconds': cold['seconds'][0],
+                             'checked_warmup_peak_bytes': cold['cuda_peak_bytes']}
     atomic_json(Path(run) / f'rank-{rank}.json', timings)
 
 
@@ -122,38 +131,46 @@ def _search_metric(actual, reference):
     count = 0
     a, b = actual.reshape(-1), reference.reshape(-1)
     chunk = 1 << 20
-    with np.errstate(invalid='ignore', over='ignore'):
-        for pos in range(0, a.size, chunk):
-            x, y = a[pos:pos + chunk], b[pos:pos + chunk]
-            ok = np.isclose(x, y, atol=np.float32(_TOL), rtol=np.float32(_TOL))
-            ok &= np.isfinite(x) & np.isfinite(y)
-            count += ok.size - int(np.count_nonzero(ok))
+    for pos in range(0, a.size, chunk):
+        x, y = a[pos:pos + chunk], b[pos:pos + chunk]
+        ok = _fp32_isclose(x, y, _TOL, _TOL)
+        ok &= np.isfinite(x) & np.isfinite(y)
+        count += ok.size - int(np.count_nonzero(ok))
     return {'outside': count, 'elements': a.size}
 
 
-def _search_check(scratch, expected):
+def _search_check(scratch, expected, metric=_search_metric):
     report = {}
     for (label, task), reference in expected.items():
         names = TP_NAMES if task == 'tp' else PP_NAMES
         keys = ('out', *(name + '_grad' for name in names))
         shapes = {k: reference.members[k][1] if isinstance(reference, StoredArrays) else reference[k].shape for k in keys}
         actual = StoredArrays(Path(scratch) / f'{label}-{task}.npz', shapes)
-        report.setdefault(label, {})[task] = {k: _search_metric(actual[k], reference[k]) for k in keys}
+        report.setdefault(label, {})[task] = {k: metric(actual[k], reference[k]) for k in keys}
     return report
 
 
-def _search_timing(run):
+def _search_timing(run, tasks=_TASKS, *, repeats):
     ranks = [json.loads((run / f'rank-{i}.json').read_text(encoding='utf-8')) for i in range(2)]
     result = {}
-    for task in _TASKS:
-        measurements = [r[task] for r in ranks]
-        slowest = list(map(max, zip(*(m['seconds'] for m in measurements), strict=True)))
-        result[task] = {'per_rank': measurements, 'max_rank_seconds': slowest, 'median_seconds': statistics.median(slowest)}
-    return result, sum(m['median_seconds'] for m in result.values())
+    for task in tasks:
+        measurements = [r.get(task) if isinstance(r, dict) else None for r in ranks]
+        samples = [m.get('seconds') if isinstance(m, dict) else None for m in measurements]
+        if (repeats < 1 or any(not isinstance(times, list) or len(times) != repeats
+                or any(type(s) not in (int, float) or not math.isfinite(s) or s <= 0 for s in times)
+                for times in samples)):
+            raise ValueError(f'{task}: incomplete or invalid rank timings')
+        slowest = list(map(max, zip(*samples, strict=True)))
+        result[task] = {'per_rank': measurements, 'max_rank_seconds': slowest,
+                        'median_seconds': statistics.median(slowest), 'stdev_seconds': statistics.pstdev(slowest)}
+    score = sum(m['median_seconds'] for m in result.values())
+    if not math.isfinite(score):
+        raise ValueError('Combined benchmark timing must be finite')
+    return result, score
 
 
 def search(*, policies, seeds, run, backend='nccl', shapes='tiny', data=None, repeats=3):
-    import torch.multiprocessing as mp
+    from .workers import spawn_parallel
     from torch.multiprocessing.spawn import ProcessExitedException, ProcessRaisedException
 
     if 'RANK' in os.environ:
@@ -190,24 +207,30 @@ def search(*, policies, seeds, run, backend='nccl', shapes='tiny', data=None, re
               'seeds': list(seeds), 'synthetic_shapes': _CASES, 'reference': 'CPU float64 autograd rounded to FP32; verified archive for official inputs',
               'official_archive_sha256': {task: NPZ_FILES[task][2] for task in archives},
               'timed_configs': BENCH if shapes == 'official' else TINY, 'timed_pp_microbatches': 1024 if shapes == 'official' else 4,
+              'timing_protocol': ALIGNED_TIMING,
               'timed_initialization_seeds_by_rank': [0, 2026], 'repeats': repeats, 'atol': _TOL, 'rtol': _TOL,
               'score': 'sum of TP and PP medians of per-call slowest rank wall seconds; one checked warmup per task',
               'candidates': [], 'winner': None}
     for index, policy in enumerate(policies):
         directory = run / f'candidate-{index:03d}'
-        candidate = {'policy': policy, 'passed': False}
+        candidate = {'policy': policy, 'passed': False, 'official_status': 'not_run'}
         report['candidates'].append(candidate)
         try:
             path, digest = export_submission(group='precision_search', policy=policy, out=directory / 'submission.py')
             candidate.update(file=str(path.relative_to(run)), sha256=digest)
             with tempfile.TemporaryDirectory(dir=directory) as scratch:
-                mp.spawn(_search_accuracy_rank, args=(str(path), backend, cases, members, scratch), nprocs=2)
+                spawn_parallel(_search_accuracy_rank, args=(str(path), backend, cases, members, scratch))
                 checks = candidate['accuracy'] = _search_check(scratch, expected)
+            if archives:
+                candidate['official_status'] = ('failed' if any(
+                    m['outside'] for task in checks['official'].values() for m in task.values()) else 'passed')
             if any(m['outside'] for case in checks.values() for task in case.values() for m in task.values()):
                 candidate['error'] = 'Accuracy gate failed'
             else:
-                mp.spawn(_search_bench_rank, args=(str(path), backend, shapes, str(directory), repeats), nprocs=2)
-                candidate['timing'], candidate['seconds'] = _search_timing(directory)
+                spawn_parallel(_search_bench_rank, args=(str(path), backend, shapes, str(directory), repeats))
+                if sha256(path) != digest:
+                    raise ValueError('Submission changed during the search')
+                candidate['timing'], candidate['seconds'] = _search_timing(directory, repeats=repeats)
                 candidate['passed'] = True
         except (ProcessExitedException, ProcessRaisedException, ValueError, FileNotFoundError, zipfile.BadZipFile) as exc:
             candidate['error'] = str(exc)
