@@ -33,7 +33,7 @@ def lr_scale(progress):
     if progress < 0.02:
         return progress / 0.02
     decay = min(1.0, max(0.0, (progress - CONFIG.wsd_start) / (1.0 - CONFIG.wsd_start)))
-    return 1.0 - 0.9 * decay
+    return 1.0 - 0.95 * decay
 
 
 def load_swanlab_key(env_file=None):
@@ -134,8 +134,11 @@ def train(args):
         with metrics_path.open('a', encoding='utf-8') as f:
             f.write(json.dumps(row) + '\n')
         if remote is not None:
-            remote.log({f'{phase}/{k}': v for k, v in fields.items() if type(v) in (int, float)}
-                       | {f'{phase}/elapsed': elapsed}, step=log_step)
+            try:
+                remote.log({f'{phase}/{k}': v for k, v in fields.items() if type(v) in (int, float)}
+                           | {f'{phase}/elapsed': elapsed}, step=log_step)
+            except Exception as exc:
+                print(f'swanlab log warning at step {log_step}: {type(exc).__name__}', flush=True)
         log_step += 1
 
     def prefetch():
@@ -152,18 +155,13 @@ def train(args):
             decision = None
             if rank == 0:
                 elapsed = time.monotonic() - start_time
-                if args.steps is not None:
-                    action = 'train' if step < args.steps else 'final'
-                    lr = CONFIG.lr * lr_scale((step + 1) / max(args.steps, 100))
-                elif elapsed >= BUDGET - END_MARGIN:
+                lr = CONFIG.lr * lr_scale(max(elapsed, 1.0) / BUDGET)
+                if (args.steps is not None and step >= args.steps) or elapsed >= BUDGET - END_MARGIN:
                     action = 'final'
-                    lr = CONFIG.lr * lr_scale(1.0)
                 elif step > 0 and elapsed >= next_valid:
                     action = 'valid'
-                    lr = CONFIG.lr * lr_scale(elapsed / BUDGET)
                 else:
                     action = 'train'
-                    lr = CONFIG.lr * lr_scale(elapsed / BUDGET)
                 decision = (action, lr)
             action, lr = broadcast_object(decision)
 

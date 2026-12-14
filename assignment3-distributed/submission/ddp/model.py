@@ -19,9 +19,9 @@ class Config:
     local_window: int = 1024
     microbatch: int = 2
     accum: int = 4
-    lr: float = 1e-3
-    muon_lr: float = 0.01
-    wsd_start: float = 0.675
+    lr: float = 6e-4
+    muon_lr: float = 0.002
+    wsd_start: float = 0.65
     seed: int = 337
     budget_seconds: int = 28_800
     valid_every_seconds: int = 900
@@ -58,6 +58,8 @@ class Model:
                 'k': self._matrix(f'{prefix}.k', d, d),
                 'v': self._matrix(f'{prefix}.v', d, d),
                 'o': self._matrix(f'{prefix}.o', d, d),
+                'q_norm': self._gain(f'{prefix}.q_norm', config.head_dim),
+                'k_norm': self._gain(f'{prefix}.k_norm', config.head_dim),
                 'ffn_norm': self._gain(f'{prefix}.ffn_norm', d),
                 'up': self._matrix(f'{prefix}.ffn_up', d, config.ff),
                 'down': self._matrix(f'{prefix}.ffn_down', config.ff, d),
@@ -94,6 +96,8 @@ class Model:
         q = ops.linear(x, block['q']).view(b, t, config.heads, config.head_dim)
         k = ops.linear(x, block['k']).view(b, t, config.heads, config.head_dim)
         v = ops.linear(x, block['v']).view(b, t, config.heads, config.head_dim)
+        q = ops.rms_norm(q, block['q_norm'])
+        k = ops.rms_norm(k, block['k_norm'])
         q = ops.rope(q, self.cos[:t], self.sin[:t]).transpose(1, 2)
         k = ops.rope(k, self.cos[:t], self.sin[:t]).transpose(1, 2)
         window = config.local_window if i % 4 != 3 else 0
