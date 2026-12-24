@@ -1,0 +1,3 @@
+# Match the official files used on the training server.
+scripts/train.py text eol=crlf
+cs336_basics/train_config.py text eol=crlf

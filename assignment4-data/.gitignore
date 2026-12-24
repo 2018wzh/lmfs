@@ -179,3 +179,11 @@ local-shared-data/
 /logs/
 /swanlog/
 /wandb/
+/.local-archive/
+/A4-*-results.zip
+/Assignment 4 Data.pdf
+/outputs-smax-*/
+/w/set*/
+/w/*.bin
+/w/*.npy
+/w/*.npz

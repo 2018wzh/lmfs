@@ -2,15 +2,18 @@
 
 ## LMFS 2026
 
+正式方案为小写 **w**。50,000 步结束后，最后 8 次验证 Loss 均值为 **3.430716306**。
+查看 [w 配方与复现步骤](w/README.md)、[核验记录](w/result.json) 和 [SwanLab 实验](https://swanlab.cn/@2018wzh/assignment4-data/runs/uk1y9xul/chart)。
+
 本目录基于 [Stanford CS336 Assignment 4 的 0555bea](https://github.com/stanford-cs336/assignment4-data/tree/0555bea66369872d912652debf10b115ca0688c8)。
-按 [LMFS 作业四说明](https://dasellmg.yuque.com/org-wiki-dasellmg-vsl5wg/lmfs2026/cobklt1yp0vudg1p)（2026-12-20 核对），
+按 [LMFS 作业四说明](https://dasellmg.yuque.com/org-wiki-dasellmg-vsl5wg/lmfs2026/cobklt1yp0vudg1p)（2026-12-23 训练版本），
 已用课程原文替换 [训练配置](cs336_basics/train_config.py) 和 [训练入口](scripts/train.py)。
 下方保留 Stanford 原说明。校内实验使用课程提供的 WET 文件和验证集，无需运行下方的 Modal 下载流程。
 
 - 课程数据位于 `/home/commoncrawl/cc202647-2000/` 和 `/ai/lmfs2026/commoncrawl/cc202647-2000/`，选择一处读取。
   清洗语料、标注样本、模型和日志放在仓库外或本目录的 `data/` 下。
 - 训练集逐篇使用 GPT-2 编码，以 `<|endoftext|>`（50256）分隔，连续写入无文件头的 `uint16` 文件。
-  验证集使用课程发布的 Paloma `c4_100_domains`，路径待课程确认。
+  验证集使用课程发布的 Paloma `c4_100_domains`，位于 `/data/lmfs2026/paloma/paloma_c4_100_domain.bin`。
 - 在本目录执行 `uv run torchrun --standalone --nproc_per_node=2 scripts/train.py` 时，需传入
   `--train-bin`、`--valid-bin`、`--model-output`、`--experiment-name` 和 `--logger-backend wandb`。
   选择 SwanLab 时改用 `uv run --with swanlab torchrun` 和 `--logger-backend swanlab`，其余参数相同。
