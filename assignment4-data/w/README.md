@@ -12,35 +12,26 @@
 4. 每组按分类器分位加 0.01 倍 Gumbel 噪声选约 7,500 万 token，再按 68% 分类器分位和 32% 综合偏好选其中约 1,500 万 token 额外采样一次。综合偏好含 60% 新排序头分位和 40% 原质量、排序与保留率综合分。
 5. 原打包流程检查文档哈希和连续 32 token 的重合，跨组去掉 75,316 条重复记录。最终 4,591,113 条记录中有 520,438 条是同一来源的计划内增采样。
 
-## 复现边界
+## 提交文件
 
-从保留的评分与清洗缓存重建。运行环境为 Linux、Python 3.11+、NumPy 2.4.6、SciPy 1.17.1。数据、向量、标注和模型保存在服务器上。下列命令均在 `assignment4-data` 下执行。
+在课程训练服务器上，以下路径均相对于本组目录 `/data/lmfs2026/$(whoami)`。
 
-L40 上的 `CACHE` 指向 `/sata/public/zhw/lmfs-a4-v4/a4-trials-1223`。它的父目录包含 `bins39`、`final-all`、`final-new`、`rank100full` 和 `score400full`。缓存中保留了文档视图 `views`、重合掩码 `odds-*.npz`、分类器输出 `linear-*.npy` 和 `teacher.npy`。
+| 内容 | 路径 |
+|---|---|
+| 正式语料与清单 | `data/train-smax-w.bin`、`data/train-smax-w.json` |
+| 模型与检查点 | `outputs/model.pt`、`outputs/latest.pt` |
+| 配置与验证结果 | `outputs/model_config.json`、`outputs/training_config.json`、`outputs/validation_results.json` |
+| 训练日志与核验记录 | `outputs/formal-w.log`、`outputs/audit-w.json` |
 
-```bash
-export CACHE=/sata/public/zhw/lmfs-a4-v4/a4-trials-1223
-export OPENBLAS_NUM_THREADS=1
-# 只读核对已保存的 40 组分片及最终 SHA-256
-python w/pack.py "$CACHE"
-# 从冻结评分重新选文并打包到新目录
-work=$(mktemp -d)
-python w/select_w.py "$CACHE" "$work"
-python w/pack.py "$work" --output "$work/train-smax-w.bin"
-```
+L40 的中间数据已清理。下方复跑命令直接读取正式语料。若要从筛选阶段重新生成语料，需先恢复 V4 评分、标注、清洗视图和重合掩码，供 [权重拟合](fit_scores.py)、[选文](select_w.py) 和 [打包](pack.py) 脚本使用。
 
-可选的权重复核使用以下命令。分类器在已有 Paloma 的机器上运行，提供缓存中的 `set0/U.bin` 作为负例。重新拟合的权重用于对照，选文脚本直接读取原先冻结的分类器输出。
-
-```bash
-python w/fit_scores.py --output teacher-check.npy teacher "$CACHE/pairs"
-python w/fit_scores.py --output linear-check.npy domain "$PALOMA" "$NEGATIVE_BIN"
-```
+在仓库的 `assignment4-data` 目录下执行以下命令。
 
 ## 核对正式文件
 
 ```bash
 export GROUP_DIR=/data/lmfs2026/$(whoami)
-python w/verify.py --train-bin "$GROUP_DIR/data/train-smax-w.bin" --outputs "$GROUP_DIR/outputs-smax-w"
+python w/verify.py --train-bin "$GROUP_DIR/data/train-smax-w.bin" --outputs "$GROUP_DIR/outputs"
 ```
 
 仅运行 `python w/verify.py` 可在本地检查课程源码指纹和计分结果。完整检查还核对语料、模型和全部 25 个验证点。
