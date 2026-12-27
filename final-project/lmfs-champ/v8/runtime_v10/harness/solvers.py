@@ -1105,29 +1105,35 @@ class CodeSolver(BaseSolver):
             return None
         tests = _extract_public_code_tests(session.state)
         best = session.best_candidate()
-        if tests and best and best.valid and (best.meta.get("tests_passed") == len(tests)):
+        deep = v10.active(session) and v10.deepen("code")
+        if not deep and tests and best and best.valid and (best.meta.get("tests_passed") == len(tests)):
             return None
         if self.sandbox is None:
             return None
         normal = 4.5 if best and best.valid else 10.0
         budget_s = hybrid.verification_budget(session, normal, 10.0)
+        if deep:
+            budget_s = min(29.7, session.safe_remaining_ms() / 1000 - 0.15)
         if budget_s <= 0:
             return None
         deadline = time.monotonic() + budget_s
         fast_valid = bool(best is not None and best.valid)
 
         async def _gen_many(specs: list[dict[str, Any]]) -> list[str | None]:
-            specs = flexible.code_budget(specs, best, deadline - time.monotonic())
-            note(
-                session,
-                "flex_budget",
-                task="code",
-                mode="incomplete"
-                if best and (not best.valid or best.meta.get("length_cut"))
-                else "standard",
-                limits=[t["max_tokens"] for t in specs],
-                left_ms=round((deadline - time.monotonic()) * 1000),
-            )
+            if deep and not v10.active(session):
+                return []
+            if not deep:
+                specs = flexible.code_budget(specs, best, deadline - time.monotonic())
+                note(
+                    session,
+                    "flex_budget",
+                    task="code",
+                    mode="incomplete"
+                    if best and (not best.valid or best.meta.get("length_cut"))
+                    else "standard",
+                    limits=[t["max_tokens"] for t in specs],
+                    left_ms=round((deadline - time.monotonic()) * 1000),
+                )
             reqs = [
                 _make_generation_request(
                     s["prompt"],
@@ -1138,6 +1144,8 @@ class CodeSolver(BaseSolver):
             ]
             reserve = min(1.5, budget_s * 0.2)
             timeout = max(0.0, deadline - time.monotonic() - reserve)
+            if deep:
+                timeout = min(4.0 if len(specs) == 1 else 10.0, max(0.0, timeout - 0.7))
             results = await session.call_generate_many(reqs, timeout_s=timeout)
             return [r.text if r is not None else None for r in results]
 
@@ -1162,7 +1170,10 @@ class CodeSolver(BaseSolver):
             _gen_many,
             _verify_matrix,
             budget_s=budget_s,
-            incumbent=best.answer if fast_valid else None,
+            incumbent=best.answer
+            if fast_valid or (deep and best and best.meta.get("submitted_ast_valid"))
+            else None,
+            deep_session=session if deep else None,
         )
         meta = {
             "codet": True,

@@ -5,7 +5,7 @@ from contracts import prompt_protocol as pp
 
 
 def deepen(kind):
-    return kind == "arc"
+    return kind in ("arc", "code")
 
 
 def active(session):

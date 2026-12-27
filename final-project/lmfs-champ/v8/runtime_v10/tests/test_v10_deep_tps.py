@@ -112,7 +112,7 @@ def test_production_routes():
                         "cast": "cast-v8",
                     }.get(kind, "base_mb")
                 assert backend.routed_model() == "base_mb"
-                assert v10.deepen(kind) == (kind == "arc")
+                assert v10.deepen(kind) == (kind in ("arc", "code"))
             assert registry["cast"].kind == "cast"
             assert _cell_signature({"actual": "1"}) != _cell_signature({"actual": "2"})
 
@@ -166,3 +166,100 @@ def test_stitch_mean(monkeypatch):
     )
     assert meta["decision"] == "stitch_mean" and result.best_name == "B"
     assert result.valid_orders == 6
+
+
+def test_deep_debug_repairs_and_rejects_regression():
+    from harness.code_codet import TestCaseSpec, deep_debug
+
+    s = session(ms=15000)
+    raw = "def f(x):"
+    tests = [
+        TestCaseSpec("assert f(0) == 0", "gold", 10, "public"),
+        TestCaseSpec("assert f(2) == 4", "silver", 3, "gen"),
+    ]
+    bad_row = {
+        "crash": False,
+        "results": [
+            {"passed": False, "actual": "None", "expected": "0", "error": "ZeroDivisionError"},
+            {"passed": True, "actual": "4", "expected": "4", "error": ""},
+        ],
+    }
+    prompts = []
+
+    async def gen(specs):
+        prompts.append(specs[0]["prompt"])
+        return ["def f(x):\n    return x * x"]
+
+    async def verify(codes, lines, timeout_s=1.0, total_timeout_s=1.0):
+        assert codes == ["def f(x):\n    return x * x"]
+        return [
+            {
+                "status": "done",
+                "crash": False,
+                "results": [
+                    {"passed": True, "actual": "0", "expected": "0", "error": ""},
+                    {"passed": True, "actual": "4", "expected": "4", "error": ""},
+                ],
+            }
+        ]
+
+    patch, passed = asyncio.run(
+        deep_debug(s, raw, "def f(x):\n    return 1 // x", tests, bad_row, gen, verify, time.monotonic() + 10)
+    )
+    assert len(prompts) == 1
+    assert "ZeroDivisionError" in prompts[0] and "assert f(0) == 0" in prompts[0]
+    assert patch == "def f(x):\n    return x * x" and passed == 1
+
+    # Low remaining time (< 5000 ms) must stop immediately without calling generate.
+    s_low = session(ms=4999)
+    gen_low = AsyncMock()
+    patch2, passed2 = asyncio.run(
+        deep_debug(s_low, raw, "def f(x):\n    return 1 // x", tests, bad_row, gen_low, verify, time.monotonic() + 10)
+    )
+    gen_low.assert_not_awaited()
+    assert patch2 == "def f(x):\n    return 1 // x" and passed2 == 0
+
+
+def test_deep_debug_stops_when_no_strict_improvement():
+    from harness.code_codet import TestCaseSpec, deep_debug
+
+    s = session(ms=15000)
+    raw = "def f(x):"
+    tests = [TestCaseSpec("assert f(0) == 0", "gold", 10, "public")]
+    bad_row = {
+        "crash": False,
+        "results": [{"passed": False, "actual": "1", "expected": "0", "error": "AssertionError"}],
+    }
+    gen = AsyncMock(return_value=["def f(x):\n    return 2"])
+
+    async def verify(codes, lines, timeout_s=1.0, total_timeout_s=1.0):
+        return [
+            {
+                "status": "done",
+                "crash": False,
+                "results": [{"passed": False, "actual": "2", "expected": "0", "error": "AssertionError"}],
+            }
+        ]
+
+    patch, passed = asyncio.run(
+        deep_debug(s, raw, "def f(x):\n    return 1", tests, bad_row, gen, verify, time.monotonic() + 10)
+    )
+    assert patch == "def f(x):\n    return 1" and passed == 0
+    assert gen.await_count == 1
+
+
+def test_zero_experiment_flags_in_runtime_v10():
+    from pathlib import Path
+    import re
+
+    root = Path(__file__).resolve().parents[1]
+    pat = re.compile(r"\bV(?:6|7|8|9|10)_(?!PORT\b)[A-Z0-9_]+\b")
+    hits = []
+    for path in root.rglob("*.py"):
+        if "tests" in path.parts:
+            continue
+        text = path.read_text(encoding="utf-8")
+        found = pat.findall(text)
+        if found:
+            hits.append((str(path.relative_to(root)), sorted(set(found))))
+    assert not hits, f"Unexpected experiment flags in production runtime_v10: {hits}"

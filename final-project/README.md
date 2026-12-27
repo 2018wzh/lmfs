@@ -8,7 +8,7 @@ Start with the [frozen V10 report](lmfs-champ/v8/V10_FINAL.md) and [deployment b
 | --- | --- |
 | [lmfs-champ](lmfs-champ/) | Model development, V10 runtime, tests, adapters and status reports |
 | [archives](archives/) | Earlier work and evidence, catalogued in the [archive index](archives/INDEX.md) |
-| [datasets](datasets/) | Local training and synthetic data. See the [data inventory](datasets/DATA_INVENTORY.md) |
+| [datasets](datasets/) | Local training, synthetic, and stress-test data (`external_stress_200/`). See the [data inventory](datasets/DATA_INVENTORY.md) |
 | [final-bench](final-bench/) | Official benchmark and supporting tools |
 | [final-project-arena](final-project-arena/) | Arena project |
 

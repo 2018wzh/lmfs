@@ -148,3 +148,16 @@ env JUDGE_IP=172.23.166.133 JUDGE_PORT=8080 bash /ai/lmfs2026/gjzwzh/v8/start_v1
 ## W94 · 2026-12-27 · 生产清理
 
 W94 已部署至 37563，仅保留 W88 最终推理路线。实验开关已移除，端口仍可通过 V10_PORT 设置。本机、远端各 51/51 通过，清单 48/48 通过。Dev 01 号库 8 题全部返回，错误、超时、空输出、Calib、Holdout 均为 0。最终 GPU 0 采样峰值 16,080 MiB，关停后本账号 0 MiB，28635 可绑定。未接入在线裁判。 [部署与回退记录](../../archives/v10/reports/v10_w94_prod_clean_deploy.md)
+
+## W102/W103 · 2026-12-27 · `CDD` (`Code Deep Debug`) 晋升生产
+
+基于零泄露合成压力测试集 `external_stress_200/`（`ARC-200` + `Code-200`，`Calib=0, Holdout=0`）的配对 McNemar 消融（[W102 报告](../../archives/v10/reports/v10_w102_stress200_lora_cdd_ablation.md)）：
+
+- **晋升项**：**`Code Deep Debug` (`CDD` / `deep_debug`)** 在 `base_mb` 上将 `Code-200` 从 `119/200` 提升至 **`128/200`（`+4.5 pp`, `+13/-4`, 双侧 McNemar `p=0.0490`）**，10/10 个算法族零退步，0 超时、0 空输出，P95 延迟仅 `+1.67s`；在 `code_gpt_v9` 上亦独立复现（`113 → 123/200`, `+5.0 pp`, `p=0.0129`）。现已永久内置于 `runtime_v10/`（`v10.deepen("code")` 与 `code_codet.deep_debug`），**无任何实验开关**。
+- **继续拒绝项**：全部搁置 LoRA（`arc_pure_v10`、`arc_grid_v10`、`arc_strong_v9`、`arc_gpt_v9_xl`、`code_gpt_v9`）与 `V10_ARC_PROG_REPAIR` 均无统计显著净收益，保持 **REJECT**，生产模型仍为 `base_mb` + `pic3` + `cast-v8`。
+- **W103 部署与冒烟验证（`lmfs-final-gpu` / `37563` GPU 0）**：
+  - 备份 W94 运行时至 `/ai/lmfs2026/gjzwzh/v8/backup_w94_before_cdd/`。
+  - 本机与远端 `pytest` 均 **`54/54` 通过**（含 `deep_debug` 回归单测与生产目录零实验开关检查）。
+  - `CUDA_VISIBLE_DEVICES=0` 启动独立 `vllm 0.35.0`，`/v1/models` 返回 200（`base_mb`、`pic3`、`cast-v8`），显存 **`15,936 MiB`**（< 20 GB）。
+  - Official Dev 01 号库 8 题冒烟（7 计分科 + 1 Object）：`errors=0, timeouts=0, empty=0, http_errors=[], calib_requests=0, locked_holdout_requests=0`；`code` 路径正常走完 CodeT + `deep_debug`（10 次模型请求，2.03s）。
+  - 关停后本账号 GPU 0 占用 **`0 MiB`**，端口 `28635` 已释放。`LMFS_V10_FINAL_SHA256SUMS.txt` 已重算并校验 **`48/48` 通过**。

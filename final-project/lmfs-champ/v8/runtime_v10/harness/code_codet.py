@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 import ast
+import asyncio
 import re
 import time
 from collections import Counter
@@ -431,6 +432,78 @@ HIGH_T_K6_CODE_SPECS: tuple[tuple[str, float, str], ...] = (
 )
 
 
+async def deep_debug(session, raw_prompt, code, tests, row, generate, verify, deadline):
+    from harness import v10
+
+    generation = session.generation_id
+    lines = [t.line for t in tests]
+    cases = row["results"]
+    passed = {i for i, case in enumerate(cases) if case["passed"]}
+    for _ in range(2):
+        if (
+            row["crash"]
+            or not v10.deepen("code")
+            or not v10.active(session)
+            or not session.is_current(generation)
+            or session.safe_remaining_ms() < 5000
+            or deadline - time.monotonic() < 1
+        ):
+            break
+        index = next(
+            (i for i, t in enumerate(tests) if i not in passed and t.tier in ("gold", "silver")),
+            None,
+        )
+        if index is None:
+            break
+        case = cases[index]
+        prompt = (
+            f"{raw_prompt}\nCurrent function:\n{code}\nFailed: {lines[index]}\n"
+            f"actual={case.get('actual')} expected={case.get('expected')} error={case.get('error')}\n"
+            "Fix this failure and return only the complete function."
+        )
+        try:
+            answers = await asyncio.wait_for(
+                generate([dict(prompt=prompt, temperature=0.0, max_tokens=512, tag="REPAIR")]),
+                min(4.0, deadline - time.monotonic() - 0.6),
+            )
+            if not answers or not answers[0] or not v10.active(session):
+                break
+            patch, raw_ok, ok = pp.extract_code_submission_with_meta(answers[0], raw_prompt)
+            if not raw_ok or not ok or check_ast_compliance(patch):
+                break
+            timeout = min(1.0, deadline - time.monotonic() - 0.05)
+            if timeout <= 0:
+                break
+            rows = await asyncio.wait_for(
+                verify([patch], lines, timeout_s=timeout, total_timeout_s=timeout),
+                timeout,
+            )
+        except (asyncio.TimeoutError, SyntaxError, ValueError):
+            break
+        new = _normalize_matrix_result(rows, 1, len(lines))[0]
+        updated = new["results"]
+        if (
+            new["crash"]
+            or time.monotonic() >= deadline
+            or not session.is_current(generation)
+            or not v10.active(session)
+            or any(
+                c.get("crash")
+                or (
+                    c.get("error")
+                    and not (str(c["error"]).startswith("AssertionError") and c.get("actual"))
+                )
+                for c in updated
+            )
+        ):
+            break
+        wins = {i for i, c in enumerate(updated) if c["passed"]}
+        if not passed < wins:
+            break
+        code, cases, passed = patch, updated, wins
+    return code, sum(t.tier == "gold" and i in passed for i, t in enumerate(tests))
+
+
 async def run_codet(
     raw_prompt: str,
     public_tests: Sequence[str],
@@ -439,6 +512,7 @@ async def run_codet(
     *,
     budget_s: float = 4.5,
     incumbent: str | None = None,
+    deep_session=None,
 ) -> CodeTResult:
     """Protect the actual incumbent when supplied. Standalone probes protect generated C0."""
     started = time.monotonic()
@@ -653,7 +727,23 @@ async def run_codet(
     repaired = False
     total_gold = tests_used["gold"]
     needs_repair = public_passed < total_gold
-    if (not retryable) and needs_repair and (deadline - time.monotonic() > 0.8):
+    if deep_session is not None:
+        index = next(i for i, c in enumerate(candidates) if c["code"] == chosen_code)
+        patch, passed = await deep_debug(
+            deep_session,
+            raw_prompt,
+            chosen_code,
+            tests,
+            matrix[index],
+            generate_many_fn,
+            verify_matrix_fn,
+            deadline,
+        )
+        if patch != chosen_code:
+            chosen_code, public_passed = patch, passed
+            chosen_source, reason = "REPAIR", "repair_improved"
+            repaired = replace = True
+    elif (not retryable) and needs_repair and (deadline - time.monotonic() > 0.8):
         fail_lines: list[str] = []
         if chosen_cluster is not None:
             for t_idx, passed in enumerate(chosen_cluster["pass_mask"]):

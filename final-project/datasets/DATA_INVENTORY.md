@@ -11,6 +11,7 @@ Training and synthetic data must exclude protected splits (**Calib=0, Holdout=0*
 | [v9_gpt_cot](v9_gpt_cot/) | V9 | 7 | 5.26 | GPT reasoning examples for ARC, code, math and riddles |
 | [v9_strong](v9_strong/) | V9 | 4 | 5.85 | Math schema, reverse poetry and riddle examples |
 | [v10_sft](v10_sft/) | V10 | 4 | 5.66 | Supervised fine-tuning examples for ARC sizing, fractions and riddles |
+| [external_stress_200](external_stress_200/) | V10 / W102 | 8 | 0.80 | Zero-leak synthetic stress tests: `ARC-200` (16 rule families) and `Code-200` (10 algorithmic families) with generators & refs (`Calib=0, Holdout=0`) |
 | [../final-bench/](../final-bench/) | Official | 304 | 48.38 | Evaluation data, tools and results. Excluded from training |
 
 Counts include all files recursively, including hidden files and supporting artifacts. MB uses 1,000,000 logical bytes. Compatibility junctions under lmfs-champ are excluded.

@@ -14,7 +14,7 @@
 
 P95 取全部 448 题的最终提交耗时。A、B、C 的模型请求数分别为 2,925、2,880、2,886。服务端 CST 13:53:09 至 14:20:35 共用 PID 2380634，CUDA Graph 捕获完成，127.0.0.1:28635/v1/models 返回 200。仅使用 CUDA_VISIBLE_DEVICES=0 和 activate_v8.sh 中的独立 vLLM 0.35.0，显存比例 0.21，最大并发序列 8，base_mb 加 pic3 和 cast-v8。全程未连接裁判。
 
-[冻结启动脚本](deploy_37563/start_v10_agent.sh) 沿用下方 W82 开关，新增 V10_ARC_DEEP_TTA=1，显式关闭 V10_ARC_PROG_REPAIR、V10_MATH_DEEP_CALC、V10_CODE_DEEP_DEBUG。arc_cpu_solver=False，实战预览上限 4.3 秒。A 模拟单人答题负载，不含抢答和裁判网络延迟。
+[W88 原启动脚本](../../archives/v10/pre_clean_w88_backup/deploy_37563/start_v10_agent.sh) 沿用下方 W82 开关，新增 V10_ARC_DEEP_TTA=1，显式关闭 V10_ARC_PROG_REPAIR、V10_MATH_DEEP_CALC、V10_CODE_DEEP_DEBUG。arc_cpu_solver=False，实战预览上限 4.3 秒。A 模拟单人答题负载，不含抢答和裁判网络延迟。
 
 远端 /ai/lmfs2026/gjzwzh/v8/w88/ 保留 go、run.py、status、server、mem、verified 和 A/B/C 各轮明细。外置入口沿用 W82 的提示词哈希及路径修正，在每个 sprint_eval 答题会话创建后设置 own_answer_turn=True 并检查对手未激活。Object 沿用原独立路径。首次 A 提交完毕后因日志链接缺少 .log 后缀导致汇总失败，保留于 attempt1/，不计入上表。修正后重新连续跑完三轮。退出时 resource_tracker 提示清理 1 个信号量，14:21 CST 复核仅余本次检查进程和 SSH 会话。
 
@@ -119,16 +119,16 @@ P95 取全部 448 题的最终提交耗时。A、B、C 的模型请求数分别�
 - [x] lmfs-final-gpu（gjzwzh，37563）仅 CUDA_VISIBLE_DEVICES=0。独立 vLLM 0.35.0，BF16，8192，显存利用率 0.21，关闭前缀缓存。28635 的 /v1/models 返回 200，CUDA Graph 捕获完成。全过程复用服务 PID 1924836。
 - [x] base_mb，Picture/Riddle 路由 pic3，Cast 路由 cast-v8。未更改共享 vLLM 和冻结 V5–V9。
 - [x] Dev 和 Agent 均 arc_cpu_solver=False。仅 Dev 28 题库进入离线评测。ARC 保留颜色 TTA、模型生成程序 k=3，Code 保留 diverse CodeT，Math 启用精确运算提示。
-- [x] 启用 V8_LORA_ROUTE、V9_DEFAULT、V9_ARC_COLOR_TTA、V9_CODE_DIVERSE_CODET、V10_DEFAULT、V10_MATH_CLEAN、V10_ARC_PURE_PROGRAM、V10_GAME_POLICY。V10_PIC_EXTRACT、V10_CAST_TOP2、V10_RIDDLE_TIR 均显式为 0。沿用 W68 风险开关禁用清单，完整设置见 [启动脚本](deploy_37563/start_v10_agent.sh)。
+- [x] 启用 V8_LORA_ROUTE、V9_DEFAULT、V9_ARC_COLOR_TTA、V9_CODE_DIVERSE_CODET、V10_DEFAULT、V10_MATH_CLEAN、V10_ARC_PURE_PROGRAM、V10_GAME_POLICY。V10_PIC_EXTRACT、V10_CAST_TOP2、V10_RIDDLE_TIR 均显式为 0。沿用 W68 风险开关禁用清单，历史开关见 [清理前脚本](../../archives/v10/pre_clean_w88_backup/deploy_37563/start_v10_agent.sh)。
 - [x] 两轮 Dev 的 gjzwzh GPU 0 采样峰值各 16,782 MiB。全流程每约 1 秒按 PID 所属用户采样，1,776 条进程记录，峰值 16,992 MiB，低于 20.0 GB。采样无法排除间隔内瞬时峰值。
 - [x] 三场有效回环共 26 个对手答题区间，新增调用 0。取消和复用均通过。官方只创建一局。
 - [x] 退出后 gjzwzh GPU 0 为 0 MiB，28635 拒绝连接，无本账号 vLLM、Agent、评测及监控进程。resource_tracker 报告 1 个待清理信号量。关停后远端 sha256sum -c 再验 55/55 通过。
 
 上述清单范围内未发现红黄项，未取得主办方独立合规认证。评测入口兼容问题、原始合成题超时和退出警告均保留记录。
 
-## W88 启动与回退
+## W94 生产启动与回退
 
-在官方机的两个独立终端依次执行。先核对 [56 项 SHA-256 清单](LMFS_V10_FINAL_SHA256SUMS.txt)，覆盖 base 配置、两个适配器的配置和权重、49 个运行时文件及两份启动脚本，不含 base 权重和缓存。
+在官方机的两个独立终端依次执行。先核对 [48 项 SHA-256 清单](LMFS_V10_FINAL_SHA256SUMS.txt)，覆盖 35 个运行时文件、两份启动脚本、base 和两个适配器的配置与权重。
 
 ~~~bash
 cd /ai/lmfs2026/gjzwzh/v8 && sha256sum -c LMFS_V10_FINAL_SHA256SUMS.txt
@@ -144,3 +144,20 @@ env JUDGE_IP=172.23.166.133 JUDGE_PORT=8080 bash /ai/lmfs2026/gjzwzh/v8/start_v1
 回退时先退出本方 Agent，再停止本方服务，确认 28635 释放和本账号 GPU 0 占用归零。在同一根目录依次运行 bash start_v9_clean_server.sh 和 env JUDGE_IP=172.23.166.133 JUDGE_PORT=8080 bash start_v9_clean_agent.sh。无需覆盖任何文件。
 
 远端证据位于 /ai/lmfs2026/gjzwzh/v8/w82/，包括 6101、6102 的 dev_v41_summary.json、server、mem、valid/ 下的 live、posts、game0–2.json 和 stats.py。
+
+## W94 · 2026-12-27 · 生产清理
+
+W94 已部署至 37563，仅保留 W88 最终推理路线。实验开关已移除，端口仍可通过 V10_PORT 设置。本机、远端各 51/51 通过，清单 48/48 通过。Dev 01 号库 8 题全部返回，错误、超时、空输出、Calib、Holdout 均为 0。最终 GPU 0 采样峰值 16,080 MiB，关停后本账号 0 MiB，28635 可绑定。未接入在线裁判。 [部署与回退记录](../../archives/v10/reports/v10_w94_prod_clean_deploy.md)
+
+## W102/W103 · 2026-12-27 · `CDD` (`Code Deep Debug`) 晋升生产
+
+基于零泄露合成压力测试集 `external_stress_200/`（`ARC-200` + `Code-200`，`Calib=0, Holdout=0`）的配对 McNemar 消融（[W102 报告](../../archives/v10/reports/v10_w102_stress200_lora_cdd_ablation.md)）：
+
+- **晋升项**：**`Code Deep Debug` (`CDD` / `deep_debug`)** 在 `base_mb` 上将 `Code-200` 从 `119/200` 提升至 **`128/200`（`+4.5 pp`, `+13/-4`, 双侧 McNemar `p=0.0490`）**，10/10 个算法族零退步，0 超时、0 空输出，P95 延迟仅 `+1.67s`；在 `code_gpt_v9` 上亦独立复现（`113 → 123/200`, `+5.0 pp`, `p=0.0129`）。现已永久内置于 `runtime_v10/`（`v10.deepen("code")` 与 `code_codet.deep_debug`），**无任何实验开关**。
+- **继续拒绝项**：全部搁置 LoRA（`arc_pure_v10`、`arc_grid_v10`、`arc_strong_v9`、`arc_gpt_v9_xl`、`code_gpt_v9`）与 `V10_ARC_PROG_REPAIR` 均无统计显著净收益，保持 **REJECT**，生产模型仍为 `base_mb` + `pic3` + `cast-v8`。
+- **W103 部署与冒烟验证（`lmfs-final-gpu` / `37563` GPU 0）**：
+  - 备份 W94 运行时至 `/ai/lmfs2026/gjzwzh/v8/backup_w94_before_cdd/`。
+  - 本机与远端 `pytest` 均 **`54/54` 通过**（含 `deep_debug` 回归单测与生产目录零实验开关检查）。
+  - `CUDA_VISIBLE_DEVICES=0` 启动独立 `vllm 0.35.0`，`/v1/models` 返回 200（`base_mb`、`pic3`、`cast-v8`），显存 **`15,936 MiB`**（< 20 GB）。
+  - Official Dev 01 号库 8 题冒烟（7 计分科 + 1 Object）：`errors=0, timeouts=0, empty=0, http_errors=[], calib_requests=0, locked_holdout_requests=0`；`code` 路径正常走完 CodeT + `deep_debug`（10 次模型请求，2.03s）。
+  - 关停后本账号 GPU 0 占用 **`0 MiB`**，端口 `28635` 已释放。`LMFS_V10_FINAL_SHA256SUMS.txt` 已重算并校验 **`48/48` 通过**。

@@ -31,3 +31,7 @@ W88 仅新增 ARC 深度 TTA，关闭程序修复、数学深算和代码深调�
 ## W94 · 2026-12-27 · 生产清理
 
 W94 已部署至 37563，仅保留 W88 最终推理路线。实验开关已移除，端口仍可通过 V10_PORT 设置。本机、远端各 51/51 通过，清单 48/48 通过。Dev 01 号库 8 题全部返回，错误、超时、空输出、Calib、Holdout 均为 0。最终 GPU 0 采样峰值 16,080 MiB，关停后本账号 0 MiB，28635 可绑定。未接入在线裁判。 [部署与回退记录](reports/v10_w94_prod_clean_deploy.md)
+
+## W102/W103 · 2026-12-27 · `CDD` (`Code Deep Debug`) 晋升生产
+
+基于 `external_stress_200/`（`ARC-200` / `Code-200`, `Calib=0, Holdout=0`）配对消融（[W102 报告](reports/v10_w102_stress200_lora_cdd_ablation.md)），`CDD` 在 `base_mb` 上显著提升 `+4.5 pp`（`119 → 128/200`, `p=0.0490`），并在 `code_gpt_v9` 上复现 `+5.0 pp`（`113 → 123/200`, `p=0.0129`）；全部搁置 LoRA 与 `V10_ARC_PROG_REPAIR` 继续 REJECT。已将 `deep_debug` 永久合入生产 `runtime_v10/`（零实验开关），本机与远端 `pytest` 均 `54/54` 通过，`37563` GPU 0（`15,936 MiB`）Dev 01 冒烟 `8/8` 通过（`0` 错误 / 超时 / 空输出），关停后本账号 GPU 0 `0 MiB`、`28635` 已释放，`LMFS_V10_FINAL_SHA256SUMS.txt` 校验 `48/48` 通过。

@@ -1,0 +1,110 @@
+{
+  "arm": "code_cdd",
+  "dataset": "code_200.jsonl",
+  "n": 200,
+  "correct": 128,
+  "accuracy_pct": 64.0,
+  "fast_correct": 116,
+  "review": 1,
+  "empty": 0,
+  "timeouts": 0,
+  "backend_errors": 0,
+  "mean_latency_s": 9.231,
+  "p50_latency_s": 8.255,
+  "p95_latency_s": 14.785,
+  "max_latency_s": 22.982,
+  "total_wall_s": 468.33,
+  "lora_map": {},
+  "env_flags": {
+    "V10_ARC_DEEP_TTA": "1",
+    "V10_ARC_PROG_REPAIR": "0",
+    "V10_ARC_PURE_PROGRAM": "1",
+    "V10_CAST_PAIR": "0",
+    "V10_CODE_DEEP_DEBUG": "1",
+    "V10_DEFAULT": "1",
+    "V10_MATH_CLEAN": "0",
+    "V10_MATH_DEEP_CALC": "0",
+    "V10_PIC_CORE": "0",
+    "V10_POEM_CLEAN": "0",
+    "V10_RIDDLE_PY": "0",
+    "V8_DEFAULT": "1",
+    "V8_LORA_MAP": "{}",
+    "V8_LORA_ROUTE": "1",
+    "V9_ARC_COLOR_TTA": "1",
+    "V9_ARC_CROSS_BUDGET": "0",
+    "V9_ARC_STAGGER": "0",
+    "V9_CAST_CROSS_ENS": "0",
+    "V9_CAST_PAIRWISE": "0",
+    "V9_CODE_DIVERSE_CODET": "1",
+    "V9_CODE_DOCTEST": "0",
+    "V9_CODE_HIGH_BUDGET": "0",
+    "V9_DEFAULT": "1",
+    "V9_MATH_CALC_RETRY": "0",
+    "V9_MATH_HIGH_BUDGET": "0",
+    "V9_PIC_LEN_CHECK": "0",
+    "V9_POEM_REV_ANCHOR": "0",
+    "V9_RIDDLE_COT": "0"
+  },
+  "sources": {
+    "code_fast": 167,
+    "code_codet_C1": 12,
+    "code_codet_C2": 6,
+    "code_codet_REPAIR": 4,
+    "code_codet_C3": 4,
+    "code_codet_C0": 1,
+    "code_codet_C4": 3,
+    "code_codet_C5": 3
+  },
+  "per_family": {
+    "dynamic_programming": {
+      "correct": 19,
+      "total": 20,
+      "pct": 95.0
+    },
+    "edge_case_logic": {
+      "correct": 10,
+      "total": 20,
+      "pct": 50.0
+    },
+    "graphs_grids": {
+      "correct": 13,
+      "total": 20,
+      "pct": 65.0
+    },
+    "intervals_greedy": {
+      "correct": 12,
+      "total": 20,
+      "pct": 60.0
+    },
+    "matrix_simulation": {
+      "correct": 11,
+      "total": 20,
+      "pct": 55.0
+    },
+    "number_theory_bits": {
+      "correct": 18,
+      "total": 20,
+      "pct": 90.0
+    },
+    "sliding_window": {
+      "correct": 14,
+      "total": 20,
+      "pct": 70.0
+    },
+    "stack_heap": {
+      "correct": 10,
+      "total": 20,
+      "pct": 50.0
+    },
+    "strings_parsing": {
+      "correct": 14,
+      "total": 20,
+      "pct": 70.0
+    },
+    "trees_recursion": {
+      "correct": 7,
+      "total": 20,
+      "pct": 35.0
+    }
+  }
+}

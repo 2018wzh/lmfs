@@ -71,8 +71,18 @@
 
 ---
 
-## 五、原始实测报告与数据证据索引
+## 五、`ARC-200` / `Code-200` 外部压力测试与 CDD 晋升决策（W102/W103）
 
+在严格零泄露的合成压力测试集 `external_stress_200/`（`ARC-200`：200 题、16 个规则族；`Code-200`：200 题、10 个算法族；`Calib = 0, Holdout = 0`）上，我们对全部搁置 LoRA、`V10_ARC_PROG_REPAIR` 与 **`CDD`（`Code Deep Debug`）** 做了配对 McNemar 消融（详见 [W102 完整配对消融报告](v10_w102_stress200_lora_cdd_ablation.md)）：
+
+- **`Code-200` · `CDD`（`base_mb`）**：**`119 → 128 / 200`（`+4.5 pp`, `+13 / -4`, 精确双侧 McNemar `p = 0.0490`）**，10/10 个算法族零退步，0 超时、0 空输出，P95 延迟仅 `+1.67s`（`13.12s → 14.79s`）。在 `code_gpt_v9` 底座上亦独立复现增益（`113 → 123 / 200`, `+5.0 pp`, `p = 0.0129`）。**决策：晋升并固化至生产 `runtime_v10/`（无实验开关）。**
+- **搁置 LoRA 与 `V10_ARC_PROG_REPAIR`**：`arc_pure_v10`（`88/200`, `p=1.0`）、`arc_grid_v10`（`83/200`, `p=0.4049`）、`arc_strong_v9`（`80/200`, `p=0.1153`）、`arc_gpt_v9_xl`（`91/200`, `p=0.6072` 不显著）、`V10_ARC_PROG_REPAIR`（`87/200`, `p=1.0`）与 `code_gpt_v9`（`113/200`, `p=0.2379`）均无显著净收益。**决策：全部继续拒绝（REJECT），保持 `base_mb` + `pic3` + `cast-v8`。**
+
+---
+
+## 六、原始实测报告与数据证据索引
+
+- [W102 · `ARC-200` / `Code-200` 搁置 LoRA 与 CDD 配对消融报告](v10_w102_stress200_lora_cdd_ablation.md)
 - [W95 · ECNU Max/Plus Thinking 档 Dev 28 报告](v10_w95_ecnu_thinking_dev28.md) · [W89 · ECNU Thinking OFF 报告](v10_w89_ecnu_dev28.md)
 - [W96 · Qwen3.5-4B 与 Qwen4-35B-Q4 多档位报告](v10_w96_local_baselines_dev28.md) · [W90 · Qwen3.5-4B-Base 原始报告](v10_w90_qwen35_4b_base.md)
 - [W97 · W94 清理版 V10 Final 三档位报告](v10_w97_v10_tiers_dev28.md)

@@ -1,0 +1,144 @@
+{
+  "arm": "arc_grid_v10",
+  "dataset": "arc_200.jsonl",
+  "n": 200,
+  "correct": 83,
+  "accuracy_pct": 41.5,
+  "fast_correct": 76,
+  "review": 0,
+  "empty": 3,
+  "timeouts": 1,
+  "backend_errors": 0,
+  "mean_latency_s": 9.156,
+  "p50_latency_s": 9.577,
+  "p95_latency_s": 9.593,
+  "max_latency_s": 9.702,
+  "total_wall_s": 458.55,
+  "lora_map": {
+    "arc": "arc_grid_v10"
+  },
+  "env_flags": {
+    "V10_ARC_DEEP_TTA": "1",
+    "V10_ARC_PROG_REPAIR": "0",
+    "V10_ARC_PURE_PROGRAM": "1",
+    "V10_CAST_PAIR": "0",
+    "V10_CODE_DEEP_DEBUG": "0",
+    "V10_DEFAULT": "1",
+    "V10_MATH_CLEAN": "0",
+    "V10_MATH_DEEP_CALC": "0",
+    "V10_PIC_CORE": "0",
+    "V10_POEM_CLEAN": "0",
+    "V10_RIDDLE_PY": "0",
+    "V8_DEFAULT": "1",
+    "V8_LORA_MAP": "{\"arc\":\"arc_grid_v10\"}",
+    "V8_LORA_ROUTE": "1",
+    "V9_ARC_COLOR_TTA": "1",
+    "V9_ARC_CROSS_BUDGET": "0",
+    "V9_ARC_STAGGER": "0",
+    "V9_CAST_CROSS_ENS": "0",
+    "V9_CAST_PAIRWISE": "0",
+    "V9_CODE_DIVERSE_CODET": "1",
+    "V9_CODE_DOCTEST": "0",
+    "V9_CODE_HIGH_BUDGET": "0",
+    "V9_DEFAULT": "1",
+    "V9_MATH_CALC_RETRY": "0",
+    "V9_MATH_HIGH_BUDGET": "0",
+    "V9_PIC_LEN_CHECK": "0",
+    "V9_POEM_REV_ANCHOR": "0",
+    "V9_RIDDLE_COT": "0"
+  },
+  "sources": {
+    "arc_fast_grid": 73,
+    "arc_d4_vote_8": 35,
+    "arc_program_search": 7,
+    "arc_d4_vote_12": 16,
+    "arc_d4_vote_16": 20,
+    "arc_d4_vote_4": 41,
+    "arc_d4_vote_3": 1,
+    "arc_fast_invalid": 2,
+    "arc_d4_vote_2": 4,
+    "null": 1
+  },
+  "per_family": {
+    "bbox_crop": {
+      "correct": 4,
+      "total": 13,
+      "pct": 30.8
+    },
+    "border_frame": {
+      "correct": 4,
+      "total": 13,
+      "pct": 30.8
+    },
+    "color_remap": {
+      "correct": 5,
+      "total": 13,
+      "pct": 38.5
+    },
+    "composition": {
+      "correct": 1,
+      "total": 12,
+      "pct": 8.3
+    },
+    "count_based": {
+      "correct": 6,
+      "total": 12,
+      "pct": 50.0
+    },
+    "denoise_filter": {
+      "correct": 8,
+      "total": 12,
+      "pct": 66.7
+    },
+    "flood_fill": {
+      "correct": 10,
+      "total": 12,
+      "pct": 83.3
+    },
+    "geometric": {
+      "correct": 4,
+      "total": 13,
+      "pct": 30.8
+    },
+    "gravity": {
+      "correct": 2,
+      "total": 13,
+      "pct": 15.4
+    },
+    "object_level": {
+      "correct": 4,
+      "total": 12,
+      "pct": 33.3
+    },
+    "pattern_period": {
+      "correct": 12,
+      "total": 12,
+      "pct": 100.0
+    },
+    "projection_ray": {
+      "correct": 8,
+      "total": 13,
+      "pct": 61.5
+    },
+    "scaling_tiling": {
+      "correct": 10,
+      "total": 13,
+      "pct": 76.9
+    },
+    "stamp_template": {
+      "correct": 0,
+      "total": 12,
+      "pct": 0.0
+    },
+    "subgrid_overlay": {
+      "correct": 0,
+      "total": 12,
+      "pct": 0.0
+    },
+    "symmetry_completion": {
+      "correct": 5,
+      "total": 13,
+      "pct": 38.5
+    }
+  }
+}
