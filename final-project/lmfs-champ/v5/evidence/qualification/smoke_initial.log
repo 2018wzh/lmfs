@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/sata/public/zhw/lmfs-v5/smoke_candidate.py", line 7, in <module>
+    tag=sys.argv[1] if len(sys.argv)>1 else 'A3'
+                           ^^^
+NameError: name 'sys' is not defined. Did you forget to import 'sys'?

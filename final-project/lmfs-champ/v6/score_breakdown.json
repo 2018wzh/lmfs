@@ -1,0 +1,593 @@
+{
+  "scope": "frozen local Dev 28. Two P305T runs, same 392 primary questions. Logged options only. No model calls.",
+  "by_kind": {
+    "poem": {
+      "both_correct": 53,
+      "first_only": 0,
+      "repeat_only": 0,
+      "both_uncredited": 3,
+      "both_review": 0,
+      "compare": {
+        "p305t_title": {
+          "n": 53,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 53,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 51,
+          "extra_vs_first": 0,
+          "lost_vs_first": 2,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 2
+        },
+        "p2_choice_rep": {
+          "n": 47,
+          "extra_vs_first": 0,
+          "lost_vs_first": 6,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 6
+        },
+        "b4": {
+          "n": 32,
+          "extra_vs_first": 0,
+          "lost_vs_first": 21,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 21
+        },
+        "a3": {
+          "n": 8,
+          "extra_vs_first": 0,
+          "lost_vs_first": 45,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 45
+        },
+        "p305t_anchor": {
+          "n": 52,
+          "extra_vs_first": 0,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 1
+        },
+        "p305t_anchor_rep": {
+          "n": 52,
+          "extra_vs_first": 0,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 1
+        }
+      },
+      "mean_points": 18.928571428571427,
+      "mean_left": 1.0714285714285714
+    },
+    "math": {
+      "both_correct": 26,
+      "first_only": 2,
+      "repeat_only": 1,
+      "both_uncredited": 27,
+      "both_review": 0,
+      "compare": {
+        "p305t_title": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 27,
+          "extra_vs_first": 1,
+          "lost_vs_first": 2,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 28,
+          "extra_vs_first": 6,
+          "lost_vs_first": 6,
+          "both_miss_recovered": 6,
+          "both_correct_lost": 5
+        },
+        "p2_choice_rep": {
+          "n": 30,
+          "extra_vs_first": 5,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 4,
+          "both_correct_lost": 3
+        },
+        "b4": {
+          "n": 23,
+          "extra_vs_first": 0,
+          "lost_vs_first": 5,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 3
+        },
+        "a3": {
+          "n": 31,
+          "extra_vs_first": 12,
+          "lost_vs_first": 9,
+          "both_miss_recovered": 11,
+          "both_correct_lost": 8
+        },
+        "p305t_anchor": {
+          "n": 27,
+          "extra_vs_first": 2,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 1
+        },
+        "p305t_anchor_rep": {
+          "n": 24,
+          "extra_vs_first": 0,
+          "lost_vs_first": 4,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 2
+        }
+      },
+      "mean_points": 9.821428571428571,
+      "mean_left": 10.178571428571429
+    },
+    "arc": {
+      "both_correct": 22,
+      "first_only": 0,
+      "repeat_only": 0,
+      "both_uncredited": 34,
+      "both_review": 0,
+      "compare": {
+        "p305t_title": {
+          "n": 22,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 22,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 21,
+          "extra_vs_first": 0,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 1
+        },
+        "p2_choice_rep": {
+          "n": 22,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "b4": {
+          "n": 17,
+          "extra_vs_first": 0,
+          "lost_vs_first": 5,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 5
+        },
+        "a3": {
+          "n": 19,
+          "extra_vs_first": 0,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 3
+        },
+        "p305t_anchor": {
+          "n": 22,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_anchor_rep": {
+          "n": 22,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        }
+      },
+      "mean_points": 7.857142857142857,
+      "mean_left": 12.142857142857142
+    },
+    "cast": {
+      "both_correct": 28,
+      "first_only": 0,
+      "repeat_only": 0,
+      "both_uncredited": 28,
+      "both_review": 0,
+      "compare": {
+        "p305t_title": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 31,
+          "extra_vs_first": 3,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 3,
+          "both_correct_lost": 0
+        },
+        "p2_choice_rep": {
+          "n": 29,
+          "extra_vs_first": 1,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 1,
+          "both_correct_lost": 0
+        },
+        "b4": {
+          "n": 30,
+          "extra_vs_first": 2,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 0
+        },
+        "a3": {
+          "n": 28,
+          "extra_vs_first": 2,
+          "lost_vs_first": 2,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 2
+        },
+        "p305t_anchor": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_anchor_rep": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        }
+      },
+      "mean_points": 15,
+      "mean_left": 15
+    },
+    "picture": {
+      "both_correct": 40,
+      "first_only": 0,
+      "repeat_only": 0,
+      "both_uncredited": 16,
+      "both_review": 16,
+      "compare": {
+        "p305t_title": {
+          "n": 40,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 40,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 42,
+          "extra_vs_first": 2,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 0
+        },
+        "p2_choice_rep": {
+          "n": 40,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "b4": {
+          "n": 42,
+          "extra_vs_first": 2,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 0
+        },
+        "a3": {
+          "n": 41,
+          "extra_vs_first": 5,
+          "lost_vs_first": 4,
+          "both_miss_recovered": 5,
+          "both_correct_lost": 4
+        },
+        "p305t_anchor": {
+          "n": 39,
+          "extra_vs_first": 0,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 1
+        },
+        "p305t_anchor_rep": {
+          "n": 40,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        }
+      },
+      "mean_points": 14.285714285714286,
+      "mean_left": 5.714285714285714
+    },
+    "code": {
+      "both_correct": 44,
+      "first_only": 3,
+      "repeat_only": 1,
+      "both_uncredited": 8,
+      "both_review": 0,
+      "compare": {
+        "p305t_title": {
+          "n": 47,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 45,
+          "extra_vs_first": 1,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 46,
+          "extra_vs_first": 2,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 1,
+          "both_correct_lost": 2
+        },
+        "p2_choice_rep": {
+          "n": 45,
+          "extra_vs_first": 2,
+          "lost_vs_first": 4,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 3
+        },
+        "b4": {
+          "n": 44,
+          "extra_vs_first": 1,
+          "lost_vs_first": 4,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 3
+        },
+        "a3": {
+          "n": 41,
+          "extra_vs_first": 0,
+          "lost_vs_first": 6,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 4
+        },
+        "p305t_anchor": {
+          "n": 44,
+          "extra_vs_first": 0,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 2
+        },
+        "p305t_anchor_rep": {
+          "n": 45,
+          "extra_vs_first": 1,
+          "lost_vs_first": 3,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 2
+        }
+      },
+      "mean_points": 24.642857142857142,
+      "mean_left": 5.357142857142857
+    },
+    "riddle": {
+      "both_correct": 28,
+      "first_only": 0,
+      "repeat_only": 0,
+      "both_uncredited": 28,
+      "both_review": 28,
+      "compare": {
+        "p305t_title": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_title_rep": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305_route": {
+          "n": 31,
+          "extra_vs_first": 5,
+          "lost_vs_first": 2,
+          "both_miss_recovered": 5,
+          "both_correct_lost": 2
+        },
+        "p2_choice_rep": {
+          "n": 27,
+          "extra_vs_first": 0,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 1
+        },
+        "b4": {
+          "n": 28,
+          "extra_vs_first": 1,
+          "lost_vs_first": 1,
+          "both_miss_recovered": 1,
+          "both_correct_lost": 1
+        },
+        "a3": {
+          "n": 28,
+          "extra_vs_first": 2,
+          "lost_vs_first": 2,
+          "both_miss_recovered": 2,
+          "both_correct_lost": 2
+        },
+        "p305t_anchor": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        },
+        "p305t_anchor_rep": {
+          "n": 28,
+          "extra_vs_first": 0,
+          "lost_vs_first": 0,
+          "both_miss_recovered": 0,
+          "both_correct_lost": 0
+        }
+      },
+      "mean_points": 10,
+      "mean_left": 10
+    }
+  },
+  "profiles": [
+    {
+      "cast_2nd_unanimous": 2,
+      "cast_2nd_disagree": 5,
+      "cast_top1": 28,
+      "cast_top2": 35,
+      "cast_top3": 40,
+      "cast_all_agree": 36,
+      "cast_agree_right": 25,
+      "cast_any_vote_correct": 34,
+      "math_conflict_has_candidate_missed": 6,
+      "math_fast_right_but_lost": 1,
+      "math_conflict": 34,
+      "math_conflict_correct": 10,
+      "math_logged_any_correct": 35,
+      "math_missed_with_correct_candidate": 7,
+      "math_missed_without_correct_candidate": 21,
+      "arc_cpu": 18,
+      "arc_cpu_correct": 17,
+      "arc_others": 38,
+      "arc_others_correct": 5,
+      "poem_suffix": 27,
+      "poem_blank": 1,
+      "poem_prefix": 26,
+      "riddle_same_response_uncredited": 28,
+      "picture_same_response_uncredited": 15
+    },
+    {
+      "cast_2nd_unanimous": 2,
+      "cast_2nd_disagree": 5,
+      "cast_top1": 28,
+      "cast_top2": 35,
+      "cast_top3": 39,
+      "cast_all_agree": 36,
+      "cast_agree_right": 25,
+      "cast_any_vote_correct": 34,
+      "math_conflict_has_candidate_missed": 7,
+      "math_fast_right_but_lost": 3,
+      "math_conflict": 36,
+      "math_conflict_correct": 10,
+      "math_logged_any_correct": 35,
+      "math_missed_with_correct_candidate": 8,
+      "math_missed_without_correct_candidate": 21,
+      "arc_cpu": 18,
+      "arc_cpu_correct": 17,
+      "arc_others": 38,
+      "arc_others_correct": 5,
+      "poem_suffix": 27,
+      "poem_blank": 1,
+      "poem_prefix": 26,
+      "riddle_same_response_uncredited": 28,
+      "picture_same_response_uncredited": 15
+    }
+  ],
+  "by_run": {
+    "p305t_title": {
+      "min_points": 55,
+      "max_points": 160,
+      "n110": 11,
+      "median": 97.5,
+      "mean": 101.25
+    },
+    "p305t_title_rep": {
+      "min_points": 55,
+      "max_points": 160,
+      "n110": 10,
+      "median": 97.5,
+      "mean": 99.82142857142857
+    },
+    "p305_route": {
+      "min_points": 45,
+      "max_points": 150,
+      "n110": 11,
+      "median": 102.5,
+      "mean": 103.03571428571429
+    },
+    "p2_choice_rep": {
+      "min_points": 45,
+      "max_points": 150,
+      "n110": 10,
+      "median": 95,
+      "mean": 98.92857142857143
+    },
+    "b4": {
+      "min_points": 40,
+      "max_points": 150,
+      "n110": 4,
+      "median": 90,
+      "mean": 90.35714285714286
+    },
+    "a3": {
+      "min_points": 35,
+      "max_points": 150,
+      "n110": 4,
+      "median": 77.5,
+      "mean": 82.32142857142857
+    },
+    "p305t_anchor": {
+      "min_points": 55,
+      "max_points": 160,
+      "n110": 9,
+      "median": 95,
+      "mean": 98.57142857142857
+    },
+    "p305t_anchor_rep": {
+      "min_points": 55,
+      "max_points": 160,
+      "n110": 9,
+      "median": 97.5,
+      "mean": 98.39285714285714
+    }
+  },
+  "average_bank": {
+    "at_least_110": 11,
+    "median": 97.5,
+    "min_points": 55,
+    "max_points": 160,
+    "both_at_least_110": 10
+  }
+}

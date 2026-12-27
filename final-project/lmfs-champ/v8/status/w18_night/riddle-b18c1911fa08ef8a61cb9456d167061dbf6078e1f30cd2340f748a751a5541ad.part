@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场晨曲，一唱天白，头顶红冠，身披彩衣，是什么？\n只输出最简答案。","target":"公鸡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四蹄踏泥，力大无比，耕田拉车，任劳任怨，是什么？\n只输出最简答案。","target":"牛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n白白胖胖，泥里打滚，吃饱就睡，浑身是宝，是什么？\n只输出最简答案。","target":"猪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身穿白袄，脚踩红靴，水中游弋，嘎嘎唱歌，是什么？\n只输出最简答案。","target":"鹅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两角弯弯，胡须长长，爬坡吃草，咩咩叫娘，是什么？\n只输出最简答案。","target":"羊","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n尖嘴尖耳，尾巴长长，夜出偷粮，见猫就慌，是什么？\n只输出最简答案。","target":"老鼠","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一把伞盖，雨中撑开，白身细腿，林间采来，是什么？\n只输出最简答案。","target":"蘑菇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n半截身子埋土里，顶着一头绿缨子，剥开层层黄衣裳，露出金牙排排齐，是什么？\n只输出最简答案。","target":"玉米","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一根藤上挂灯笼，红红火火闹秋风，摘下切开尝一口，酸酸甜甜汁水浓，是什么？\n只输出最简答案。","target":"番茄","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身穿绿衣裳，肚里水汪汪，生的籽儿多，个个黑脸膛，是什么？\n只输出最简答案。","target":"西瓜","meta":{"family":"synthetic"}}

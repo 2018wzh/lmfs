@@ -1,0 +1,664 @@
+{
+  "job": "W8-V2-E",
+  "status": "DONE",
+  "winner_merged": "runs/w8_v2_clean_lr8e5/merged_ep2_s050",
+  "winner_points": 74.46,
+  "runner_up_merged": "runs/w8_v2_clean_lr8e5/merged_ep2_s080",
+  "runner_up_points": 73.75,
+  "kept_merged_dirs_remote": [
+    "runs/w8_v2_clean_lr8e5/merged_ep2_s050",
+    "runs/w8_v2_clean_lr8e5/merged_ep2_s080"
+  ],
+  "deleted_merged_dirs_remote": [
+    "merged_ep2_s065",
+    "merged_ep1_s065",
+    "merged_ep15_s065"
+  ],
+  "gpu_4_5_final_mib": [
+    2,
+    2
+  ],
+  "train_verification": {
+    "step": 2382,
+    "epoch": 2,
+    "lr": 8e-05,
+    "module_count": 200,
+    "trainable_params": 243793920,
+    "rank0_after": "4f35bccd6b7e5e65c0e11f76bd2931eaf26fada30dca6d51f1154989fcf92fdb",
+    "rank1_after": "4f35bccd6b7e5e65c0e11f76bd2931eaf26fada30dca6d51f1154989fcf92fdb",
+    "after_match": true,
+    "vision_grad_modules": [],
+    "fast_path_available": true,
+    "checkpoints_verified": [
+      "checkpoint-epoch-000001",
+      "checkpoint-step-000001788",
+      "checkpoint-epoch-000002"
+    ]
+  },
+  "merge_verification": {
+    "merge_ep15_s065": {
+      "scale": 0.65,
+      "scaled_modules": 200,
+      "residual_lora": [],
+      "B_C_max_abs_logit_diff": 0.0,
+      "B_C_argmax_rate": 1.0,
+      "A_C_max_abs_logit_diff": 0.3125,
+      "A_C_argmax_rate": 1.0,
+      "error_msgs": []
+    },
+    "merge_ep1_s065": {
+      "scale": 0.65,
+      "scaled_modules": 200,
+      "residual_lora": [],
+      "B_C_max_abs_logit_diff": 0.0,
+      "B_C_argmax_rate": 1.0,
+      "A_C_max_abs_logit_diff": 0.1875,
+      "A_C_argmax_rate": 1.0,
+      "error_msgs": []
+    },
+    "merge_ep2_s050": {
+      "scale": 0.5,
+      "scaled_modules": 200,
+      "residual_lora": [],
+      "B_C_max_abs_logit_diff": 0.0,
+      "B_C_argmax_rate": 1.0,
+      "A_C_max_abs_logit_diff": 0.21875,
+      "A_C_argmax_rate": 1.0,
+      "error_msgs": []
+    },
+    "merge_ep2_s065": {
+      "scale": 0.65,
+      "scaled_modules": 200,
+      "residual_lora": [],
+      "B_C_max_abs_logit_diff": 0.0,
+      "B_C_argmax_rate": 1.0,
+      "A_C_max_abs_logit_diff": 0.25,
+      "A_C_argmax_rate": 1.0,
+      "error_msgs": []
+    },
+    "merge_ep2_s080": {
+      "scale": 0.8,
+      "scaled_modules": 200,
+      "residual_lora": [],
+      "B_C_max_abs_logit_diff": 0.0,
+      "B_C_argmax_rate": 1.0,
+      "A_C_max_abs_logit_diff": 0.21875,
+      "A_C_argmax_rate": 1.0,
+      "error_msgs": []
+    }
+  },
+  "w8_v2_evals": [
+    {
+      "name": "eval_ep15_s065",
+      "final_points": 70.89,
+      "fast_points": 66.96,
+      "final_accuracy": 0.426,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 40,
+          "fast": 40,
+          "pts": 21.43
+        },
+        "cast": {
+          "final": 23,
+          "fast": 23,
+          "pts": 12.32
+        },
+        "math": {
+          "final": 24,
+          "fast": 15,
+          "pts": 8.57
+        },
+        "poem": {
+          "final": 24,
+          "fast": 23,
+          "pts": 8.57
+        },
+        "picture": {
+          "final": 22,
+          "fast": 22,
+          "pts": 7.86
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 10,
+          "fast": 9,
+          "pts": 3.57
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 34,
+      "cast_hiconf_08_err": 5,
+      "cast_hiconf_08_tot": 16,
+      "code_hits_set_pos": 0,
+      "rescued": 15,
+      "regressed": 4
+    },
+    {
+      "name": "eval_ep1_s065",
+      "final_points": 66.96,
+      "fast_points": 63.04,
+      "final_accuracy": 0.398,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 40,
+          "fast": 40,
+          "pts": 21.43
+        },
+        "cast": {
+          "final": 23,
+          "fast": 23,
+          "pts": 12.32
+        },
+        "math": {
+          "final": 22,
+          "fast": 14,
+          "pts": 7.86
+        },
+        "poem": {
+          "final": 13,
+          "fast": 12,
+          "pts": 4.64
+        },
+        "picture": {
+          "final": 22,
+          "fast": 22,
+          "pts": 7.86
+        },
+        "riddle": {
+          "final": 27,
+          "fast": 27,
+          "pts": 9.64
+        },
+        "arc": {
+          "final": 9,
+          "fast": 7,
+          "pts": 3.21
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 35,
+      "cast_hiconf_08_err": 0,
+      "cast_hiconf_08_tot": 9,
+      "code_hits_set_pos": 0,
+      "rescued": 14,
+      "regressed": 3
+    },
+    {
+      "name": "eval_ep2_s050",
+      "final_points": 74.46,
+      "fast_points": 69.46,
+      "final_accuracy": 0.4464,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 43,
+          "fast": 43,
+          "pts": 23.04
+        },
+        "cast": {
+          "final": 24,
+          "fast": 24,
+          "pts": 12.86
+        },
+        "math": {
+          "final": 27,
+          "fast": 18,
+          "pts": 9.64
+        },
+        "poem": {
+          "final": 23,
+          "fast": 21,
+          "pts": 8.21
+        },
+        "picture": {
+          "final": 25,
+          "fast": 25,
+          "pts": 8.93
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 9,
+          "fast": 6,
+          "pts": 3.21
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 35,
+      "cast_hiconf_08_err": 3,
+      "cast_hiconf_08_tot": 15,
+      "code_hits_set_pos": 0,
+      "rescued": 19,
+      "regressed": 5
+    },
+    {
+      "name": "eval_ep2_s065",
+      "final_points": 72.5,
+      "fast_points": 69.64,
+      "final_accuracy": 0.4337,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 41,
+          "fast": 41,
+          "pts": 21.96
+        },
+        "cast": {
+          "final": 25,
+          "fast": 25,
+          "pts": 13.39
+        },
+        "math": {
+          "final": 22,
+          "fast": 18,
+          "pts": 7.86
+        },
+        "poem": {
+          "final": 27,
+          "fast": 24,
+          "pts": 9.64
+        },
+        "picture": {
+          "final": 22,
+          "fast": 22,
+          "pts": 7.86
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 9,
+          "fast": 8,
+          "pts": 3.21
+        },
+        "object": {
+          "final": 2,
+          "fast": 2,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 34,
+      "cast_hiconf_08_err": 8,
+      "cast_hiconf_08_tot": 21,
+      "code_hits_set_pos": 0,
+      "rescued": 14,
+      "regressed": 6
+    },
+    {
+      "name": "eval_ep2_s080",
+      "final_points": 73.75,
+      "fast_points": 70.71,
+      "final_accuracy": 0.4464,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 39,
+          "fast": 38,
+          "pts": 20.89
+        },
+        "cast": {
+          "final": 24,
+          "fast": 24,
+          "pts": 12.86
+        },
+        "math": {
+          "final": 22,
+          "fast": 16,
+          "pts": 7.86
+        },
+        "poem": {
+          "final": 33,
+          "fast": 33,
+          "pts": 11.79
+        },
+        "picture": {
+          "final": 21,
+          "fast": 21,
+          "pts": 7.5
+        },
+        "riddle": {
+          "final": 25,
+          "fast": 25,
+          "pts": 8.93
+        },
+        "arc": {
+          "final": 11,
+          "fast": 10,
+          "pts": 3.93
+        },
+        "object": {
+          "final": 0,
+          "fast": 0,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 31,
+      "cast_hiconf_08_err": 8,
+      "cast_hiconf_08_tot": 23,
+      "code_hits_set_pos": 0,
+      "rescued": 13,
+      "regressed": 5
+    }
+  ],
+  "w7b_arc_ep2_s050": {
+    "split": "dev",
+    "total_questions": 56,
+    "arms": {
+      "A_ep2_fast": {
+        "correct": 6,
+        "accuracy": 0.10714285714285714
+      },
+      "B_ep2_final": {
+        "correct": 9,
+        "accuracy": 0.16071428571428573
+      },
+      "C_3way_diverse_search": {
+        "correct": 9,
+        "accuracy": 0.16071428571428573,
+        "pure_search_correct": 4,
+        "vs_ep2_fast": {
+          "rescues": 3,
+          "regressions": 0,
+          "net": 3
+        },
+        "vs_ep2_final": {
+          "rescues": 0,
+          "regressions": 0,
+          "net": 0
+        },
+        "p50_ms": 739.29,
+        "p95_ms": 1572.15
+      },
+      "D_C_plus_progressive_d4": {
+        "correct": 11,
+        "accuracy": 0.19642857142857142,
+        "pure_d_correct": 11,
+        "vs_ep2_fast": {
+          "rescues": 5,
+          "regressions": 0,
+          "net": 5
+        },
+        "vs_ep2_final": {
+          "rescues": 2,
+          "regressions": 0,
+          "net": 2
+        },
+        "vs_C": {
+          "rescues": 2,
+          "regressions": 0,
+          "net": 2
+        },
+        "p50_ms": 2528.85,
+        "p95_ms": 11888.89,
+        "d4_invoked_count": 52
+      }
+    },
+    "diversity_and_verification": {
+      "r5_baseline_dup_rate": 0.6923,
+      "raw_program_count": 168,
+      "raw_unique_program_count_sum": 162,
+      "raw_dup_rate_token_slot": 0.0357,
+      "raw_pairwise_dup_rate": 0.0417,
+      "questions_with_any_raw_dup": 5,
+      "questions_with_any_raw_dup_rate": 0.0893,
+      "mean_unique_ast_per_question": 2.8571,
+      "valid_ast_program_rate": 0.9881,
+      "program_full_train_pass_count": 8,
+      "program_full_train_pass_rate": 0.0476,
+      "question_any_pass_count": 4,
+      "question_any_pass_rate": 0.0714,
+      "mean_test_output_clusters_when_passing": 1,
+      "multi_cluster_questions": 0
+    },
+    "model": "runs/w8_v2_clean_lr8e5/merged_ep2_s050",
+    "server_startup_s": 43.2,
+    "total_requests": 716,
+    "bench_elapsed_s": 264.75,
+    "final_gpu_mib": 2
+  },
+  "w7b_arc_v1_ref": {
+    "split": "dev",
+    "total_questions": 56,
+    "arms": {
+      "A_ep2_fast": {
+        "correct": 7,
+        "accuracy": 0.125
+      },
+      "B_ep2_final": {
+        "correct": 10,
+        "accuracy": 0.17857142857142858
+      },
+      "C_3way_diverse_search": {
+        "correct": 9,
+        "accuracy": 0.16071428571428573,
+        "pure_search_correct": 3,
+        "vs_ep2_fast": {
+          "rescues": 2,
+          "regressions": 0,
+          "net": 2
+        },
+        "vs_ep2_final": {
+          "rescues": 0,
+          "regressions": 1,
+          "net": -1
+        },
+        "p50_ms": 1305.23,
+        "p95_ms": 1902.49
+      },
+      "D_C_plus_progressive_d4": {
+        "correct": 10,
+        "accuracy": 0.17857142857142858,
+        "pure_d_correct": 10,
+        "vs_ep2_fast": {
+          "rescues": 4,
+          "regressions": 1,
+          "net": 3
+        },
+        "vs_ep2_final": {
+          "rescues": 1,
+          "regressions": 1,
+          "net": 0
+        },
+        "vs_C": {
+          "rescues": 2,
+          "regressions": 1,
+          "net": 1
+        },
+        "p50_ms": 3155.77,
+        "p95_ms": 12221.14,
+        "d4_invoked_count": 53
+      }
+    },
+    "diversity_and_verification": {
+      "r5_baseline_dup_rate": 0.6923,
+      "raw_program_count": 168,
+      "raw_unique_program_count_sum": 157,
+      "raw_dup_rate_token_slot": 0.0655,
+      "raw_pairwise_dup_rate": 0.0714,
+      "questions_with_any_raw_dup": 10,
+      "questions_with_any_raw_dup_rate": 0.1786,
+      "mean_unique_ast_per_question": 2.6071,
+      "valid_ast_program_rate": 0.9286,
+      "program_full_train_pass_count": 5,
+      "program_full_train_pass_rate": 0.0298,
+      "question_any_pass_count": 3,
+      "question_any_pass_rate": 0.0536,
+      "mean_test_output_clusters_when_passing": 1,
+      "multi_cluster_questions": 0
+    },
+    "model": "runs/w6_v1_r128/merged_epoch2",
+    "server_startup_s": 40.16,
+    "total_requests": 738,
+    "bench_elapsed_s": 312.01,
+    "final_gpu_mib": 2
+  },
+  "cast_controls_ep2_s050": {
+    "original_2tile": {
+      "correct": 24,
+      "accuracy": 0.4286,
+      "mean_top1_prob": 0.604,
+      "letter_hist": {
+        "A": 7,
+        "B": 8,
+        "C": 11,
+        "D": 6,
+        "E": 6,
+        "F": 6,
+        "G": 4,
+        "H": 4,
+        "I": 4
+      }
+    },
+    "control1_option_shuffle": {
+      "correct": 27,
+      "accuracy": 0.4821,
+      "mean_top1_prob": 0.6143,
+      "character_consistency_count": 46,
+      "character_consistency_rate": 0.8214,
+      "letter_hist": {
+        "A": 5,
+        "B": 5,
+        "C": 4,
+        "D": 7,
+        "E": 7,
+        "F": 6,
+        "G": 6,
+        "H": 8,
+        "I": 8
+      }
+    },
+    "control2_all_blank": {
+      "correct": 7,
+      "accuracy": 0.125,
+      "mean_top1_prob": 0.1804,
+      "letter_hist": {
+        "A": 22,
+        "B": 17,
+        "C": 3,
+        "D": 1,
+        "E": 2,
+        "F": 1,
+        "G": 5,
+        "H": 5
+      }
+    },
+    "control3_swapped_wrong_image": {
+      "correct": 2,
+      "accuracy": 0.0357,
+      "mean_top1_prob": 0.4596,
+      "letter_hist": {
+        "A": 7,
+        "B": 7,
+        "C": 7,
+        "D": 7,
+        "E": 3,
+        "F": 9,
+        "G": 4,
+        "H": 6,
+        "I": 6
+      }
+    }
+  },
+  "cast_controls_v1_ref": {
+    "original_2tile": {
+      "correct": 17,
+      "accuracy": 0.3036,
+      "mean_top1_prob": 0.7239,
+      "letter_hist": {
+        "A": 5,
+        "B": 3,
+        "C": 11,
+        "D": 9,
+        "E": 3,
+        "F": 4,
+        "G": 8,
+        "H": 6,
+        "I": 7
+      }
+    },
+    "control1_option_shuffle": {
+      "correct": 18,
+      "accuracy": 0.3214,
+      "mean_top1_prob": 0.7545,
+      "character_consistency_count": 46,
+      "character_consistency_rate": 0.8214,
+      "letter_hist": {
+        "A": 4,
+        "B": 3,
+        "C": 8,
+        "D": 9,
+        "E": 7,
+        "F": 5,
+        "G": 6,
+        "H": 9,
+        "I": 5
+      }
+    },
+    "control2_all_blank": {
+      "correct": 4,
+      "accuracy": 0.0714,
+      "mean_top1_prob": 0.2622,
+      "letter_hist": {
+        "A": 9,
+        "B": 7,
+        "C": 8,
+        "D": 3,
+        "E": 6,
+        "F": 2,
+        "G": 10,
+        "H": 10,
+        "I": 1
+      }
+    },
+    "control3_swapped_wrong_image": {
+      "correct": 2,
+      "accuracy": 0.0357,
+      "mean_top1_prob": 0.6266,
+      "letter_hist": {
+        "A": 9,
+        "B": 6,
+        "C": 9,
+        "D": 8,
+        "E": 4,
+        "F": 4,
+        "G": 4,
+        "H": 7,
+        "I": 5
+      }
+    }
+  }
+}

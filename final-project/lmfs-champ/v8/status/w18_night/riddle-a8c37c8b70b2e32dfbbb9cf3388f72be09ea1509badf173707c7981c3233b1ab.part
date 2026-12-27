@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上班族每天必用，敲敲打打不停歇，一桌一物一世界，按键如雨字成河。（打一办公室物品）\n只输出最简答案。","target":"电脑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小座位靠背高，一坐就是一整天，转来转去随你意，四脚稳稳在地上。（打一物品）\n只输出最简答案。","target":"办公椅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方正正一扇窗，透进阳光不透墙，推开可见外面景，关上隔音又挡凉。（打一建筑部件）\n只输出最简答案。","target":"窗户","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n薄薄一片夹书页，红黄蓝绿各不同，贴满墙面记事项，撕下不留半点痕。（打一办公用品）\n只输出最简答案。","target":"便利贴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n肚里装满白花纸，一张一张吐出来，打印复印全靠它，安静立在角落里。（打一机器）\n只输出最简答案。","target":"打印机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆口方身立桌上，喝口热水暖肠胃，盖子一拧不漏水，天天陪你到下班。（打一物品）\n只输出最简答案。","target":"保温杯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一物随身不离身，开会记录全靠它，笔尖划过留痕迹，翻页可见新天地。（打一物品）\n只输出最简答案。","target":"笔记本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n墙上挂着小圆盘，滴答滴答走不停，抬头一看知时刻，迟到早退都怪它。（打一物品）\n只输出最简答案。","target":"挂钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一排排站成行，格子里藏秘密，伸手翻找资料片，归位才能不慌张。（打一办公家具）\n只输出最简答案。","target":"文件柜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有口无言坐桌边，装钉装订样样全，轻轻一按纸张合，小小身材力气大。（打一办公用品）\n只输出最简答案。","target":"订书机","meta":{"family":"synthetic"}}

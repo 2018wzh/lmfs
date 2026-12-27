@@ -1,0 +1,180 @@
+{
+  "files": 6,
+  "events": {
+    "connected": 6,
+    "snapshot": 973,
+    "sent": 371,
+    "context": 371,
+    "model_begin": 507,
+    "model_end": 507,
+    "candidate": 305,
+    "arc_budget": 12,
+    "arc_rules": 12,
+    "verification": 215,
+    "buzz_rule": 96,
+    "protocol_notice": 48,
+    "purged": 229,
+    "picture_check": 30,
+    "excluded": 14,
+    "help_rule": 101,
+    "decision": 164,
+    "poem_recall": 9,
+    "check": 83,
+    "math_branch": 48,
+    "math_selection": 12,
+    "pick_rule": 7,
+    "superseded": 133,
+    "cast_refresh": 11,
+    "closed": 6,
+    "sealed": 6
+  },
+  "kinds": {
+    "arc": {
+      "sent_received": 12,
+      "calls": 12,
+      "ok": 12,
+      "output_tokens": 418,
+      "completed_text": 12,
+      "candidate_recorded": 24,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6
+    },
+    "picture": {
+      "sent_received": 12,
+      "calls": 38,
+      "ok": 38,
+      "output_tokens": 123,
+      "completed_text": 30,
+      "candidate_recorded": 27,
+      "verify_ranked": 13,
+      "sent_buzz": 12,
+      "decisions": 8,
+      "sent_answer": 8,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 1,
+      "sent_help": 1
+    },
+    "poem": {
+      "sent_received": 12,
+      "calls": 46,
+      "ok": 46,
+      "output_tokens": 1106,
+      "completed_text": 46,
+      "candidate_recorded": 18,
+      "verify_no_candidate": 9,
+      "sent_buzz": 12,
+      "verify_ranked": 6,
+      "decisions": 6,
+      "sent_answer": 6,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 0
+    },
+    "riddle": {
+      "sent_received": 12,
+      "calls": 14,
+      "ok": 14,
+      "output_tokens": 36,
+      "completed_text": 14,
+      "candidate_recorded": 14,
+      "sent_buzz": 12,
+      "decisions": 8,
+      "sent_answer": 8,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 0
+    },
+    "math": {
+      "sent_received": 12,
+      "calls": 64,
+      "ok": 64,
+      "output_tokens": 2944,
+      "completed_text": 60,
+      "candidate_recorded": 28,
+      "checks": 41,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 7,
+      "sent_answer": 7,
+      "has_same_generation_fast": 7,
+      "changed_from_fast": 0,
+      "sent_help": 3,
+      "verify_no_candidate": 4
+    },
+    "code": {
+      "sent_received": 12,
+      "calls": 120,
+      "ok": 120,
+      "output_tokens": 5306,
+      "completed_text": 120,
+      "candidate_recorded": 24,
+      "checks": 42,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6,
+      "submitted_after_over_ten_calls": 0,
+      "submitted_after_exactly_nineteen_calls": 0,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 0
+    },
+    "cast": {
+      "sent_received": 12,
+      "calls": 69,
+      "ok": 69,
+      "candidate_recorded": 42,
+      "verify_ranked": 19,
+      "sent_buzz": 12,
+      "sent_pick": 7,
+      "sent_help": 4,
+      "decisions": 7,
+      "sent_answer": 7
+    },
+    "object": {
+      "sent_received": 12,
+      "calls": 144,
+      "ok": 144,
+      "output_tokens": 998,
+      "completed_text": 144,
+      "candidate_recorded": 128,
+      "verify_no_candidate": 128,
+      "sent_buzz": 12,
+      "decisions": 116,
+      "sent_ask": 104,
+      "in_final_two": 10,
+      "guesses_in_final_two": 10,
+      "turn_counts_consistent": 116,
+      "sent_answer": 12
+    }
+  },
+  "submitted_sources": {
+    "picture": {
+      "picture_reguess": 1,
+      "picture_alt_review": 7
+    },
+    "poem": {
+      "verse_title": 3,
+      "poem_fast": 3
+    },
+    "riddle": {
+      "riddle_fast": 8
+    },
+    "math": {
+      "math_multi_calc:fast_plus_multi_calc_agree": 3,
+      "math_choice_fast": 4
+    },
+    "cast": {
+      "cast_verify_excluded_rerank": 7
+    },
+    "object": {
+      "object_ask_adaptive_ef": 104,
+      "object_answer_adaptive_ef": 12
+    },
+    "arc": {
+      "arc_cpu_solver": 6
+    },
+    "code": {
+      "code_fast": 6
+    }
+  }
+}

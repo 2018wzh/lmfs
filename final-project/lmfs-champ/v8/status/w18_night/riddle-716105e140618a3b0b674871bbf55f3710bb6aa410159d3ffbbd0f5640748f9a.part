@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n古代市集卖油郎，担中两个口，一口出油一口收，猜一物\n只输出最简答案。","target":"漏斗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集茶摊烧水壶，肚里翻波浪，嘴上冒白气，猜一物\n只输出最简答案。","target":"茶壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n集市布摊一把尺，量布不弯身，刻痕记长短，猜一物\n只输出最简答案。","target":"尺子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集首饰摊前照，圆圆镜面晃，人面在里面，猜一物\n只输出最简答案。","target":"铜镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集货郎背箱走，箱中百样货，摇响小鼓招客来，猜一物\n只输出最简答案。","target":"拨浪鼓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集剃头挑子旁，一刀两头忙，剃发又刮须，猜一物\n只输出最简答案。","target":"剃刀","meta":{"family":"synthetic"}}

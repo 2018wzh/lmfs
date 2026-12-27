@@ -1,0 +1,16 @@
+{
+  "compact": {
+    "dataset": "14bfc9aa678f4fa03802375eac19e1c7833a00076370b3245d567eb4d5ba5c64",
+    "examples": 768,
+    "supervised": 26103,
+    "math_supervised": 2591,
+    "max_length": 1056
+  },
+  "qwen4": {
+    "dataset": "44a64110a2f0d0ba280ad623780f8b800eaf42a95ca429aff7d1fd7ae6e121a4",
+    "examples": 768,
+    "supervised": 29860,
+    "math_supervised": 6348,
+    "max_length": 1056
+  }
+}

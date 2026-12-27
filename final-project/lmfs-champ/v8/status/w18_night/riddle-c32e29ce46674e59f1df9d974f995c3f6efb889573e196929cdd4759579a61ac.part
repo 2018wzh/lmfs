@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爸爸看球赛时最怕突然断电，家里的电视屏幕会变成什么？猜一个电器故障。\n只输出最简答案。","target":"黑屏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈洗完衣服晾在阳台，风一吹最怕什么把衣服带走？猜一种天气现象。\n只输出最简答案。","target":"大风","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n弟弟在客厅跑来跑去，最怕脚下一滑踩到什么？猜一件家居物品。\n只输出最简答案。","target":"地毯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n奶奶在厨房切菜，菜刀最怕碰到什么会发出叮当声？猜一种餐具。\n只输出最简答案。","target":"铁勺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里冰箱门没关紧，里面最怕什么偷偷溜出来？猜一种现象。\n只输出最简答案。","target":"冷气","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n哥哥在书房写作业，最怕台灯突然不亮，猜一个照明问题。\n只输出最简答案。","target":"停电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈在卫生间洗澡，最怕水龙头突然变凉，猜一种供水问题。\n只输出最简答案。","target":"冷水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爸爸在阳台浇花，最怕花盆底下漏出什么弄脏地板？猜一种东西。\n只输出最简答案。","target":"漏水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n全家吃晚饭时，最怕汤勺碰到碗沿发出什么声音？猜一个拟声词。\n只输出最简答案。","target":"叮当","meta":{"family":"synthetic"}}

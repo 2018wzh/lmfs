@@ -1,0 +1,967 @@
+{
+  "adapter_scale": 1.0,
+  "scaled_modules": 0,
+  "base": {
+    "files": {
+      "LICENSE": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "README.md": "76ead24ea3de5a52610c755ffa0b6e7cb51e3c413f124a3776bc6f16b694474e",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "model.safetensors-00001-of-00002.safetensors": "df547074dce70532a0493e5433152bd17a65efb89088cfabc2e7e2371a93d712",
+      "model.safetensors-00002-of-00002.safetensors": "590fbaac095dd31db886c322d9d2f7df47777966391acf306ddddc3e4e3a15ef",
+      "model.safetensors.index.json": "eae340074abb0a5f31a6621f7ae8e8248a7c1790df04a722c4e4b70c2a6d1dbb",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "tokenizer.json": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+      "tokenizer_config.json": "3891e840d7dc5fca0af33d3a25083a735e36fe06214e3f707024820cb6b9f89c",
+      "video_preprocessor_config.json": "d039cd7d88b3502a99edd455496b75b44ecf7dd3b3669748bafac37e6cecc085",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    },
+    "sha256": "da4bbc5f598b1dea23154acd4ef22462cc6c347b19126237837cb4f0ea59960c"
+  },
+  "adapter": {
+    "files": {
+      "README.md": "a884d0f59fafbc0ee669a0d98880b35ccc5caa05975c29de3bd8c14f8f3cf607",
+      "adapter_config.json": "25378707a985b7477f03b312a582aa5c27a0d78853bf9d0573423b622993fa7b",
+      "adapter_model.safetensors": "c37aed3d45d0672392775138baa13d3cac258866bc0f23d6071864366be1f354",
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "processor_config.json": "d601e2fe0de1bc11852de3aa843f01a1677ca84f4dc743916c9ce4b8d30fb384",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "4f68e7b51b5d303c21b40bb94d2a54a1183cd242156214a8e040679c4351d66b"
+    },
+    "sha256": "b57a73963dd976fdd81e4987589e5f73451846c4830b28d8d233c2caf088e52d"
+  },
+  "merged": {
+    "files": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "dcb113295094ee2a38bb9758322454ab4938901c045164a1c17e67082df71d52",
+      "generation_config.json": "eda6aa8b0fbde9fbe38c044c6ba3c2890d4a9aad3cdd348da5ffe0ff0f91df09",
+      "model.safetensors": "5a52b9ed1681a335732239f7fd2d24b35eaf7ed870ea8dcb171d9354bb14d896",
+      "processor_config.json": "d601e2fe0de1bc11852de3aa843f01a1677ca84f4dc743916c9ce4b8d30fb384",
+      "tokenizer.json": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+      "tokenizer_config.json": "4f68e7b51b5d303c21b40bb94d2a54a1183cd242156214a8e040679c4351d66b"
+    },
+    "sha256": "718e1fe8c7b3836ef154b38debe0a109ace88564a18fa689676174a6d029184a"
+  },
+  "loading_info": {
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "mismatched_keys": [],
+    "error_msgs": []
+  },
+  "canonical_keys": {
+    "renamed_visual_keys": 297,
+    "missing": [
+      "mtp.fc.weight",
+      "mtp.layers.0.input_layernorm.weight",
+      "mtp.layers.0.mlp.down_proj.weight",
+      "mtp.layers.0.mlp.gate_proj.weight",
+      "mtp.layers.0.mlp.up_proj.weight",
+      "mtp.layers.0.post_attention_layernorm.weight",
+      "mtp.layers.0.self_attn.k_norm.weight",
+      "mtp.layers.0.self_attn.k_proj.weight",
+      "mtp.layers.0.self_attn.o_proj.weight",
+      "mtp.layers.0.self_attn.q_norm.weight",
+      "mtp.layers.0.self_attn.q_proj.weight",
+      "mtp.layers.0.self_attn.v_proj.weight",
+      "mtp.norm.weight",
+      "mtp.pre_fc_norm_embedding.weight",
+      "mtp.pre_fc_norm_hidden.weight"
+    ],
+    "extra": []
+  },
+  "residual_lora": [],
+  "comparison": {
+    "fixtures": [
+      {
+        "kind": "code",
+        "max_difference_token": 713,
+        "causal_position": 18,
+        "max_probability_difference_token": 16,
+        "max_probability_difference_position": 16,
+        "original_top_ids": [
+          4406,
+          8901
+        ],
+        "original_top_probs": [
+          0.5267370939254761,
+          0.10372068732976913
+        ],
+        "original_margin": 0.42301639914512634,
+        "target_token": 4406,
+        "target_probability_before": 0.5267370939254761,
+        "target_probability_after": 0.4998270869255066,
+        "target_probability_delta": -0.026910006999969482,
+        "max_abs_logit_diff": 0.28125,
+        "max_abs_prob_diff": 0.0522027313709259,
+        "argmax_matches": 10,
+        "positions": 10
+      },
+      {
+        "kind": "arc",
+        "max_difference_token": 96490,
+        "causal_position": 17,
+        "max_probability_difference_token": 169614,
+        "max_probability_difference_position": 17,
+        "original_top_ids": [
+          169614,
+          17044
+        ],
+        "original_top_probs": [
+          0.3113858997821808,
+          0.14708827435970306
+        ],
+        "original_margin": 0.16429762542247772,
+        "target_token": 17,
+        "target_probability_before": 0.11455247551202774,
+        "target_probability_after": 0.12212546914815903,
+        "target_probability_delta": 0.007572993636131287,
+        "max_abs_logit_diff": 0.1875,
+        "max_abs_prob_diff": 0.01842212677001953,
+        "argmax_matches": 3,
+        "positions": 3
+      },
+      {
+        "kind": "poem",
+        "max_difference_token": 271,
+        "causal_position": 15,
+        "max_probability_difference_token": 96192,
+        "max_probability_difference_position": 13,
+        "original_top_ids": [
+          248044,
+          97761
+        ],
+        "original_top_probs": [
+          0.8344095349311829,
+          0.014356808736920357
+        ],
+        "original_margin": 0.8200527429580688,
+        "target_token": 248044,
+        "target_probability_before": 0.8344095349311829,
+        "target_probability_after": 0.8344923853874207,
+        "target_probability_delta": 8.285045623779297e-05,
+        "max_abs_logit_diff": 0.25,
+        "max_abs_prob_diff": 0.020736396312713623,
+        "argmax_matches": 3,
+        "positions": 3
+      },
+      {
+        "kind": "riddle",
+        "max_difference_token": 103125,
+        "causal_position": 14,
+        "max_probability_difference_token": 102149,
+        "max_probability_difference_position": 13,
+        "original_top_ids": [
+          248044,
+          96348
+        ],
+        "original_top_probs": [
+          0.9989585876464844,
+          0.00026098647504113615
+        ],
+        "original_margin": 0.9986975789070129,
+        "target_token": 248044,
+        "target_probability_before": 0.9989585876464844,
+        "target_probability_after": 0.9989665746688843,
+        "target_probability_delta": 7.987022399902344e-06,
+        "max_abs_logit_diff": 0.19921875,
+        "max_abs_prob_diff": 0.00019001192413270473,
+        "argmax_matches": 2,
+        "positions": 2
+      },
+      {
+        "kind": "object",
+        "max_difference_token": 108022,
+        "causal_position": 13,
+        "max_probability_difference_token": 32,
+        "max_probability_difference_position": 13,
+        "original_top_ids": [
+          9405,
+          33
+        ],
+        "original_top_probs": [
+          0.1132272332906723,
+          0.09992267936468124
+        ],
+        "original_margin": 0.013304553925991058,
+        "target_token": 128263,
+        "target_probability_before": 0.011934062466025352,
+        "target_probability_after": 0.011906683444976807,
+        "target_probability_delta": -2.7379021048545837e-05,
+        "max_abs_logit_diff": 0.21875,
+        "max_abs_prob_diff": 0.007711324840784073,
+        "argmax_matches": 2,
+        "positions": 2
+      },
+      {
+        "kind": "picture",
+        "max_difference_token": 23400,
+        "causal_position": 80,
+        "max_probability_difference_token": 96469,
+        "max_probability_difference_position": 79,
+        "original_top_ids": [
+          248044,
+          125872
+        ],
+        "original_top_probs": [
+          0.9999978542327881,
+          4.181179917850386e-07
+        ],
+        "original_margin": 0.9999974370002747,
+        "target_token": 248044,
+        "target_probability_before": 0.9999978542327881,
+        "target_probability_after": 0.999997615814209,
+        "target_probability_delta": -2.384185791015625e-07,
+        "max_abs_logit_diff": 0.15625,
+        "max_abs_prob_diff": 0.03091639280319214,
+        "argmax_matches": 2,
+        "positions": 2
+      },
+      {
+        "kind": "cast",
+        "max_difference_token": 54150,
+        "causal_position": 83,
+        "max_probability_difference_token": 64,
+        "max_probability_difference_position": 83,
+        "original_top_ids": [
+          32,
+          33
+        ],
+        "original_top_probs": [
+          0.9943423271179199,
+          0.0021751150488853455
+        ],
+        "original_margin": 0.9921672344207764,
+        "target_token": 32,
+        "target_probability_before": 0.9943423271179199,
+        "target_probability_after": 0.9943432807922363,
+        "target_probability_delta": 9.5367431640625e-07,
+        "max_abs_logit_diff": 0.1875,
+        "max_abs_prob_diff": 1.2919426808366552e-06,
+        "argmax_matches": 1,
+        "positions": 1
+      },
+      {
+        "kind": "math",
+        "max_difference_token": 2,
+        "causal_position": 90,
+        "max_probability_difference_token": 33,
+        "max_probability_difference_position": 90,
+        "original_top_ids": [
+          32,
+          35
+        ],
+        "original_top_probs": [
+          0.5627020597457886,
+          0.3412960469722748
+        ],
+        "original_margin": 0.2214060127735138,
+        "target_token": 33,
+        "target_probability_before": 0.03174547851085663,
+        "target_probability_after": 0.028129272162914276,
+        "target_probability_delta": -0.0036162063479423523,
+        "max_abs_logit_diff": 0.125,
+        "max_abs_prob_diff": 0.0036162063479423523,
+        "argmax_matches": 1,
+        "positions": 1
+      },
+      {
+        "kind": "cast",
+        "max_difference_token": 17,
+        "causal_position": 81,
+        "max_probability_difference_token": 17,
+        "max_probability_difference_position": 81,
+        "original_top_ids": [
+          16,
+          24
+        ],
+        "original_top_probs": [
+          0.5459917783737183,
+          0.2008591592311859
+        ],
+        "original_margin": 0.34513261914253235,
+        "target_token": 20,
+        "target_probability_before": 0.0948791429400444,
+        "target_probability_after": 0.09633767604827881,
+        "target_probability_delta": 0.0014585331082344055,
+        "max_abs_logit_diff": 0.125,
+        "max_abs_prob_diff": 0.00986143946647644,
+        "argmax_matches": 1,
+        "positions": 1
+      }
+    ],
+    "max_abs_logit_diff": 0.28125,
+    "max_abs_prob_diff": 0.0522027313709259,
+    "argmax_rate": 1.0
+  },
+  "stages": {
+    "A_B": {
+      "fixtures": [
+        {
+          "kind": "code",
+          "max_difference_token": 713,
+          "causal_position": 18,
+          "max_probability_difference_token": 16,
+          "max_probability_difference_position": 16,
+          "original_top_ids": [
+            4406,
+            8901
+          ],
+          "original_top_probs": [
+            0.5267370939254761,
+            0.10372068732976913
+          ],
+          "original_margin": 0.42301639914512634,
+          "target_token": 4406,
+          "target_probability_before": 0.5267370939254761,
+          "target_probability_after": 0.4998270869255066,
+          "target_probability_delta": -0.026910006999969482,
+          "max_abs_logit_diff": 0.28125,
+          "max_abs_prob_diff": 0.0522027313709259,
+          "argmax_matches": 10,
+          "positions": 10
+        },
+        {
+          "kind": "arc",
+          "max_difference_token": 96490,
+          "causal_position": 17,
+          "max_probability_difference_token": 169614,
+          "max_probability_difference_position": 17,
+          "original_top_ids": [
+            169614,
+            17044
+          ],
+          "original_top_probs": [
+            0.3113858997821808,
+            0.14708827435970306
+          ],
+          "original_margin": 0.16429762542247772,
+          "target_token": 17,
+          "target_probability_before": 0.11455247551202774,
+          "target_probability_after": 0.12212546914815903,
+          "target_probability_delta": 0.007572993636131287,
+          "max_abs_logit_diff": 0.1875,
+          "max_abs_prob_diff": 0.01842212677001953,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "poem",
+          "max_difference_token": 271,
+          "causal_position": 15,
+          "max_probability_difference_token": 96192,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            248044,
+            97761
+          ],
+          "original_top_probs": [
+            0.8344095349311829,
+            0.014356808736920357
+          ],
+          "original_margin": 0.8200527429580688,
+          "target_token": 248044,
+          "target_probability_before": 0.8344095349311829,
+          "target_probability_after": 0.8344923853874207,
+          "target_probability_delta": 8.285045623779297e-05,
+          "max_abs_logit_diff": 0.25,
+          "max_abs_prob_diff": 0.020736396312713623,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "riddle",
+          "max_difference_token": 103125,
+          "causal_position": 14,
+          "max_probability_difference_token": 102149,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            248044,
+            96348
+          ],
+          "original_top_probs": [
+            0.9989585876464844,
+            0.00026098647504113615
+          ],
+          "original_margin": 0.9986975789070129,
+          "target_token": 248044,
+          "target_probability_before": 0.9989585876464844,
+          "target_probability_after": 0.9989665746688843,
+          "target_probability_delta": 7.987022399902344e-06,
+          "max_abs_logit_diff": 0.19921875,
+          "max_abs_prob_diff": 0.00019001192413270473,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "object",
+          "max_difference_token": 108022,
+          "causal_position": 13,
+          "max_probability_difference_token": 32,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            9405,
+            33
+          ],
+          "original_top_probs": [
+            0.1132272332906723,
+            0.09992267936468124
+          ],
+          "original_margin": 0.013304553925991058,
+          "target_token": 128263,
+          "target_probability_before": 0.011934062466025352,
+          "target_probability_after": 0.011906683444976807,
+          "target_probability_delta": -2.7379021048545837e-05,
+          "max_abs_logit_diff": 0.21875,
+          "max_abs_prob_diff": 0.007711324840784073,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "picture",
+          "max_difference_token": 23400,
+          "causal_position": 80,
+          "max_probability_difference_token": 96469,
+          "max_probability_difference_position": 79,
+          "original_top_ids": [
+            248044,
+            125872
+          ],
+          "original_top_probs": [
+            0.9999978542327881,
+            4.181179917850386e-07
+          ],
+          "original_margin": 0.9999974370002747,
+          "target_token": 248044,
+          "target_probability_before": 0.9999978542327881,
+          "target_probability_after": 0.999997615814209,
+          "target_probability_delta": -2.384185791015625e-07,
+          "max_abs_logit_diff": 0.15625,
+          "max_abs_prob_diff": 0.03091639280319214,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 54150,
+          "causal_position": 83,
+          "max_probability_difference_token": 64,
+          "max_probability_difference_position": 83,
+          "original_top_ids": [
+            32,
+            33
+          ],
+          "original_top_probs": [
+            0.9943423271179199,
+            0.0021751150488853455
+          ],
+          "original_margin": 0.9921672344207764,
+          "target_token": 32,
+          "target_probability_before": 0.9943423271179199,
+          "target_probability_after": 0.9943432807922363,
+          "target_probability_delta": 9.5367431640625e-07,
+          "max_abs_logit_diff": 0.1875,
+          "max_abs_prob_diff": 1.2919426808366552e-06,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "math",
+          "max_difference_token": 2,
+          "causal_position": 90,
+          "max_probability_difference_token": 33,
+          "max_probability_difference_position": 90,
+          "original_top_ids": [
+            32,
+            35
+          ],
+          "original_top_probs": [
+            0.5627020597457886,
+            0.3412960469722748
+          ],
+          "original_margin": 0.2214060127735138,
+          "target_token": 33,
+          "target_probability_before": 0.03174547851085663,
+          "target_probability_after": 0.028129272162914276,
+          "target_probability_delta": -0.0036162063479423523,
+          "max_abs_logit_diff": 0.125,
+          "max_abs_prob_diff": 0.0036162063479423523,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 17,
+          "causal_position": 81,
+          "max_probability_difference_token": 17,
+          "max_probability_difference_position": 81,
+          "original_top_ids": [
+            16,
+            24
+          ],
+          "original_top_probs": [
+            0.5459917783737183,
+            0.2008591592311859
+          ],
+          "original_margin": 0.34513261914253235,
+          "target_token": 20,
+          "target_probability_before": 0.0948791429400444,
+          "target_probability_after": 0.09633767604827881,
+          "target_probability_delta": 0.0014585331082344055,
+          "max_abs_logit_diff": 0.125,
+          "max_abs_prob_diff": 0.00986143946647644,
+          "argmax_matches": 1,
+          "positions": 1
+        }
+      ],
+      "max_abs_logit_diff": 0.28125,
+      "max_abs_prob_diff": 0.0522027313709259,
+      "argmax_rate": 1.0
+    },
+    "B_C": {
+      "fixtures": [
+        {
+          "kind": "code",
+          "max_difference_token": 0,
+          "causal_position": 16,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 16,
+          "original_top_ids": [
+            16,
+            727
+          ],
+          "original_top_probs": [
+            0.4862267076969147,
+            0.2949114143848419
+          ],
+          "original_margin": 0.19131529331207275,
+          "target_token": 727,
+          "target_probability_before": 0.2949114143848419,
+          "target_probability_after": 0.2949114143848419,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 10,
+          "positions": 10
+        },
+        {
+          "kind": "arc",
+          "max_difference_token": 0,
+          "causal_position": 17,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 17,
+          "original_top_ids": [
+            169614,
+            17044
+          ],
+          "original_top_probs": [
+            0.29296377301216125,
+            0.13838627934455872
+          ],
+          "original_margin": 0.15457749366760254,
+          "target_token": 17,
+          "target_probability_before": 0.12212546914815903,
+          "target_probability_after": 0.12212546914815903,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "poem",
+          "max_difference_token": 0,
+          "causal_position": 13,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            96192,
+            96112
+          ],
+          "original_top_probs": [
+            0.7248204350471497,
+            0.020561574026942253
+          ],
+          "original_margin": 0.7042588591575623,
+          "target_token": 95872,
+          "target_probability_before": 0.0017966503510251641,
+          "target_probability_after": 0.0017966503510251641,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "riddle",
+          "max_difference_token": 0,
+          "causal_position": 13,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            17,
+            102149
+          ],
+          "original_top_probs": [
+            0.985991895198822,
+            0.0029480624943971634
+          ],
+          "original_margin": 0.9830438494682312,
+          "target_token": 96053,
+          "target_probability_before": 0.0002742125070653856,
+          "target_probability_after": 0.0002742125070653856,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "object",
+          "max_difference_token": 0,
+          "causal_position": 13,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            9405,
+            33
+          ],
+          "original_top_probs": [
+            0.11296746879816055,
+            0.09365331381559372
+          ],
+          "original_margin": 0.019314154982566833,
+          "target_token": 128263,
+          "target_probability_before": 0.011906683444976807,
+          "target_probability_after": 0.011906683444976807,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "picture",
+          "max_difference_token": 0,
+          "causal_position": 79,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 79,
+          "original_top_ids": [
+            101698,
+            96469
+          ],
+          "original_top_probs": [
+            0.5594862699508667,
+            0.4357283413410187
+          ],
+          "original_margin": 0.12375792860984802,
+          "target_token": 101698,
+          "target_probability_before": 0.5594862699508667,
+          "target_probability_after": 0.5594862699508667,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 0,
+          "causal_position": 83,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 83,
+          "original_top_ids": [
+            32,
+            33
+          ],
+          "original_top_probs": [
+            0.9943432807922363,
+            0.0021751171443611383
+          ],
+          "original_margin": 0.9921681880950928,
+          "target_token": 32,
+          "target_probability_before": 0.9943432807922363,
+          "target_probability_after": 0.9943432807922363,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "math",
+          "max_difference_token": 0,
+          "causal_position": 90,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 90,
+          "original_top_ids": [
+            32,
+            35
+          ],
+          "original_top_probs": [
+            0.5649915337562561,
+            0.34268468618392944
+          ],
+          "original_margin": 0.22230684757232666,
+          "target_token": 33,
+          "target_probability_before": 0.028129272162914276,
+          "target_probability_after": 0.028129272162914276,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 0,
+          "causal_position": 81,
+          "max_probability_difference_token": 0,
+          "max_probability_difference_position": 81,
+          "original_top_ids": [
+            16,
+            24
+          ],
+          "original_top_probs": [
+            0.5543850660324097,
+            0.20394687354564667
+          ],
+          "original_margin": 0.3504381775856018,
+          "target_token": 20,
+          "target_probability_before": 0.09633767604827881,
+          "target_probability_after": 0.09633767604827881,
+          "target_probability_delta": 0.0,
+          "max_abs_logit_diff": 0.0,
+          "max_abs_prob_diff": 0.0,
+          "argmax_matches": 1,
+          "positions": 1
+        }
+      ],
+      "max_abs_logit_diff": 0.0,
+      "max_abs_prob_diff": 0.0,
+      "argmax_rate": 1.0
+    },
+    "A_C": {
+      "fixtures": [
+        {
+          "kind": "code",
+          "max_difference_token": 713,
+          "causal_position": 18,
+          "max_probability_difference_token": 16,
+          "max_probability_difference_position": 16,
+          "original_top_ids": [
+            4406,
+            8901
+          ],
+          "original_top_probs": [
+            0.5267370939254761,
+            0.10372068732976913
+          ],
+          "original_margin": 0.42301639914512634,
+          "target_token": 4406,
+          "target_probability_before": 0.5267370939254761,
+          "target_probability_after": 0.4998270869255066,
+          "target_probability_delta": -0.026910006999969482,
+          "max_abs_logit_diff": 0.28125,
+          "max_abs_prob_diff": 0.0522027313709259,
+          "argmax_matches": 10,
+          "positions": 10
+        },
+        {
+          "kind": "arc",
+          "max_difference_token": 96490,
+          "causal_position": 17,
+          "max_probability_difference_token": 169614,
+          "max_probability_difference_position": 17,
+          "original_top_ids": [
+            169614,
+            17044
+          ],
+          "original_top_probs": [
+            0.3113858997821808,
+            0.14708827435970306
+          ],
+          "original_margin": 0.16429762542247772,
+          "target_token": 17,
+          "target_probability_before": 0.11455247551202774,
+          "target_probability_after": 0.12212546914815903,
+          "target_probability_delta": 0.007572993636131287,
+          "max_abs_logit_diff": 0.1875,
+          "max_abs_prob_diff": 0.01842212677001953,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "poem",
+          "max_difference_token": 271,
+          "causal_position": 15,
+          "max_probability_difference_token": 96192,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            248044,
+            97761
+          ],
+          "original_top_probs": [
+            0.8344095349311829,
+            0.014356808736920357
+          ],
+          "original_margin": 0.8200527429580688,
+          "target_token": 248044,
+          "target_probability_before": 0.8344095349311829,
+          "target_probability_after": 0.8344923853874207,
+          "target_probability_delta": 8.285045623779297e-05,
+          "max_abs_logit_diff": 0.25,
+          "max_abs_prob_diff": 0.020736396312713623,
+          "argmax_matches": 3,
+          "positions": 3
+        },
+        {
+          "kind": "riddle",
+          "max_difference_token": 103125,
+          "causal_position": 14,
+          "max_probability_difference_token": 102149,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            248044,
+            96348
+          ],
+          "original_top_probs": [
+            0.9989585876464844,
+            0.00026098647504113615
+          ],
+          "original_margin": 0.9986975789070129,
+          "target_token": 248044,
+          "target_probability_before": 0.9989585876464844,
+          "target_probability_after": 0.9989665746688843,
+          "target_probability_delta": 7.987022399902344e-06,
+          "max_abs_logit_diff": 0.19921875,
+          "max_abs_prob_diff": 0.00019001192413270473,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "object",
+          "max_difference_token": 108022,
+          "causal_position": 13,
+          "max_probability_difference_token": 32,
+          "max_probability_difference_position": 13,
+          "original_top_ids": [
+            9405,
+            33
+          ],
+          "original_top_probs": [
+            0.1132272332906723,
+            0.09992267936468124
+          ],
+          "original_margin": 0.013304553925991058,
+          "target_token": 128263,
+          "target_probability_before": 0.011934062466025352,
+          "target_probability_after": 0.011906683444976807,
+          "target_probability_delta": -2.7379021048545837e-05,
+          "max_abs_logit_diff": 0.21875,
+          "max_abs_prob_diff": 0.007711324840784073,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "picture",
+          "max_difference_token": 23400,
+          "causal_position": 80,
+          "max_probability_difference_token": 96469,
+          "max_probability_difference_position": 79,
+          "original_top_ids": [
+            248044,
+            125872
+          ],
+          "original_top_probs": [
+            0.9999978542327881,
+            4.181179917850386e-07
+          ],
+          "original_margin": 0.9999974370002747,
+          "target_token": 248044,
+          "target_probability_before": 0.9999978542327881,
+          "target_probability_after": 0.999997615814209,
+          "target_probability_delta": -2.384185791015625e-07,
+          "max_abs_logit_diff": 0.15625,
+          "max_abs_prob_diff": 0.03091639280319214,
+          "argmax_matches": 2,
+          "positions": 2
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 54150,
+          "causal_position": 83,
+          "max_probability_difference_token": 64,
+          "max_probability_difference_position": 83,
+          "original_top_ids": [
+            32,
+            33
+          ],
+          "original_top_probs": [
+            0.9943423271179199,
+            0.0021751150488853455
+          ],
+          "original_margin": 0.9921672344207764,
+          "target_token": 32,
+          "target_probability_before": 0.9943423271179199,
+          "target_probability_after": 0.9943432807922363,
+          "target_probability_delta": 9.5367431640625e-07,
+          "max_abs_logit_diff": 0.1875,
+          "max_abs_prob_diff": 1.2919426808366552e-06,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "math",
+          "max_difference_token": 2,
+          "causal_position": 90,
+          "max_probability_difference_token": 33,
+          "max_probability_difference_position": 90,
+          "original_top_ids": [
+            32,
+            35
+          ],
+          "original_top_probs": [
+            0.5627020597457886,
+            0.3412960469722748
+          ],
+          "original_margin": 0.2214060127735138,
+          "target_token": 33,
+          "target_probability_before": 0.03174547851085663,
+          "target_probability_after": 0.028129272162914276,
+          "target_probability_delta": -0.0036162063479423523,
+          "max_abs_logit_diff": 0.125,
+          "max_abs_prob_diff": 0.0036162063479423523,
+          "argmax_matches": 1,
+          "positions": 1
+        },
+        {
+          "kind": "cast",
+          "max_difference_token": 17,
+          "causal_position": 81,
+          "max_probability_difference_token": 17,
+          "max_probability_difference_position": 81,
+          "original_top_ids": [
+            16,
+            24
+          ],
+          "original_top_probs": [
+            0.5459917783737183,
+            0.2008591592311859
+          ],
+          "original_margin": 0.34513261914253235,
+          "target_token": 20,
+          "target_probability_before": 0.0948791429400444,
+          "target_probability_after": 0.09633767604827881,
+          "target_probability_delta": 0.0014585331082344055,
+          "max_abs_logit_diff": 0.125,
+          "max_abs_prob_diff": 0.00986143946647644,
+          "argmax_matches": 1,
+          "positions": 1
+        }
+      ],
+      "max_abs_logit_diff": 0.28125,
+      "max_abs_prob_diff": 0.0522027313709259,
+      "argmax_rate": 1.0
+    }
+  }
+}

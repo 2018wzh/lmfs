@@ -1,0 +1,1183 @@
+{
+  "scope": "Frozen Dev 28, repeated seeds paired by bank. Combined intervention. No independent test or isolated causal effect.",
+  "weight": "3064e7f22a0dbbb5a3beab3d0ca8a6f04f1f5c5cf36f5231a1a7f21b5fa77ca5",
+  "baseline": 101.875,
+  "candidate": 103.03571428571429,
+  "mean_delta": 1.1607142857142858,
+  "paired95": [
+    -0.7142857142857143,
+    3.125
+  ],
+  "improved": 7,
+  "declined": 5,
+  "stability": {
+    "new_in_both": {
+      "arc": 2,
+      "cast": 1,
+      "math": 1
+    },
+    "lost_both": {
+      "math": 1
+    },
+    "stable_retained": 240,
+    "prior_stable": 244,
+    "lost_any": {
+      "math": 4
+    }
+  },
+  "by_seed": {
+    "vh71_a": {
+      "net": 1.4285714285714286,
+      "paired95": [
+        -0.5357142857142857,
+        3.5714285714285716
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 1,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 0
+        },
+        "math": {
+          "gained": 2,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vh71_b": {
+      "net": 0.8928571428571429,
+      "paired95": [
+        -1.4285714285714286,
+        3.2142857142857144
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 1,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 2,
+          "lost": 3
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 1,
+          "lost": 0
+        }
+      }
+    }
+  },
+  "runs": {
+    "mb_tuning2": {
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "slot": 4,
+      "version": "fix04",
+      "seed": 6101,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1",
+        "V7_CAST_ALT": "1",
+        "V7_POEM_ALT": "1",
+        "V7_RIDDLE_ALT": "1",
+        "V7_MATH_FACTS": "1",
+        "V7_CODE_ALT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 32607,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.502468,
+        "max_sequences": 4,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 101.78571428571429,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15732,
+      "seconds": 352.5954159029643,
+      "primary": {
+        "fast_ms": {
+          "p50": 203.55,
+          "p95": 786.51,
+          "max": 2587.45
+        },
+        "final_ms": {
+          "p50": 392.82,
+          "p95": 4535.88,
+          "max": 6121.72
+        },
+        "correct": 246,
+        "empty": 0,
+        "changed": 58,
+        "requests": 1889
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 275.51,
+            "p95": 413.06,
+            "max": 436.26
+          },
+          "final_ms": {
+            "p50": 1040.69,
+            "p95": 2651.23,
+            "max": 3350.4
+          },
+          "correct": 52,
+          "empty": 0,
+          "changed": 6,
+          "requests": 277
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 104.48,
+            "p95": 117.83,
+            "max": 120.43
+          },
+          "final_ms": {
+            "p50": 1527.24,
+            "p95": 3061.84,
+            "max": 4016.84
+          },
+          "correct": 30,
+          "empty": 0,
+          "changed": 23,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 285.76,
+            "p95": 994.33,
+            "max": 1104.55
+          },
+          "final_ms": {
+            "p50": 3404.74,
+            "p95": 4966.45,
+            "max": 5076.07
+          },
+          "correct": 24,
+          "empty": 0,
+          "changed": 22,
+          "requests": 325
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 283.71,
+            "p95": 507.31,
+            "max": 579.05
+          },
+          "final_ms": {
+            "p50": 283.85,
+            "p95": 507.44,
+            "max": 579.16
+          },
+          "correct": 30,
+          "empty": 0,
+          "changed": 0,
+          "requests": 195
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 387.14,
+            "p95": 1278.73,
+            "max": 2587.45
+          },
+          "final_ms": {
+            "p50": 2582.3,
+            "p95": 5240.32,
+            "max": 6121.72
+          },
+          "correct": 48,
+          "empty": 0,
+          "changed": 5,
+          "requests": 558
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 117.24,
+            "p95": 125.21,
+            "max": 129.29
+          },
+          "final_ms": {
+            "p50": 227.93,
+            "p95": 364.87,
+            "max": 401.46
+          },
+          "correct": 34,
+          "empty": 0,
+          "changed": 1,
+          "requests": 126
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 64.39,
+            "p95": 104.69,
+            "max": 112.28
+          },
+          "final_ms": {
+            "p50": 120.33,
+            "p95": 192.19,
+            "max": 239.22
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 1,
+          "requests": 128
+        }
+      }
+    },
+    "vh71_a": {
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "slot": 4,
+      "version": "flex71",
+      "seed": 6101,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1",
+        "V7_CAST_ALT": "1",
+        "V7_POEM_ALT": "1",
+        "V7_RIDDLE_ALT": "1",
+        "V7_MATH_FACTS": "1",
+        "V7_CODE_ALT": "1",
+        "V71_FLEX": "1",
+        "V71_IMAGES": "1",
+        "V71_ARC_CHECK": "1",
+        "V71_EXACT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 32607,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.502468,
+        "max_sequences": 4,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 103.21428571428572,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15658,
+      "seconds": 377.4499053079635,
+      "primary": {
+        "fast_ms": {
+          "p50": 198.5,
+          "p95": 785.1,
+          "max": 2584.22
+        },
+        "final_ms": {
+          "p50": 391.17,
+          "p95": 4539.03,
+          "max": 6716.5
+        },
+        "correct": 249,
+        "empty": 0,
+        "changed": 51,
+        "requests": 1877
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 278.79,
+            "p95": 415.62,
+            "max": 460.02
+          },
+          "final_ms": {
+            "p50": 1079.87,
+            "p95": 2396.17,
+            "max": 2629.83
+          },
+          "correct": 51,
+          "empty": 0,
+          "changed": 6,
+          "requests": 274
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 105.16,
+            "p95": 123.24,
+            "max": 158.84
+          },
+          "final_ms": {
+            "p50": 1720.29,
+            "p95": 3458.72,
+            "max": 3800.07
+          },
+          "correct": 30,
+          "empty": 0,
+          "changed": 19,
+          "requests": 266
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 290.7,
+            "p95": 988.27,
+            "max": 1102.99
+          },
+          "final_ms": {
+            "p50": 3348.13,
+            "p95": 4960.57,
+            "max": 5074.68
+          },
+          "correct": 26,
+          "empty": 0,
+          "changed": 22,
+          "requests": 330
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 289.11,
+            "p95": 524.5,
+            "max": 602.95
+          },
+          "final_ms": {
+            "p50": 289.23,
+            "p95": 524.63,
+            "max": 603.07
+          },
+          "correct": 31,
+          "empty": 0,
+          "changed": 0,
+          "requests": 192
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 389.83,
+            "p95": 1162.81,
+            "max": 2584.22
+          },
+          "final_ms": {
+            "p50": 2544.32,
+            "p95": 5668.14,
+            "max": 6716.5
+          },
+          "correct": 49,
+          "empty": 0,
+          "changed": 1,
+          "requests": 555
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 120.4,
+            "p95": 167.28,
+            "max": 172.93
+          },
+          "final_ms": {
+            "p50": 236.47,
+            "p95": 376.36,
+            "max": 534.66
+          },
+          "correct": 34,
+          "empty": 0,
+          "changed": 2,
+          "requests": 132
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 63.99,
+            "p95": 105.42,
+            "max": 119.65
+          },
+          "final_ms": {
+            "p50": 111.49,
+            "p95": 206.6,
+            "max": 251.04
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 1,
+          "requests": 128
+        }
+      },
+      "events": {
+        "math": {
+          "counts": {
+            "questions_with_view": 49,
+            "questions_with_view_scored": 24,
+            "view_changed_final": 19,
+            "view_answer_rescued": 12,
+            "view_answer_regressed": 1,
+            "visual_view": 49,
+            "prepared": 49,
+            "below": 49,
+            "visual_result": 49,
+            "view_ok": 49,
+            "flex_budget": 56,
+            "duplicate": 8,
+            "collected": 210,
+            "scheduled": 210,
+            "conflict": 31,
+            "two_scripts_and_fast": 7,
+            "truncated": 4,
+            "missing": 6,
+            "exact_number": 2,
+            "rational_certificate": 2
+          },
+          "modes": {
+            "deep": 49,
+            "verified": 7
+          },
+          "budgets": {
+            "160": 151,
+            "128": 8,
+            "192": 1,
+            "224": 13,
+            "112": 10,
+            "96": 6,
+            "80": 4,
+            "144": 8,
+            "48": 6,
+            "64": 2,
+            "176": 1
+          },
+          "sources": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 19,
+            "math_multi_calc:multi_calc_consensus": 9,
+            "math_fast": 17,
+            "math_multi_calc:single_calc:agree_boost": 1,
+            "math_multi_calc:calc_majority": 7,
+            "math_multi_calc:single_calc:accept_verified_calc": 3
+          },
+          "token_caps": {
+            "32": 56,
+            "160": 151,
+            "128": 8,
+            "192": 1,
+            "224": 13,
+            "112": 10,
+            "96": 6,
+            "80": 4,
+            "144": 8,
+            "48": 6,
+            "64": 2,
+            "176": 1
+          },
+          "capped": 19
+        },
+        "picture": {
+          "counts": {
+            "questions_with_view": 11,
+            "questions_with_view_scored": 2,
+            "view_changed_final": 2,
+            "view_answer_rescued": 0,
+            "view_answer_regressed": 0,
+            "visual_view": 11,
+            "prepared": 11,
+            "below": 11,
+            "visual_result": 11,
+            "view_ok": 11
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "picture_alt_review": 56
+          },
+          "token_caps": {
+            "32": 112
+          },
+          "capped": 0
+        },
+        "cast": {
+          "counts": {
+            "questions_with_view": 8,
+            "questions_with_view_scored": 2,
+            "view_changed_final": 0,
+            "view_answer_rescued": 0,
+            "view_answer_regressed": 0,
+            "visual_view": 8,
+            "prepared": 8,
+            "visible_tiles": 8,
+            "visual_result": 8,
+            "view_ok": 8
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "token_caps": {},
+          "capped": 0
+        },
+        "code": {
+          "counts": {
+            "flex_budget": 56
+          },
+          "modes": {
+            "standard": 55,
+            "incomplete": 1
+          },
+          "budgets": {
+            "512": 335,
+            "256": 168,
+            "640": 1
+          },
+          "sources": {
+            "code_fast": 55,
+            "code_codet_C1": 1
+          },
+          "token_caps": {
+            "384": 56,
+            "512": 335,
+            "256": 163,
+            "640": 1
+          },
+          "capped": 5
+        },
+        "arc": {
+          "counts": {
+            "arc_public_check": 12,
+            "color_changed": 3,
+            "color_hit": 2
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 25,
+            "arc_d4_vote_4": 6,
+            "arc_d4_vote_8": 6
+          },
+          "token_caps": {
+            "51": 11,
+            "1024": 11,
+            "256": 112,
+            "52": 8,
+            "28": 40,
+            "172": 8,
+            "148": 2,
+            "46": 4,
+            "34": 3,
+            "36": 12,
+            "126": 40,
+            "97": 3,
+            "96": 2,
+            "37": 5,
+            "40": 4,
+            "22": 19,
+            "88": 3,
+            "81": 2,
+            "160": 2,
+            "159": 1,
+            "136": 4,
+            "137": 3,
+            "100": 4,
+            "104": 3,
+            "70": 1,
+            "58": 9,
+            "26": 4,
+            "106": 1,
+            "20": 4,
+            "115": 3,
+            "112": 2
+          },
+          "capped": 1
+        }
+      }
+    },
+    "mb_tuning": {
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "slot": 4,
+      "version": "fix04",
+      "seed": 6102,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1",
+        "V7_CAST_ALT": "1",
+        "V7_POEM_ALT": "1",
+        "V7_RIDDLE_ALT": "1",
+        "V7_MATH_FACTS": "1",
+        "V7_CODE_ALT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 32607,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.502468,
+        "max_sequences": 4,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 101.96428571428572,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15594,
+      "seconds": 353.5305957260425,
+      "primary": {
+        "fast_ms": {
+          "p50": 198.8,
+          "p95": 785.44,
+          "max": 2586.9
+        },
+        "final_ms": {
+          "p50": 409.34,
+          "p95": 4446.75,
+          "max": 5941.8
+        },
+        "correct": 246,
+        "empty": 0,
+        "changed": 53,
+        "requests": 1886
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 275.96,
+            "p95": 415.42,
+            "max": 461.24
+          },
+          "final_ms": {
+            "p50": 1038.72,
+            "p95": 2690.64,
+            "max": 3329.84
+          },
+          "correct": 51,
+          "empty": 0,
+          "changed": 6,
+          "requests": 273
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 106.13,
+            "p95": 121.74,
+            "max": 123.28
+          },
+          "final_ms": {
+            "p50": 1677.65,
+            "p95": 3149.03,
+            "max": 3772.5
+          },
+          "correct": 29,
+          "empty": 0,
+          "changed": 20,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 291.33,
+            "p95": 995.15,
+            "max": 1103.97
+          },
+          "final_ms": {
+            "p50": 3416.54,
+            "p95": 4966.54,
+            "max": 5076.24
+          },
+          "correct": 25,
+          "empty": 0,
+          "changed": 22,
+          "requests": 329
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 296.66,
+            "p95": 579.79,
+            "max": 648.4
+          },
+          "final_ms": {
+            "p50": 296.83,
+            "p95": 579.92,
+            "max": 648.68
+          },
+          "correct": 30,
+          "empty": 0,
+          "changed": 0,
+          "requests": 195
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 383.51,
+            "p95": 1170.67,
+            "max": 2586.9
+          },
+          "final_ms": {
+            "p50": 2589.18,
+            "p95": 5665.47,
+            "max": 5941.8
+          },
+          "correct": 49,
+          "empty": 0,
+          "changed": 3,
+          "requests": 555
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 119.88,
+            "p95": 129.02,
+            "max": 130.96
+          },
+          "final_ms": {
+            "p50": 232.97,
+            "p95": 358.78,
+            "max": 422.04
+          },
+          "correct": 34,
+          "empty": 0,
+          "changed": 1,
+          "requests": 126
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 65.61,
+            "p95": 111.98,
+            "max": 120.75
+          },
+          "final_ms": {
+            "p50": 108.49,
+            "p95": 197.48,
+            "max": 254.83
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 1,
+          "requests": 128
+        }
+      }
+    },
+    "vh71_b": {
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "slot": 5,
+      "version": "flex71",
+      "seed": 6102,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1",
+        "V7_CAST_ALT": "1",
+        "V7_POEM_ALT": "1",
+        "V7_RIDDLE_ALT": "1",
+        "V7_MATH_FACTS": "1",
+        "V7_CODE_ALT": "1",
+        "V71_FLEX": "1",
+        "V71_IMAGES": "1",
+        "V71_ARC_CHECK": "1",
+        "V71_EXACT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 32607,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.502468,
+        "max_sequences": 4,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 102.85714285714286,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15692,
+      "seconds": 374.16507499397267,
+      "primary": {
+        "fast_ms": {
+          "p50": 197.94,
+          "p95": 780.44,
+          "max": 2578.54
+        },
+        "final_ms": {
+          "p50": 373.54,
+          "p95": 4427.21,
+          "max": 6702.95
+        },
+        "correct": 248,
+        "empty": 0,
+        "changed": 49,
+        "requests": 1874
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 269.42,
+            "p95": 419.34,
+            "max": 436.16
+          },
+          "final_ms": {
+            "p50": 1035.89,
+            "p95": 2251.89,
+            "max": 2742.48
+          },
+          "correct": 51,
+          "empty": 0,
+          "changed": 6,
+          "requests": 272
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 107.29,
+            "p95": 122.64,
+            "max": 162.3
+          },
+          "final_ms": {
+            "p50": 1735.66,
+            "p95": 3400.58,
+            "max": 3760.64
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 16,
+          "requests": 266
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 287.08,
+            "p95": 995.0,
+            "max": 1104.33
+          },
+          "final_ms": {
+            "p50": 3297.27,
+            "p95": 4968.01,
+            "max": 5076.56
+          },
+          "correct": 26,
+          "empty": 0,
+          "changed": 22,
+          "requests": 331
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 289.0,
+            "p95": 527.03,
+            "max": 612.27
+          },
+          "final_ms": {
+            "p50": 289.1,
+            "p95": 527.16,
+            "max": 612.41
+          },
+          "correct": 31,
+          "empty": 0,
+          "changed": 0,
+          "requests": 192
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 359.29,
+            "p95": 1177.94,
+            "max": 2578.54
+          },
+          "final_ms": {
+            "p50": 2580.96,
+            "p95": 5689.86,
+            "max": 6702.95
+          },
+          "correct": 49,
+          "empty": 0,
+          "changed": 2,
+          "requests": 555
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 117.79,
+            "p95": 127.47,
+            "max": 169.58
+          },
+          "final_ms": {
+            "p50": 233.59,
+            "p95": 374.65,
+            "max": 405.32
+          },
+          "correct": 34,
+          "empty": 0,
+          "changed": 2,
+          "requests": 132
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 64.32,
+            "p95": 106.61,
+            "max": 117.48
+          },
+          "final_ms": {
+            "p50": 109.13,
+            "p95": 198.57,
+            "max": 252.42
+          },
+          "correct": 29,
+          "empty": 0,
+          "changed": 1,
+          "requests": 126
+        }
+      },
+      "events": {
+        "math": {
+          "counts": {
+            "questions_with_view": 49,
+            "questions_with_view_scored": 22,
+            "view_changed_final": 16,
+            "view_answer_rescued": 10,
+            "view_answer_regressed": 1,
+            "visual_view": 49,
+            "prepared": 49,
+            "below": 49,
+            "visual_result": 49,
+            "view_ok": 49,
+            "flex_budget": 56,
+            "duplicate": 9,
+            "collected": 210,
+            "scheduled": 210,
+            "conflict": 31,
+            "two_scripts_and_fast": 7,
+            "truncated": 5,
+            "missing": 4,
+            "exact_number": 2,
+            "rational_certificate": 2
+          },
+          "modes": {
+            "deep": 49,
+            "verified": 7
+          },
+          "budgets": {
+            "160": 155,
+            "112": 10,
+            "208": 1,
+            "96": 2,
+            "80": 4,
+            "224": 13,
+            "128": 6,
+            "144": 10,
+            "64": 4,
+            "176": 1,
+            "48": 4
+          },
+          "sources": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 18,
+            "math_fast": 19,
+            "math_multi_calc:single_calc:accept_verified_calc": 3,
+            "math_multi_calc:calc_majority": 7,
+            "math_multi_calc:single_calc:agree_boost": 3,
+            "math_multi_calc:multi_calc_consensus": 6
+          },
+          "token_caps": {
+            "32": 56,
+            "160": 155,
+            "112": 10,
+            "208": 1,
+            "96": 2,
+            "80": 4,
+            "224": 13,
+            "128": 6,
+            "144": 10,
+            "64": 4,
+            "176": 1,
+            "48": 4
+          },
+          "capped": 17
+        },
+        "picture": {
+          "counts": {
+            "questions_with_view": 11,
+            "questions_with_view_scored": 2,
+            "view_changed_final": 2,
+            "view_answer_rescued": 0,
+            "view_answer_regressed": 0,
+            "visual_view": 11,
+            "prepared": 11,
+            "below": 11,
+            "visual_result": 11,
+            "view_ok": 11
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "picture_alt_review": 56
+          },
+          "token_caps": {
+            "32": 112
+          },
+          "capped": 0
+        },
+        "cast": {
+          "counts": {
+            "questions_with_view": 8,
+            "questions_with_view_scored": 2,
+            "view_changed_final": 0,
+            "view_answer_rescued": 0,
+            "view_answer_regressed": 0,
+            "visual_view": 8,
+            "prepared": 8,
+            "visible_tiles": 8,
+            "visual_result": 8,
+            "view_ok": 8
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "token_caps": {},
+          "capped": 0
+        },
+        "code": {
+          "counts": {
+            "flex_budget": 56
+          },
+          "modes": {
+            "standard": 55,
+            "incomplete": 1
+          },
+          "budgets": {
+            "512": 335,
+            "256": 168,
+            "640": 1
+          },
+          "sources": {
+            "code_fast": 54,
+            "code_codet_C2": 1,
+            "code_codet_C4": 1
+          },
+          "token_caps": {
+            "384": 56,
+            "512": 335,
+            "256": 163,
+            "640": 1
+          },
+          "capped": 3
+        },
+        "arc": {
+          "counts": {
+            "arc_public_check": 12,
+            "color_changed": 3,
+            "color_hit": 2
+          },
+          "modes": {},
+          "budgets": {},
+          "sources": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 25,
+            "arc_d4_vote_4": 6,
+            "arc_d4_vote_8": 6
+          },
+          "token_caps": {
+            "51": 11,
+            "1024": 11,
+            "256": 113,
+            "52": 8,
+            "28": 40,
+            "172": 8,
+            "148": 2,
+            "46": 4,
+            "34": 3,
+            "36": 12,
+            "126": 40,
+            "97": 3,
+            "96": 2,
+            "37": 5,
+            "40": 4,
+            "22": 19,
+            "88": 3,
+            "81": 2,
+            "160": 2,
+            "159": 1,
+            "136": 4,
+            "137": 3,
+            "100": 4,
+            "104": 3,
+            "70": 1,
+            "58": 9,
+            "26": 4,
+            "106": 1,
+            "20": 4,
+            "115": 3,
+            "112": 2
+          },
+          "capped": 1
+        }
+      }
+    }
+  }
+}

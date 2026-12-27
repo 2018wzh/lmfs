@@ -1,0 +1,26 @@
+........................................................................ [ 47%]
+..............................s.............................F........... [ 94%]
+.........                                                                [100%]
+================================== FAILURES ===================================
+_________ test_deadline_and_300ms_margin_returns_fast_before_timeout __________
+tests\test_session_solvers.py:309: in test_deadline_and_300ms_margin_returns_fast_before_timeout
+    asyncio.run(run())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests\test_session_solvers.py:307: in run
+    assert len(backend.aborted_ids) >= 1
+E   assert 0 >= 1
+E    +  where 0 = len([])
+E    +    where [] = <test_session_solvers.FakeBackend object at 0x000001FB7FEB34D0>.aborted_ids
+=========================== short test summary info ===========================
+FAILED tests/test_session_solvers.py::test_deadline_and_300ms_margin_returns_fast_before_timeout
+1 failed, 151 passed, 1 skipped in 53.33s
+
+Complete synthetic connection logs 7 652

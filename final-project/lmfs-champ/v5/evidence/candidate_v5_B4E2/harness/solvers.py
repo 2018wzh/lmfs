@@ -1,0 +1,1219 @@
+"""Unified Anytime Solvers for all 8 LMFS 2026 tasks (strict Zero-RAG at runtime)."""
+from __future__ import annotations
+
+import asyncio
+import json
+import math
+import re
+import time
+from typing import Any, Awaitable, Callable
+
+from contracts import prompt_protocol as pp
+from harness.cast_ensemble import choose_tile_with_pick, score_cast_ensemble
+from harness.code_codet import run_codet
+from harness.math_fusion import fuse_math_help_evidence, run_math_multi_calc
+from harness.math_guard import resolve_math_conflict, strict_numeric as _strict_numeric
+from harness.object_policy import ObjectPolicy, format_object_public_context, pair_pk_object_events
+from harness.sandbox import check_ast_compliance
+from harness.session import Candidate, QuestionSession
+from serving.backend import GenerationRequest
+
+
+def _clean_output(text: str) -> str:
+    s = text.strip()
+    if "</think>" in s:
+        s = s.rsplit("</think>", 1)[1].strip()
+    if "<think>" in s:
+        return ""
+    return re.sub(r"^答案[：:]\s*", "", s).strip()
+
+
+_POEM_RERANK_TEMPS: tuple[float, ...] = (0.25, 0.45, 0.65)
+_POEM_RERANK_HINTS: tuple[str, ...] = (
+    "\n严格只输出{n}个缺失汉字，按原顺序。",
+    "\n请仅填写缺失的{n}个汉字，不要标点或解释。",
+    "\n直接依次写出空缺处的{n}个汉字。",
+)
+
+
+def _make_generation_request(
+    prompt: str,
+    *,
+    max_tokens: int,
+    image: Any = None,
+    regex: str | None = None,
+    temperature: float | None = None,
+) -> GenerationRequest:
+    kwargs: dict[str, Any] = {"max_tokens": max_tokens}
+    if image is not None:
+        kwargs["image"] = image
+    if regex is not None:
+        kwargs["regex"] = regex
+    if temperature is not None and "temperature" in GenerationRequest.__dataclass_fields__:
+        kwargs["temperature"] = temperature
+    return GenerationRequest(prompt, **kwargs)
+
+
+def _parse_arc_examples(prompt: str) -> tuple[list[tuple[list[list[int]], list[list[int]]]], list[list[int]]]:
+    decoder = json.JSONDecoder()
+    pairs: list[tuple[list[list[int]], list[list[int]]]] = []
+    for match in re.finditer(r"--Example \d+--\s*INPUT:\s*", prompt):
+        inp, used = decoder.raw_decode(prompt[match.end():])
+        tail = prompt[match.end() + used:]
+        output = re.match(r"\s*OUTPUT:\s*", tail)
+        if not output:
+            raise ValueError("Missing public ARC output")
+        out, _ = decoder.raw_decode(tail[output.end():])
+        pairs.append((inp, out))
+    test = re.search(r"--Test Input--\s*", prompt)
+    if not pairs or not test:
+        raise ValueError("Missing public ARC examples")
+    test_inp, _ = decoder.raw_decode(prompt[test.end():])
+    for grid in [test_inp, *[g for pair in pairs for g in pair]]:
+        pp.grid_to_compact(grid)
+    return pairs, test_inp
+
+
+def _predicted_grid_shape(
+    pairs: list[tuple[list[list[int]], list[list[int]]]],
+    test_inp: list[list[int]],
+) -> tuple[int, int] | None:
+    shape = lambda g: (len(g), len(g[0]))
+    outputs = {shape(y) for _, y in pairs}
+    if all(shape(x) == shape(y) for x, y in pairs):
+        return shape(test_inp)
+    if len(outputs) == 1:
+        return next(iter(outputs))
+    return None
+
+
+def _grid_regex(
+    pairs: list[tuple[list[list[int]], list[list[int]]]],
+    test_inp: list[list[int]],
+) -> str:
+    shape = _predicted_grid_shape(pairs, test_inp)
+    if shape is None:
+        return r"[0-9]{1,30}(?:\n[0-9]{1,30}){0,29}"
+    h, w = shape
+    return rf"[0-9]{{{w}}}(?:\n[0-9]{{{w}}}){{{h - 1}}}"
+
+
+def _grid_budget(
+    pairs: list[tuple[list[list[int]], list[list[int]]]],
+    test_inp: list[list[int]],
+) -> int:
+    shape = _predicted_grid_shape(pairs, test_inp)
+    if shape is None:
+        return 1024
+    h, w = shape
+    return min(1024, h * w + h + 16)
+
+
+def _extract_public_code_tests(state: dict[str, Any]) -> list[str]:
+    tests = state.get("tests") or state.get("public_tests")
+    if isinstance(tests, list):
+        return [t for t in tests if isinstance(t, str) and t.strip()]
+    if isinstance(tests, str):
+        return [ln.strip() for ln in tests.splitlines() if ln.strip().startswith("assert ")]
+    prompt = state.get("prompt", "")
+    return [ln.strip() for ln in prompt.splitlines() if ln.strip().startswith("assert ")]
+
+
+def _format_object_public_history(state: dict[str, Any]) -> str:
+    turns = pair_pk_object_events(state)
+    active = state.get("active") if "active" in state else state.get("team")
+    remaining = state.get("remaining")
+    return format_object_public_context(
+        str(state.get("prompt") or ""),
+        turns,
+        active_team=active,
+        remaining=int(remaining) if remaining is not None else None,
+    )
+
+
+class BaseSolver:
+    kind: str = ""
+
+    def __init__(self, sandbox: Any = None) -> None:
+        self.sandbox = sandbox
+
+    def can_verify(self, session: QuestionSession, fast_cand: Candidate | None) -> bool:
+        return session.safe_remaining_ms() > 50.0
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raise NotImplementedError
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        return None
+
+
+class ArcSolver(BaseSolver):
+    kind = "arc"
+
+    def __init__(
+        self,
+        sandbox: Any = None,
+        *,
+        program_search_fn: Callable[[QuestionSession, list[tuple], list[list[int]]], Awaitable[Candidate | None]] | None = None,
+        d4_vote_fn: Callable[[QuestionSession, list[tuple], list[list[int]]], Awaitable[Candidate | None]] | None = None,
+        search_budget_s: float = 4.0,
+    ) -> None:
+        super().__init__(sandbox=sandbox)
+        # Extension hooks for W7-B (Program Search + progressive D4 transform voting).
+        self.program_search_fn = program_search_fn
+        self.d4_vote_fn = d4_vote_fn
+        self.search_budget_s = max(0.0, float(search_budget_s))
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        pairs, test_inp = None, None
+        regex, max_tokens = None, 512
+        try:
+            pairs, test_inp = _parse_arc_examples(raw_prompt)
+            regex = _grid_regex(pairs, test_inp)
+            max_tokens = _grid_budget(pairs, test_inp)
+        except (ValueError, TypeError, json.JSONDecodeError):
+            pass
+
+        prompt = pp.build_arc_grid_prompt(raw_prompt)
+        req = GenerationRequest(prompt, max_tokens=max_tokens, regex=regex)
+        res = await session.call_generate(req)
+        if res is None:
+            return None
+        cleaned = _clean_output(res.text)
+        try:
+            grid = pp.compact_to_grid(cleaned)
+            official = pp.grid_to_official_json(grid)
+            return Candidate(
+                answer=official,
+                confidence=0.60,
+                valid=True,
+                source="arc_fast_grid",
+                completed_at=time.monotonic(),
+                meta={"has_examples": pairs is not None, "compact": cleaned},
+            )
+        except (ValueError, TypeError):
+            return Candidate(
+                answer=cleaned,
+                confidence=0.05,
+                valid=False,
+                source="arc_fast_invalid",
+                completed_at=time.monotonic(),
+                meta={"has_examples": pairs is not None},
+            )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        try:
+            pairs, test_inp = _parse_arc_examples(raw_prompt)
+        except (ValueError, TypeError, json.JSONDecodeError):
+            return None
+
+        # Hard anytime budget cap: min(search_budget_s, remaining_deadline - submit_margin_ms).
+        safe_s = max(0.0, session.safe_remaining_ms() / 1000.0)
+        budget_s = min(self.search_budget_s, safe_s) if self.search_budget_s > 0 else safe_s
+        if budget_s <= 0.05:
+            return None
+        arc_deadline = time.monotonic() + budget_s
+
+        def _remaining_arc_s() -> float:
+            rem_cap = arc_deadline - time.monotonic()
+            rem_sess = session.safe_remaining_ms() / 1000.0
+            return min(rem_cap, rem_sess)
+
+        # W7-B/W8-ARC plug-in hook: custom program search (bounded by arc_deadline).
+        if self.program_search_fn is not None:
+            rem_s = _remaining_arc_s()
+            if rem_s > 0.05:
+                try:
+                    cand = await asyncio.wait_for(
+                        self.program_search_fn(session, pairs, test_inp),
+                        timeout=rem_s,
+                    )
+                except (asyncio.TimeoutError, asyncio.CancelledError):
+                    cand = None
+                if cand is not None and cand.valid:
+                    # Verified program output: return immediately, NEVER overwrite with D4 voting.
+                    return cand
+
+        # Default bounded 1-attempt [PROGRAM] synthesis + sandbox check.
+        rem_s = _remaining_arc_s()
+        if self.sandbox is not None and rem_s > 0.05:
+            prog_prompt = pp.build_arc_program_prompt(raw_prompt)
+            try:
+                res = await asyncio.wait_for(
+                    session.call_generate(GenerationRequest(prog_prompt, max_tokens=256)),
+                    timeout=rem_s,
+                )
+            except (asyncio.TimeoutError, asyncio.CancelledError):
+                res = None
+            if res is not None:
+                program = pp.strip_markdown_fences(_clean_output(res.text))
+                violation = check_ast_compliance(program) if program else "Empty program"
+                if not violation:
+                    sandbox_timeout = max(0.05, min(2.0, _remaining_arc_s()))
+                    result = await asyncio.to_thread(self.sandbox.run_arc_program, program, pairs, test_inp, sandbox_timeout)
+                    if result.get("status") == "done" and result.get("passed") == len(pairs):
+                        try:
+                            compact = pp.grid_to_compact(result["test_output"])
+                            official = pp.grid_to_official_json(pp.compact_to_grid(compact))
+                            # Verified 100%-train-example program: return immediately, NEVER overwrite with D4.
+                            return Candidate(
+                                answer=official,
+                                confidence=0.95,
+                                valid=True,
+                                source="arc_verify_program",
+                                completed_at=time.monotonic(),
+                                meta={"passed": result["passed"], "total": len(pairs), "program": program},
+                            )
+                        except (ValueError, TypeError):
+                            pass
+
+        # W7-B/W8-ARC plug-in hook: progressive D4 transform voting (only when no program passed).
+        rem_s = _remaining_arc_s()
+        if self.d4_vote_fn is not None and rem_s > 0.05:
+            try:
+                cand = await asyncio.wait_for(
+                    self.d4_vote_fn(session, pairs, test_inp),
+                    timeout=rem_s,
+                )
+            except (asyncio.TimeoutError, asyncio.CancelledError):
+                cand = None
+            if cand is not None and cand.valid:
+                return cand
+
+        return None
+
+
+class PictureSolver(BaseSolver):
+    kind = "picture"
+
+    def can_verify(self, session: QuestionSession, fast_cand: Candidate | None) -> bool:
+        if session.safe_remaining_ms() <= 50.0:
+            return False
+        return fast_cand is None or not fast_cand.valid or fast_cand.confidence < 0.70
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        image = session.state.get("image") or None
+        prompt = pp.build_picture_prompt(raw_prompt) + "\n只输出最简答案。"
+        res = await session.call_generate(GenerationRequest(prompt, image=image, max_tokens=32))
+        if res is None:
+            return None
+        raw = res.text or ""
+        think_overflow = raw.rfind("<think>") > raw.rfind("</think>")
+        cleaned = _clean_output(raw)
+        first_line = cleaned.splitlines()[0].strip() if cleaned else ""
+        valid = bool(first_line) and not think_overflow
+        return Candidate(
+            answer=first_line,
+            confidence=0.72 if valid else 0.10,
+            valid=valid,
+            source="picture_fast",
+            completed_at=time.monotonic(),
+            meta={"think_overflow": think_overflow},
+        )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        best = session.best_candidate()
+        if best is not None and best.valid and best.confidence >= 0.70:
+            return None
+        raw_prompt = session.state.get("prompt", "")
+        image = session.state.get("image") or None
+        prompt = pp.build_picture_prompt(raw_prompt) + "\n直接回答，不解释。"
+        res = await session.call_generate(GenerationRequest(prompt, image=image, max_tokens=32))
+        if res is None:
+            return None
+        cleaned = _clean_output(res.text)
+        first_line = cleaned.splitlines()[0].strip() if cleaned else ""
+        if not first_line:
+            return None
+        return Candidate(
+            answer=first_line,
+            confidence=0.75,
+            valid=True,
+            source="picture_verify_recheck",
+            completed_at=time.monotonic(),
+        )
+
+
+class PoemSolver(BaseSolver):
+    kind = "poem"
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        skel = pp.extract_poem_skeleton(raw_prompt)
+        prompt = pp.build_poem_prompt(raw_prompt)
+        cap = min(512, max(24, skel.missing_count * 3))
+        res = await session.call_generate(GenerationRequest(prompt, max_tokens=cap))
+        if res is None:
+            return None
+        cleaned = _clean_output(res.text)
+        try:
+            restored = pp.reconstruct_poem(raw_prompt, cleaned)
+            return Candidate(
+                answer=restored,
+                confidence=0.78,
+                valid=True,
+                source="poem_fast",
+                completed_at=time.monotonic(),
+                meta={"missing_count": skel.missing_count, "missing_chars": pp.strip_non_cjk(cleaned)},
+            )
+        except ValueError:
+            return Candidate(
+                answer=cleaned,
+                confidence=0.10,
+                valid=False,
+                source="poem_fast_length_mismatch",
+                completed_at=time.monotonic(),
+                meta={"missing_count": skel.missing_count},
+            )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        best = session.best_candidate()
+        # Fast Poem already passed exact character-length check -> keep immediately (zero extra latency).
+        if best is not None and best.valid:
+            return None
+
+        raw_prompt = session.state.get("prompt", "")
+        skel = pp.extract_poem_skeleton(raw_prompt)
+        prompt = pp.build_poem_prompt(raw_prompt)
+        cap = min(512, max(24, skel.missing_count * 3))
+
+        # Length-error 3-way low-temp diverse candidate generation + exact-length filter + logprob rerank.
+        valid_cands: list[Candidate] = []
+        seen_answers: set[str] = set()
+        for temp, hint_tpl in zip(_POEM_RERANK_TEMPS, _POEM_RERANK_HINTS):
+            rem_s = session.safe_remaining_ms() / 1000.0
+            if rem_s <= 0.05:
+                break
+            retry_prompt = prompt + hint_tpl.format(n=skel.missing_count)
+            req = _make_generation_request(retry_prompt, max_tokens=cap, temperature=temp)
+            try:
+                res = await asyncio.wait_for(session.call_generate(req), timeout=rem_s)
+            except (asyncio.TimeoutError, asyncio.CancelledError):
+                break
+            if res is None:
+                continue
+            cleaned = _clean_output(res.text)
+            try:
+                restored = pp.reconstruct_poem(raw_prompt, cleaned)
+            except ValueError:
+                continue
+            if restored in seen_answers or session.is_excluded(restored):
+                continue
+            seen_answers.add(restored)
+            valid_cands.append(
+                Candidate(
+                    answer=restored,
+                    confidence=0.82,
+                    valid=True,
+                    source="poem_verify_repair",
+                    completed_at=time.monotonic(),
+                    meta={
+                        "missing_count": skel.missing_count,
+                        "missing_chars": pp.strip_non_cjk(cleaned),
+                        "temperature": temp,
+                    },
+                )
+            )
+
+        if not valid_cands:
+            return None
+        if len(valid_cands) == 1:
+            return valid_cands[0]
+
+        # Rerank multiple length-valid candidates by forward conditional logprob when available.
+        if getattr(session.backend, "tokenizer", None) is not None and session.safe_remaining_ms() > 50.0:
+            scored = await session.call_score_continuation(
+                [prompt] * len(valid_cands),
+                [c.meta.get("missing_chars", c.answer) for c in valid_cands],
+            )
+            if scored is not None and len(scored.sequences) == len(valid_cands):
+                idx = max(range(len(valid_cands)), key=lambda i: scored.sequences[i].total_logprob)
+                chosen = valid_cands[idx]
+                return Candidate(
+                    answer=chosen.answer,
+                    confidence=0.86,
+                    valid=True,
+                    source="poem_verify_rerank",
+                    completed_at=time.monotonic(),
+                    meta={
+                        **chosen.meta,
+                        "total_logprob": scored.sequences[idx].total_logprob,
+                        "candidates_valid": len(valid_cands),
+                    },
+                )
+        return valid_cands[0]
+
+
+class RiddleSolver(BaseSolver):
+    kind = "riddle"
+
+    def can_verify(self, session: QuestionSession, fast_cand: Candidate | None) -> bool:
+        if session.safe_remaining_ms() <= 50.0:
+            return False
+        return fast_cand is None or not fast_cand.valid or fast_cand.confidence < 0.70
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        prompt = pp.build_riddle_prompt(raw_prompt) + "\n只输出最简答案。"
+        res = await session.call_generate(GenerationRequest(prompt, max_tokens=32))
+        if res is None:
+            return None
+        cleaned = _clean_output(res.text)
+        first_line = cleaned.splitlines()[0].strip() if cleaned else ""
+        return Candidate(
+            answer=first_line,
+            confidence=0.68 if first_line else 0.05,
+            valid=bool(first_line),
+            source="riddle_fast",
+            completed_at=time.monotonic(),
+        )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        prompt = pp.build_riddle_prompt(raw_prompt) + "\n只输出最简答案。"
+        valid_cands = [c for c in session.ranked_candidates() if c.valid]
+        if len(valid_cands) >= 2 and getattr(session.backend, "tokenizer", None) is not None:
+            scored = await session.call_score_continuation(
+                [prompt] * len(valid_cands),
+                [c.answer for c in valid_cands],
+            )
+            if scored is not None and scored.sequences:
+                idx = max(range(len(valid_cands)), key=lambda i: scored.sequences[i].total_logprob)
+                chosen = valid_cands[idx]
+                return Candidate(
+                    answer=chosen.answer,
+                    confidence=0.78,
+                    valid=True,
+                    source="riddle_verify_rerank",
+                    completed_at=time.monotonic(),
+                    meta={"total_logprob": scored.sequences[idx].total_logprob},
+                )
+        if not valid_cands or valid_cands[0].confidence < 0.70:
+            res = await session.call_generate(GenerationRequest(prompt + "\n直接回答，不解释。", max_tokens=32))
+            if res is None:
+                return None
+            cleaned = _clean_output(res.text)
+            first_line = cleaned.splitlines()[0].strip() if cleaned else ""
+            if first_line and not session.is_excluded(first_line):
+                return Candidate(
+                    answer=first_line,
+                    confidence=0.72,
+                    valid=True,
+                    source="riddle_verify_retry",
+                    completed_at=time.monotonic(),
+                )
+        return None
+
+
+class MathSolver(BaseSolver):
+    kind = "math"
+
+    def __init__(
+        self,
+        sandbox: Any = None,
+        *,
+        math_multi_calc: bool = False,
+        math_help_fusion: bool = True,
+    ) -> None:
+        super().__init__(sandbox=sandbox)
+        self.math_multi_calc = bool(math_multi_calc)
+        self.math_help_fusion = bool(math_help_fusion)
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        image = session.state.get("image") or None
+        hint = session.state.get("hint") or ""
+
+        # Helped A-D choice mode (pk_agent.py requirement when state["hint"] is non-empty).
+        if hint:
+            prompt = pp.build_math_choice_prompt(raw_prompt, hint)
+            token_ids = pp.QWEN35_TOKEN_IDS["math_choice"]
+            scores = await session.call_score(prompt, token_ids, image)
+            if scores is None:
+                return None
+            labels = pp.MATH_CHOICE_LABELS
+            probs_by_label = {label: float(p) for label, p in zip(labels, scores.probs)}
+            meta: dict[str, Any] = {"mode": "choice", "label_scores": probs_by_label}
+
+            if self.math_help_fusion and session.math_numeric_evidence:
+                fusion = fuse_math_help_evidence(hint, session.math_numeric_evidence, probs_by_label)
+                meta["original_scores"] = dict(probs_by_label)
+                meta["fused"] = bool(fusion.get("fused"))
+                meta["fusion_reason"] = fusion.get("reason")
+                if fusion.get("fused"):
+                    probs_by_label = {k: float(v) for k, v in fusion["probs"].items()}
+                    meta["label_scores"] = probs_by_label
+                    if "evidence_target" in fusion:
+                        meta["evidence_target"] = fusion["evidence_target"]
+
+            order = sorted(
+                (label for label in labels if not session.is_excluded(label)),
+                key=lambda l: probs_by_label[l],
+                reverse=True,
+            )
+            chosen = order[0] if order else labels[scores.top1 - token_ids[0]]
+            return Candidate(
+                answer=chosen,
+                confidence=probs_by_label.get(chosen, 0.5),
+                valid=True,
+                source="math_choice_fast",
+                completed_at=time.monotonic(),
+                meta=meta,
+            )
+
+        prompt = f"{pp.PREFIXES['math']}\n{raw_prompt}\n{pp.ANSWER_TRIGGER}"
+        res = await session.call_generate(GenerationRequest(prompt, image=image, max_tokens=32))
+        if res is None:
+            return None
+        num = _strict_numeric(res.text)
+        return Candidate(
+            answer=num if num else _clean_output(res.text),
+            confidence=0.70 if num else 0.05,
+            valid=bool(num),
+            source="math_fast" if num else "math_fast_invalid",
+            completed_at=time.monotonic(),
+            meta={"mode": "numeric"},
+        )
+
+    def rerank_with_exclusions(self, session: QuestionSession) -> list[Candidate] | None:
+        if not session.state.get("hint"):
+            return None
+        for cand in reversed(session.candidates):
+            scores = cand.meta.get("label_scores")
+            if isinstance(scores, dict):
+                remaining = [l for l in pp.MATH_CHOICE_LABELS if not session.is_excluded(l)]
+                if not remaining:
+                    return []
+                best_label = max(remaining, key=lambda l: float(scores.get(l, 0.0)))
+                return [
+                    Candidate(
+                        answer=best_label,
+                        confidence=float(scores.get(best_label, 0.0)),
+                        valid=True,
+                        source="math_choice_rerank",
+                        completed_at=time.monotonic(),
+                        meta=dict(cand.meta),
+                    )
+                ]
+        return None
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        if session.state.get("hint") or self.sandbox is None:
+            return None
+        raw_prompt = session.state.get("prompt", "")
+        image = session.state.get("image") or None
+
+        if self.math_multi_calc:
+            fast_cand = session.best_candidate()
+            has_valid_fast = fast_cand is not None and fast_cand.valid and fast_cand.meta.get("mode") == "numeric"
+            fast_val = fast_cand.answer if has_valid_fast else ""
+            budget_s = min(4.0, max(0.5, session.safe_remaining_ms() / 1000.0))
+
+            async def _gen_many(specs: list[dict[str, Any]]) -> list[str | None]:
+                reqs = [
+                    _make_generation_request(
+                        s["prompt"],
+                        max_tokens=int(s.get("max_tokens", 160)),
+                        image=s.get("image"),
+                        temperature=float(s.get("temperature", 0.0)),
+                    )
+                    for s in specs
+                ]
+                results = await session.call_generate_many(reqs, timeout_s=budget_s)
+                return [r.text if r is not None else None for r in results]
+
+            async def _eval_calc(code: str, timeout_s: float) -> dict[str, Any]:
+                r = await asyncio.to_thread(self.sandbox.eval_math_calc, code, timeout_s)
+                if r.get("status") == "done":
+                    return {"value": r.get("result")}
+                return {"value": None}
+
+            res = await run_math_multi_calc(
+                raw_prompt,
+                image,
+                fast_val,
+                has_valid_fast,
+                _gen_many,
+                _eval_calc,
+                budget_s=budget_s,
+            )
+            evidence = list(res.get("numeric_evidence") or [])
+            session.math_numeric_evidence = evidence
+            chosen = str(res.get("chosen") or "")
+            return Candidate(
+                answer=chosen,
+                confidence=float(res.get("confidence", 0.5)),
+                valid=bool(res.get("valid")) and bool(chosen),
+                source=f"math_multi_calc:{res.get('source', 'unknown')}",
+                completed_at=time.monotonic(),
+                meta={
+                    "mode": "numeric",
+                    "conflict": bool(res.get("conflict")),
+                    "verify_decision": res.get("source"),
+                    "clusters": list(res.get("clusters") or []),
+                    "numeric_evidence_count": len(evidence),
+                },
+            )
+
+        calc_prompt = pp.build_math_calc_prompt(raw_prompt)
+        res = await session.call_generate(GenerationRequest(calc_prompt, image=image, max_tokens=160))
+        if res is None:
+            return None
+        calc_code = pp.strip_markdown_fences(_clean_output(res.text))
+        if not calc_code:
+            return None
+        result = await asyncio.to_thread(self.sandbox.eval_math_calc, calc_code, 2.0)
+        # STRICT PROTECTION: never overwrite a valid Fast candidate with failed/unverified calc.
+        if result.get("status") != "done":
+            return None
+        value = _strict_numeric(str(result.get("result", "")))
+        if not value:
+            return None
+        fast_cand = session.best_candidate()
+        has_valid_fast = fast_cand is not None and fast_cand.valid and fast_cand.meta.get("mode") == "numeric"
+        fast_val = fast_cand.answer if has_valid_fast else ""
+        chosen, decision, conf = resolve_math_conflict(raw_prompt, fast_val, calc_code, value)
+
+        # Preserve numeric evidence for potential Help A-D fusion even in single-CALC mode.
+        try:
+            if has_valid_fast:
+                f_fast = float(fast_val)
+                if math.isfinite(f_fast):
+                    session.math_numeric_evidence.append(
+                        {"source": "FAST", "value": fast_val, "float_val": f_fast, "ast_sig": "fast", "guard_flag": None}
+                    )
+        except (ValueError, TypeError):
+            pass
+        try:
+            f_calc = float(value)
+            if math.isfinite(f_calc):
+                guard_flag = decision if decision.startswith("reject_") else None
+                session.math_numeric_evidence.append(
+                    {"source": "CALC0", "value": value, "float_val": f_calc, "ast_sig": "calc0", "guard_flag": guard_flag}
+                )
+        except (ValueError, TypeError):
+            pass
+
+        meta: dict[str, Any] = {
+            "mode": "numeric",
+            "calc_status": "done",
+            "verify_decision": decision,
+        }
+        if decision == "agree_boost":
+            source = "math_verify_calc_agree"
+        elif decision == "reject_redundant_degrees":
+            source = "math_verify_reject_redundant_degrees"
+            meta["rejected_calc_value"] = value
+            conf = fast_cand.confidence if has_valid_fast else conf
+        elif decision == "reject_precision_loss":
+            source = "math_verify_reject_precision_loss"
+            meta["rejected_calc_value"] = value
+            conf = fast_cand.confidence if has_valid_fast else conf
+        elif decision == "accept_verified_calc":
+            source = "math_verify_calc_override"
+            meta["overridden_fast_value"] = fast_val
+        elif decision == "accept_calc_no_fast":
+            source = "math_verify_calc"
+        else:
+            source = f"math_verify_{decision}"
+        return Candidate(
+            answer=chosen,
+            confidence=conf,
+            valid=bool(chosen),
+            source=source,
+            completed_at=time.monotonic(),
+            meta=meta,
+        )
+
+
+class CodeSolver(BaseSolver):
+    kind = "code"
+
+    def __init__(self, sandbox: Any = None, *, code_codet: bool = False) -> None:
+        super().__init__(sandbox=sandbox)
+        self.code_codet = bool(code_codet)
+
+    async def _evaluate_code(self, source: str, tests: list[str]) -> tuple[bool, int, str | None]:
+        if not source:
+            return False, 0, "Empty output"
+        violation = check_ast_compliance(source)
+        if violation:
+            return False, 0, violation
+        if not tests or self.sandbox is None:
+            return True, 0, None
+        result = await asyncio.to_thread(self.sandbox.verify_code, source, tests, 5.0)
+        passed = int(result.get("passed", 0))
+        total = int(result.get("total", len(tests)))
+        if result.get("status") == "done" and total > 0 and passed == total:
+            return True, passed, None
+        err = result.get("error") or result.get("error_type") or f"{passed}/{total}"
+        return False, passed, str(err)
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        prompt = pp.build_code_prompt(raw_prompt)
+        res = await session.call_generate(GenerationRequest(prompt, max_tokens=384))
+        if res is None:
+            return None
+        raw = res.text.rsplit("</think>", 1)[-1].strip("\r\n") if "</think>" in res.text else res.text.strip("\r\n")
+        source, raw_ast_valid, submitted_ast_valid = pp.extract_code_submission_with_meta(raw, raw_prompt)
+        tests = _extract_public_code_tests(session.state)
+        if not raw_ast_valid:
+            valid, passed, err = False, 0, "SyntaxError in raw function body"
+        else:
+            valid, passed, err = await self._evaluate_code(source, tests)
+        conf = 0.90 if (valid and tests) else (0.72 if valid else 0.05)
+        return Candidate(
+            answer=source,
+            confidence=conf,
+            valid=valid,
+            source="code_fast" if valid else "code_fast_invalid",
+            completed_at=time.monotonic(),
+            meta={
+                "ast_error": err,
+                "tests_passed": passed,
+                "tests_total": len(tests),
+                "raw_ast_valid": raw_ast_valid,
+                "submitted_ast_valid": submitted_ast_valid,
+                "repair_triggered": not raw_ast_valid,
+            },
+        )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        tests = _extract_public_code_tests(session.state)
+        best = session.best_candidate()
+
+        if self.code_codet and self.sandbox is not None:
+            budget_s = min(4.5, max(0.2, session.safe_remaining_ms() / 1000.0))
+
+            async def _gen_many(specs: list[dict[str, Any]]) -> list[str | None]:
+                reqs = [
+                    _make_generation_request(
+                        s["prompt"],
+                        max_tokens=int(s.get("max_tokens", 512)),
+                        temperature=float(s.get("temperature", 0.0)),
+                    )
+                    for s in specs
+                ]
+                results = await session.call_generate_many(reqs, timeout_s=budget_s)
+                return [r.text if r is not None else None for r in results]
+
+            async def _verify_matrix(
+                codes: list[str],
+                test_lines: list[str],
+                *,
+                timeout_s: float = 1.0,
+                total_timeout_s: float = 2.5,
+            ) -> list[dict[str, Any]]:
+                raw_rows = await asyncio.to_thread(
+                    self.sandbox.verify_code_matrix,
+                    codes,
+                    test_lines,
+                    timeout_s=timeout_s,
+                    total_timeout_s=total_timeout_s,
+                )
+                normalized: list[dict[str, Any]] = []
+                for row in raw_rows:
+                    if isinstance(row, dict) and "results" in row:
+                        normalized.append(row)
+                    elif isinstance(row, dict):
+                        cases = row.get("cases") or []
+                        normalized.append(
+                            {
+                                "results": cases,
+                                "crash": row.get("status") not in ("done", "failed"),
+                            }
+                        )
+                    else:
+                        normalized.append({"results": [], "crash": True})
+                return normalized
+
+            codet_res = await run_codet(
+                raw_prompt,
+                tests,
+                _gen_many,
+                _verify_matrix,
+                budget_s=budget_s,
+                enable_repair=True,
+            )
+            fast_valid = bool(best is not None and best.valid)
+            if codet_res.code and check_ast_compliance(codet_res.code) is None:
+                if codet_res.replaced_c0 or not fast_valid:
+                    return Candidate(
+                        answer=codet_res.code,
+                        confidence=0.95 if codet_res.replaced_c0 else 0.85,
+                        valid=True,
+                        source=f"code_codet_{codet_res.source}",
+                        completed_at=time.monotonic(),
+                        meta={
+                            "codet": True,
+                            "replaced_c0": codet_res.replaced_c0,
+                            "replace_reason": codet_res.replace_reason,
+                            "repaired": codet_res.repaired,
+                            "pass_at_k_proxy": codet_res.pass_at_k_proxy,
+                            "candidates_count": codet_res.candidates_count,
+                            "valid_candidates": codet_res.valid_candidates,
+                            "tests_used": dict(codet_res.tests_used),
+                            "clusters": list(codet_res.clusters),
+                        },
+                    )
+            return None
+
+        if best is not None and best.valid and best.meta.get("raw_ast_valid", True) and (
+            not tests or best.meta.get("tests_passed", 0) == len(tests)
+        ):
+            return None
+
+        prior_code = best.answer if best else ""
+        prior_err = (best.meta.get("ast_error") if best else None) or "verification failed"
+        repair_prompt = (
+            pp.build_code_prompt(raw_prompt)
+            + f"\n此前代码：\n{prior_code}\n错误：{prior_err}\n修复并只输出完整 Python 源码。\n{pp.ANSWER_TRIGGER}"
+        )
+        res = await session.call_generate(GenerationRequest(repair_prompt, max_tokens=384))
+        if res is None:
+            return None
+        raw = res.text.rsplit("</think>", 1)[-1].strip("\r\n") if "</think>" in res.text else res.text.strip("\r\n")
+        repaired, raw_ast_valid, submitted_ast_valid = pp.extract_code_submission_with_meta(raw, raw_prompt)
+        if not raw_ast_valid:
+            valid, passed, err = False, 0, "SyntaxError in repaired function body"
+        else:
+            valid, passed, err = await self._evaluate_code(repaired, tests)
+
+        # STRICT PROTECTION: NEVER replace a valid Fast candidate with a broken repair or fewer passing tests.
+        if best is not None and best.valid:
+            if not valid:
+                return None
+            if passed < best.meta.get("tests_passed", 0):
+                return None
+        if not valid:
+            return None
+        conf = 0.94 if tests else 0.78
+        return Candidate(
+            answer=repaired,
+            confidence=conf,
+            valid=True,
+            source="code_verify_repair",
+            completed_at=time.monotonic(),
+            meta={
+                "ast_error": err,
+                "tests_passed": passed,
+                "tests_total": len(tests),
+                "raw_ast_valid": raw_ast_valid,
+                "submitted_ast_valid": submitted_ast_valid,
+                "repair_triggered": True,
+            },
+        )
+
+
+class CastSolver(BaseSolver):
+    kind = "cast"
+
+    def __init__(
+        self,
+        sandbox: Any = None,
+        *,
+        cast_temperature: float = 1.0,
+        cast_ensemble: bool = False,
+        cast_use_pick: bool = False,
+    ) -> None:
+        super().__init__(sandbox=sandbox)
+        self.cast_temperature = float(cast_temperature)
+        self.cast_ensemble = bool(cast_ensemble)
+        self.cast_use_pick = bool(cast_use_pick)
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        raw_prompt = session.state.get("prompt", "")
+        image = session.state.get("image") or None
+        names = pp.parse_cast_candidates(raw_prompt)
+
+        if self.cast_ensemble:
+            res = await score_cast_ensemble(
+                session.call_score,
+                raw_prompt,
+                image,
+                names=names,
+                excluded=session.excluded_answers,
+                temperature=self.cast_temperature,
+            )
+            if res is None:
+                return None
+            return Candidate(
+                answer=res.best_name,
+                confidence=float(res.probs.get(res.best_name, 0.0)),
+                valid=True,
+                source="cast_ensemble_fast",
+                completed_at=time.monotonic(),
+                meta={
+                    "label_scores": dict(res.probs),
+                    "candidates": names,
+                    "agreement_3way": res.agreement_3way,
+                    "top2_stable": res.top2_stable,
+                    "jsd": res.jsd,
+                    "margin": res.margin,
+                    "per_shift_top1": list(res.per_shift_top1),
+                },
+            )
+
+        prompt = pp.build_cast_prompt(raw_prompt, names, excluded=session.excluded_answers)
+        token_ids = pp.QWEN35_TOKEN_IDS["cast"]
+        scores = await session.call_score(prompt, token_ids, image)
+        if scores is None:
+            return None
+
+        if self.cast_temperature != 1.0 and getattr(scores, "logprobs", None):
+            scaled = [float(x) / self.cast_temperature for x in scores.logprobs]
+            m = max(scaled)
+            exps = [math.exp(x - m) for x in scaled]
+            z = sum(exps)
+            probs = [e / z for e in exps]
+        else:
+            probs = scores.probs
+        name_scores: dict[str, float] = {}
+        for idx, name in enumerate(names):
+            name_scores[name] = float(probs[idx])
+
+        remaining = [name for name in names if not session.is_excluded(name)]
+        if not remaining:
+            return None
+        best_name = max(remaining, key=lambda n: name_scores[n])
+        return Candidate(
+            answer=best_name,
+            confidence=name_scores[best_name],
+            valid=True,
+            source="cast_fast",
+            completed_at=time.monotonic(),
+            meta={"label_scores": name_scores, "candidates": names},
+        )
+
+    async def choose_tile_async(self, session: QuestionSession, state: dict[str, Any]) -> int:
+        if not self.cast_use_pick:
+            return self.choose_tile(state)
+        raw_prompt = state.get("prompt", "")
+        image = state.get("image") or None
+        revealed = state.get("tiles") or ()
+        tile, _meta = await choose_tile_with_pick(session.call_score, raw_prompt, image, revealed)
+        return tile
+
+    def rerank_with_exclusions(self, session: QuestionSession) -> list[Candidate] | None:
+        for cand in reversed(session.candidates):
+            scores = cand.meta.get("label_scores")
+            names = cand.meta.get("candidates")
+            if isinstance(scores, dict) and isinstance(names, list):
+                remaining = [n for n in names if not session.is_excluded(n)]
+                if not remaining:
+                    return []
+                best_name = max(remaining, key=lambda n: float(scores.get(n, 0.0)))
+                return [
+                    Candidate(
+                        answer=best_name,
+                        confidence=float(scores.get(best_name, 0.0)),
+                        valid=True,
+                        source="cast_verify_excluded_rerank",
+                        completed_at=time.monotonic(),
+                        meta=dict(cand.meta),
+                    )
+                ]
+        return None
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        reranked = self.rerank_with_exclusions(session)
+        if reranked:
+            return reranked[0]
+        return None
+
+    @staticmethod
+    def choose_tile(state: dict[str, Any]) -> int:
+        """Select an unrevealed tile (1..9), prioritizing center then corners then edges."""
+        revealed = set(state.get("tiles") or ())
+        for tile in (5, 2, 4, 6, 8, 1, 3, 7, 9):
+            if tile not in revealed:
+                return tile
+        raise ValueError("All 9 cast tiles are already revealed")
+
+
+class ObjectSolver(BaseSolver):
+    kind = "object"
+
+    def __init__(self, sandbox: Any = None, *, object_policy: str = "entropy_first") -> None:
+        super().__init__(sandbox=sandbox)
+        self.object_policy_mode = object_policy
+        self._policy = ObjectPolicy(mode=object_policy)
+
+    async def fast(self, session: QuestionSession) -> Candidate | None:
+        # Strict Zero-RAG: use ONLY public prompt and paired public events history.
+        async def _gen_one(
+            prompt: str,
+            max_tokens: int,
+            temperature: float = 0.0,
+            *,
+            regex: str | None = None,
+        ) -> str | None:
+            req = _make_generation_request(prompt, max_tokens=max_tokens, temperature=temperature, regex=regex)
+            res = await session.call_generate(req)
+            return res.text if res is not None else None
+
+        async def _gen_many(
+            specs: list[tuple[str, int, float] | tuple[str, int, float, str | None]],
+        ) -> list[str | None]:
+            reqs = [
+                _make_generation_request(
+                    s[0],
+                    max_tokens=s[1],
+                    temperature=s[2],
+                    regex=s[3] if len(s) >= 4 else None,
+                )
+                for s in specs
+            ]
+            results = await session.call_generate_many(reqs)
+            return [r.text if r is not None else None for r in results]
+
+        _gen_many.accepts_regex = True  # type: ignore[attr-defined]
+
+        explicit_mode = session.state.get("object_mode")
+        if explicit_mode in ("ask", "guess"):
+            context = _format_object_public_history(session.state)
+            turn = int(session.state.get("turn") or (len(pair_pk_object_events(session.state)) + 1))
+            excluded_norm = {s.strip().casefold() for s in session.excluded_answers}
+            decision = await self._policy._direct_action(
+                context,
+                explicit_mode,
+                excluded_norm,
+                turn,
+                _gen_one,
+            )
+            return Candidate(
+                answer=decision.text,
+                confidence=decision.confidence,
+                valid=bool(decision.text),
+                source=f"object_{decision.action}_{decision.mode}",
+                completed_at=time.monotonic(),
+                meta={
+                    "mode": decision.action,
+                    "policy": decision.mode,
+                    "candidates": list(decision.candidates),
+                    "top_question_score": decision.top_question_score,
+                    "diagnostics": decision.diagnostics,
+                },
+            )
+
+        safe_ms = session.safe_remaining_ms()
+        deadline = None if math.isinf(safe_ms) else time.monotonic() + max(0.05, safe_ms / 1000.0)
+        decision = await self._policy.decide(
+            session.state,
+            _gen_one,
+            _gen_many,
+            deadline=deadline,
+        )
+        return Candidate(
+            answer=decision.text,
+            confidence=decision.confidence,
+            valid=bool(decision.text),
+            source=f"object_{decision.action}_{decision.mode}",
+            completed_at=time.monotonic(),
+            meta={
+                "mode": decision.action,
+                "policy": decision.mode,
+                "candidates": list(decision.candidates),
+                "top_question_score": decision.top_question_score,
+                "diagnostics": decision.diagnostics,
+            },
+        )
+
+    async def verify(self, session: QuestionSession) -> Candidate | None:
+        # Re-check public history and excluded guesses with Zero-RAG.
+        ranked = session.ranked_candidates()
+        if ranked and ranked[0].valid:
+            return None
+        return await self.fast(session)
+
+
+def build_solver_registry(
+    sandbox: Any = None,
+    *,
+    arc_program_search_fn: Callable[..., Awaitable[Candidate | None]] | None = None,
+    arc_d4_vote_fn: Callable[..., Awaitable[Candidate | None]] | None = None,
+    enable_arc_search: bool = True,
+    arc_search_budget_s: float = 4.0,
+    cast_temperature: float = 1.0,
+    cast_ensemble: bool = False,
+    cast_use_pick: bool = False,
+    code_codet: bool = False,
+    math_multi_calc: bool = False,
+    math_help_fusion: bool = True,
+    arc_cpu_solver: bool = True,
+    arc_feedback_repair: bool = False,
+    object_policy: str = "entropy_first",
+) -> dict[str, BaseSolver]:
+    if enable_arc_search and (arc_program_search_fn is None or arc_d4_vote_fn is None):
+        from harness.arc_search import ArcProgramSearch
+
+        engine = ArcProgramSearch(
+            enable_cpu_solver=arc_cpu_solver,
+            enable_feedback_repair=arc_feedback_repair,
+        )
+        if arc_program_search_fn is None:
+            arc_program_search_fn = engine.search_programs
+        if arc_d4_vote_fn is None:
+            arc_d4_vote_fn = engine.vote_d4
+    return {
+        "arc": ArcSolver(
+            sandbox=sandbox,
+            program_search_fn=arc_program_search_fn,
+            d4_vote_fn=arc_d4_vote_fn,
+            search_budget_s=arc_search_budget_s,
+        ),
+        "picture": PictureSolver(sandbox=sandbox),
+        "poem": PoemSolver(sandbox=sandbox),
+        "riddle": RiddleSolver(sandbox=sandbox),
+        "math": MathSolver(
+            sandbox=sandbox,
+            math_multi_calc=math_multi_calc,
+            math_help_fusion=math_help_fusion,
+        ),
+        "code": CodeSolver(sandbox=sandbox, code_codet=code_codet),
+        "cast": CastSolver(
+            sandbox=sandbox,
+            cast_temperature=cast_temperature,
+            cast_ensemble=cast_ensemble,
+            cast_use_pick=cast_use_pick,
+        ),
+        "object": ObjectSolver(sandbox=sandbox, object_policy=object_policy),
+    }
+
+
+def get_solver(kind: str, sandbox: Any = None, **kwargs: Any) -> BaseSolver:
+    if kind not in pp.VALID_KINDS:
+        raise ValueError(f"Unsupported task kind: {kind!r}")
+    return build_solver_registry(sandbox=sandbox, **kwargs)[kind]
+
+
+def create_session_for_question(
+    state: dict[str, Any],
+    backend: Any,
+    *,
+    sandbox: Any = None,
+    submit_margin_ms: float = 300.0,
+    solvers: dict[str, BaseSolver] | None = None,
+    **session_kwargs: Any,
+) -> QuestionSession:
+    """Protocol-compatible adapter accepting a pk_agent.py state dict directly."""
+    kind = state["kind"]
+    qid = str(state.get("number", state.get("id", "unknown")))
+    registry = solvers if solvers is not None else build_solver_registry(sandbox=sandbox)
+    if kind not in registry:
+        raise ValueError(f"Unsupported task kind: {kind!r}")
+    return QuestionSession(
+        question_id=qid,
+        kind=kind,
+        backend=backend,
+        solver=registry[kind],
+        state=state,
+        deadline_s=state.get("remaining"),
+        submit_margin_ms=submit_margin_ms,
+        **session_kwargs,
+    )

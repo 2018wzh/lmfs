@@ -1,0 +1,7 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市生鲜区，一位大妈挑了三根黄瓜，边挑边说：“这黄瓜真脆！”旁边大爷接话：“脆是脆，就是太‘贵’了。”大妈一笑：“贵点不怕，就怕它‘断’。”请问大妈说的“断”谐音指的是什么？\n只输出最简答案。","target":"短","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市收银台前，顾客问：“这瓶酱油多少钱？”收银员答：“十二块八。”顾客掏出一张十块、一张两块和八个一毛硬币。收银员笑着说：“您这‘零’钱真多。”请问“零”在这里谐音双关了什么？\n只输出最简答案。","target":"灵","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市水果区，一位顾客指着榴莲问：“这榴莲熟没熟？”店员凑近闻了闻说：“熟是熟了，就是有点‘臭’。”顾客说：“臭就臭吧，我就爱这口。”请问店员说的“臭”谐音双关了什么？\n只输出最简答案。","target":"丑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市日用品区，一位顾客拿起一瓶洗发水看了看说：“这牌子我没用过。”店员热情推荐：“您放心，这洗发水‘洗’得好！”请问“洗”在这里谐音双关了什么？\n只输出最简答案。","target":"喜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市生鲜区，一位顾客问卖鱼的师傅：“这鱼新鲜吗？”师傅捞起一条活蹦乱跳的鱼说：“您看，它还在‘游’呢！”请问师傅说的“游”谐音双关了什么？\n只输出最简答案。","target":"优","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市面包区，一位顾客拿起一袋面包问：“这面包保质期到什么时候？”店员看了看说：“到明天就‘霉’了。”顾客吓了一跳，店员赶紧解释是谐音。请问“霉”谐音指的是什么？\n只输出最简答案。","target":"没","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市调料区，一位顾客问：“这醋酸不酸？”店员舀了一点让顾客尝，顾客尝完皱眉说：“真‘酸’！”店员笑着说：“酸就对了，不酸不要钱。”请问这里的“酸”谐音双关了什么？\n只输出最简答案。","target":"算","meta":{"family":"synthetic"}}

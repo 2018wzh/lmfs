@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n书脊下端的编号分两层。先按上层数字升序排，上层相同时按下层数字升序排。排好后，从左到右连写每本书上的大字。\n只输出最简答案。","target":"榕杨柏桐桂栗","meta":{"family":"teacher","caption":"六个书脊从左到右分别标有桐、桂、栗、榕、杨、柏，下端各有上下两层编号。"},"image":"images/b0a89faad4e71ccc77e8590173cec68fd124aa0fb31c95c141530cba378bb191.png"}

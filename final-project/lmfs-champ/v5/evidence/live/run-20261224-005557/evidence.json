@@ -1,0 +1,61 @@
+{
+  "cards": 48,
+  "illegal": 0,
+  "timeouts": 0,
+  "no_buzz": 0,
+  "paid": 0,
+  "health": true,
+  "cast_submitted": 6,
+  "proxy_cast_correct": 6,
+  "model": "arc_only/merged",
+  "stale": 44,
+  "unexpected": 0,
+  "metrics": {
+    "W9-E3": {
+      "fast": 16,
+      "A_k1": 30,
+      "B_k1_raw": 24,
+      "B_k1_fused": 24,
+      "B_help": 43,
+      "C_k4_no_help": 34,
+      "C_k4_raw": 31,
+      "C_k4_fused": 32,
+      "C_help": 30
+    },
+    "W9-G2": {
+      "fast_correct": 9,
+      "final_correct": 19,
+      "cpu_solved": 9,
+      "prog_solved": 2,
+      "d4_rescues": 1,
+      "timeouts": 41,
+      "answer_ready_p50_ms": 463.25,
+      "verify_finished_p95_ms": 4001.83
+    },
+    "W9-D3": {
+      "A": 42,
+      "B": 42,
+      "C": 42,
+      "oracle_pass_at_6": 50,
+      "rescues": 0,
+      "regressions": 0,
+      "gate_pass": false
+    }
+  },
+  "cast_controls": {
+    "original_2tile": 28,
+    "control1_option_shuffle": 30,
+    "control2_all_blank": 7,
+    "control3_swapped_wrong_image": 7
+  },
+  "controls_ok": true,
+  "candidate_checked": 27,
+  "ports_closed": {
+    "18084": true,
+    "18101": true,
+    "18102": true,
+    "18574": true,
+    "18575": true,
+    "18576": true
+  }
+}

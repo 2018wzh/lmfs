@@ -1,0 +1,332 @@
+{
+  "probe_arc": {
+    "consistent_mapping": {
+      "identity_first_correct": 100,
+      "negative_abstained": 100,
+      "remap_first_correct": 100
+    },
+    "runtime": {
+      "identity_first_abstained": 100,
+      "negative_abstained": 100,
+      "remap_first_correct": 100
+    },
+    "seed": 817,
+    "trials": 100
+  },
+  "probe_arc_deadline": {
+    "cancel_ms": 359.0,
+    "cancellations": 1,
+    "cap_ms": 350,
+    "d4_calls": 8,
+    "d4_calls_after_cancel": 4,
+    "d4_calls_after_cap": 4,
+    "elapsed_ms": 483.7,
+    "program_calls": 4,
+    "session_ms": 5000,
+    "unique_program_requests": 3,
+    "valid_votes": 7
+  },
+  "probe_cast": {
+    "synthetic": {
+      "complete": {
+        "confidence": 0.9,
+        "votes": 3,
+        "valid_orders": 3,
+        "score_calls": 3,
+        "actions": [
+          "answer"
+        ]
+      },
+      "partial": {
+        "confidence": 0.9,
+        "votes": 2,
+        "valid_orders": 2,
+        "fallback_available": false,
+        "score_calls": 9,
+        "actions": [
+          "help"
+        ]
+      },
+      "excluded": {
+        "conditional_top1": 0.9,
+        "confidence": 0.27,
+        "votes": 3,
+        "valid_orders": 3,
+        "score_calls": 3,
+        "actions": [
+          "help"
+        ]
+      },
+      "buzz": {
+        "requested_delay_s": 0.8,
+        "confidence": 0.35,
+        "votes": 3,
+        "valid_orders": 3,
+        "score_calls": 3,
+        "actions": [
+          "buzz"
+        ]
+      },
+      "pick": {
+        "picked_tile": 2,
+        "score_calls": 0,
+        "actions": [
+          "pick"
+        ]
+      }
+    },
+    "teacher_train_only": {
+      "train_images": 110,
+      "orders": 2,
+      "prior_log_space": {
+        "n": 1759,
+        "before": 458,
+        "after": 474,
+        "gained": 34,
+        "lost": 18,
+        "changed": 160,
+        "net_view_0": 12,
+        "net_view_1": 4
+      },
+      "prior_probability": {
+        "n": 1759,
+        "before": 466,
+        "after": 468,
+        "gained": 29,
+        "lost": 27,
+        "changed": 154,
+        "net_view_0": 6,
+        "net_view_1": -4
+      },
+      "center_prior_probability": {
+        "n": 219,
+        "before": 61,
+        "after": 63,
+        "gained": 5,
+        "lost": 3,
+        "changed": 15,
+        "net_view_0": 3,
+        "net_view_1": -1
+      },
+      "center_disagreement_horizontal_both_second": {
+        "n": 219,
+        "before": 61,
+        "after": 62,
+        "gained": 4,
+        "lost": 3,
+        "changed": 14,
+        "net_view_0": 2,
+        "net_view_1": -1
+      },
+      "forced_pair": {
+        "n": 219,
+        "both_second": 27,
+        "gated": 0,
+        "gained_no_gate": 6,
+        "lost_no_gate": 6
+      }
+    }
+  },
+  "probe_code": {
+    "scope": "synthetic_cpu",
+    "model_calls": 0,
+    "trials": 7,
+    "duplicate_test": {
+      "one_batch_kept": true,
+      "two_batches_switched": true
+    },
+    "duplicate_ast": {
+      "c0_passed": 3,
+      "winner_passed": 2,
+      "winner_unique_ast": 1,
+      "winner_copies": 3,
+      "scores": [
+        3.0,
+        3.464102
+      ]
+    },
+    "fast_mismatch": {
+      "c0_passed": 4,
+      "fast_retained": true
+    },
+    "completed_preview_requests": {
+      "kept": [
+        1,
+        9,
+        9
+      ],
+      "switched": [
+        1,
+        9
+      ]
+    }
+  },
+  "probe_math": {
+    "tie_1_1": {
+      "executed": 2,
+      "guards": [],
+      "cluster_sizes": [
+        1,
+        1
+      ],
+      "conflict": true,
+      "decision": "split_2_2_top",
+      "verify_confidence": 0.55,
+      "final_is_fast": true,
+      "verify_final_differ": true
+    },
+    "tie_2_2": {
+      "executed": 4,
+      "guards": [],
+      "cluster_sizes": [
+        2,
+        2
+      ],
+      "conflict": true,
+      "decision": "split_2_2_top",
+      "verify_confidence": 0.55,
+      "final_is_fast": true,
+      "verify_final_differ": true
+    },
+    "comment_first": {
+      "executed": 1,
+      "guards": [
+        "reject_precision_loss"
+      ],
+      "cluster_sizes": [],
+      "conflict": true,
+      "decision": "fast_fallback_no_calc",
+      "verify_confidence": 0.65,
+      "final_is_fast": true,
+      "verify_final_differ": false
+    },
+    "comment_last": {
+      "executed": 1,
+      "guards": [],
+      "cluster_sizes": [
+        1
+      ],
+      "conflict": true,
+      "decision": "single_calc:accept_verified_calc",
+      "verify_confidence": 0.72,
+      "final_is_fast": false,
+      "verify_final_differ": false
+    },
+    "two_calcs_disagree_with_fast": {
+      "executed": 2,
+      "guards": [],
+      "cluster_sizes": [
+        2
+      ],
+      "conflict": false,
+      "decision": "calc_majority",
+      "verify_confidence": 0.85,
+      "final_is_fast": false,
+      "verify_final_differ": false
+    }
+  },
+  "probe_object": {
+    "turns": [
+      1,
+      18,
+      19,
+      20
+    ],
+    "live": [
+      [
+        "ask",
+        9
+      ],
+      [
+        "ask",
+        9
+      ],
+      [
+        "ask",
+        9
+      ],
+      [
+        "ask",
+        9
+      ]
+    ],
+    "short_first": [
+      "answer",
+      1
+    ],
+    "proxy": [
+      "ask",
+      "ask",
+      "answer",
+      "answer"
+    ]
+  },
+  "probe_picture": {
+    "scope": "synthetic_picture_p305t",
+    "preview_calls": 1,
+    "no_preview_calls_before_help": 0,
+    "exhausted_calls": 1,
+    "bare_hint_conflict_submitted": 1,
+    "combined_marker_valid_rejected": 2,
+    "opponent_wrong_resubmitted": 2,
+    "two_conflicts_no_action": 2,
+    "repaired_controls": 2
+  },
+  "probe_poem": {
+    "ambiguous_counts": [
+      2,
+      2
+    ],
+    "cue_count": 4,
+    "echo_alignment_recoveries": 2,
+    "forward_label_rejected": true,
+    "intersection_count": 1,
+    "ok": true,
+    "same_route_votes": 2,
+    "suffix_calls": 1,
+    "unconstrained_repairs": 6
+  },
+  "probe_riddle": {
+    "conflict": {
+      "generations": 2,
+      "reranks": 0,
+      "excluded": 0,
+      "source": "riddle_verify_retry",
+      "changed_from_first": true,
+      "repeated_opponent": false
+    },
+    "split_verdict": {
+      "generations": 2,
+      "reranks": 0,
+      "excluded": 0,
+      "source": "riddle_verify_retry",
+      "changed_from_first": true,
+      "repeated_opponent": true
+    },
+    "inline_control": {
+      "generations": 3,
+      "reranks": 0,
+      "excluded": 1,
+      "source": "riddle_fast",
+      "changed_from_first": false,
+      "repeated_opponent": false
+    },
+    "empty_retry": {
+      "generations": 3,
+      "reranks": 0,
+      "excluded": 0,
+      "source": "riddle_verify_retry",
+      "changed_from_first": true,
+      "repeated_opponent": false
+    },
+    "training_teacher": {
+      "both": 266,
+      "same_unmatched": 20,
+      "nonempty_alt_gains": 31,
+      "nonempty_alt_losses": 51,
+      "direct_only": 60,
+      "neither": 69,
+      "alt_only": 31
+    }
+  }
+}

@@ -1,0 +1,16 @@
+set -euo pipefail
+B=$PWD; R=$B/w97
+source activate_v8.sh
+grep -qx done "$R/fastlog"
+source w88/dev.env
+cd "$R/bench"
+export SPRINT_SEED=6101 PYTHONPATH=$PWD NO_PROXY=127.0.0.1
+eval "$(python -c 'import json;print("export "+" ".join(k+"="+v for k,v in json.load(open("candidate.json"))["settings"].items()))')"
+for c in 1 4; do
+ out=$R/c$c; mkdir "$out"
+ ln -s "$R/server" "$out/dev_v41_vllm_server.log"
+ echo c$c >"$R/phase"
+ python -Bu run.py --split dev --manifest "$PWD/contracts/split_manifest.json" --banks "$B/w82/banks" --model "$B/base_mb" --port 28635 --max-model-len 8192 --concurrency "$c" --use-w7c-guards --out "$out" >"$out/run.log" 2>&1
+done
+echo finished >"$R/phase"
+# Stop the verified server separately after both runs.

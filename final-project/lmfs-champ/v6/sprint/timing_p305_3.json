@@ -1,0 +1,1066 @@
+{
+  "runs": {
+    "fast_arc": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "fix02",
+      "seed": 6101,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1"
+      },
+      "questions": 4,
+      "profile": null,
+      "score": 99.64285714285714,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 36068,
+      "seconds": 361.1869458295405,
+      "primary": {
+        "fast_ms": {
+          "p50": 280.26,
+          "p95": 1858.38,
+          "max": 3369.07
+        },
+        "final_ms": {
+          "p50": 699.62,
+          "p95": 5322.19,
+          "max": 6960.43
+        },
+        "correct": 243,
+        "empty": 0,
+        "changed": 56,
+        "requests": 1790
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 555.94,
+            "p95": 847.61,
+            "max": 904.07
+          },
+          "final_ms": {
+            "p50": 908.71,
+            "p95": 3374.42,
+            "max": 3512.74
+          },
+          "correct": 53,
+          "empty": 0,
+          "changed": 6,
+          "requests": 264
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 159.58,
+            "p95": 216.66,
+            "max": 233.16
+          },
+          "final_ms": {
+            "p50": 1532.16,
+            "p95": 3313.5,
+            "max": 3325.07
+          },
+          "correct": 24,
+          "empty": 0,
+          "changed": 18,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 730.49,
+            "p95": 2166.8,
+            "max": 2494.19
+          },
+          "final_ms": {
+            "p50": 3536.58,
+            "p95": 6139.12,
+            "max": 6466.12
+          },
+          "correct": 24,
+          "empty": 0,
+          "changed": 23,
+          "requests": 323
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 269.26,
+            "p95": 411.59,
+            "max": 458.22
+          },
+          "final_ms": {
+            "p50": 269.41,
+            "p95": 411.73,
+            "max": 458.36
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 1254.94,
+            "p95": 2963.43,
+            "max": 3369.07
+          },
+          "final_ms": {
+            "p50": 3208.29,
+            "p95": 6612.48,
+            "max": 6960.43
+          },
+          "correct": 44,
+          "empty": 0,
+          "changed": 2,
+          "requests": 559
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 239.65,
+            "p95": 344.28,
+            "max": 356.12
+          },
+          "final_ms": {
+            "p50": 468.66,
+            "p95": 823.53,
+            "max": 902.11
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 7,
+          "requests": 140
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 96.89,
+            "p95": 195.1,
+            "max": 238.39
+          },
+          "final_ms": {
+            "p50": 96.94,
+            "p95": 195.17,
+            "max": 238.45
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        }
+      }
+    },
+    "fast_arc_rep": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "fix02",
+      "seed": 6102,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1"
+      },
+      "questions": 4,
+      "profile": null,
+      "score": 101.78571428571428,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 36212,
+      "seconds": 369.8727511614561,
+      "primary": {
+        "fast_ms": {
+          "p50": 307.77,
+          "p95": 1874.79,
+          "max": 3465.17
+        },
+        "final_ms": {
+          "p50": 711.19,
+          "p95": 5496.94,
+          "max": 7974.5
+        },
+        "correct": 249,
+        "empty": 0,
+        "changed": 59,
+        "requests": 1787
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 563.89,
+            "p95": 897.02,
+            "max": 931.02
+          },
+          "final_ms": {
+            "p50": 1000.79,
+            "p95": 3397.53,
+            "max": 3603.36
+          },
+          "correct": 53,
+          "empty": 0,
+          "changed": 6,
+          "requests": 265
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 161.0,
+            "p95": 276.85,
+            "max": 298.79
+          },
+          "final_ms": {
+            "p50": 1445.98,
+            "p95": 3298.81,
+            "max": 3411.21
+          },
+          "correct": 31,
+          "empty": 0,
+          "changed": 21,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 736.3,
+            "p95": 2196.29,
+            "max": 2387.68
+          },
+          "final_ms": {
+            "p50": 3468.67,
+            "p95": 6168.94,
+            "max": 6359.66
+          },
+          "correct": 23,
+          "empty": 0,
+          "changed": 23,
+          "requests": 322
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 314.52,
+            "p95": 460.74,
+            "max": 487.46
+          },
+          "final_ms": {
+            "p50": 314.64,
+            "p95": 460.8,
+            "max": 487.55
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 1276.05,
+            "p95": 2960.35,
+            "max": 3465.17
+          },
+          "final_ms": {
+            "p50": 3160.88,
+            "p95": 6706.41,
+            "max": 7974.5
+          },
+          "correct": 44,
+          "empty": 0,
+          "changed": 3,
+          "requests": 558
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 237.17,
+            "p95": 305.28,
+            "max": 318.94
+          },
+          "final_ms": {
+            "p50": 433.39,
+            "p95": 745.52,
+            "max": 940.23
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 6,
+          "requests": 138
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 109.06,
+            "p95": 210.23,
+            "max": 239.51
+          },
+          "final_ms": {
+            "p50": 109.11,
+            "p95": 210.32,
+            "max": 239.56
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        }
+      }
+    },
+    "fix_a": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "fix01",
+      "seed": 6101,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1"
+      },
+      "questions": 4,
+      "profile": null,
+      "score": 98.21428571428571,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 36168,
+      "seconds": 370.9148746058345,
+      "primary": {
+        "fast_ms": {
+          "p50": 292.82,
+          "p95": 1813.06,
+          "max": 3381.62
+        },
+        "final_ms": {
+          "p50": 599.77,
+          "p95": 5403.61,
+          "max": 6971.97
+        },
+        "correct": 239,
+        "empty": 0,
+        "changed": 47,
+        "requests": 1675
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 532.71,
+            "p95": 836.6,
+            "max": 907.01
+          },
+          "final_ms": {
+            "p50": 952.17,
+            "p95": 3375.49,
+            "max": 3535.74
+          },
+          "correct": 53,
+          "empty": 0,
+          "changed": 6,
+          "requests": 265
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 161.5,
+            "p95": 246.62,
+            "max": 269.78
+          },
+          "final_ms": {
+            "p50": 1361.21,
+            "p95": 3404.01,
+            "max": 3441.06
+          },
+          "correct": 25,
+          "empty": 0,
+          "changed": 19,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 623.11,
+            "p95": 2167.48,
+            "max": 2370.62
+          },
+          "final_ms": {
+            "p50": 4423.24,
+            "p95": 6139.6,
+            "max": 6342.98
+          },
+          "correct": 22,
+          "empty": 0,
+          "changed": 18,
+          "requests": 291
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 273.72,
+            "p95": 413.26,
+            "max": 446.28
+          },
+          "final_ms": {
+            "p50": 273.86,
+            "p95": 413.36,
+            "max": 446.4
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 1294.79,
+            "p95": 3061.12,
+            "max": 3381.62
+          },
+          "final_ms": {
+            "p50": 3214.33,
+            "p95": 6681.95,
+            "max": 6971.97
+          },
+          "correct": 44,
+          "empty": 0,
+          "changed": 4,
+          "requests": 559
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 253.35,
+            "p95": 298.5,
+            "max": 325.36
+          },
+          "final_ms": {
+            "p50": 253.4,
+            "p95": 298.55,
+            "max": 325.42
+          },
+          "correct": 39,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 94.31,
+            "p95": 153.97,
+            "max": 198.05
+          },
+          "final_ms": {
+            "p50": 94.36,
+            "p95": 154.02,
+            "max": 198.1
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        }
+      }
+    },
+    "ref_a": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "ref01",
+      "seed": 6101,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1"
+      },
+      "questions": 4,
+      "profile": null,
+      "score": 99.28571428571428,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 39893,
+      "seconds": 430.1599002033472,
+      "primary": {
+        "fast_ms": {
+          "p50": 288.62,
+          "p95": 1796.78,
+          "max": 6153.43
+        },
+        "final_ms": {
+          "p50": 618.06,
+          "p95": 6490.08,
+          "max": 10655.46
+        },
+        "correct": 241,
+        "empty": 1,
+        "changed": 74,
+        "requests": 1738
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 553.09,
+            "p95": 878.5,
+            "max": 924.41
+          },
+          "final_ms": {
+            "p50": 964.2,
+            "p95": 3440.27,
+            "max": 3515.87
+          },
+          "correct": 53,
+          "empty": 1,
+          "changed": 5,
+          "requests": 264
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 169.41,
+            "p95": 239.52,
+            "max": 252.47
+          },
+          "final_ms": {
+            "p50": 1568.7,
+            "p95": 3285.17,
+            "max": 3434.11
+          },
+          "correct": 24,
+          "empty": 0,
+          "changed": 21,
+          "requests": 280
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 630.55,
+            "p95": 2077.34,
+            "max": 2351.75
+          },
+          "final_ms": {
+            "p50": 4924.58,
+            "p95": 9701.31,
+            "max": 9702.08
+          },
+          "correct": 22,
+          "empty": 0,
+          "changed": 33,
+          "requests": 315
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 290.18,
+            "p95": 430.53,
+            "max": 455.83
+          },
+          "final_ms": {
+            "p50": 290.24,
+            "p95": 430.6,
+            "max": 455.9
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 1255.01,
+            "p95": 3019.35,
+            "max": 6153.43
+          },
+          "final_ms": {
+            "p50": 3205.33,
+            "p95": 6709.55,
+            "max": 10655.46
+          },
+          "correct": 46,
+          "empty": 0,
+          "changed": 6,
+          "requests": 543
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 245.17,
+            "p95": 316.56,
+            "max": 349.44
+          },
+          "final_ms": {
+            "p50": 245.22,
+            "p95": 316.59,
+            "max": 349.48
+          },
+          "correct": 39,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 89.8,
+            "p95": 150.53,
+            "max": 178.47
+          },
+          "final_ms": {
+            "p50": 174.09,
+            "p95": 297.09,
+            "max": 325.13
+          },
+          "correct": 29,
+          "empty": 0,
+          "changed": 9,
+          "requests": 112
+        }
+      }
+    },
+    "shared_p305": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "fix04",
+      "seed": 6102,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 46068,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.355648,
+        "max_sequences": 4,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 98.39285714285714,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15534,
+      "seconds": 552.2255769371986,
+      "primary": {
+        "fast_ms": {
+          "p50": 361.46,
+          "p95": 1586.66,
+          "max": 2826.78
+        },
+        "final_ms": {
+          "p50": 675.61,
+          "p95": 5620.67,
+          "max": 7329.66
+        },
+        "correct": 240,
+        "empty": 0,
+        "changed": 45,
+        "requests": 1482
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 541.36,
+            "p95": 849.25,
+            "max": 873.54
+          },
+          "final_ms": {
+            "p50": 1746.07,
+            "p95": 4520.81,
+            "max": 4662.65
+          },
+          "correct": 53,
+          "empty": 0,
+          "changed": 6,
+          "requests": 256
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 182.21,
+            "p95": 246.63,
+            "max": 256.98
+          },
+          "final_ms": {
+            "p50": 2638.44,
+            "p95": 4222.91,
+            "max": 4248.16
+          },
+          "correct": 25,
+          "empty": 0,
+          "changed": 16,
+          "requests": 212
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 538.88,
+            "p95": 2052.23,
+            "max": 2222.08
+          },
+          "final_ms": {
+            "p50": 4317.25,
+            "p95": 6024.07,
+            "max": 6194.48
+          },
+          "correct": 21,
+          "empty": 0,
+          "changed": 18,
+          "requests": 188
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 418.17,
+            "p95": 662.03,
+            "max": 687.8
+          },
+          "final_ms": {
+            "p50": 418.35,
+            "p95": 662.13,
+            "max": 687.92
+          },
+          "correct": 29,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 816.85,
+            "p95": 2646.47,
+            "max": 2826.78
+          },
+          "final_ms": {
+            "p50": 5312.66,
+            "p95": 7164.71,
+            "max": 7329.66
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 0,
+          "requests": 466
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 218.31,
+            "p95": 302.51,
+            "max": 396.1
+          },
+          "final_ms": {
+            "p50": 461.8,
+            "p95": 737.81,
+            "max": 819.65
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 5,
+          "requests": 136
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 80.27,
+            "p95": 172.01,
+            "max": 230.36
+          },
+          "final_ms": {
+            "p50": 80.32,
+            "p95": 172.04,
+            "max": 230.41
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        }
+      }
+    },
+    "shared_p305_2": {
+      "model": "candidate_v6_p305t_trace2",
+      "weight": "596d1dde906a1efba5de0aebdb46a4c25f2dbd93baedb81d174b2c4dffec4b99",
+      "slot": 0,
+      "version": "fix04",
+      "seed": 6102,
+      "settings": {
+        "V6_ARC_RULES": "2",
+        "V6_BALANCED_CAST": "1",
+        "V6_POEM_WIDTH": "3",
+        "V6_VERSE_MODE": "title",
+        "V6_POEM_REVERSE": "1",
+        "V6_POEM_EARLY": "0",
+        "V6_MATH_SINGLE": "guard",
+        "V6_MATH_VIEWS": "1",
+        "V6_CODE_TESTS": "1",
+        "V7_ARC_EXTRA": "1",
+        "V7_ARC_BATCH": "1",
+        "V7_PICTURE_ALT": "1"
+      },
+      "questions": 2,
+      "profile": {
+        "total_mib": 46068,
+        "nominal_budget_mib": 16384,
+        "quota_bytes": 20000000000,
+        "fraction": 0.355648,
+        "max_sequences": 2,
+        "max_batch_tokens": 4096,
+        "context": 8192
+      },
+      "score": 99.10714285714286,
+      "errors": {
+        "TIMEOUT": 0,
+        "BACKEND_ERROR": 0
+      },
+      "http400": 0,
+      "peak_mib": 15440,
+      "seconds": 560.3975820839405,
+      "primary": {
+        "fast_ms": {
+          "p50": 324.39,
+          "p95": 1594.12,
+          "max": 2826.06
+        },
+        "final_ms": {
+          "p50": 638.42,
+          "p95": 5644.29,
+          "max": 7329.73
+        },
+        "correct": 242,
+        "empty": 0,
+        "changed": 46,
+        "requests": 1372
+      },
+      "per_kind": {
+        "poem": {
+          "fast_ms": {
+            "p50": 538.93,
+            "p95": 864.9,
+            "max": 935.89
+          },
+          "final_ms": {
+            "p50": 1823.42,
+            "p95": 4433.39,
+            "max": 4773.01
+          },
+          "correct": 53,
+          "empty": 0,
+          "changed": 6,
+          "requests": 257
+        },
+        "math": {
+          "fast_ms": {
+            "p50": 170.92,
+            "p95": 279.07,
+            "max": 296.83
+          },
+          "final_ms": {
+            "p50": 2708.53,
+            "p95": 4236.59,
+            "max": 4261.09
+          },
+          "correct": 27,
+          "empty": 0,
+          "changed": 16,
+          "requests": 212
+        },
+        "arc": {
+          "fast_ms": {
+            "p50": 574.39,
+            "p95": 2014.67,
+            "max": 2236.89
+          },
+          "final_ms": {
+            "p50": 4310.89,
+            "p95": 5994.99,
+            "max": 6208.84
+          },
+          "correct": 21,
+          "empty": 0,
+          "changed": 19,
+          "requests": 192
+        },
+        "cast": {
+          "fast_ms": {
+            "p50": 392.48,
+            "p95": 604.16,
+            "max": 624.31
+          },
+          "final_ms": {
+            "p50": 392.57,
+            "p95": 604.3,
+            "max": 624.45
+          },
+          "correct": 29,
+          "empty": 0,
+          "changed": 0,
+          "requests": 168
+        },
+        "code": {
+          "fast_ms": {
+            "p50": 834.16,
+            "p95": 2611.92,
+            "max": 2826.06
+          },
+          "final_ms": {
+            "p50": 5337.95,
+            "p95": 7117.73,
+            "max": 7329.73
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 0,
+          "requests": 351
+        },
+        "picture": {
+          "fast_ms": {
+            "p50": 201.56,
+            "p95": 264.11,
+            "max": 289.17
+          },
+          "final_ms": {
+            "p50": 424.92,
+            "p95": 762.52,
+            "max": 804.01
+          },
+          "correct": 42,
+          "empty": 0,
+          "changed": 5,
+          "requests": 136
+        },
+        "riddle": {
+          "fast_ms": {
+            "p50": 90.8,
+            "p95": 168.28,
+            "max": 209.53
+          },
+          "final_ms": {
+            "p50": 90.84,
+            "p95": 168.33,
+            "max": 209.58
+          },
+          "correct": 28,
+          "empty": 0,
+          "changed": 0,
+          "requests": 56
+        }
+      }
+    }
+  },
+  "paired": {
+    "ref_a__to__fast_arc": {
+      "net": 0.35714285714285715,
+      "paired95": [
+        -1.7857142857142858,
+        2.3214285714285716
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 2
+        },
+        "math": {
+          "gained": 1,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 3,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 1,
+          "lost": 2
+        }
+      },
+      "same_qa_concurrency": true,
+      "same_settings": false,
+      "same_slot": true
+    },
+    "shared_p305_2__to__shared_p305": {
+      "net": -0.7142857142857143,
+      "paired95": [
+        -2.142857142857143,
+        0.7142857142857143
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 1,
+          "lost": 3
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "same_qa_concurrency": true,
+      "same_settings": true,
+      "same_slot": true
+    }
+  }
+}

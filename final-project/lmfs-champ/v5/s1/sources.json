@@ -1,0 +1,15 @@
+{
+  "cast_cast": 384,
+  "distilled_arc": 193,
+  "distilled_math": 412,
+  "geometry_math": 560,
+  "pictures_picture": 181,
+  "replay_code": 129,
+  "replay_object": 440,
+  "rules_arc": 240,
+  "v4_arc": 610,
+  "v4_math": 580,
+  "v4_picture": 133,
+  "v4_riddle": 426,
+  "verses_poem": 1120
+}

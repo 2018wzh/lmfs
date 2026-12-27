@@ -1,0 +1,20 @@
+{
+  "n": 1440,
+  "tag": "d1",
+  "prefix": {
+    "[POEM]": 442,
+    "[CALC]": 308,
+    "[CAST]": 110,
+    "[PICTURE]": 100,
+    "[MATH]": 150,
+    "[RIDDLE]": 80,
+    "[PROGRAM]": 65,
+    "[ASK]": 32,
+    "[CODE]": 100,
+    "[GRID]": 35,
+    "[GUESS]": 18
+  },
+  "new": 458,
+  "problems": 308,
+  "sha256": "85bc3a5fd3009fffc0cb1eb4c1dcad1cf01164dbf671e4e9f3d06d5049e8d40a"
+}

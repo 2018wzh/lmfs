@@ -1,0 +1,28 @@
+{
+  "tag": "p305",
+  "regime": "public305_known_text_not_title_holdout",
+  "n": 3072,
+  "title_key_count": 305,
+  "different_titles": 295,
+  "unique_verse_chars": 29646,
+  "source_sha256": "3c7ca54d59424542ada99adfcc85420287fbbd5c8a511e9baf705cb2b04051e7",
+  "sha256": "2bf02ba1befbfbbbb70468dc24a99db1ca4819c2f395796e67dcc57452107ee5",
+  "kinds": {
+    "math": 108,
+    "poem": 2440,
+    "code": 98,
+    "arc": 99,
+    "cast": 104,
+    "object": 49,
+    "picture": 96,
+    "riddle": 78
+  },
+  "modes": {
+    "fragment": 2135,
+    "title": 305
+  },
+  "new_masked_records": 0,
+  "rejected": {
+    "not_unique": 59
+  }
+}

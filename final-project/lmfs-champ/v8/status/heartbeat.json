@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-25T09:06:02.824218+00:00",
+  "gpu_columns": "index,name,used_MiB,total_MiB,util_pct",
+  "hosts": {
+    "L40-via-wzh110": {
+      "gpu_csv": [
+        "0, NVIDIA L40, 19, 46068, 0",
+        "1, NVIDIA L40, 17, 49140, 0"
+      ],
+      "disk_kib": [
+        "Filesystem     1024-blocks       Used Available Capacity Mounted on",
+        "/dev/sdb        7749155380 6940740816 417803620      95% /sata"
+      ]
+    },
+    "target5090": {
+      "gpu_csv": [
+        "0, NVIDIA GeForce RTX 5090, 2, 32607, 0",
+        "1, NVIDIA GeForce RTX 5090, 2, 32607, 0",
+        "2, NVIDIA GeForce RTX 5090, 13222, 32607, 100",
+        "3, NVIDIA GeForce RTX 5090, 13222, 32607, 100",
+        "4, NVIDIA GeForce RTX 5090, 9428, 32607, 0",
+        "5, NVIDIA GeForce RTX 5090, 9428, 32607, 10",
+        "6, NVIDIA GeForce RTX 5090, 2, 32607, 0",
+        "7, NVIDIA GeForce RTX 5090, 9786, 32607, 0"
+      ],
+      "disk_kib": [
+        "Filesystem     1024-blocks       Used Available Capacity Mounted on",
+        "/dev/nvme0n1p1  7441183616 6927238000 138856004      99% /data",
+        "/dev/sda2        920762148  422177112 451739188      49% /"
+      ]
+    },
+    "RTX3090x2-via-n100": {
+      "gpu_csv": [
+        "0, NVIDIA GeForce RTX 3090, 23410, 24576, 75",
+        "1, NVIDIA GeForce RTX 3090, 23416, 24576, 82"
+      ],
+      "disk_kib": [
+        "Filesystem     1024-blocks      Used Available Capacity Mounted on",
+        "/dev/sda3        205314024 170181416  24630464      88% /home"
+      ]
+    }
+  }
+}

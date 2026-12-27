@@ -1,0 +1,46 @@
+{
+  "tag": "p305t_title",
+  "scope": "existing internal diagnostics with single direct generation; no blind status",
+  "excluded_poems": true,
+  "scores": {
+    "A3": {
+      "n": 60,
+      "correct": 25,
+      "by_kind": {
+        "arc": 1,
+        "cast": 4,
+        "code": 9,
+        "math": 1,
+        "picture": 6,
+        "riddle": 4
+      },
+      "source": "d9ae8c39e52263a4239ba31a0366367a3a2074756ac343e8cf1f5d8972307d05"
+    },
+    "B4E2": {
+      "n": 60,
+      "correct": 25,
+      "by_kind": {
+        "arc": 0,
+        "cast": 5,
+        "code": 9,
+        "math": 1,
+        "picture": 6,
+        "riddle": 4
+      },
+      "source": "40556c34ffb9ecd2de1fc31320b464b460ad240d7aff332f5720e172497b4294"
+    },
+    "p305t_title": {
+      "n": 60,
+      "correct": 26,
+      "by_kind": {
+        "arc": 1,
+        "cast": 5,
+        "code": 10,
+        "math": 0,
+        "picture": 6,
+        "riddle": 4
+      },
+      "source": "daebecb24420842e5e577a74e83491476e3ca2ac106451299f8980ce47218dad"
+    }
+  }
+}

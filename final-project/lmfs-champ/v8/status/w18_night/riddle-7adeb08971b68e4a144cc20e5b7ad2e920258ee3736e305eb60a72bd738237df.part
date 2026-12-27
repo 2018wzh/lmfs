@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房案头摆着一只笔筒，里面有一支笔杆上贴着“欠”字标签的毛笔，还有一把刻着“还”字的裁纸刀。毛笔对裁纸刀说：我欠你什么，你老追着我要？请问这体现了哪个成语的谐音？\n只输出最简答案。","target":"一笔勾销","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的书架上，一本书对另一本书说：“你压了我十年，能不能挪开？”请问这可以用哪个成语的谐音来回答？\n只输出最简答案。","target":"书山有路","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗台上放着一盆仙人掌，主人每天给它浇很多水，仙人掌抱怨说：“你这不是爱我是害我。”请问这对应哪个成语的谐音？\n只输出最简答案。","target":"多此一举","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有两支蜡烛，一支说：“我快烧完了。”另一支说：“我也快了。”主人走进来说了一句什么，让它们都灭了？请问这对应哪个成语的谐音？\n只输出最简答案。","target":"吹灯拔蜡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的台灯问书桌：“你为什么总是低着头？”书桌回答了一个词，请问这个词是哪个成语的谐音？\n只输出最简答案。","target":"伏案疾书","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一本字典和一本小说，字典说：“我比你厚。”小说说了一句什么，让字典哑口无言？请问这对应哪个成语的谐音？\n只输出最简答案。","target":"厚此薄彼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的砚台对墨条说：“你磨我，我磨你，咱俩谁也别想好。”请问这对应哪个成语的谐音？\n只输出最简答案。","target":"墨守成规","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里挂着一幅画，画上是一匹马，主人每天对着画说“快跑”，马始终不动。请问这对应哪个成语的谐音？\n只输出最简答案。","target":"画马难骑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的书签问书页：“你为什么总夹着我？”书页回答了一个词，请问这个词是哪个成语的谐音？\n只输出最简答案。","target":"夹七夹八","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一把紫砂壶，主人每次泡茶都只放一片茶叶，茶壶说：“你这也太抠了。”请问这对应哪个成语的谐音？\n只输出最简答案。","target":"一叶知秋","meta":{"family":"synthetic"}}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上课铃响了，全班同学都往教室跑，只有小明往操场跑，为什么？\n只输出最简答案。","target":"他是体育老师","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n考试时小华一笔没动却得了满分，为什么？\n只输出最简答案。","target":"他是监考老师","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老师让小明把“太阳”画在黑板上，小明画完却挨了批评，为什么？\n只输出最简答案。","target":"他画的是夜里的月亮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n学校食堂的汤勺掉进汤桶里，为什么没人去捞？\n只输出最简答案。","target":"那是图片上的勺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n课间十分钟，小红坐在座位上一动不动，却说自己在“跑步”，为什么？\n只输出最简答案。","target":"她在用手机跑步软件","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小明用橡皮擦把作业本上的字全擦掉了，老师却表扬了他，为什么？\n只输出最简答案。","target":"他擦的是写错的草稿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n教室里挂着的钟停了，同学们却没人发现，为什么？\n只输出最简答案。","target":"那天全校停电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小刚把书包背进厕所，出来时书包不见了，为什么？\n只输出最简答案。","target":"他背的是别人的书包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动会上一名同学跑得最慢却拿了第一，为什么？\n只输出最简答案。","target":"他参加的是倒着跑比赛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老师问“谁把窗户打破了”，全班都举手，为什么？\n只输出最简答案。","target":"他们都在指认别人","meta":{"family":"synthetic"}}

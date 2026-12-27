@@ -1,0 +1,54 @@
+{
+  "scope": "L40 independent P305T diagnostics",
+  "valid": {
+    "z7l85_off_6101_0": {
+      "points": 101.42857142857143,
+      "slot": 0,
+      "seed": 6101,
+      "trigger": 0,
+      "closed": 0,
+      "with_image": 0
+    },
+    "z7l85_off_6102_0": {
+      "points": 101.60714285714286,
+      "slot": 1,
+      "seed": 6102,
+      "trigger": 0,
+      "closed": 0,
+      "with_image": 0
+    },
+    "z7l85_free_6102_0": {
+      "points": 102.67857142857143,
+      "slot": 1,
+      "seed": 6102,
+      "trigger": 106,
+      "closed": 7,
+      "with_image": 0
+    },
+    "z7l85_plain_6102_0": {
+      "points": 103.57142857142857,
+      "slot": 1,
+      "seed": 6102,
+      "trigger": 105,
+      "closed": 8,
+      "with_image": 0
+    },
+    "z7l85_free_6101_0": {
+      "points": 102.5,
+      "slot": 0,
+      "seed": 6101,
+      "trigger": 110,
+      "closed": 6,
+      "with_image": 0
+    },
+    "z7l85_plain_6101_0": {
+      "points": 102.5,
+      "slot": 0,
+      "seed": 6101,
+      "trigger": 109,
+      "closed": 5,
+      "with_image": 0
+    }
+  },
+  "failed": {}
+}

@@ -1,0 +1,60 @@
+{
+  "job": "W8-Harness",
+  "status": "passed",
+  "isolation": {
+    "local_cpu_only": true,
+    "remote_hosts_touched": false,
+    "train_dir_touched": false,
+    "zero_rag_preserved": true,
+    "eval_dev_default_use_w7c_guards": false
+  },
+  "files_changed": [
+    "harness/math_guard.py",
+    "harness/solvers.py",
+    "harness/pk_server.py",
+    "eval/eval_dev.py",
+    "tests/test_session_solvers.py",
+    "tests/test_eval_dev_w7c_guards.py"
+  ],
+  "deliverables": {
+    "w8_h_math_conflict_guard": {
+      "module": "harness/math_guard.py",
+      "entrypoint": "resolve_math_conflict(prompt, fast_value, calc_source, calc_value, review_value=None) -> tuple[str, str, float]",
+      "shared_by": ["harness/solvers.py (MathSolver.verify)", "eval/eval_dev.py (--use-w7c-guards)"],
+      "guards": [
+        "keep_fast_invalid_calc",
+        "accept_calc_no_fast",
+        "agree_boost",
+        "reject_redundant_degrees (angle cue, no radian cue, 0 < fast <= 360, calc > 360, rel_err(calc, fast*180/pi) <= 0.02)",
+        "reject_precision_loss (int/round///floor/ceil truncating non-integer fast when integer not requested)",
+        "review_supports_fast / review_supports_calc",
+        "accept_verified_calc"
+      ]
+    },
+    "w8_arc_anytime_arm_d": {
+      "default_enable_arc_search": true,
+      "default_arc_search_budget_s": 4.0,
+      "cli_flags": ["--disable-arc-search", "--arc-search-budget-s"],
+      "safety": [
+        "Hard cap min(search_budget_s, remaining_deadline - submit_margin_ms)",
+        "100%-train-example-verified program output returned immediately and never overwritten by D4 voting",
+        "Fast grid submission never blocked"
+      ]
+    },
+    "w8_poem_3way_length_rerank": {
+      "fast_path": "Exact-length Fast Poem returns immediately with zero extra calls",
+      "repair_path": "Only on length mismatch: up to 3 low-temp diverse candidates (T=0.25, 0.45, 0.65), strict exact-length filter (no mechanical truncation), forward conditional logprob rerank when >=2 valid candidates and tokenizer available",
+      "parity": "Implemented in both harness/solvers.py (PoemSolver.verify) and eval/eval_dev.py (--use-w7c-guards)"
+    }
+  },
+  "verification": {
+    "command": "Set-Location D:\\Workspace\\lmfs\\lmfs-champ; python -m pytest -q tests",
+    "passed": 964,
+    "failed": 0,
+    "skipped": 1,
+    "duration_s": 46.28
+  },
+  "notes": [
+    "serving/backend.py was not modified (outside owned scope); GenerationRequest temperature field is passed conditionally if present in GenerationRequest dataclass fields, while 3 distinct prompt variants ensure candidate diversity even on temperature=0 backends."
+  ]
+}

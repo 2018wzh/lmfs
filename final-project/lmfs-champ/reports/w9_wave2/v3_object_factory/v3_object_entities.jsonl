@@ -1,0 +1,1150 @@
+{"name": "老虎", "category": "动物", "coarse_category": "动植物", "definition": "大型猫科食肉动物，身上有橙黑相间的条纹，是现存体型最大的猫科动物。", "aliases": ["虎", "大虫"]}
+{"name": "狮子", "category": "动物", "coarse_category": "动植物", "definition": "群居的大型猫科食肉动物，雄兽颈部有显著的鬃毛，被称为草原之王。", "aliases": ["狮"]}
+{"name": "熊猫", "category": "动物", "coarse_category": "动植物", "definition": "以竹子为主食的熊科动物，黑白相间的毛色使其极具辨识度，原产于中国。", "aliases": ["大熊猫", "猫熊", "花熊"]}
+{"name": "猴子", "category": "动物", "coarse_category": "动植物", "definition": "灵长类动物的统称，多数种类擅长攀爬和用尾巴缠绕树枝，智商较高。", "aliases": ["猕猴", "猿猴"]}
+{"name": "蛇", "category": "动物", "coarse_category": "动植物", "definition": "体表覆盖鳞片、无四肢的爬行动物，靠腹部肌肉蜿蜒爬行，部分种类有毒腺。", "aliases": []}
+{"name": "鳄鱼", "category": "动物", "coarse_category": "动植物", "definition": "半水生的大型爬行动物，拥有坚硬铠甲般的皮肤和强有力的 jaws，生活在热带河流与沼泽中。", "aliases": ["crocodile"]}
+{"name": "青蛙", "category": "动物", "coarse_category": "动植物", "definition": "两栖类动物，幼体在水中用鳃呼吸，成体可在陆地生活并用皮肤辅助呼吸，以害虫为食。", "aliases": ["蛙", "田鸡"]}
+{"name": "鱼", "category": "动物", "coarse_category": "动植物", "definition": "用鳃呼吸、用鳍游泳的水生脊椎动物的统称，种类超过三万种。", "aliases": []}
+{"name": "老鹰", "category": "动物", "coarse_category": "动植物", "definition": "大型猛禽，视力和飞行能力极强，以捕食其他动物为生，常在高处筑巢。", "aliases": ["鹰", "雕"]}
+{"name": "猫", "category": "动物", "coarse_category": "动植物", "definition": "小型家养食肉动物，身体灵活、夜视能力强，是人类最常见的伴侣宠物之一。", "aliases": ["猫咪", "家猫", "狸猫"]}
+{"name": "兔子", "category": "动物", "coarse_category": "动植物", "definition": "长耳短尾的小型草食性哺乳动物，繁殖力强，后腿跳跃能力突出。", "aliases": ["兔", "白兔"]}
+{"name": "马", "category": "动物", "coarse_category": "动植物", "definition": "大型奇蹄目草食动物，被人类驯化用于骑乘和拉车，奔跑速度快。", "aliases": []}
+{"name": "牛", "category": "动物", "coarse_category": "动植物", "definition": "大型反刍草食家畜，广泛用于农耕和产奶，通常有四只胃帮助消化植物纤维。", "aliases": ["黄牛", "奶牛"]}
+{"name": "猪", "category": "动物", "coarse_category": "动植物", "definition": "常见的家畜，杂食性动物，身体圆胖、鼻子扁平，生长速度快、繁殖力强。", "aliases": ["豚", "野猪"]}
+{"name": "羊", "category": "动物", "coarse_category": "动植物", "definition": "反刍类草食家畜，多数种类覆有厚毛或绒毛，可提供羊毛、羊肉和羊奶。", "aliases": ["绵羊", "山羊"]}
+{"name": "长颈鹿", "category": "动物", "coarse_category": "动植物", "definition": "现存身高最高的陆生动物，颈部极长，舌头呈紫黑色可达45厘米，生活在非洲稀树草原。", "aliases": []}
+{"name": "蝙蝠", "category": "动物", "coarse_category": "动植物", "definition": "唯一真正能飞行的哺乳动物，多数种类依靠超声波回声定位在夜间捕食。", "aliases": []}
+{"name": "玫瑰", "category": "植物", "coarse_category": "动植物", "definition": "一种带刺的灌木，花朵色彩丰富且香气浓郁，常用于观赏、提取精油和制作礼物。", "aliases": ["月季", "刺玫"]}
+{"name": "蒲公英", "category": "植物", "coarse_category": "动植物", "definition": "一种常见野花，花谢后形成白色绒球状种子头，风吹过时会飘散传播。", "aliases": ["黄花地丁", "婆婆丁", "尿床草"]}
+{"name": "荷花", "category": "植物", "coarse_category": "动植物", "definition": "一种生长在水中的大型水生花卉，叶片圆形浮于水面，花朵粉红或白色，根茎可食用。", "aliases": ["莲花", "水芙蓉", "芙蕖"]}
+{"name": "梅花", "category": "植物", "coarse_category": "动植物", "definition": "一种在寒冬或早春开花的落叶乔木，花朵无叶衬托，象征坚韧不屈。", "aliases": ["春梅", "红梅"]}
+{"name": "樱花", "category": "植物", "coarse_category": "动植物", "definition": "一种春季盛开的观赏乔木，花朵密集呈粉白色，花期短暂，盛开时极为壮观。", "aliases": []}
+{"name": "桃树", "category": "植物", "coarse_category": "动植物", "definition": "一种开花结果的落叶小乔木，春天开粉红色花朵，夏天结出多汁的核果。", "aliases": ["桃子树"]}
+{"name": "松树", "category": "植物", "coarse_category": "动植物", "definition": "一种常绿针叶乔木，叶子细长如针，四季常青，寿命极长，常见于山地和森林。", "aliases": ["松柏"]}
+{"name": "柳树", "category": "植物", "coarse_category": "动植物", "definition": "一种枝条柔软下垂的落叶乔木，多生长在水边，枝条可用于编织。", "aliases": ["垂柳", "柳条树"]}
+{"name": "蘑菇", "category": "植物", "coarse_category": "动植物", "definition": "一类不含叶绿素的小型生物，从菌丝体上长出伞状子实体，多生长在潮湿阴暗处。", "aliases": ["菌菇", "食用菌"]}
+{"name": "食人花", "category": "植物", "coarse_category": "动植物", "definition": "一种著名的热带食虫植物，拥有巨大的捕虫囊陷阱，能消化落入其中的小动物。", "aliases": ["大王花", "阿滕伯勒大王花"]}
+{"name": "捕蝇草", "category": "植物", "coarse_category": "动植物", "definition": "一种食虫植物，叶片末端长有类似贝壳的夹状结构，碰到猎物时迅速闭合将其捕获。", "aliases": ["捕蝇蓝", "维纳斯捕蝇草"]}
+{"name": "枫树", "category": "植物", "coarse_category": "动植物", "definition": "一种落叶乔木，叶片掌状分裂，秋季变为鲜艳的红色或黄色，是著名的观赏树种。", "aliases": ["枫香树", "槭树"]}
+{"name": "银杏", "category": "植物", "coarse_category": "动植物", "definition": "一种古老的落叶乔木，扇形叶片在秋天变为金黄色，被称为植物界的活化石。", "aliases": ["白果树", "公孙树"]}
+{"name": "樟树", "category": "植物", "coarse_category": "动植物", "definition": "一种常绿大乔木，全株带有芳香气味，可驱虫防蛀，木材和精油用途广泛。", "aliases": ["香樟", "芳樟"]}
+{"name": "梧桐树", "category": "植物", "coarse_category": "动植物", "definition": "一种高大的落叶乔木，叶片宽大如手掌，树皮青绿色，是中国文化中常见的庭院树。", "aliases": ["青桐", "桐树"]}
+{"name": "薰衣草", "category": "植物", "coarse_category": "动植物", "definition": "一种唇形科草本植物，开紫色穗状花，具有浓郁香气，广泛用于香料和精油生产。", "aliases": ["灵香草"]}
+{"name": "tulip/郁金香", "category": "植物", "coarse_category": "动植物", "definition": "一种球根花卉，花朵呈杯状或碗状，色彩丰富，春季开花，是荷兰的国花。", "aliases": ["草郁金香", "洋荷花"]}
+{"name": "兰花", "category": "植物", "coarse_category": "动植物", "definition": "一种多年生草本花卉，花朵结构独特而优雅，香气清幽，深受文人雅士喜爱。", "aliases": ["中国兰", "春兰"]}
+{"name": "牡丹", "category": "植物", "coarse_category": "动植物", "definition": "一种落叶灌木，花朵硕大华丽、色彩艳丽，被誉为花中之王，喜温暖凉爽气候。", "aliases": ["木芍药", "富贵花", "百两金"]}
+{"name": "苹果", "category": "食品", "coarse_category": "食品", "definition": "一种圆形水果，外皮通常为红色或绿色，果肉脆甜多汁。", "aliases": ["柰", "平果", "apple"]}
+{"name": "香蕉", "category": "食品", "coarse_category": "食品", "definition": "一种长弯形黄色热带水果，果肉软糯香甜。", "aliases": ["甘蕉", "芭蕉"]}
+{"name": "面包", "category": "食品", "coarse_category": "食品", "definition": "用面粉经发酵后烘烤而成的主食类食品，质地松软。", "aliases": ["土司", "吐司"]}
+{"name": "鸡蛋", "category": "食品", "coarse_category": "食品", "definition": "禽类产下的椭圆形卵，外层有硬壳，内含蛋清和蛋黄，是常见食材。", "aliases": ["鸡子", "卵"]}
+{"name": "大米", "category": "食品", "coarse_category": "食品", "definition": "稻谷去壳后得到的白色颗粒状谷物，是东亚地区的主食原料。", "aliases": ["白米", "稻米"]}
+{"name": "豆腐", "category": "食品", "coarse_category": "食品", "definition": "将黄豆磨浆煮沸后点卤凝固制成的白色块状食品。", "aliases": ["水豆腐", "嫩豆腐"]}
+{"name": "饺子", "category": "食品", "coarse_category": "食品", "definition": "用薄面皮包裹肉馅或菜馅后捏合煮熟的中国传统面食。", "aliases": ["水饺", "扁食"]}
+{"name": "月饼", "category": "食品", "coarse_category": "食品", "definition": "中秋节食用的圆形带馅烘焙糕点，外皮柔软或酥松。", "aliases": ["月团"]}
+{"name": "巧克力", "category": "食品", "coarse_category": "食品", "definition": "以可可豆制品为主要原料制成的甜味固体食品，通常呈棕色。", "aliases": ["朱古力"]}
+{"name": "蛋糕", "category": "食品", "coarse_category": "食品", "definition": "用鸡蛋、面粉、糖等打发混合后烘烤而成的甜味软质食品。", "aliases": ["西式蛋糕"]}
+{"name": "饼干", "category": "食品", "coarse_category": "食品", "definition": "用面粉加糖和油脂烘烤而成的扁平酥脆干粮。", "aliases": ["曲奇", "薄饼"]}
+{"name": "糖果", "category": "食品", "coarse_category": "食品", "definition": "以糖为主要原料制成的各种形状的小零食，味道甜。", "aliases": ["糖"]}
+{"name": "花生", "category": "食品", "coarse_category": "食品", "definition": "落叶豆科植物的地下果实，炒熟或加工后可作零食或榨油。", "aliases": ["落花生", "长生果"]}
+{"name": "西瓜", "category": "食品", "coarse_category": "食品", "definition": "大型圆形夏季水果，外皮绿色带条纹，内部红色多汁。", "aliases": ["夏瓜", "寒瓜"]}
+{"name": "橙子", "category": "食品", "coarse_category": "食品", "definition": "圆形柑橘类水果，外皮橙色，果肉分瓣且味酸甜。", "aliases": ["甜橙", "黄果"]}
+{"name": "葡萄", "category": "食品", "coarse_category": "食品", "definition": "藤本植物结出的成串小圆果实，可鲜食或酿酒。", "aliases": ["蒲桃", "提子"]}
+{"name": "土豆", "category": "食品", "coarse_category": "食品", "definition": "地下面茎膨大形成的块茎类蔬菜，淀粉含量高，可多种烹饪。", "aliases": ["马铃薯", "洋芋", "山药蛋"]}
+{"name": "番茄", "category": "食品", "coarse_category": "食品", "definition": "圆形红色浆果类蔬菜或水果，味酸甜，常用于烹饪和生食。", "aliases": ["西红柿", "柿子"]}
+{"name": "蜂蜜", "category": "食品", "coarse_category": "食品", "definition": "蜜蜂采集花蜜酿制而成的金黄色粘稠甜味液体。", "aliases": ["蜜"]}
+{"name": "酱油", "category": "食品", "coarse_category": "食品", "definition": "用大豆和小麦发酵制成的深褐色液态调味品。", "aliases": ["豉油"]}
+{"name": "火锅", "category": "食品", "coarse_category": "食品", "definition": "在沸腾的汤底中边煮边吃各种食材的用餐方式及对应食品。", "aliases": ["打边炉"]}
+{"name": "牙刷", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于清洁牙齿的小型刷状工具，通常配有刷毛和手柄。", "aliases": []}
+{"name": "毛巾", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种纺织品，常用于擦手、擦脸或洗澡后擦干身体。", "aliases": ["面巾"]}
+{"name": "钥匙", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于开锁或关锁的小型金属制品，通常与锁配合使用。", "aliases": ["门钥匙"]}
+{"name": "杯子", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种圆筒形容器，用来盛放液体供饮用。", "aliases": ["水杯", "茶杯"]}
+{"name": "手机", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种便携式无线通信设备，可用于通话、发短信和上网。", "aliases": ["移动电话", "智能手机"]}
+{"name": "碗", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种圆形凹形容器，通常用来盛放食物或汤类。", "aliases": []}
+{"name": "筷子", "category": "日常用品", "coarse_category": "日常用品", "definition": "一对细长的棍状餐具，用来夹取食物进食。", "aliases": []}
+{"name": "镜子", "category": "日常用品", "coarse_category": "日常用品", "definition": "表面光滑能反射影像的器具，用来照看自己的面容或整理仪容。", "aliases": ["穿衣镜", "梳妆镜"]}
+{"name": "书包", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来装书籍和文具的背包，通常背在身上或肩上。", "aliases": ["背包", "双肩包"]}
+{"name": "手表", "category": "日常用品", "coarse_category": "日常用品", "definition": "佩戴在手腕上用来显示时间的小型计时器。", "aliases": ["腕表"]}
+{"name": "遥控器", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来远距离操控电器设备的装置，常见于控制电视或空调。", "aliases": []}
+{"name": "笔记本", "category": "日常用品", "coarse_category": "日常用品", "definition": "由多页纸装订而成的本子，用来书写记录或做笔记。", "aliases": ["记事本"]}
+{"name": "垃圾桶", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来收集废弃物的容器，放在室内或户外以保持环境整洁。", "aliases": ["废纸篓", "垃圾箱"]}
+{"name": "充电器", "category": "日常用品", "coarse_category": "日常用品", "definition": "为电子设备补充电量的装置，连接电源和设备使用。", "aliases": ["充电线", "适配器"]}
+{"name": "口罩", "category": "日常用品", "coarse_category": "日常用品", "definition": "覆盖口鼻部分的薄型防护用品，用来阻挡飞沫或灰尘。", "aliases": []}
+{"name": "钱包", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来存放纸币、硬币和卡片的小型折叠包。", "aliases": ["皮夹", "钱夹"]}
+{"name": "锅", "category": "家居用品", "coarse_category": "日常用品", "definition": "底部导热、用于在炉灶上加热或烹煮食物的圆形深底器具。", "aliases": ["炒锅", "汤锅"]}
+{"name": "窗帘", "category": "家居用品", "coarse_category": "日常用品", "definition": "悬挂在窗户上用于遮挡光线或保护隐私的布质或帘质覆盖物。", "aliases": ["窗幔"]}
+{"name": "纸巾盒", "category": "家居用品", "coarse_category": "日常用品", "definition": "存放抽取式薄纸片的带开口盒子，方便逐张抽出使用。", "aliases": ["抽纸盒"]}
+{"name": "门垫", "category": "家居用品", "coarse_category": "日常用品", "definition": "铺放在门口地面上用于刮除鞋底泥土或蹭干水分的扁平垫子。", "aliases": ["地垫", "入户垫"]}
+{"name": "插座", "category": "家居用品", "coarse_category": "日常用品", "definition": "固定在墙面或面板上、带有插孔以供电器插头接入通电的装置。", "aliases": ["电源插座", "排插"]}
+{"name": "钢笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "利用金属笔尖蘸取或储存墨水进行书写的工具。", "aliases": ["自来水笔"]}
+{"name": "尺子", "category": "文教用品", "coarse_category": "日常用品", "definition": "带有刻度、用于测量长度或画直线的扁平工具。", "aliases": ["直尺", "钢尺"]}
+{"name": "荧光笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "发出明亮色彩笔迹、用于在文本上做标记的粗头笔。", "aliases": ["记号笔", "highlighter"]}
+{"name": "计算器", "category": "文教用品", "coarse_category": "日常用品", "definition": "能进行数学运算的手持电子设备。", "aliases": ["计算机"]}
+{"name": "教鞭", "category": "文教用品", "coarse_category": "日常用品", "definition": "教师用来指示黑板或屏幕内容的细长杆状物。", "aliases": ["指示棒"]}
+{"name": "文件夹", "category": "文教用品", "coarse_category": "日常用品", "definition": "用来收纳和整理散页纸张的夹子或套子。", "aliases": ["资料夹"]}
+{"name": "回形针", "category": "文教用品", "coarse_category": "日常用品", "definition": "弯曲成双环形状的金属丝、用于临时夹住纸张的小物件。", "aliases": ["曲别针", "别针"]}
+{"name": "蜡笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "以石蜡和色素制成的彩色涂绘画笔。", "aliases": ["油彩笔"]}
+{"name": "三角板", "category": "文教用品", "coarse_category": "日常用品", "definition": "呈三角形、带有角度刻度的绘图辅助工具。", "aliases": ["三角尺"]}
+{"name": "文具盒", "category": "文教用品", "coarse_category": "日常用品", "definition": "用来存放和携带笔、尺等小型文具的盒子。", "aliases": ["铅笔盒", "笔袋"]}
+{"name": "图钉", "category": "文教用品", "coarse_category": "日常用品", "definition": "头部扁平、尖端细小、可将纸张固定在软木板上的钉子。", "aliases": ["push pin"]}
+{"name": "笛子", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一根横持的竹管制吹奏乐器，通过嘴唇控制气流经吹孔边棱振动发声。", "aliases": ["横笛"]}
+{"name": "小号", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种铜管吹奏乐器，通过嘴唇振动号嘴发出高亢明亮的声音。", "aliases": []}
+{"name": "扬琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种平放在架上用小竹槌敲击多根弦发声的中国击弦乐器。", "aliases": []}
+{"name": "电子琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种外形类似键盘但通过电路振荡器发声的可携带电子乐器。", "aliases": []}
+{"name": "箜篌", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种竖置多弦的传统弹拨乐器，形似竖琴，双手拨弦发声。", "aliases": ["竖箜篌"]}
+{"name": "笙", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种多管自由簧吹奏乐器，管插在葫芦或木斗中通过吹吸同时发多音。", "aliases": []}
+{"name": "编钟", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一套大小不一的青铜钟悬挂在木架上，用槌敲击发声的中国古代打击乐器。", "aliases": []}
+{"name": "圆号", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种盘成圆形的铜管乐器，嘴唇振动号嘴发声，常用于交响乐团。", "aliases": ["法国号"]}
+{"name": "阮", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种圆形音箱四弦的中国传统弹拨乐器，竖抱演奏，音色圆润。", "aliases": ["阮咸"]}
+{"name": "摩托车", "category": "交通工具", "coarse_category": "交通工具", "definition": "以小型发动机为动力、有两个或三个轮子的陆上交通工具。", "aliases": ["机踏车", "电单车"]}
+{"name": "电动车", "category": "交通工具", "coarse_category": "交通工具", "definition": "以蓄电池和电动机为动力的两轮或三轮陆上交通工具。", "aliases": ["电瓶车", "电动自行车"]}
+{"name": "汽车", "category": "交通工具", "coarse_category": "交通工具", "definition": "以内燃机或电动机为动力、有四个轮子的常见陆上交通工具。", "aliases": ["轿车", "小汽车"]}
+{"name": "公交车", "category": "交通工具", "coarse_category": "交通工具", "definition": "沿固定路线行驶、供公众购票乘坐的大型陆上交通工具。", "aliases": ["公共汽车", "巴士"]}
+{"name": "卡车", "category": "交通工具", "coarse_category": "交通工具", "definition": "主要用于运送货物的大型陆上交通工具，通常有多个车轮。", "aliases": ["货车", "载重车"]}
+{"name": "火车", "category": "交通工具", "coarse_category": "交通工具", "definition": "在铁轨上行驶、由机车牵引多节车厢组成的大型陆上交通工具。", "aliases": ["列车", "铁路列车"]}
+{"name": "地铁", "category": "交通工具", "coarse_category": "交通工具", "definition": "在地下或高架轨道上运行、服务于城市通勤的大运量轨道交通工具。", "aliases": ["Underground", "城市轨道交通"]}
+{"name": "轮船", "category": "交通工具", "coarse_category": "交通工具", "definition": "在水面上依靠发动机或帆航行的水上交通工具。", "aliases": ["船", "船舶", "海轮"]}
+{"name": "帆船", "category": "交通工具", "coarse_category": "交通工具", "definition": "依靠风力吹动船帆推进的水上交通工具。", "aliases": ["sailboat", "风帆船"]}
+{"name": "飞机", "category": "交通工具", "coarse_category": "交通工具", "definition": "依靠发动机产生推力并在空气中飞行的重型交通工具。", "aliases": ["客机", "航班"]}
+{"name": "火箭", "category": "交通工具", "coarse_category": "交通工具", "definition": "依靠喷射高速气体产生反作用力推进的飞行器。", "aliases": ["运载火箭"]}
+{"name": "警车", "category": "交通工具", "coarse_category": "交通工具", "definition": "公安机关用于巡逻执勤和追捕犯人的专用车辆。", "aliases": []}
+{"name": "挖掘机", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有铲斗和液压臂、用于挖土和搬运土石方的工程车辆。", "aliases": ["挖土机", "钩机"]}
+{"name": "拖拉机", "category": "交通工具", "coarse_category": "交通工具", "definition": "用于田间耕作和牵引农具的农用动力车辆。", "aliases": []}
+{"name": "滑板", "category": "交通工具", "coarse_category": "交通工具", "definition": "一块短板底部装有两组小轮、用脚蹬地滑行的便携代步工具。", "aliases": ["滑板车"]}
+{"name": "电梯", "category": "交通工具", "coarse_category": "交通工具", "definition": "在建筑物井道内沿导轨上下运行、运送人员和货物的机械设备。", "aliases": ["升降梯"]}
+{"name": "医生", "category": "职业", "coarse_category": "职业与人物", "definition": "在医疗机构中为病人诊断和治疗疾病的人。", "aliases": ["大夫", "医师"]}
+{"name": "教师", "category": "职业", "coarse_category": "职业与人物", "definition": "在学校或其他教育机构中教授学生知识的人。", "aliases": ["老师", "教员"]}
+{"name": "警察", "category": "职业", "coarse_category": "职业与人物", "definition": "维护社会治安、执行法律和处理交通等公共事务的人员。", "aliases": ["民警", "警官"]}
+{"name": "司机", "category": "职业", "coarse_category": "职业与人物", "definition": "驾驶车辆运送乘客或货物的人。", "aliases": ["驾驶员"]}
+{"name": "工程师", "category": "职业", "coarse_category": "职业与人物", "definition": "运用科学技术知识从事设计、建造或技术开发的人。", "aliases": []}
+{"name": "农民", "category": "职业", "coarse_category": "职业与人物", "definition": "从事农作物种植或畜牧养殖劳动的人。", "aliases": ["庄稼人"]}
+{"name": "工人", "category": "职业", "coarse_category": "职业与人物", "definition": "在工厂或工地中从事生产劳动的人。", "aliases": ["厂工", "蓝领"]}
+{"name": "邮递员", "category": "职业", "coarse_category": "职业与人物", "definition": "负责投递信件和包裹的人。", "aliases": ["快递员", "送信的"]}
+{"name": "理发师", "category": "职业", "coarse_category": "职业与人物", "definition": "为顾客修剪头发和打理发型的人。", "aliases": ["Tony老师", "美发师"]}
+{"name": "面包师", "category": "职业", "coarse_category": "职业与人物", "definition": "制作面包、蛋糕等烘焙食品的人。", "aliases": ["糕点师", "烘焙师"]}
+{"name": "画家", "category": "职业", "coarse_category": "职业与人物", "definition": "用画笔和颜料在画布或纸上进行艺术创作的人。", "aliases": ["美术家"]}
+{"name": "歌手", "category": "职业", "coarse_category": "职业与人物", "definition": "以演唱歌曲为主要职业的人。", "aliases": ["歌唱家"]}
+{"name": "演员", "category": "职业", "coarse_category": "职业与人物", "definition": "在戏剧、电影或电视中扮演角色的人。", "aliases": ["艺人"]}
+{"name": "科学家", "category": "职业", "coarse_category": "职业与人物", "definition": "从事科学研究和探索自然规律的人。", "aliases": ["研究员"]}
+{"name": "记者", "category": "职业", "coarse_category": "职业与人物", "definition": "从事新闻采集、采访和报道工作的人。", "aliases": ["新闻工作者"]}
+{"name": "保安", "category": "职业", "coarse_category": "职业与人物", "definition": "负责门卫值守、巡逻和安全保卫工作的人。", "aliases": ["安保人员"]}
+{"name": "清洁工", "category": "职业", "coarse_category": "职业与人物", "definition": "从事街道、楼道或公共场所清扫保洁工作的人。", "aliases": ["环卫工人", "保洁员"]}
+{"name": "裁缝", "category": "职业", "coarse_category": "职业与人物", "definition": "为客户量体、制作和修改衣物的人。", "aliases": ["缝纫工"]}
+{"name": "程序员", "category": "职业", "coarse_category": "职业与人物", "definition": "编写计算机代码、开发软件程序的人。", "aliases": ["码农", "开发工程师"]}
+{"name": "空乘", "category": "职业", "coarse_category": "职业与人物", "definition": "在民航客机上为旅客提供服务的人员。", "aliases": ["空中小姐", "乘务员"]}
+{"name": "星星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "夜空中肉眼可见的发光或反光天体，多数为自身发光的恒星。", "aliases": ["星辰"]}
+{"name": "云", "category": "天体与气象", "coarse_category": "自然现象", "definition": "悬浮在大气中的可见水滴或冰晶聚集物，按形态可分为多种类型。", "aliases": []}
+{"name": "雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "云中水滴增大到空气无法托住时降落到地面的液态降水。", "aliases": ["雨水"]}
+{"name": "雪", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大气中水汽直接凝华成冰晶后降落到地面的白色固态降水。", "aliases": ["雪花"]}
+{"name": "雷", "category": "天体与气象", "coarse_category": "自然现象", "definition": "闪电通道中空气被急剧加热膨胀产生的巨大轰鸣声。", "aliases": ["雷鸣", "雷声"]}
+{"name": "闪电", "category": "天体与气象", "coarse_category": "自然现象", "definition": "云层之间或云与地面之间的强烈放电现象，伴随明亮弧光。", "aliases": ["电光"]}
+{"name": "风", "category": "天体与气象", "coarse_category": "自然现象", "definition": "空气因气压差异产生的水平流动现象。", "aliases": []}
+{"name": "雾", "category": "天体与气象", "coarse_category": "自然现象", "definition": "贴近地面的空气中水汽凝结成微小水滴使能见度降低的现象。", "aliases": []}
+{"name": "露", "category": "天体与气象", "coarse_category": "自然现象", "definition": "夜间地表附近水汽遇冷凝结在物体表面的小水珠。", "aliases": ["露水"]}
+{"name": "霜", "category": "天体与气象", "coarse_category": "自然现象", "definition": "气温降至零度以下时水汽在地面或物体表面直接凝华成的白色冰晶。", "aliases": []}
+{"name": "流星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "星际尘埃或小石块高速闯入大气层燃烧发出的短暂光迹。", "aliases": ["贼星"]}
+{"name": "行星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "围绕恒星运转、自身不发光且质量足以使其呈近似球形的天体。", "aliases": []}
+{"name": "北斗七星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大熊座中七颗亮星排列成勺形所组成的著名星官。", "aliases": ["勺子星"]}
+{"name": "银河", "category": "天体与气象", "coarse_category": "自然现象", "definition": "夜空中横贯天际的乳白色光带，由无数恒星密集汇聚而成。", "aliases": ["天河", "银汉", "星河"]}
+{"name": "日食", "category": "天体与气象", "coarse_category": "自然现象", "definition": "月球运行到太阳与地球之间遮挡住太阳光导致白天短暂变暗的天象。", "aliases": ["日蚀"]}
+{"name": "月食", "category": "天体与气象", "coarse_category": "自然现象", "definition": "地球运行到太阳与月球之间使月球进入地影而变暗的天象。", "aliases": ["月蚀"]}
+{"name": "椰子树", "category": "植物", "coarse_category": "动植物", "definition": "一种高大的棕榈科热带树木，果实内含椰汁和椰肉。", "aliases": ["椰树"]}
+{"name": "牵牛花", "category": "植物", "coarse_category": "动植物", "definition": "一种攀援缠绕生长的蔓性草本植物，花朵呈喇叭形。", "aliases": ["喇叭花", "朝颜"]}
+{"name": "桂花树", "category": "植物", "coarse_category": "动植物", "definition": "一种常绿乔木或灌木，秋季开花且香气浓郁，花可制食品。", "aliases": ["木犀", "岩桂"]}
+{"name": "白菜", "category": "植物", "coarse_category": "动植物", "definition": "一种常见的绿叶蔬菜，叶片层层包裹成球状或散生。", "aliases": ["大白菜", "结球白菜"]}
+{"name": "芦苇", "category": "植物", "coarse_category": "动植物", "definition": "生长在水边或湿地的多年生高大草本植物，茎秆可用于编织。", "aliases": ["芦花", "葭"]}
+{"name": "香蕉树", "category": "植物", "coarse_category": "动植物", "definition": "一种大型草本植物，结出的弯曲果实为热带常见水果。", "aliases": ["芭蕉"]}
+{"name": "苔藓", "category": "植物", "coarse_category": "动植物", "definition": "一类矮小的无维管束植物，密集生长在阴湿的地面或树皮上。", "aliases": ["青苔"]}
+{"name": "爬山虎", "category": "植物", "coarse_category": "动植物", "definition": "一种靠卷须吸附墙壁向上攀爬的落叶藤本植物，秋天叶变红。", "aliases": ["地锦"]}
+{"name": "水仙花", "category": "植物", "coarse_category": "动植物", "definition": "冬季开花的鳞茎植物，花朵白色带副冠，常有清香。", "aliases": ["凌波仙子", "金盏银台"]}
+{"name": "人参", "category": "植物", "coarse_category": "动植物", "definition": "一种多年生草本植物的肉质根，为名贵中药材。", "aliases": ["棒槌", "黄参"]}
+{"name": "米饭", "category": "食品", "coarse_category": "食品", "definition": "将稻谷去壳后加水蒸煮而成的粒状主食。", "aliases": ["白饭", "干饭"]}
+{"name": "香肠", "category": "食品", "coarse_category": "食品", "definition": "将肉切碎灌入肠衣后经风干或烟熏制成的长条状食品。", "aliases": ["火腿肠", "腊肠", "红肠"]}
+{"name": "酸奶", "category": "食品", "coarse_category": "食品", "definition": "在牛奶中加入乳酸菌发酵制成的浓稠酸性乳制品。", "aliases": ["酸牛奶", "优格"]}
+{"name": "薯片", "category": "食品", "coarse_category": "食品", "definition": "将土豆切成薄片后经油炸或烘烤制成的薄脆零食。", "aliases": ["洋芋片", "马铃薯片"]}
+{"name": "豆浆", "category": "食品", "coarse_category": "食品", "definition": "将大豆浸泡磨碎后煮沸过滤所得的乳白色植物蛋白饮品。", "aliases": ["豆桨"]}
+{"name": "果冻", "category": "食品", "coarse_category": "食品", "definition": "用明胶或卡拉胶等凝固剂制成的Q弹半透明胶状甜品。", "aliases": ["啫喱"]}
+{"name": "奶酪", "category": "食品", "coarse_category": "食品", "definition": "将牛奶浓缩发酵后压制而成的固态或半固态乳制品。", "aliases": ["芝士", "干酪", "起士"]}
+{"name": "辣椒", "category": "食品", "coarse_category": "食品", "definition": "一种茄科植物的果实，味道辛辣，常用于调味或做菜。", "aliases": ["尖椒", "海椒", "青椒"]}
+{"name": "虾", "category": "食品", "coarse_category": "食品", "definition": "一种水生甲壳类动物的总称，常白灼或油焖食用。", "aliases": ["大虾", "河虾", "海虾"]}
+{"name": "棒棒糖", "category": "食品", "coarse_category": "食品", "definition": "硬质糖浆浇模成型并插在一根小棍上的糖果。", "aliases": ["波板糖"]}
+{"name": "麻花", "category": "食品", "coarse_category": "食品", "definition": "将两三股面条搓拧成绳状后经油炸制成的酥脆小吃。", "aliases": []}
+{"name": "橄榄", "category": "食品", "coarse_category": "食品", "definition": "一种椭圆形的小果实，可蜜饯制成果脯或榨取橄榄油。", "aliases": ["青果"]}
+{"name": "打火机", "category": "日常用品", "coarse_category": "日常用品", "definition": "小型便携点火装置，通过摩擦或按压产生火焰来点燃物品。", "aliases": ["火机"]}
+{"name": "螺丝刀", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于拧入或旋出螺丝的手持工具，前端有不同形状的刀头。", "aliases": ["起子", "改锥"]}
+{"name": "水杯", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于盛放饮用水或其他饮品的容器，通常呈圆柱形且无出水口。", "aliases": ["玻璃杯", "水壶"]}
+{"name": "针线包", "category": "日常用品", "coarse_category": "日常用品", "definition": "收纳缝衣针和 various 颜色线的随身小包，用于修补衣物。", "aliases": ["针线盒"]}
+{"name": "刷子", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有刷毛的手持清洁或涂抹工具，用于清洗、清扫或涂覆。", "aliases": ["牙刷刷", "鞋刷"]}
+{"name": "纸巾", "category": "日常用品", "coarse_category": "日常用品", "definition": "薄层纸质制品，用于擦拭手部、面部或清洁桌面等。", "aliases": ["餐巾纸", "面巾纸"]}
+{"name": "眼镜", "category": "日常用品", "coarse_category": "日常用品", "definition": "架在鼻梁上、由镜片和镜腿组成的光学器具，用于矫正视力。", "aliases": ["近视眼镜", "太阳镜"]}
+{"name": "电池", "category": "日常用品", "coarse_category": "日常用品", "definition": "储存电能的圆筒形或方形装置，为各种电子设备提供电力。", "aliases": ["干电池"]}
+{"name": "灯泡", "category": "家居用品", "coarse_category": "日常用品", "definition": "旋入灯座通电后发光的玻璃或LED照明元件。", "aliases": ["电灯泡", "灯胆"]}
+{"name": "花瓶", "category": "家居用品", "coarse_category": "日常用品", "definition": "瓶口收窄、用来插放鲜花作装饰的容器。", "aliases": ["花樽"]}
+{"name": "抱枕", "category": "家居用品", "coarse_category": "日常用品", "definition": "放置在沙发或床上、可搂抱靠垫的软填充装饰品。", "aliases": ["靠垫", "靠枕"]}
+{"name": "热水壶", "category": "家居用品", "coarse_category": "日常用品", "definition": "通电后将水加热至沸腾的电热器具，通常带手柄和壶嘴。", "aliases": ["烧水壶", "电水壶"]}
+{"name": "鞋刷", "category": "家居用品", "coarse_category": "日常用品", "definition": "短柄硬毛、用来刷除鞋面污垢的小刷子。", "aliases": ["擦鞋刷", "洗鞋刷"]}
+{"name": "挂钩", "category": "家居用品", "coarse_category": "日常用品", "definition": "固定在墙面或门后的弯曲突出物，用来悬挂物品。", "aliases": ["粘钩", "衣钩"]}
+{"name": "墨汁", "category": "文教用品", "coarse_category": "日常用品", "definition": "一种黑色液体颜料，配合毛笔等工具用于书写和绘画。", "aliases": ["墨水"]}
+{"name": "胶带", "category": "文教用品", "coarse_category": "日常用品", "definition": "一面涂有黏合剂的带状薄膜，卷成卷筒状，用于粘贴或封固物品。", "aliases": ["透明胶"]}
+{"name": "作业本", "category": "文教用品", "coarse_category": "日常用品", "definition": "专为学生完成课业练习而印制的内页带有横线或方格的薄本子。", "aliases": []}
+{"name": "书签", "category": "文教用品", "coarse_category": "日常用品", "definition": "一条窄长的片状物，夹在书页中标记阅读位置以便下次继续翻阅。", "aliases": []}
+{"name": "削笔刀", "category": "文教用品", "coarse_category": "日常用品", "definition": "一种带有锋利刀片的小型工具，用来削尖铅笔使其便于书写。", "aliases": ["卷笔刀", "转笔刀"]}
+{"name": "直尺", "category": "文教用品", "coarse_category": "日常用品", "definition": "一根边缘平直、一面或两面刻有长度标度的长条形工具，用于画直线和测量长度。", "aliases": []}
+{"name": "马克笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "一种粗头水性或油性笔，常用于在白板上书写或在海报上做标记。", "aliases": ["记号笔"]}
+{"name": "画板", "category": "文教用品", "coarse_category": "日常用品", "definition": "一块平整的硬质板面，垫在纸下或直接作为绘画载体使用。", "aliases": ["素描板"]}
+{"name": "橡皮筋", "category": "文教用品", "coarse_category": "日常用品", "definition": "一圈有弹性的橡胶环，常用来捆扎一叠纸张或物品。", "aliases": ["皮筋"]}
+{"name": "印章", "category": "文教用品", "coarse_category": "日常用品", "definition": "底部刻有文字或图案的小型工具，蘸取印泥后按压纸面留下印记。", "aliases": ["图章", "盖章"]}
+{"name": "定音鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种可调节音高的半球形大鼓，用鼓槌敲击鼓面，常见于交响乐团。", "aliases": []}
+{"name": "巴松管", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种双簧木管乐器，管身长且折叠，音色深沉庄重，属木管低音乐器。", "aliases": ["大管"]}
+{"name": "长号", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种靠伸缩U形滑管改变管长来变换音高的铜管乐器。", "aliases": ["拉管"]}
+{"name": "大号和", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种管身粗大、管腔盘绕的铜管低音乐器，常坐在演奏者膝上吹奏。", "aliases": ["大号", "都号"]}
+{"name": "柳琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种形似小琵琶的四弦弹拨乐器，抱持姿势斜置，音色清脆明亮。", "aliases": []}
+{"name": "葫芦丝", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种以葫芦为气箱、竹管为发音管的单簧气鸣乐器，可同时发出三个音。", "aliases": []}
+{"name": "体操", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "在单双杠、平衡木、吊环等器械或自由场地完成翻腾支撑摆动等技巧动作的运动。", "aliases": ["竞技体操"]}
+{"name": "马拉松", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "跑者在公路上完成42.195公里全程的长距离跑步赛事。", "aliases": ["长跑"]}
+{"name": "滑雪", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "脚踩雪板从山坡雪道上滑降的运动，包括高山速降和越野等形式。", "aliases": []}
+{"name": "滑冰", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "脚穿冰刀在冰面上滑行并完成跳跃旋转等动作的冰上运动。", "aliases": ["溜冰", "花样滑冰", "速度滑冰"]}
+{"name": "举重", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员将杠铃从地面举过头顶并保持稳定的力量型竞技项目。", "aliases": []}
+{"name": "摔跤", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名选手徒手通过抱摔和控制将对手压制在地面得分的近身对抗运动。", "aliases": []}
+{"name": "赛艇", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多名桨手坐在窄长船上用单桨或双桨向后划水使船前进的水上竞速运动。", "aliases": ["划船"]}
+{"name": "高尔夫", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手用不同球杆在户外草地上将小球打入一个个远处球洞的比赛。", "aliases": []}
+{"name": "台球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手用细长杆头击打母球撞击彩色目标球使其落入袋中的室内运动。", "aliases": ["撞球", "斯诺克", "打台球"]}
+{"name": "棒球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队轮流用棒击打小球并跑垒得分的团队对抗运动。", "aliases": []}
+{"name": "保龄球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手在木质球道上滚出重物击倒排列成三角形的木瓶计分的运动。", "aliases": []}
+{"name": "柔道", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "源自日本的格斗运动，选手通过投掷、压制和关节技将对手制服得分。", "aliases": []}
+{"name": "跆拳道", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "源自韩国的格斗运动，以拳打脚踢特别是腿部攻击为主要得分手段。", "aliases": []}
+{"name": "三轮车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有三个轮子、可用人力踩踏或电力驱动的运输工具。", "aliases": []}
+{"name": "面包车", "category": "交通工具", "coarse_category": "交通工具", "definition": "车身呈长方体形状、可载客或载货的小型厢式汽车。", "aliases": ["厢式车"]}
+{"name": "皮卡车", "category": "交通工具", "coarse_category": "交通工具", "definition": "前部有驾驶舱、后部带敞开式货斗的轻型货车。", "aliases": []}
+{"name": "龙舟", "category": "交通工具", "coarse_category": "交通工具", "definition": "狭长形、多人分坐两侧用桨划行的小型船只，常用于竞赛。", "aliases": []}
+{"name": "木筏", "category": "交通工具", "coarse_category": "交通工具", "definition": "用多根木材或竹子捆扎而成的简易水上漂浮工具。", "aliases": ["竹筏"]}
+{"name": "动车", "category": "交通工具", "coarse_category": "交通工具", "definition": "自带动力系统、在铁轨上高速运行的客运列车组。", "aliases": ["高铁"]}
+{"name": "磁悬浮列车", "category": "交通工具", "coarse_category": "交通工具", "definition": "利用磁力使车体悬浮于轨道上方、几乎无摩擦高速行驶的轨道交通工具。", "aliases": ["磁悬浮"]}
+{"name": "独轮车", "category": "交通工具", "coarse_category": "交通工具", "definition": "仅有一个轮子、骑行者靠双腿保持平衡的人力交通工具。", "aliases": []}
+{"name": "平衡车", "category": "交通工具", "coarse_category": "交通工具", "definition": "以电力驱动、骑行者站在平台上通过身体重心控制方向的两轮代步工具。", "aliases": ["体感车"]}
+{"name": "雪橇", "category": "交通工具", "coarse_category": "交通工具", "definition": "底部光滑、在雪地或冰面上被人力或动物拉动滑行的交通工具。", "aliases": []}
+{"name": "马车", "category": "交通工具", "coarse_category": "交通工具", "definition": "由马匹牵引、载人或载货的传统陆上交通工具。", "aliases": []}
+{"name": "牛车", "category": "交通工具", "coarse_category": "交通工具", "definition": "由牛牵引、载人或载货的传统缓慢陆上交通工具。", "aliases": []}
+{"name": "轿子", "category": "交通工具", "coarse_category": "交通工具", "definition": "由人在肩上抬着行走、供人乘坐的传统封闭式交通工具。", "aliases": []}
+{"name": "大本钟", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于英国伦敦威斯敏斯特宫北端的哥特式钟楼，内含重达13吨的报时大钟。", "aliases": []}
+{"name": "白宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "美国总统的官邸与办公地点，位于华盛顿特区宾夕法尼亚大道1600号。", "aliases": []}
+{"name": "克里姆林宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "俄罗斯莫斯科市中心的宫殿式建筑群，曾是沙皇皇宫及苏联最高权力机关所在地。", "aliases": []}
+{"name": "凯旋门", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "巴黎星形广场中央的新古典主义石拱门，始建于1806年以纪念拿破仑的战功。", "aliases": ["雄狮凯旋门"]}
+{"name": "金门大桥", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "横跨美国旧金山金门海峡的悬索桥，桥身为国际橙色，主跨1280米。", "aliases": []}
+{"name": "帝国大厦", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "美国纽约曼哈顿的装饰艺术风格摩天大楼，1931年建成时高381米，共102层。", "aliases": []}
+{"name": "圣索菲亚大教堂", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "土耳其伊斯坦布尔的历史悠久的大型教堂兼清真寺，始建于公元537年拜占庭时期。", "aliases": ["圣索菲亚"]}
+{"name": "大雁塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于陕西西安的方形七层楼阁式砖塔，始建于唐代玄奘为保存佛经而建。", "aliases": []}
+{"name": "科隆大教堂", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "德国科隆的双尖塔哥特式天主教主教座堂，建造历时逾六百年，1880年完工。", "aliases": []}
+{"name": "大明宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "唐代长安城的皇家宫殿群遗址，规模约为北京故宫的三倍多，始建于公元634年。", "aliases": []}
+{"name": "哈利法塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于阿联酋迪拜的世界最高摩天大楼，高828米，共163层，2010年竣工。", "aliases": ["迪拜塔"]}
+{"name": "卢浮宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "法国巴黎罗浮河畔的巨型宫殿建筑，现为世界最大艺术博物馆之一，藏有蒙娜丽莎。", "aliases": []}
+{"name": "黄鹤楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "湖北武汉长江南岸的著名楼阁，始建于三国时期，为中国四大名楼之一。", "aliases": []}
+{"name": "法官", "category": "职业", "coarse_category": "职业与人物", "definition": "在法庭上审理案件并作出裁决的人。", "aliases": []}
+{"name": "军人", "category": "职业", "coarse_category": "职业与人物", "definition": "在军队中服役、保卫国家的人。", "aliases": ["士兵", "战士"]}
+{"name": "宇航员", "category": "职业", "coarse_category": "职业与人物", "definition": "乘坐航天器进入太空执行任务的人。", "aliases": ["航天员"]}
+{"name": "建筑师", "category": "职业", "coarse_category": "职业与人物", "definition": "设计建筑物并绘制图纸规划结构的人。", "aliases": ["建筑设计师"]}
+{"name": "摄影师", "category": "职业", "coarse_category": "职业与人物", "definition": "用相机拍摄照片记录画面的人。", "aliases": ["拍照的"]}
+{"name": "舞蹈家", "category": "职业", "coarse_category": "职业与人物", "definition": "以舞蹈表演为主要职业的人。", "aliases": ["舞者"]}
+{"name": "厨师长", "category": "职业", "coarse_category": "职业与人物", "definition": "在后厨统筹管理菜品出品和质量的人。", "aliases": ["主厨"]}
+{"name": "花匠", "category": "职业", "coarse_category": "职业与人物", "definition": "培育、修剪和打理花草植物的人。", "aliases": ["园艺师", "园丁"]}
+{"name": "渔民", "category": "职业", "coarse_category": "职业与人物", "definition": "以捕鱼和水产养殖为生的人。", "aliases": ["打鱼的"]}
+{"name": "铁匠", "category": "职业", "coarse_category": "职业与人物", "definition": "用火加热金属并锻造成器具的人。", "aliases": []}
+{"name": "钟点工", "category": "职业", "coarse_category": "职业与人物", "definition": "按小时上门做清洁、做饭等家务的人。", "aliases": ["家政", "保姆"]}
+{"name": "导购", "category": "职业", "coarse_category": "职业与人物", "definition": "在商店里引导顾客选购商品并介绍产品的人。", "aliases": ["销售员", "营业员"]}
+{"name": "裁判", "category": "职业", "coarse_category": "职业与人物", "definition": "在体育比赛中判定得分和规则执行的人。", "aliases": []}
+{"name": "导游", "category": "职业", "coarse_category": "职业与人物", "definition": "带领游客参观景点并讲解历史文化的人。", "aliases": []}
+{"name": "翻译", "category": "职业", "coarse_category": "职业与人物", "definition": "将一种语言转换成另一种语言进行口头或书面表达的人。", "aliases": []}
+{"name": "调酒师", "category": "职业", "coarse_category": "职业与人物", "definition": "在酒吧中混合调制各种饮品的人。", "aliases": ["酒保"]}
+{"name": "饲养员", "category": "职业", "coarse_category": "职业与人物", "definition": "在动物园或养殖场中照料动物饮食起居的人。", "aliases": ["喂动物的"]}
+{"name": "海市蜃楼", "category": "天体与气象", "coarse_category": "自然现象", "definition": "因光线在不同密度空气层中折射而远处景物出现在空中的奇异光学现象。", "aliases": ["蜃景"]}
+{"name": "黑洞", "category": "天体与气象", "coarse_category": "自然现象", "definition": "引力极强的时空区域，连光都无法从中逃逸的天体遗骸。", "aliases": []}
+{"name": "超新星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大质量恒星演化末期发生的剧烈爆炸现象，亮度可短暂超过整个星系。", "aliases": []}
+{"name": "北极星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "位于地球自转轴北端延长线方向附近的小熊座恒星，用于辨别北方。", "aliases": ["北辰"]}
+{"name": "哈雷彗星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "周期约76年回归一次的著名短周期彗星，肉眼可见。", "aliases": []}
+{"name": "月相", "category": "天体与气象", "coarse_category": "自然现象", "definition": "从地球上观察到的月亮被照亮部分随时间变化的形状。", "aliases": []}
+{"name": "潮汐", "category": "天体与气象", "coarse_category": "自然现象", "definition": "海水在天体引力作用下产生的周期性涨落现象。", "aliases": ["潮水"]}
+{"name": "沙尘暴", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大量沙粒被强风卷入空中导致能见度极低的天气现象。", "aliases": ["尘暴"]}
+{"name": "雾霾", "category": "天体与气象", "coarse_category": "自然现象", "definition": "空气中悬浮的大量细小颗粒物使视野模糊、天色灰蒙的天气状况。", "aliases": ["霾"]}
+{"name": "晕", "category": "天体与气象", "coarse_category": "自然现象", "definition": "月光或日光通过高空冰晶折射后在光源周围形成的圆形光环。", "aliases": ["日晕", "月晕"]}
+{"name": "华", "category": "天体与气象", "coarse_category": "自然现象", "definition": "光源周围由微小水滴衍射形成的彩色同心圆环现象。", "aliases": ["宝光"]}
+{"name": "霞", "category": "天体与气象", "coarse_category": "自然现象", "definition": "日出或日落时天空因大气散射出现的红橙色光彩。", "aliases": ["朝霞", "晚霞"]}
+{"name": "臭氧层", "category": "天体与气象", "coarse_category": "自然现象", "definition": "平流层中能吸收大部分紫外线的臭氧集中区域。", "aliases": []}
+{"name": "温室效应", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大气中某些气体吸收地表辐射热量导致温度升高的现象。", "aliases": []}
+{"name": "陨石", "category": "天体与气象", "coarse_category": "自然现象", "definition": "穿过大气层坠落到地面的来自外太空的固态天体碎片。", "aliases": ["陨星", "meteorite"]}
+{"name": "棉花糖", "category": "食品", "coarse_category": "食品", "definition": "将蔗糖加热融化后拉成细丝缠绕成的蓬松软质甜食。", "aliases": []}
+{"name": "汉堡", "category": "食品", "coarse_category": "食品", "definition": "用圆面包夹入肉饼、生菜、芝士等配料制成的西式快餐食品。", "aliases": ["汉堡包"]}
+{"name": "煎饼", "category": "食品", "coarse_category": "食品", "definition": "在平底锅上将面糊摊成薄饼煎熟而成的食品。", "aliases": ["鸡蛋饼", "手抓饼"]}
+{"name": "爆米花", "category": "食品", "coarse_category": "食品", "definition": "将玉米粒高温加热使其膨胀爆裂制成的膨化零食。", "aliases": ["花瓜子"]}
+{"name": "核桃", "category": "食品", "coarse_category": "食品", "definition": "外壳坚硬有褶皱、果仁呈脑状的常见坚果。", "aliases": ["胡桃"]}
+{"name": "草莓", "category": "食品", "coarse_category": "食品", "definition": "表面布满小籽、颜色鲜红、味道酸甜的小型浆果。", "aliases": []}
+{"name": "橄榄菜", "category": "食品", "coarse_category": "食品", "definition": "用橄榄与蔬菜腌制而成的佐餐小菜。", "aliases": []}
+{"name": "烤肉", "category": "食品", "coarse_category": "食品", "definition": "将肉类放在火上或烤炉中炙烤至熟的烹饪食品。", "aliases": ["烧烤"]}
+{"name": "布丁", "category": "食品", "coarse_category": "食品", "definition": "用鸡蛋、牛奶和糖混合凝固制成的嫩滑甜品。", "aliases": []}
+{"name": "腰果", "category": "食品", "coarse_category": "食品", "definition": "呈肾形、味道香脆的常见坚果种子。", "aliases": []}
+{"name": "凉粉", "category": "食品", "coarse_category": "食品", "definition": "用绿豆淀粉或豌豆淀粉加水煮制冷却后凝固成的半透明冷食。", "aliases": ["刮凉粉"]}
+{"name": "肥皂", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种块状清洁用品，遇水产生泡沫，用于洗手或洗澡去污。", "aliases": ["香皂", "胰子"]}
+{"name": "信封", "category": "日常用品", "coarse_category": "日常用品", "definition": "用纸或薄材料制成的矩形封套，用来装入信件进行邮寄或传递。", "aliases": []}
+{"name": "门铃", "category": "日常用品", "coarse_category": "日常用品", "definition": "安装在门外或内置于门口的装置，按下后会发出声响提醒屋内的人。", "aliases": []}
+{"name": "脸盆", "category": "日常用品", "coarse_category": "日常用品", "definition": "口大底小的圆形盛水容器，用来洗脸或盛放物品。", "aliases": ["盆"]}
+{"name": "创可贴", "category": "日常用品", "coarse_category": "日常用品", "definition": "中间附有药棉的小条状贴敷物，贴在小伤口上起保护作用。", "aliases": ["橡皮膏", "创口贴"]}
+{"name": "保温瓶", "category": "日常用品", "coarse_category": "日常用品", "definition": "具有双层隔热结构的大型容器，倒入热水后可长时间保持温度。", "aliases": ["暖水瓶", "热水壶"]}
+{"name": "被子", "category": "家居用品", "coarse_category": "日常用品", "definition": "覆盖在身上保暖的絮状织物寝具，内部填充棉、蚕丝或化纤材料。", "aliases": ["棉被", "被褥"]}
+{"name": "围裙", "category": "家居用品", "coarse_category": "日常用品", "definition": "系在身前保护衣物的布质罩衫，做饭或做家务时防止污渍溅到衣服上。", "aliases": []}
+{"name": "拖把", "category": "家居用品", "coarse_category": "日常用品", "definition": "长杆底部附有纤维或海绵吸附头的清洁工具，浸水后在地面拖动以去除污垢。", "aliases": ["地拖", "墩布"]}
+{"name": "蚊香", "category": "家居用品", "coarse_category": "日常用品", "definition": "盘旋状的易燃药剂制品，点燃后缓慢释放烟雾以驱赶蚊虫。", "aliases": []}
+{"name": "板擦", "category": "文教用品", "coarse_category": "日常用品", "definition": "一面为绒布或海绵材质、用于擦拭清除黑板或白板上字迹的方块状工具。", "aliases": ["黑板擦"]}
+{"name": "颜料", "category": "文教用品", "coarse_category": "日常用品", "definition": "含水性或油性介质、用于着色绘画的色彩材料，常见形式有液体、膏状或固体。", "aliases": ["水彩颜料", "水粉颜料"]}
+{"name": "彩纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "经过染色加工、呈现多种颜色的较厚纸张，常用于手工折纸和剪贴。", "aliases": ["手工纸", "卡纸"]}
+{"name": "试卷", "category": "文教用品", "coarse_category": "日常用品", "definition": "印有题目、用于考试或练习的单张或多张纸页。", "aliases": ["考卷", "测验卷"]}
+{"name": "字典", "category": "文教用品", "coarse_category": "日常用品", "definition": "按音序、部首或其他顺序编排词条并释义、供查阅字词读音与含义的工具书。", "aliases": ["词典", "辞典"]}
+{"name": "课本", "category": "文教用品", "coarse_category": "日常用品", "definition": "学校教学中使用的系统性教材书籍，涵盖某一学科的知识点。", "aliases": ["教科书", "教材"]}
+{"name": "笔袋", "category": "文教用品", "coarse_category": "日常用品", "definition": "软质拉链口袋状容器，用于收纳和携带各类笔及小型文具。", "aliases": ["笔帘"]}
+{"name": "印台", "category": "文教用品", "coarse_category": "日常用品", "definition": "内含浸墨海绵或毛毡的扁盒，盖章时将印章按压其上蘸取印泥颜色。", "aliases": ["印泥盒"]}
+{"name": "戒尺", "category": "文教用品", "coarse_category": "日常用品", "definition": "扁平长条状的木板或竹板，传统课堂中用于警示或轻拍示罚。", "aliases": ["教尺"]}
+{"name": "古琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种七根弦的中国传统弹拨乐器，是中国最古老的弹弦乐器之一。", "aliases": ["七弦琴"]}
+{"name": "钹", "category": "乐器", "coarse_category": "文体娱乐", "definition": "两片圆形铜质圆盘互击发声的打击乐器，常见于锣鼓队。", "aliases": ["镲", "大钹"]}
+{"name": "木鱼", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种鱼形木制打击乐器，用小木槌敲击发出短促响亮声。", "aliases": []}
+{"name": "非洲鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种源自西非的手拍膜鸣乐器，呈高脚杯形状，用手掌拍打鼓面发声。", "aliases": ["金贝鼓", "Djembe"]}
+{"name": "马林巴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种以木质音条配共鸣管构成的键盘式打击乐器，用槌敲击演奏。", "aliases": []}
+{"name": "射击", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "射手使用枪械对准远处靶标发射弹丸以精度计分的运动。", "aliases": []}
+{"name": "潜水", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "佩戴水下装备潜入水中进行探索或完成特定任务的运动。", "aliases": []}
+{"name": "冲浪", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "站立在冲浪板上借助海浪推力在水面滑行的水上运动。", "aliases": []}
+{"name": "铁饼", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员在圆圈内旋转后将圆盘状器械掷出以距离计分的田赛项目。", "aliases": []}
+{"name": "标枪", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员持长矛形器械经助跑投掷以远度计分的田赛项目。", "aliases": []}
+{"name": "蹦床", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员在弹性床面上完成翻腾转体动作并以难度评分的项目。", "aliases": []}
+{"name": "攀岩", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "徒手或借助绳索沿天然或人工岩壁向上攀登的运动项目。", "aliases": []}
+{"name": "皮划艇", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "乘坐在形似小船中用单叶或双叶桨划水前进的水上竞速项目。", "aliases": ["划艇"]}
+{"name": "藤球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手用脚、膝、头等部位踢击藤编球使其过网落地的东南亚传统运动。", "aliases": []}
+{"name": "乌篷船", "category": "交通工具", "coarse_category": "交通工具", "definition": "中国江南水乡常见的带竹编弧形顶棚的小型木船。", "aliases": []}
+{"name": "气垫船", "category": "交通工具", "coarse_category": "交通工具", "definition": "利用底部气垫悬浮于水面或地面之上高速航行的船只。", "aliases": []}
+{"name": "房车", "category": "交通工具", "coarse_category": "交通工具", "definition": "兼具居住和生活设施、可自驾出行旅游的厢式车辆。", "aliases": ["自行式房车"]}
+{"name": "油罐车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装载圆柱形罐体用于运输石油或液体货物的卡车。", "aliases": []}
+{"name": "扫路车", "category": "交通工具", "coarse_category": "交通工具", "definition": "配备清扫刷和吸尘装置用于清洁道路的路面作业车辆。", "aliases": ["扫地车"]}
+{"name": "过山车", "category": "交通工具", "coarse_category": "交通工具", "definition": "载着乘客沿高低起伏轨道高速俯冲翻转的游乐设施列车。", "aliases": ["云霄飞车"]}
+{"name": "碰碰车", "category": "交通工具", "coarse_category": "交通工具", "definition": "在场地内自由驾驶、互相碰撞娱乐的小型电动车辆。", "aliases": []}
+{"name": "观光缆车", "category": "交通工具", "coarse_category": "交通工具", "definition": "在景区沿固定线路承载游客缓慢移动的封闭式缆索车厢。", "aliases": []}
+{"name": "热气球吊篮", "category": "交通工具", "coarse_category": "交通工具", "definition": "悬挂在热气球下方供乘员站立乘坐的藤编篮筐。", "aliases": ["吊篮"]}
+{"name": "人力三轮车", "category": "交通工具", "coarse_category": "交通工具", "definition": "前面一个转向轮、后面两个承重轮、靠脚蹬驱动的载客小货车。", "aliases": ["踩三轮"]}
+{"name": "木船", "category": "交通工具", "coarse_category": "交通工具", "definition": "以木材为主要材料、靠桨橹或帆驱动的传统水上交通工具。", "aliases": []}
+{"name": "木匠", "category": "职业", "coarse_category": "职业与人物", "definition": "使用木材制作家具、门窗等木制品的手艺人。", "aliases": []}
+{"name": "会计师", "category": "职业", "coarse_category": "职业与人物", "definition": "从事财务记账、审计和税务规划的专业人员。", "aliases": ["会计"]}
+{"name": "音乐家", "category": "职业", "coarse_category": "职业与人物", "definition": "从事作曲、演奏或指挥等音乐艺术工作的人。", "aliases": ["作曲家", "演奏家"]}
+{"name": "作家", "category": "职业", "coarse_category": "职业与人物", "definition": "以写作为职业、创作文学作品的人。", "aliases": ["文学家"]}
+{"name": "编辑", "category": "职业", "coarse_category": "职业与人物", "definition": "对稿件进行审阅、加工整理并安排出版发行的人。", "aliases": ["主编", "责任编辑"]}
+{"name": "售货员", "category": "职业", "coarse_category": "职业与人物", "definition": "在商店中向顾客介绍和出售商品的人员。", "aliases": ["营业员", "店员"]}
+{"name": "保姆", "category": "职业", "coarse_category": "职业与人物", "definition": "受雇于家庭、负责家务料理和照看老人儿童的人员。", "aliases": ["家政", "月嫂"]}
+{"name": "电工", "category": "职业", "coarse_category": "职业与人物", "definition": "安装、维修电气线路和设备的技术人员。", "aliases": []}
+{"name": "管道工", "category": "职业", "coarse_category": "职业与人物", "definition": "安装和维修供水排水管道系统的技术人员。", "aliases": ["水管工"]}
+{"name": "恒星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "由引力束缚的自身能发光发热的等离子体球。", "aliases": []}
+{"name": "星座", "category": "天体与气象", "coarse_category": "自然现象", "definition": "天球上按神话或仪器划分的恒星区域。", "aliases": []}
+{"name": "天王星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "太阳系第七颗行星，自转轴几乎平行于公转轨道面。", "aliases": []}
+{"name": "银河系", "category": "天体与气象", "coarse_category": "自然现象", "definition": "包含数千亿颗恒星及暗物质的棒旋星系。", "aliases": []}
+{"name": "星云", "category": "天体与气象", "coarse_category": "自然现象", "definition": "由气体和尘埃构成的星际云状天体。", "aliases": []}
+{"name": "小行星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "绕太阳运行但远小于行星的岩石质天体，多数位于火木之间的小行星带。", "aliases": []}
+{"name": "空间站", "category": "天体与气象", "coarse_category": "自然现象", "definition": "运行在近地轨道上供宇航员长期驻留的人工设施。", "aliases": []}
+{"name": "人造卫星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "环绕地球或其他天体运行的人工制造物体。", "aliases": []}
+{"name": "鸿雁传书—大雁", "category": "天体与气象", "coarse_category": "自然现象", "definition": "此处替换", "aliases": []}
+{"name": "樱花树", "category": "植物", "coarse_category": "动植物", "definition": "一种春季盛开粉白色花朵、原产于日本的落叶乔木。", "aliases": []}
+{"name": "食虫草", "category": "植物", "coarse_category": "动植物", "definition": "一种通过黏液腺毛捕获并消化昆虫来补充养分的小型草本植物。", "aliases": []}
+{"name": "芦荟", "category": "植物", "coarse_category": "动植物", "definition": "一种叶片肥厚多汁、内含凝胶状物质、常用于护肤的多肉植物。", "aliases": ["油葱"]}
+{"name": "榕树", "category": "植物", "coarse_category": "动植物", "definition": "一种能长出大量气生根、形成独木成林景观的桑科常绿大乔木。", "aliases": ["细叶榕"]}
+{"name": "槐树", "category": "植物", "coarse_category": "动植物", "definition": "一种夏季开黄白色蝶形花、结荚果的落叶乔木，常见于中国北方道路两旁。", "aliases": ["国槐"]}
+{"name": "杉树", "category": "植物", "coarse_category": "动植物", "definition": "一种树干通直高大、针叶常绿的裸子植物，广泛用于木材生产。", "aliases": ["水杉"]}
+{"name": "丁香花", "category": "植物", "coarse_category": "动植物", "definition": "一种春季开放、呈紫色或白色小花簇、气味浓郁的木犀科灌木。", "aliases": ["紫丁香"]}
+{"name": "茉莉花", "category": "植物", "coarse_category": "动植物", "definition": "一种白色小花、香气清幽、常用于窨制茶叶的木犀科灌木。", "aliases": ["茉莉"]}
+{"name": "梅花鹿豆", "category": "植物", "coarse_category": "动植物", "definition": "placeholder", "aliases": []}
+{"name": "桃花", "category": "植物", "coarse_category": "动植物", "definition": "一种春季盛开粉红色花朵、同时结出水蜜桃果实的蔷薇科小乔木的花。", "aliases": []}
+{"name": "棉花", "category": "植物", "coarse_category": "动植物", "definition": "一种种子表面长有白色纤维、用于纺织的重要经济作物。", "aliases": ["棉桃", "白棉"]}
+{"name": "茶树", "category": "植物", "coarse_category": "动植物", "definition": "一种叶片经加工后可冲泡饮用、属于常绿灌木或小乔木的植物。", "aliases": ["茶叶树"]}
+{"name": "红薯", "category": "食品", "coarse_category": "食品", "definition": "旋花科植物的地下块根，富含淀粉，烤制或蒸煮后味甜。", "aliases": ["地瓜", "白薯", "山芋"]}
+{"name": "皮蛋", "category": "食品", "coarse_category": "食品", "definition": "用碱性材料腌制鸭蛋使其蛋白变为半透明胶状的传统食品。", "aliases": ["松花蛋", "变蛋"]}
+{"name": "沙拉", "category": "食品", "coarse_category": "食品", "definition": "将生菜、蔬菜或水果切块后拌入酱料制成的冷食。", "aliases": ["色拉"]}
+{"name": "粥", "category": "食品", "coarse_category": "食品", "definition": "将米粒加少量水长时间熬煮至浓稠糊状的流质主食。", "aliases": ["稀饭"]}
+{"name": "袜子", "category": "日常用品", "coarse_category": "日常用品", "definition": "穿在脚上的针织织物，用于保护脚部并吸汗。", "aliases": ["短袜", "长袜"]}
+{"name": "皮带", "category": "日常用品", "coarse_category": "日常用品", "definition": "系在腰间用于固定裤子的长条形带扣物。", "aliases": ["腰带"]}
+{"name": "水壶", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于烧水或盛水的壶形容器，带有壶嘴和把手。", "aliases": ["烧水壶"]}
+{"name": "耳机", "category": "日常用品", "coarse_category": "日常用品", "definition": "佩戴在耳朵上收听音频信号的个人电子设备。", "aliases": ["耳麦"]}
+{"name": "枕头套", "category": "日常用品", "coarse_category": "日常用品", "definition": "套在枕芯外面的布质保护罩，可拆洗。", "aliases": ["枕套"]}
+{"name": "晾衣夹", "category": "家居用品", "coarse_category": "日常用品", "definition": "带弹簧夹口的夹子，用于将衣物固定在晾衣绳上。", "aliases": ["衣夹", "晒衣夹"]}
+{"name": "固体胶", "category": "文教用品", "coarse_category": "日常用品", "definition": "棒状固态胶体，旋转推出后直接涂抹于纸面实现粘贴。", "aliases": ["胶棒", "glue stick"]}
+{"name": "修正液", "category": "文教用品", "coarse_category": "日常用品", "definition": "装有白色不透明液体的小瓶，用刷头涂抹以遮盖纸上错误字迹。", "aliases": ["涂改液", "改错液"]}
+{"name": "水彩笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "笔头储有水性颜料的彩色笔，常用于儿童绘画和涂色。", "aliases": []}
+{"name": "油画棒", "category": "文教用品", "coarse_category": "日常用品", "definition": "质地较软的油性彩色棒状画笔，可在纸上画出浓重的色彩线条。", "aliases": []}
+{"name": "美工刀", "category": "文教用品", "coarse_category": "日常用品", "definition": "刀片可伸缩折叠的小型刀具，用于裁切厚纸、卡纸等材料。", "aliases": ["裁纸刀"]}
+{"name": "活动扳手", "category": "文教用品", "coarse_category": "日常用品", "definition": "不属于文教——改为：带有夹口可开合的金属工具，用于夹紧或固定纸张等物品。", "aliases": []}
+{"name": "姓名贴", "category": "文教用品", "coarse_category": "日常用品", "definition": "印有或可手写名字的小贴纸，贴在物品上标明归属。", "aliases": ["名字贴", "标签贴"]}
+{"name": "算盘", "category": "文教用品", "coarse_category": "日常用品", "definition": "框架内穿有多根竖杆、每杆串有可拨动算珠的计算辅助工具。", "aliases": []}
+{"name": "卷笔刀", "category": "文教用品", "coarse_category": "日常用品", "definition": "内部装有旋转刀片的小型器具，插入铅笔转动即可削尖笔芯。", "aliases": ["转笔刀", "刨笔机"]}
+{"name": "箫", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种竖直吹奏的单管竹制吹孔气鸣乐器，音色低沉幽雅。", "aliases": ["洞箫", "长箫"]}
+{"name": "手鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种用手直接拍击的小型膜鸣打击乐器，常呈圆形框面蒙皮。", "aliases": ["达卜", "铃鼓"]}
+{"name": "管子", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种双簧木管乐器，管身较细较长，音色高亢悲凉，流行于北方民间。", "aliases": ["筚篥"]}
+{"name": "陶笛", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种用陶土烧制的闭管吹奏乐器，外形多样，通过指孔改变音高。", "aliases": ["奥卡利那笛"]}
+{"name": "橄榄球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队持椭圆形球在草地上跑动、传球、达阵得分的对抗运动。", "aliases": []}
+{"name": "水球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队在水中 swimming 时用手控球并将球投进对方水中球门得分的运动。", "aliases": []}
+{"name": "花样游泳", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "在水中进行配合音乐完成造型、托举等动作的水上表演竞技项目。", "aliases": ["艺术游泳"]}
+{"name": "赛龙舟", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多队乘坐狭长龙形船只在水面上集体划桨竞速的传统运动。", "aliases": ["龙舟竞渡", "龙舟"]}
+{"name": "马术", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "骑手驾驭马匹完成障碍跨越、盛装舞步等动作的竞技运动。", "aliases": []}
+{"name": "垒球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队轮流击打软质大球并跑垒得分的团队运动。", "aliases": []}
+{"name": "板球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队用扁平木板形球棒击打硬球并绕桩跑动得分的运动。", "aliases": []}
+{"name": "武术", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "以拳打、踢腿、兵器套路等形式进行攻防表演或对抗的中国传统运动。", "aliases": ["国术", "功夫"]}
+{"name": "公共汽车", "category": "交通工具", "coarse_category": "交通工具", "definition": "沿固定线路行驶、按站停靠、供乘客购买车票乘坐的大型道路车辆。", "aliases": ["公交", "巴士"]}
+{"name": "吊车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有长臂和钢丝绳、用于吊运重物的工程车辆。", "aliases": ["起重机", "吊装车"]}
+{"name": "战斗机", "category": "交通工具", "coarse_category": "交通工具", "definition": "速度极快、配备武器、用于空中作战的军用飞机。", "aliases": ["歼击机"]}
+{"name": "客机", "category": "交通工具", "coarse_category": "交通工具", "definition": "专门搭载乘客进行远距离飞行的固定翼大型飞机。", "aliases": ["民航飞机"]}
+{"name": "无人机", "category": "交通工具", "coarse_category": "交通工具", "definition": "无需机上飞行员、通过遥控或预设程序飞行的航空器。", "aliases": ["遥控飞机"]}
+{"name": "圣瓦西里大教堂", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于俄罗斯莫斯科红场南端的东正教堂，以色彩斑斓的洋葱形穹顶闻名。", "aliases": []}
+{"name": "岳阳楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于湖南岳阳西门城楼上的三层木结构楼阁，俯瞰洞庭湖。", "aliases": []}
+{"name": "滕王阁", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于江西南昌赣江东岸的仿宋楼阁建筑，因王勃的《滕王阁序》而闻名。", "aliases": []}
+{"name": "颐和园", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于北京西郊的大型皇家园林，以昆明湖和万寿山为主体。", "aliases": ["清漪园"]}
+{"name": "雍和宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于北京东城区的藏传佛教寺院，原为雍正皇帝即位前的府邸。", "aliases": []}
+{"name": "大昭寺", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于西藏拉萨市中心的老牌藏传佛教寺庙，始建于公元七世纪。", "aliases": []}
+{"name": "嵩山少林寺", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于河南登封嵩山少室山的佛教禅宗祖庭，以少林功夫闻名于世。", "aliases": ["少林寺"]}
+{"name": "苏州园林", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "中国江苏苏州地区古典私家园林的统称，以精巧的叠山理水造景技法著称。", "aliases": ["拙政园", "留园"]}
+{"name": "悬空寺", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于山西大同恒山金龙峡 cliffs 间的木质寺庙，依靠木梁支撑悬挂于崖壁之上。", "aliases": ["恒山悬空寺"]}
+{"name": "拉什莫尔山", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "美国南达科他州一座花岗岩山体上雕刻的四位美国总统巨型头像。", "aliases": ["总统山", "总统国家公园"]}
+{"name": "比雷埃夫斯港口灯塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "此词替换为——迪拜帆船酒店：位于阿联酋迪拜人工岛上的豪华五星级酒店，外形似鼓满风的船帆。", "aliases": ["阿拉伯塔酒店", "帆船酒店"]}
+{"name": "咖啡师", "category": "职业", "coarse_category": "职业与人物", "definition": "在咖啡馆中制作咖啡及饮品的人。", "aliases": []}
+{"name": "模特", "category": "职业", "coarse_category": "职业与人物", "definition": "为服装、广告等展示或拍摄形象的人。", "aliases": []}
+{"name": "打雷", "category": "天体与气象", "coarse_category": "自然现象", "definition": "闪电通道中空气被急剧加热膨胀而产生的巨大轰鸣声。", "aliases": ["雷鸣", "雷声"]}
+{"name": "雪花", "category": "天体与气象", "coarse_category": "自然现象", "definition": "水汽在高空低温云中凝华形成的六角形冰晶，降落至地面即为雪。", "aliases": ["雪"]}
+{"name": "流星雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "地球穿过彗星遗留的尘埃带时，大量微粒高速闯入大气层燃烧形成的从辐射点散开的流星群现象。", "aliases": []}
+{"name": "虹", "category": "天体与气象", "coarse_category": "自然现象", "definition": "又称雄虹，指阳光经水滴折射和反射后在主虹外侧形成色彩排列相反的较淡 Secondary bow。", "aliases": ["副虹", "双虹"]}
+{"name": "朝霞", "category": "天体与气象", "coarse_category": "自然现象", "definition": "日出前后太阳光经大气散射后在东方天空出现的红橙色光芒现象。", "aliases": ["早霞"]}
+{"name": "晚霞", "category": "天体与气象", "coarse_category": "自然现象", "definition": "日落前后太阳光经大气散射后在西方天空出现的红橙色光芒现象。", "aliases": ["夕阳红"]}
+{"name": "日晕", "category": "天体与气象", "coarse_category": "自然现象", "definition": "日光通过高空卷层云中的六角形冰晶折射后，在太阳周围形成的明亮光环。", "aliases": ["太阳晕"]}
+{"name": "月晕", "category": "天体与气象", "coarse_category": "自然现象", "definition": "月光通过高空含冰晶的云层折射后，在月亮周围形成的明亮光环。", "aliases": ["月亮晕"]}
+{"name": "食人鱼草", "category": "植物", "coarse_category": "动植物", "definition": "此处指捕蝇草——叶片特化成夹状陷阱，能迅速闭合捕获昆虫的小型 carnivorous 植物。", "aliases": ["捕蝇草", "苍蝇草"]}
+{"name": "黄瓜", "category": "植物", "coarse_category": "动植物", "definition": "藤蔓上结出的长条形绿色瓜果，表面有小刺瘤，果肉清脆多汁，常用于凉拌。", "aliases": ["胡瓜"]}
+{"name": "茄子", "category": "植物", "coarse_category": "动植物", "definition": "结紫色或深褐色长圆形果实的夏季蔬菜，果肉海绵质，需经烹饪后食用。", "aliases": ["落苏"]}
+{"name": "背包", "category": "日常用品", "coarse_category": "日常用品", "definition": "双肩背负的包袋，通过两条肩带固定在背上以携带物品。", "aliases": ["双肩包", "登山包"]}
+{"name": "锅铲", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有长柄和扁平头部的烹饪工具，用于翻炒锅中食物。", "aliases": ["炒菜铲", "锅匙"]}
+{"name": "日历", "category": "家居用品", "coarse_category": "日常用品", "definition": "按日期排列用来查看年月日信息的纸质或电子用品。", "aliases": []}
+{"name": "胶水", "category": "文教用品", "coarse_category": "日常用品", "definition": "具有黏性的液态或半流质物质，用于将物体表面粘合在一起。", "aliases": ["白胶"]}
+{"name": "尺规", "category": "文教用品", "coarse_category": "日常用品", "definition": "由直尺和圆规组成的套装，用于几何作图。", "aliases": ["作图工具"]}
+{"name": "针管笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "笔尖呈细针管状、能画出粗细均匀线条的绘图用笔。", "aliases": ["勾线笔"]}
+{"name": "贴纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "一面带有胶性、可粘贴在物体表面的纸质或塑料装饰片。", "aliases": ["贴画"]}
+{"name": "文件袋", "category": "文教用品", "coarse_category": "日常用品", "definition": "带封口或按扣的袋状容器，用来存放文件和试卷。", "aliases": ["资料袋", "试卷袋"]}
+{"name": "镇纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "有一定重量的扁平物件，放在纸上防止其被风吹起或移动。", "aliases": ["纸镇", "压纸石"]}
+{"name": "铅球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员在投掷圈内单手将球从肩部推出，以投掷距离计成绩的田径项目。", "aliases": []}
+{"name": "链球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员双手握链旋转加速后释放铁球，以飞行距离计成绩的田径项目。", "aliases": []}
+{"name": "速度滑冰", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名选手在标准冰场上分道计时竞速的冬季冰上运动。", "aliases": ["大道速滑"]}
+{"name": "赛鸽", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "放飞鸽子从远处飞回起点，以归巢时间快慢决定名次的运动。", "aliases": ["信鸽比赛"]}
+{"name": "坦克", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有厚重装甲和大口径火炮、能在复杂地形行驶的履带式军用车辆。", "aliases": []}
+{"name": "叉车", "category": "交通工具", "coarse_category": "交通工具", "definition": "配有前部货叉、用于仓库内搬运托盘货物的工业车辆。", "aliases": ["铲车"]}
+{"name": "自行车渡轮", "category": "交通工具", "coarse_category": "交通工具", "definition": "专门搭载自行车和行人横渡短距离水域的小型平底船。", "aliases": ["渡船", "渡口船"]}
+{"name": "雪上摩托", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有履带和滑雪板、专在雪地行驶的摩托式交通工具。", "aliases": ["雪地摩托"]}
+{"name": "下水道清洁车", "category": "交通工具", "coarse_category": "交通工具", "definition": "配备高压水泵和吸污管、用于清洗和疏通城市管道的大型作业车。", "aliases": ["吸污车"]}
+{"name": "警察局长", "category": "职业", "coarse_category": "职业与人物", "definition": "担任一个城市或地区公安系统最高指挥官职务的人。", "aliases": []}
+{"name": "locksmith（锁匠）", "category": "职业", "coarse_category": "职业与人物", "definition": "安装、修理钥匙和锁具，开锁配匙的能手。", "aliases": ["锁匠"]}
+{"name": "调音师", "category": "职业", "coarse_category": "职业与人物", "definition": "在录音棚或演出场地调试音响设备、控制音质效果的人员。", "aliases": ["音响师"]}
+{"name": "救生员", "category": "职业", "coarse_category": "职业与人物", "definition": "在泳池或海滨看护游泳者、及时施救溺水者的人员。", "aliases": []}
+{"name": "eclipse", "category": "天体与气象", "coarse_category": "自然现象", "definition": "placeholder", "aliases": []}
+{"name": "梅雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "每年六七月间长江中下游地区出现的持续阴雨天气。", "aliases": ["黄梅雨", "霉雨"]}
+{"name": "雷暴", "category": "天体与气象", "coarse_category": "自然现象", "definition": "伴有闪电和雷鸣的局地性强对流天气过程。", "aliases": ["热雷雨"]}
+{"name": "银杏树", "category": "植物", "coarse_category": "动植物", "definition": "古老的裸子植物乔木，扇形叶片在秋天变为金黄色，被称为活化石。", "aliases": ["白果树", "公孙树"]}
+{"name": "竹笋", "category": "植物", "coarse_category": "动植物", "definition": "竹子地下的嫩芽幼茎，破土而出后可作为蔬菜烹饪，味道鲜美脆嫩。", "aliases": ["春笋", "冬笋"]}
+{"name": "橡树", "category": "植物", "coarse_category": "动植物", "definition": "高大的落叶或常绿乔木，结有帽状壳斗包裹的坚果橡子，寿命极长。", "aliases": ["栎树"]}
+{"name": "棕榈树", "category": "植物", "coarse_category": "动植物", "definition": "热带常绿乔木，树干笔直顶端簇生大型羽状或掌状叶片，常用于编织和造景。", "aliases": ["棕树"]}
+{"name": "瓜子", "category": "食品", "coarse_category": "食品", "definition": "向日葵或西瓜的干燥种子经炒制后作为休闲零食食用。", "aliases": ["葵花籽"]}
+{"name": "白糖", "category": "食品", "coarse_category": "食品", "definition": "从甘蔗或甜菜中提炼结晶而成的白色颗粒状甜味调味料。", "aliases": ["白砂糖"]}
+{"name": "醋", "category": "食品", "coarse_category": "食品", "definition": "用粮食经发酵酿成的酸味液态调味品。", "aliases": ["陈醋", "米醋"]}
+{"name": "豆瓣酱", "category": "食品", "coarse_category": "食品", "definition": "用蚕豆或黄豆加辣椒经发酵制成的红褐色浓稠调味酱。", "aliases": ["郫县豆瓣"]}
+{"name": "芝麻", "category": "食品", "coarse_category": "食品", "definition": "脂麻科植物的细小种子，有黑白两种，常用于糕点或调味。", "aliases": ["胡麻"]}
+{"name": "汤圆粉", "category": "食品", "coarse_category": "食品", "definition": "将糯米浸泡后磨成细粉并晾干制成的白色粉末，用于制作糯米类食品。", "aliases": ["糯米粉"]}
+{"name": "蜜饯", "category": "食品", "coarse_category": "食品", "definition": "水果经糖渍或蜂蜜浸煮后制成的甜腻果脯类零食。", "aliases": ["果脯", "果干"]}
+{"name": "罐头", "category": "食品", "coarse_category": "食品", "definition": "将食品装入密封金属罐或玻璃瓶中经高温杀菌处理的保存食品。", "aliases": []}
+{"name": "开瓶器", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来撬开瓶盖或拔出软木塞的手持工具。", "aliases": ["启瓶器"]}
+{"name": "鼠标垫", "category": "日常用品", "coarse_category": "日常用品", "definition": "铺在桌面上配合鼠标使用的平面垫子，提高光标操控精度。", "aliases": ["滑鼠垫"]}
+{"name": "削皮刀", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有小刀片的水果处理工具，用于刮除果蔬外皮。", "aliases": ["刨刀", "果皮刀"]}
+{"name": "漏斗", "category": "日常用品", "coarse_category": "日常用品", "definition": "上宽下窄的锥形器具，用于将液体或粉末导入小口容器。", "aliases": []}
+{"name": "针线盒", "category": "家居用品", "coarse_category": "日常用品", "definition": "收纳缝补用针、线和顶针等小物件的盒子，用于修补衣物。", "aliases": ["缝纫盒", "针线包"]}
+{"name": "笔筒", "category": "家居用品", "coarse_category": "日常用品", "definition": "直立放置于桌面上用来插放钢笔、铅笔等书写工具的容器。", "aliases": []}
+{"name": "炭笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "将木材碳化后制成的黑色条状素描绘画用笔。", "aliases": []}
+{"name": "订书钉", "category": "文教用品", "coarse_category": "日常用品", "definition": "形状如字母U的细金属小钉，配合订书机使用来固定纸张。", "aliases": ["书钉"]}
+{"name": "长尾夹", "category": "文教用品", "coarse_category": "日常用品", "definition": "弹簧钢片制成翼状夹口的夹具，用于夹紧多张文件或试卷。", "aliases": ["燕尾夹", "票夹"]}
+{"name": "信纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "专供手写书信使用的较厚实单页纸张，通常印有横线或花纹。", "aliases": []}
+{"name": "撑杆跳高", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员手持长杆借助杆的弯曲弹力越过高处横杆的田径项目。", "aliases": ["竿术跳高", "撑竿跳"]}
+{"name": "花样滑冰", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手穿冰鞋在冰面上表演跳跃、旋转及步法等编排动作的冰上艺术运动。", "aliases": []}
+{"name": "fencing", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名选手身穿护具持剑在金属剑道上以刺击得分的格斗类运动。", "aliases": ["击剑运动"]}
+{"name": "高铁", "category": "交通工具", "coarse_category": "交通工具", "definition": "时速超过250公里的现代化客运铁路列车，是速度最快的陆上公共交通工具之一。", "aliases": ["高速铁路列车", "高速动车"]}
+{"name": "小汽车", "category": "交通工具", "coarse_category": "交通工具", "definition": "通常有四个车轮、以内燃机或电动机驱动的载人的私人乘用车辆。", "aliases": ["轿车", "私家车"]}
+{"name": "推土机", "category": "交通工具", "coarse_category": "交通工具", "definition": "前端装有大型金属推土板、用于平整土地和推移土石的重型工程车。", "aliases": []}
+{"name": "自动扶梯", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有循环运动的阶梯状踏板、在楼层间连续输送乘客的电动倾斜运输设备。", "aliases": ["电扶梯", "扶手电梯"]}
+{"name": "泥水匠", "category": "职业", "coarse_category": "职业与人物", "definition": "从事砌墙、抹灰、铺砖等建筑施工的人员。", "aliases": []}
+{"name": "屠夫", "category": "职业", "coarse_category": "职业与人物", "definition": "宰杀牲畜并分割售卖肉类的人员。", "aliases": []}
+{"name": "奶农", "category": "职业", "coarse_category": "职业与人物", "definition": "专门饲养奶牛并采集牛奶的人员。", "aliases": []}
+{"name": "月亮", "category": "天体与气象", "coarse_category": "自然现象", "definition": "地球唯一的天然卫星，绕地球运行并发出反射的太阳光。", "aliases": ["婵娟", "玉盘", "银盘"]}
+{"name": "冰川", "category": "天体与气象", "coarse_category": "自然现象", "definition": "多年积雪经压实变质形成的巨大流动冰体。", "aliases": []}
+{"name": "火山", "category": "天体与气象", "coarse_category": "自然现象", "definition": "地壳岩浆、气体和碎屑沿通道喷出地表堆积而成的地质构造。", "aliases": []}
+{"name": "地震", "category": "天体与气象", "coarse_category": "自然现象", "definition": "地壳岩石突然破裂释放能量引起地面震动的地质现象。", "aliases": ["地动"]}
+{"name": "食蝇草", "category": "植物", "coarse_category": "动植物", "definition": "多年生食虫草本植物，叶片特化为夹状捕虫器，能闭合捕获昆虫并消化吸取营养。", "aliases": ["捕蝇草", "苍蝇草", "维纳斯捕蝇草"]}
+{"name": "枫杨", "category": "植物", "coarse_category": "动植物", "definition": "落叶乔木，羽状复叶，果实为成串翅果，多种植于河岸作为防护林。", "aliases": ["元宝树", "钱杨树"]}
+{"name": "白桦树", "category": "植物", "coarse_category": "动植物", "definition": "落叶乔木，树干白色光滑且可分层剥落，多见于北方寒冷地区，是北欧重要森林树种。", "aliases": ["桦树", "粉桦"]}
+{"name": "梨树", "category": "植物", "coarse_category": "动植物", "definition": "蔷薇科落叶乔木，春天开白花，秋天结出上宽下窄的梨形水果。", "aliases": ["梨"]}
+{"name": "苹果树", "category": "植物", "coarse_category": "动植物", "definition": "蔷薇科落叶乔木，开粉白色花，结圆形红色或绿色水果，是世界产量最大的果树之一。", "aliases": ["苹果"]}
+{"name": "豆腐干", "category": "食品", "coarse_category": "食品", "definition": "将豆腐压去水分制成紧实小块后可卤制或炒食。", "aliases": ["豆干", "香干"]}
+{"name": "鞋带", "category": "日常用品", "coarse_category": "日常用品", "definition": "细长绳状物，穿过鞋面孔洞系紧以固定鞋子。", "aliases": []}
+{"name": "钥匙扣", "category": "家居用品", "coarse_category": "日常用品", "definition": "用来串联和收纳钥匙的小型挂件。", "aliases": ["钥匙链", "钥匙环"]}
+{"name": "抹布", "category": "家居用品", "coarse_category": "日常用品", "definition": "用来擦拭桌面、台面等表面的小块织物。", "aliases": ["擦洗布"]}
+{"name": "鞋柜", "category": "家居用品", "coarse_category": "日常用品", "definition": "专门用来存放鞋子的柜子家具。", "aliases": []}
+{"name": "三角尺", "category": "文教用品", "coarse_category": "日常用品", "definition": "三角形透明塑料制、带有刻度和角度标记的绘图工具。", "aliases": ["三角板"]}
+{"name": "课程表", "category": "文教用品", "coarse_category": "日常用品", "definition": "列出每天各节课科目与时间安排的小型表格卡片或印刷品。", "aliases": []}
+{"name": "钓鱼", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "使用钓竿和钓线在水中捕获鱼类并以数量或重量计分的运动。", "aliases": []}
+{"name": "橡皮艇", "category": "交通工具", "coarse_category": "交通工具", "definition": "用充气橡胶或类似材料制成的小型轻便船只。", "aliases": ["冲锋舟", "充气艇"]}
+{"name": "垃圾车", "category": "交通工具", "coarse_category": "交通工具", "definition": "用于收集和运输城市生活垃圾的专用压缩车辆。", "aliases": ["垃圾清运车"]}
+{"name": "压路机", "category": "交通工具", "coarse_category": "交通工具", "definition": "利用自身重量碾压路面使其密实平整的道路施工机械。", "aliases": []}
+{"name": "白金汉宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于英国伦敦市中心的新古典主义宫殿，自1837年起成为英国君主的官方寝宫和行政总部。", "aliases": []}
+{"name": "凡尔赛宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于法国巴黎西南郊的巴洛克风格宫殿及花园，由路易十四于17世纪扩建，以金碧辉煌的镜厅著称。", "aliases": []}
+{"name": "风车村", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "荷兰常见的传统风力磨坊或排水磨坊，多建在低洼地带用于碾磨谷物或抽排积水，是荷兰乡村景观的标志。", "aliases": ["荷兰风车"]}
+{"name": "吴哥窟", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于柬埔寨暹粒省的高棉帝国时期印度教兼佛教寺庙建筑群，建于12世纪，是世界上最大的宗教建筑群。", "aliases": ["Angkor Wat"]}
+{"name": "美秀美术馆", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于日本滋贺县甲贺市山谷中的现代美术馆，由贝聿铭设计，大部分建筑埋入地下并以隧道连接入口。", "aliases": ["MIHO美术馆"]}
+{"name": "流水别墅", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于美国宾夕法尼亚州瀑布之上的悬挑式私人住宅，由建筑师赖特于1936年设计，是现代建筑史上悬臂结构的经典之作。", "aliases": ["考夫曼别墅"]}
+{"name": "庞毕度中心", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于法国巴黎右岸的现代主义文化中心建筑，外立面由彩色透明气泡状玻璃管构成，内含图书馆、博物馆及音乐中心。", "aliases": ["蓬皮杜中心", "庞毕度中心"]}
+{"name": "国家大剧院", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于北京长安街南侧、人民大会堂西侧的半椭球形表演艺术场馆，外部被水面环绕，2007年投入使用。", "aliases": ["巨蛋", "蛋壳"]}
+{"name": "广州塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于广州市海珠区阅江西路的钢结构观光广播电视塔，总高600米，因纤细腰部造型而被市民俗称为小蛮腰。", "aliases": ["小蛮腰"]}
+{"name": "明孝陵", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于江苏南京紫金山南麓的明代开国皇帝朱元璋与皇后马氏的合葬陵墓，神道两侧排列着大型石刻翁仲。", "aliases": []}
+{"name": "侦探", "category": "职业", "coarse_category": "职业与人物", "definition": "调查案件、搜集线索以查明真相的人员。", "aliases": ["私家侦探"]}
+{"name": "中子星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大质量恒星坍缩后形成的密度极高的致密天体。", "aliases": []}
+{"name": "曲奇", "category": "食品", "coarse_category": "食品", "definition": "以黄油、面粉、糖为主要原料，挤花成型后烘烤制成的酥脆饼干。", "aliases": ["牛油饼干"]}
+{"name": "豆腐乳", "category": "食品", "coarse_category": "食品", "definition": "将豆腐块经发酵霉制后加盐和酒调味装坛封存而成的佐餐调料。", "aliases": ["腐乳"]}
+{"name": "腊肉", "category": "食品", "coarse_category": "食品", "definition": "用盐 and 酱油腌制后经风干或烟熏保存的猪肉制品。", "aliases": []}
+{"name": "火腿", "category": "食品", "coarse_category": "食品", "definition": "用猪后腿经腌制、风干或熏制加工而成的肉类食品。", "aliases": []}
+{"name": "元宵", "category": "食品", "coarse_category": "食品", "definition": "将 solid 馅料蘸水反复滚上糯米粉成球状后煮食的传统食品。", "aliases": []}
+{"name": "春卷", "category": "食品", "coarse_category": "食品", "definition": "用薄面皮包裹菜肉馅料卷成长条状后油炸至金黄的小吃。", "aliases": []}
+{"name": "虾条", "category": "食品", "coarse_category": "食品", "definition": "以淀粉和虾粉为原料挤压成型后油炸膨化的条状零食。", "aliases": []}
+{"name": "肉松", "category": "食品", "coarse_category": "食品", "definition": "将瘦肉煮烂后反复翻炒脱水并撕成絮状的干燥肉制品。", "aliases": []}
+{"name": "芝麻糊", "category": "食品", "coarse_category": "食品", "definition": "将黑芝麻炒熟磨粉后用热水冲调成糊状食用的甜品。", "aliases": []}
+{"name": "泡菜", "category": "食品", "coarse_category": "食品", "definition": "将蔬菜用盐水或辣椒调味料腌制发酵制成的酸辣佐餐小菜。", "aliases": ["酸菜"]}
+{"name": "牙签", "category": "日常用品", "coarse_category": "日常用品", "definition": "细长尖锐的小木棒或竹棒，用于剔塞在牙缝中的食物残渣。", "aliases": []}
+{"name": "马桶", "category": "家居用品", "coarse_category": "日常用品", "definition": "卫生间内固定的冲洗式如厕设备，通过水流冲走排泄物。", "aliases": ["坐便器", "抽水马桶"]}
+{"name": "椅子", "category": "家居用品", "coarse_category": "日常用品", "definition": "带有座面和支撑腿的家具，供人坐下休息或工作使用。", "aliases": ["凳子", "靠背椅"]}
+{"name": "垫板", "category": "文教用品", "coarse_category": "日常用品", "definition": "硬质平板，垫在纸下方便书写或使用刀具时保护桌面。", "aliases": ["切割垫"]}
+{"name": "印泥", "category": "文教用品", "coarse_category": "日常用品", "definition": "盛于小盒中的半固态彩色颜料，用于盖章时转印颜色。", "aliases": []}
+{"name": "粉笔擦", "category": "文教用品", "coarse_category": "日常用品", "definition": "一面为绒面或海绵的长方形块，用于擦除黑板上的粉笔字迹。", "aliases": []}
+{"name": "渣土车", "category": "交通工具", "coarse_category": "交通工具", "definition": "带有可倾卸货斗、用于运输砂石泥土等建筑材料的重型载重卡车。", "aliases": ["泥头车", "自卸卡车"]}
+{"name": "露水", "category": "天体与气象", "coarse_category": "自然现象", "definition": "夜间水汽在草木等物体表面凝结而成的微小水滴。", "aliases": []}
+{"name": "台风眼", "category": "天体与气象", "coarse_category": "自然现象", "definition": "热带气旋中心相对平静、风弱云少的近似圆形区域。", "aliases": ["风眼"]}
+{"name": "牡丹花", "category": "植物", "coarse_category": "动植物", "definition": "多年生落叶亚灌木，花型饱满花瓣层叠，花色 rich 有紫红白粉等色。", "aliases": ["谷雨花", "百两金"]}
+{"name": "拉面", "category": "食品", "coarse_category": "食品", "definition": "手工反复拉伸摔打制成的细长条状面条，常配汤食用。", "aliases": ["兰州拉面"]}
+{"name": "关东煮", "category": "食品", "coarse_category": "食品", "definition": "将鱼丸、豆腐、萝卜等食材放入高汤中长时间煮制的日式料理。", "aliases": []}
+{"name": "粽子糖", "category": "食品", "coarse_category": "食品", "definition": "以麦芽糖或蔗糖熬煮浇模制成的三角形硬质糖果。", "aliases": []}
+{"name": "锅巴", "category": "食品", "coarse_category": "食品", "definition": "米饭贴附锅底烘干或油炸后形成的焦脆薄片零食。", "aliases": []}
+{"name": "辣条", "category": "食品", "coarse_category": "食品", "definition": "以面粉或豆制品为原料经挤压调味制成的辛辣味休闲零食。", "aliases": []}
+{"name": "夹子", "category": "日常用品", "coarse_category": "日常用品", "definition": "利用弹簧或杠杆原理将两端合拢来夹紧物件的小工具。", "aliases": ["衣夹", "晾衣夹"]}
+{"name": "地毯", "category": "家居用品", "coarse_category": "日常用品", "definition": "铺在地面上的编织或绒面装饰物，用于防滑、保暖或装饰。", "aliases": []}
+{"name": "存钱罐", "category": "家居用品", "coarse_category": "日常用品", "definition": "用来存放硬币或纸币的小型容器，通常有投币口。", "aliases": ["扑满", "储蓄罐"]}
+{"name": "田径", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "包含跑、跳、投掷等多种竞赛项目的综合性体育运动。", "aliases": []}
+{"name": "拔河", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队在绳子两端同时向各自方向拉拽，将绳中标记拉过己方线者获胜的运动。", "aliases": []}
+{"name": "轿跑", "category": "交通工具", "coarse_category": "交通工具", "definition": "兼具轿车舒适性和跑车运动风格的低底盘双门或小排量乘用车。", "aliases": ["轿跑车", "coupe"]}
+{"name": "建筑工人", "category": "职业", "coarse_category": "职业与人物", "definition": "在施工现场从事建造房屋等体力劳动的人。", "aliases": ["工地上的", "搬砖的"]}
+{"name": "老鼠", "category": "动物", "coarse_category": "动植物", "definition": "体型小、繁殖力强的啮齿类动物，门齿发达，遍布世界各地。", "aliases": ["鼠", "耗子"]}
+{"name": "熊", "category": "动物", "coarse_category": "动植物", "definition": "大型食肉目哺乳动物，体格壮硕，多数种类冬季会冬眠。", "aliases": []}
+{"name": "狼", "category": "动物", "coarse_category": "动植物", "definition": "犬科群居性食肉动物，通常以群体方式合作捕猎。", "aliases": []}
+{"name": "狐狸", "category": "动物", "coarse_category": "动植物", "definition": "犬科小型食肉动物，毛色多为红褐，尾巴蓬松且长。", "aliases": ["狐"]}
+{"name": "蜘蛛", "category": "动物", "coarse_category": "动植物", "definition": "能结网捕食的其他节肢动物，拥有八条腿，属蛛形纲。", "aliases": []}
+{"name": "乌龟", "category": "动物", "coarse_category": "动植物", "definition": "背腹均被硬甲包裹的爬行动物，寿命极长，行动缓慢。", "aliases": ["龟"]}
+{"name": "壁虎", "category": "动物", "coarse_category": "动植物", "definition": "脚趾具吸盘结构的小型爬行动物，能在墙壁和天花板上爬行，常捕食蚊虫。", "aliases": []}
+{"name": "猫头鹰", "category": "动物", "coarse_category": "动植物", "definition": "夜行性猛禽，面盘似猫，飞行无声，以鼠类为主要食物。", "aliases": ["鸮"]}
+{"name": "啄木鸟", "category": "动物", "coarse_category": "动植物", "definition": "喙坚硬如凿、能以高频敲击树干觅食害虫的鸟类。", "aliases": []}
+{"name": "刺猬", "category": "动物", "coarse_category": "动植物", "definition": "背部覆满尖刺的小型哺乳动物，遇险时蜷缩成球状防御。", "aliases": []}
+{"name": "天鹅", "category": "动物", "coarse_category": "动植物", "definition": "颈项修长的大型游禽，羽毛多为白色，姿态优雅。", "aliases": []}
+{"name": "鸭子", "category": "动物", "coarse_category": "动植物", "definition": "喙扁平、趾间有蹼的水禽，经驯化后为常见家禽。", "aliases": ["鸭"]}
+{"name": "蟑螂", "category": "动物", "coarse_category": "动植物", "definition": "扁平体型的古老昆虫，繁殖力极强，适应各种脏乱环境。", "aliases": ["小强"]}
+{"name": "tulip", "category": "植物", "coarse_category": "动植物", "definition": "百合科多年生球根花卉，花朵呈杯状或碗状，色彩丰富，是世界著名的春季观赏花卉。", "aliases": ["洋荷花", "草麝香"]}
+{"name": "葡萄藤", "category": "植物", "coarse_category": "动植物", "definition": "木质藤本植物，果实成串生长，皮薄汁多，可鲜食、酿酒或制干，需搭架攀援生长。", "aliases": ["葡桃", "草龙珠"]}
+{"name": "花生糖", "category": "食品", "coarse_category": "食品", "definition": "将炒香的花生米与熬化的糖浆混合压制切块而成的传统糖果。", "aliases": []}
+{"name": "蛋卷", "category": "食品", "coarse_category": "食品", "definition": "用蛋液和面粉摊成薄饼后卷起制成的酥脆小零食。", "aliases": ["鸡蛋卷"]}
+{"name": "话梅", "category": "食品", "coarse_category": "食品", "definition": "用梅子经盐渍、晒干、调味等工序制成的酸甜蜜饯类零食。", "aliases": []}
+{"name": "年糕片", "category": "食品", "coarse_category": "食品", "definition": "将年糕切成薄片后煎炸或炒制而成的口感软糯的食品。", "aliases": []}
+{"name": "糖葫芦", "category": "食品", "coarse_category": "食品", "definition": "将山楂果串在竹签上裹上熬化的冰糖外壳制成的街头小吃。", "aliases": ["冰糖葫芦"]}
+{"name": "麻薯", "category": "食品", "coarse_category": "食品", "definition": "用糯米粉蒸制后揉成的软糯球状点心，外层常裹芝麻或椰蓉。", "aliases": ["麻糬", "大福"]}
+{"name": "米花糖", "category": "食品", "coarse_category": "食品", "definition": "将膨化米粒与糖浆粘合压制切块而成的酥脆传统甜点。", "aliases": []}
+{"name": "手机壳", "category": "日常用品", "coarse_category": "日常用品", "definition": "套在手机外部的保护配件，防止刮擦和摔落损伤。", "aliases": ["保护壳"]}
+{"name": "枕巾", "category": "日常用品", "coarse_category": "日常用品", "definition": "铺在枕头表面的织物，保持清洁并吸收汗渍。", "aliases": []}
+{"name": "杯垫", "category": "日常用品", "coarse_category": "日常用品", "definition": "垫在杯子底部的小片状物，防止水渍或热量损伤桌面。", "aliases": []}
+{"name": "雨伞架", "category": "家居用品", "coarse_category": "日常用品", "definition": "放在门口或玄关处用来竖立收纳湿雨伞的桶状容器。", "aliases": ["伞桶", "伞筒"]}
+{"name": "书架", "category": "家居用品", "coarse_category": "日常用品", "definition": "带有隔层或搁板、用来摆放书籍的立式家具。", "aliases": ["书柜", "置物架"]}
+{"name": "热水袋", "category": "家居用品", "coarse_category": "日常用品", "definition": "装入热水后用来暖手或暖被窝的橡胶或软质容器。", "aliases": ["汤婆子", "暖水袋"]}
+{"name": "茶杯", "category": "家居用品", "coarse_category": "日常用品", "definition": "比一般水杯小巧、专门用来品茶饮用茶水的器皿。", "aliases": ["茶盏", "品茗杯"]}
+{"name": "ink 墨水", "category": "文教用品", "coarse_category": "日常用品", "definition": "有色液体，装入钢笔或毛笔等工具后用于书写。", "aliases": ["墨汁", "碳素墨水"]}
+{"name": "手碟", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种蛋形金属凹面打击乐器，放在腿上用手掌和手指叩击表面发声。", "aliases": ["Handpan"]}
+{"name": "卡林巴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种非洲拇指琴，以金属弹性齿片为主体，手持用拇指拨动弹拨发声。", "aliases": ["拇指琴", "mbira"]}
+{"name": "冬不拉", "category": "乐器", "coarse_category": "文体娱乐", "definition": "哈萨克族传统两弦弹拨乐器，琴体呈梨形或瓢形，竖抱演奏。", "aliases": []}
+{"name": "冰球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队各六人在冰面上用球杆将硬质圆盘击入对方球门得分的运动。", "aliases": ["冰上曲棍球"]}
+{"name": "跳伞", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "从飞机跳出后张开降落伞减速着陆的空中运动。", "aliases": []}
+{"name": "竹筏", "category": "交通工具", "coarse_category": "交通工具", "definition": "将多根竹子并排捆扎而成的简易水上漂浮工具，用竹竿撑水前行。", "aliases": ["竹排"]}
+{"name": "金字塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于埃及开罗近郊吉萨高原的古埃及法老梯形陵墓群，最著名的建于四千多年前。", "aliases": ["吉萨金字塔", "Pyramid"]}
+{"name": "圣彼得大教堂", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于梵蒂冈城国的天主教宗座圣殿，是全世界最大的教堂之一。", "aliases": ["St. Peter's Basilica", "圣伯多禄大殿"]}
+{"name": "五角大楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于美国弗吉尼亚州阿灵顿的五边形建筑，是美国国防部的总部所在地。", "aliases": ["Pentagon"]}
+{"name": "比萨里亚大皇宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于阿联酋迪拜的大型综合度假村，集酒店、购物中心、主题乐园和水上乐园于一体。", "aliases": []}
+{"name": "吉隆坡双子塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于马来西亚吉隆坡市中心的一对高452米的钢混结构摩天大楼，曾为世界最高双塔建筑。", "aliases": ["Petronas Twin Towers", "国油双峰塔", "双子塔"]}
+{"name": "马丘比丘", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于秘鲁安第斯山脉海拔约2430米山脊上的15世纪印加帝国石头城堡遗址。", "aliases": ["Machu Picchu"]}
+{"name": "婆罗浮屠", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于印度尼西亚中爪哇省的一座建于9世纪的佛教大型石砌寺庙。", "aliases": ["Borobudur"]}
+{"name": "通天阁", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于日本大阪新世界的一家于1956年建成的瞭望塔，是大阪的地标性建筑。", "aliases": ["Tsutenkaku"]}
+{"name": "应县木塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于山西省朔州市应县的一座建于辽代的纯木结构楼阁式佛宫寺释迦塔，是世界现存最古老的木塔。", "aliases": ["佛宫寺释迦塔", "应县佛宫寺木塔", "Sakyamuni Pagoda"]}
+{"name": "矿工", "category": "职业", "coarse_category": "职业与人物", "definition": "在地下矿井中开采煤炭或矿石的人员。", "aliases": []}
+{"name": "雪崩", "category": "天体与气象", "coarse_category": "自然现象", "definition": "山坡上大量积雪突然整体滑落崩塌的自然现象。", "aliases": []}
+{"name": "光年", "category": "天体与气象", "coarse_category": "自然现象", "definition": "光在真空中一年所走过的距离，约为九万四千六百亿公里。", "aliases": []}
+{"name": "桃酥", "category": "食品", "coarse_category": "食品", "definition": "用面粉加大量和油烤制而成的传统酥脆糕点。", "aliases": []}
+{"name": "果酱", "category": "食品", "coarse_category": "食品", "definition": "用水果加糖熬煮成的浓稠涂抹酱料。", "aliases": []}
+{"name": "咸鸭蛋", "category": "食品", "coarse_category": "食品", "definition": "用盐水或黄泥腌制的鸭蛋，蛋黄出油呈橙红色。", "aliases": ["腌鸭蛋"]}
+{"name": "八宝粥", "category": "食品", "coarse_category": "食品", "definition": "用多种豆类、米类和干果熬煮而成的甜稠粥品。", "aliases": ["腊八粥"]}
+{"name": "肠粉", "category": "食品", "coarse_category": "食品", "definition": "用米浆蒸成薄皮后卷起并配酱料食用的粤式小吃。", "aliases": ["拉肠"]}
+{"name": "豆腐脑", "category": "食品", "coarse_category": "食品", "definition": "将豆浆点卤后凝成的细嫩半固体豆制食品，可咸可甜。", "aliases": ["豆花"]}
+{"name": "颜料盘", "category": "文教用品", "coarse_category": "日常用品", "definition": "带有多个凹槽用于盛放和调配不同颜色颜料的小托盘。", "aliases": ["调色盘", "调色板"]}
+{"name": "削笔器", "category": "文教用品", "coarse_category": "日常用品", "definition": "带有刀片和转柄的小型装置，旋转插入铅笔即可削尖笔芯。", "aliases": ["转笔刀", "手摇削笔机"]}
+{"name": "轰炸机", "category": "交通工具", "coarse_category": "交通工具", "definition": "以携带炸弹或导弹对地面目标实施打击为主要任务的双发或多发军用飞机。", "aliases": []}
+{"name": "药剂师", "category": "职业", "coarse_category": "职业与人物", "definition": "调配和发放处方药品、指导用药的人。", "aliases": ["抓药的"]}
+{"name": "蝎子", "category": "动物", "coarse_category": "动植物", "definition": "蛛形纲节肢动物，有四对步足和一对螯肢，尾部细长末端带毒针。", "aliases": []}
+{"name": "螃蟹", "category": "动物", "coarse_category": "动植物", "definition": "甲壳类动物，有坚硬外骨骼、五对步足（第一对特化为大螯），通常横着行走。", "aliases": ["蟹"]}
+{"name": "章鱼", "category": "动物", "coarse_category": "动植物", "definition": "头足类软体动物，有八条带吸盘的腕足，能喷墨汁逃生，皮肤变色能力极强。", "aliases": ["八爪鱼"]}
+{"name": "河马", "category": "动物", "coarse_category": "动植物", "definition": "非洲大型半水生偶蹄动物，体型粗壮、嘴巴极宽，大部分时间泡在水中或泥里。", "aliases": []}
+{"name": "鹿", "category": "动物", "coarse_category": "动植物", "definition": "偶蹄目反刍动物，雄性多数头顶长有分叉的骨质角，善奔跑，广泛分布于森林和草原。", "aliases": ["梅花鹿", "麋鹿"]}
+{"name": "松鼠", "category": "动物", "coarse_category": "动植物", "definition": "啮齿目树栖小动物，尾巴蓬松粗大，善于攀爬和跳跃，主要食坚果和种子。", "aliases": ["松狗"]}
+{"name": "蜻蜓", "category": "动物", "coarse_category": "动植物", "definition": "蜻蜓目昆虫，有两对透明狭长翅膀，飞行迅速灵活，捕食蚊虫等小飞虫。", "aliases": []}
+{"name": "萤火虫", "category": "动物", "coarse_category": "动植物", "definition": "鞘翅目发光昆虫，腹部末端能发出黄绿色生物光，夜间活动，幼虫多食蜗牛。", "aliases": ["夜光虫"]}
+{"name": "鹦鹉", "category": "动物", "coarse_category": "动植物", "definition": "钩嘴攀禽，羽毛色彩艳丽，智力高，部分种类能模仿人类语言。", "aliases": []}
+{"name": "金鱼", "category": "动物", "coarse_category": "动植物", "definition": "由鲫鱼驯化而来的观赏淡水鱼，体色多样红橙白黑，尾鳍形态丰富。", "aliases": ["锦鲤"]}
+{"name": "鲨鱼", "category": "动物", "coarse_category": "动植物", "definition": "软骨鱼类海洋捕食者，骨骼全为软骨，体表覆盾鳞，处于海洋食物链顶端。", "aliases": ["鲛"]}
+{"name": "莲花竹", "category": "植物", "coarse_category": "动植物", "definition": "一种天南星科多年生水生或附生植物，叶片翠绿呈心形，常水培观赏。", "aliases": ["观叶观音竹"]}
+{"name": "腊梅", "category": "植物", "coarse_category": "动植物", "definition": "一种蜡梅科落叶灌木，寒冬时节开黄色蜡质花朵，香气清幽浓烈。", "aliases": ["黄梅花", "金梅", "冬梅"]}
+{"name": "棉花糖软糖", "category": "食品", "coarse_category": "食品", "definition": "用明胶和糖浆制成的柔软有弹性的方块状糖果。", "aliases": []}
+{"name": "肉丸", "category": "食品", "coarse_category": "食品", "definition": "将肉剁碎后搓成球形烹煮或油炸制成的圆形食品。", "aliases": ["贡丸"]}
+{"name": "小笼包", "category": "食品", "coarse_category": "食品", "definition": "皮薄馅多内含汤汁的蒸制小包子的点心。", "aliases": ["灌汤包"]}
+{"name": "凉皮", "category": "食品", "coarse_category": "食品", "definition": "将面糊蒸成薄皮后切条凉拌食用的面食。", "aliases": []}
+{"name": "酸辣粉", "category": "食品", "coarse_category": "食品", "definition": "以红薯粉为主料配以酸辣汤底食用的粉丝类小吃。", "aliases": []}
+{"name": "钟表", "category": "家居用品", "coarse_category": "日常用品", "definition": "显示和计量时间的装置，通常挂在墙上或立于桌面。", "aliases": ["挂钟", "时钟"]}
+{"name": "门把手", "category": "家居用品", "coarse_category": "日常用品", "definition": "安装在门上用于开关门的握持部件。", "aliases": ["门拉手"]}
+{"name": "彩色卡纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "厚度高于普通打印纸、颜色多样的硬质纸张，常用于手工和展示。", "aliases": ["厚彩纸", "手工纸"]}
+{"name": "荧光贴条", "category": "文教用品", "coarse_category": "日常用品", "definition": "背面带胶、颜色醒目的窄纸条，用于在书页上标记重要内容。", "aliases": ["索引贴", "便签条"]}
+{"name": "包书皮", "category": "文教用品", "coarse_category": "日常用品", "definition": "预先裁好、用于包裹保护课本封面的塑料或纸质薄膜套。", "aliases": ["书套", "课本保护套"]}
+{"name": "巴黎圣母院", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于法国巴黎塞纳河西堤岛上的中世纪哥特式天主教主教座堂。", "aliases": ["圣母院"]}
+{"name": "布拉格城堡", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于捷克布拉格伏尔塔瓦河西岸山丘上的欧洲最大古城堡建筑群。", "aliases": []}
+{"name": "乌云", "category": "天体与气象", "coarse_category": "自然现象", "definition": "颜色深暗厚重的积雨云层，通常预示即将降雨或 storm。", "aliases": []}
+{"name": "闰年", "category": "天体与气象", "coarse_category": "自然现象", "definition": "为弥补历法年与回归年时间差而设置含366天的年份。", "aliases": []}
+{"name": "蚊子", "category": "动物", "coarse_category": "动植物", "definition": "双翅目昆虫，雌虫以吸血获取蛋白质，飞行时发出嗡嗡声，是常见的叮人害虫。", "aliases": []}
+{"name": "苍蝇", "category": "动物", "coarse_category": "动植物", "definition": "双翅目蝇科昆虫，复眼发达，常出没于腐烂有机物附近，传播多种疾病。", "aliases": []}
+{"name": "蝗虫", "category": "动物", "coarse_category": "动植物", "definition": "一种后腿强健善跳跃的昆虫，大量聚集时可形成蝗灾，成片啃食农作物。", "aliases": ["蚂蚱"]}
+{"name": "蜈蚣", "category": "动物", "coarse_category": "动植物", "definition": "节肢动物，身体由许多体节组成且每节有一对足，行动迅速，有毒颚可咬人。", "aliases": []}
+{"name": "蚯蚓", "category": "动物", "coarse_category": "动植物", "definition": "生活在土壤中的环节动物，身体细长柔软，能疏松土壤并分解有机质。", "aliases": ["地龙"]}
+{"name": "麻雀", "category": "动物", "coarse_category": "动植物", "definition": "体型小巧的棕色鸟类，遍布城乡人类居住区，杂食性，常成群在地面觅食谷粒。", "aliases": []}
+{"name": "燕子", "category": "动物", "coarse_category": "动植物", "definition": "候鸟类飞鸟，背部黑色带金属光泽，在空中捕食飞虫，常在屋檐下筑泥巢。", "aliases": []}
+{"name": "公鸡", "category": "动物", "coarse_category": "动植物", "definition": "成年雄性鸡，头顶有鲜红鸡冠，尾羽华丽，清晨会打鸣报晓。", "aliases": ["鸡", "雄鸡"]}
+{"name": "鹅", "category": "动物", "coarse_category": "动植物", "definition": "由鸿雁驯化而来的大型水禽，颈长喙扁，领地意识强，看家护院能力突出。", "aliases": ["白鹅", "家鹅"]}
+{"name": "仓鼠", "category": "动物", "coarse_category": "动植物", "definition": "体型圆胖的小型啮齿类动物，颊囊可储存大量食物，白天嗜睡夜间活动。", "aliases": []}
+{"name": "咖啡", "category": "食品", "coarse_category": "食品", "definition": "用烘焙过的咖啡豆磨粉冲泡而成的深色饮品，味道苦涩带有香气。", "aliases": ["美式咖啡", "拿铁"]}
+{"name": "茶叶蛋", "category": "食品", "coarse_category": "食品", "definition": "将蛋壳敲裂后用茶叶和卤料慢煮入味的鸡蛋小吃。", "aliases": ["茶蛋"]}
+{"name": "芒果", "category": "食品", "coarse_category": "食品", "definition": "一种椭圆形热带水果，果肉橙黄细腻，味道香甜。", "aliases": ["檬果"]}
+{"name": "鸡爪", "category": "食品", "coarse_category": "食品", "definition": "鸡的脚部经卤制或泡制而成的零食或小菜，富含胶质。", "aliases": ["凤爪", "虎皮凤爪"]}
+{"name": "鱿鱼", "category": "食品", "coarse_category": "食品", "definition": "一种十腕头足类海产品，切圈油炸或爆炒后口感弹韧。", "aliases": ["柔鱼", "锁管"]}
+{"name": "椰汁", "category": "食品", "coarse_category": "食品", "definition": "从椰子果肉或椰水中榨取制成的白色清甜饮品。", "aliases": ["椰子汁"]}
+{"name": "龙虾", "category": "食品", "coarse_category": "食品", "definition": "一种大型甲壳类海鲜，有粗壮触须和硕大的步足，肉质鲜美弹牙。", "aliases": ["大虾", "小龙虾"]}
+{"name": "南瓜", "category": "食品", "coarse_category": "食品", "definition": "一种橙黄色扁圆形的蔬菜，果肉甜糯，常用于煮粥或蒸食。", "aliases": ["倭瓜", "金瓜"]}
+{"name": "平底锅", "category": "日常用品", "coarse_category": "日常用品", "definition": "底部平坦、侧面较浅的烹饪锅具，适合煎炒食物。", "aliases": ["煎锅"]}
+{"name": "饭盒", "category": "日常用品", "coarse_category": "日常用品", "definition": "用来盛装饭菜便于携带的带盖容器。", "aliases": ["便当盒", "餐盒"]}
+{"name": "毛巾被", "category": "日常用品", "coarse_category": "日常用品", "definition": "表面起毛圈、质地柔软轻薄、夏季用作盖被的织物。", "aliases": ["浴巾被"]}
+{"name": "香皂", "category": "家居用品", "coarse_category": "日常用品", "definition": "块状洗涤用品，遇水产生泡沫用于清洁身体或衣物。", "aliases": ["肥皂"]}
+{"name": "抽屉", "category": "家居用品", "coarse_category": "日常用品", "definition": "家具内部可拉出推入的储物空间，用于收纳物品。", "aliases": []}
+{"name": "打孔器", "category": "文教用品", "coarse_category": "日常用品", "definition": "在纸面上冲出圆孔以便穿绳或装入活页夹的工具。", "aliases": ["钻孔器", "洞孔机"]}
+{"name": "便利贴", "category": "文教用品", "coarse_category": "日常用品", "definition": "背面带弱粘性的小纸片，可贴在物体上临时记录信息。", "aliases": ["百事贴", "便签纸", "及时贴"]}
+{"name": "教鞭杆", "category": "文教用品", "coarse_category": "日常用品", "definition": "细长杆状指示工具，用于指点黑板或地图上的内容。", "aliases": ["指示棒"]}
+{"name": "针管笔尖", "category": "文教用品", "coarse_category": "日常用品", "definition": "极细金属管状笔尖，配合墨水绘制精细线条。", "aliases": []}
+{"name": "红笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "红色墨水的笔，常用于教师批改作业和标注重点。", "aliases": ["批改笔", "朱笔"]}
+{"name": "档案盒", "category": "文教用品", "coarse_category": "日常用品", "definition": "硬质材料制成的盒状容器，用于存放和保护文件资料。", "aliases": ["文件盒"]}
+{"name": "字帖", "category": "文教用品", "coarse_category": "日常用品", "definition": "印有范字的薄册，供练习汉字书写时临摹使用。", "aliases": ["描红帖", "练字帖"]}
+{"name": "调色盘", "category": "文教用品", "coarse_category": "日常用品", "definition": "带有多个凹槽的平板工具，用于混合和调配不同颜料。", "aliases": []}
+{"name": "荧光标记笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "笔头较宽、可涂抹半透明荧光色以高亮文字重点的笔。", "aliases": ["划线笔", "高亮笔"]}
+{"name": "模板尺", "category": "文教用品", "coarse_category": "日常用品", "definition": "镂空各种图形孔洞的硬片，辅助画出规范几何形状。", "aliases": ["绘图模板", "画圆模板"]}
+{"name": "编磬", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一组按音高排列悬挂的石制或玉制打击乐器，用槌敲击发声。", "aliases": ["磬", "石磬"]}
+{"name": "贝斯", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种通常为四至五弦的低音弹拨乐器，用于提供低音线条，常用于流行和爵士乐队。", "aliases": ["低音吉他", "电贝司"]}
+{"name": "箏", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种朝鲜族传统多弦弹拨乐器，二十三弦横放桌上用手指按压弹奏。", "aliases": ["伽倻琴"]}
+{"name": "口弦", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种以薄竹片或金属片为振动体的微型弹拨乐器，借助口腔共鸣放大声音。", "aliases": ["嘴琴", "簧琴"]}
+{"name": "蹼泳", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "佩戴脚蹼和呼吸管在水下快速游进的竞技运动。", "aliases": []}
+{"name": "健美操", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "配合音乐完成跳跃、转体等动作展示力量与美感的运动。", "aliases": ["有氧健身操"]}
+{"name": "轮滑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "脚穿带轮滑鞋在地面滑行并完成各种技巧动作的运动。", "aliases": ["旱冰", "溜冰"]}
+{"name": "空手道", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "源自日本的徒手格斗术，以拳打脚踢进行型和对战演练。", "aliases": []}
+{"name": "自由式滑雪", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "在雪坡上完成空中翻转、跳跃等技巧动作的雪上竞技运动。", "aliases": []}
+{"name": "轻轨", "category": "交通工具", "coarse_category": "交通工具", "definition": "运量介于地铁与公交车之间、多在地面或高架轨道上运行的城市轨道交通系统。", "aliases": ["轻轨"]}
+{"name": "游艇", "category": "交通工具", "coarse_category": "交通工具", "definition": "供休闲观光或海上娱乐使用的小型机动船。", "aliases": []}
+{"name": "冷藏车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有制冷机组、用于运输需要低温保存货物的厢式货车。", "aliases": ["冷链车", "冷冻车"]}
+{"name": "洒水车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装备储水罐和喷头、用于冲洗路面或浇灌绿化植物的专用车辆。", "aliases": []}
+{"name": "滑板车", "category": "交通工具", "coarse_category": "交通工具", "definition": "带有立杆和把手、骑乘者用单脚蹬地推进的小型代步工具。", "aliases": ["踏板车"]}
+{"name": "吉普车", "category": "交通工具", "coarse_category": "交通工具", "definition": "底盘高、四轮驱动、适合复杂野外路况行驶的越野型汽车。", "aliases": ["越野车", "Jeep"]}
+{"name": "帆船板", "category": "交通工具", "coarse_category": "交通工具", "definition": "将帆面固定在可站立底板上、借助风力在水面滑行的运动器材。", "aliases": ["帆板"]}
+{"name": "核潜艇", "category": "交通工具", "coarse_category": "交通工具", "definition": "以核反应堆为动力来源、可长时间水下潜航的军用潜艇。", "aliases": ["原子潜艇"]}
+{"name": "银行柜员", "category": "职业", "coarse_category": "职业与人物", "definition": "在银行柜台办理存取款及转账等业务的人员。", "aliases": ["柜员"]}
+{"name": "校车司机", "category": "职业", "coarse_category": "职业与人物", "definition": "专门驾驶校车接送学生上下学的驾驶员。", "aliases": []}
+{"name": "外卖骑手", "category": "职业", "coarse_category": "职业与人物", "definition": "骑电动车将餐品从商家送到顾客手中的配送人员。", "aliases": ["外卖员", "送餐员"]}
+{"name": "快递员", "category": "职业", "coarse_category": "职业与人物", "definition": "负责包裹和快件收派投递工作的人员。", "aliases": ["快递小哥"]}
+{"name": "保安亭门卫", "category": "职业", "coarse_category": "职业与人物", "definition": "在门口值班负责进出登记和安全看守的人员。", "aliases": ["门卫"]}
+{"name": "图书管理员", "category": "职业", "coarse_category": "职业与人物", "definition": "在图书馆整理书籍、办理借还手续的工作人员。", "aliases": ["librarian"]}
+{"name": "殡仪馆礼仪师", "category": "职业", "coarse_category": "职业与人物", "definition": "主持遗体告别仪式并安排丧事流程的专业人员。", "aliases": ["殡葬师"]}
+{"name": "小丑", "category": "职业", "coarse_category": "职业与人物", "definition": "在马戏团或派对上化妆逗乐观众的喜剧表演者。", "aliases": ["丑角"]}
+{"name": "马戏团演员", "category": "职业", "coarse_category": "职业与人物", "definition": "在马戏团 performing 杂技、驯兽等节目的表演者。", "aliases": []}
+{"name": "营养师", "category": "职业", "coarse_category": "职业与人物", "definition": "根据健康状况制定饮食方案的专业人员。", "aliases": []}
+{"name": "健身教练", "category": "职业", "coarse_category": "职业与人物", "definition": "指导学员进行体育锻炼和形体训练的专业人员。", "aliases": ["私教"]}
+{"name": "幼儿园老师", "category": "职业", "coarse_category": "职业与人物", "definition": "在幼儿园负责照顾和教育学龄前儿童的教育工作者。", "aliases": ["幼师"]}
+{"name": "公交司机", "category": "职业", "coarse_category": "职业与人物", "definition": "驾驶公共汽车按固定线路行驶并搭载乘客的驾驶员。", "aliases": []}
+{"name": "出租车司机", "category": "职业", "coarse_category": "职业与人物", "definition": "驾驶出租汽车按乘客目的地行驶收取车费的驾驶员。", "aliases": ["的哥", "的姐"]}
+{"name": "超市收银员", "category": "职业", "coarse_category": "职业与人物", "definition": "在超市出口扫描商品并为顾客结账的人员。", "aliases": ["收银员"]}
+{"name": "焊工", "category": "职业", "coarse_category": "职业与人物", "definition": "使用焊接工具连接金属构件的技术工人。", "aliases": []}
+{"name": "电梯维修工", "category": "职业", "coarse_category": "职业与人物", "definition": "负责电梯安装、检修和维护的技术人员。", "aliases": ["电梯工"]}
+{"name": "冥王星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "2006年被重新归类为矮行星的天体，位于柯伊伯带，曾为太阳系第九大行星。", "aliases": []}
+{"name": "月光", "category": "天体与气象", "coarse_category": "自然现象", "definition": "月亮反射太阳光线到达地球表面所形成的照明现象。", "aliases": ["月色"]}
+{"name": "阳光", "category": "天体与气象", "coarse_category": "自然现象", "definition": "太阳直接辐射出的电磁波光线，可见光部分包含多种波长。", "aliases": ["日光", "sunlight"]}
+{"name": "霜冻", "category": "天体与气象", "coarse_category": "自然现象", "definition": "气温降至零度以下时近地面物体表面出现白色冰晶的气象现象。", "aliases": []}
+{"name": "干热风", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春夏之交出现的干燥、高温且风速较大的区域性灾害性风。", "aliases": []}
+{"name": "回南天", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春季暖湿气流回暖时导致物体表面凝结大量水珠的潮湿天气现象。", "aliases": ["回潮天"]}
+{"name": "凌汛", "category": "天体与气象", "coarse_category": "自然现象", "definition": "河流解冻或封冻时因冰坝阻塞水位上涨的水文气象现象。", "aliases": []}
+{"name": "厄尔尼诺", "category": "天体与气象", "coarse_category": "自然现象", "definition": "赤道中东太平洋海面温度异常持续升高的气候现象，影响全球天气模式。", "aliases": ["圣婴现象"]}
+{"name": "拉尼娜", "category": "天体与气象", "coarse_category": "自然现象", "definition": "赤道中东太平洋海面温度异常持续降低的气候现象，常与厄尔尼诺交替出现。", "aliases": ["反圣婴现象", "圣女现象"]}
+{"name": "喜鹊", "category": "动物", "coarse_category": "动植物", "definition": "黑白相间羽毛、叫声响亮且在枝头筑球状巢的鸦科鸟。", "aliases": []}
+{"name": "杜鹃", "category": "动物", "coarse_category": "动植物", "definition": "啼声凄切、有巢寄生繁殖习性的鸟，也指春季开花的植物。", "aliases": ["子规", "布谷鸟"]}
+{"name": "黄鹂", "category": "动物", "coarse_category": "动植物", "definition": "羽毛鲜黄、鸣声婉转多变的小型食虫鸟。", "aliases": ["黄莺", "黄鸟"]}
+{"name": "蚕", "category": "动物", "coarse_category": "动植物", "definition": "吐丝结茧的经济昆虫，幼虫以桑叶为食。", "aliases": ["蚕宝宝"]}
+{"name": "蟋蟀", "category": "动物", "coarse_category": "动植物", "definition": "夜鸣好斗、常在墙角石缝间发出声响的直翅目昆虫。", "aliases": ["蛐蛐", "促织"]}
+{"name": "蜜蜂狗", "category": "动物", "coarse_category": "动植物", "definition": "面部及身体毛色呈黑黄条纹、外形似熊的小型犬。", "aliases": ["草狗"]}
+{"name": "鸳鸯", "category": "动物", "coarse_category": "动植物", "definition": "雄鸟羽色艳丽、常成对出现被视为爱情象征的水禽。", "aliases": []}
+{"name": "丹顶鹤", "category": "动物", "coarse_category": "动植物", "definition": "头顶红色裸皮、颈腿修长的珍稀涉禽，在中国文化中象征长寿。", "aliases": ["仙鹤"]}
+{"name": "穿山甲", "category": "动物", "coarse_category": "动植物", "definition": "全身覆角质鳞甲、以蚁类为食的穴居哺乳动物。", "aliases": ["鲮鲤"]}
+{"name": "貂", "category": "动物", "coarse_category": "动植物", "definition": "体细长短腿、毛皮珍贵的半水栖食肉目小型动物。", "aliases": ["水貂"]}
+{"name": "獾", "category": "动物", "coarse_category": "动植物", "definition": "面部有黑白条纹、夜间活动且善掘土的鼬科哺乳动物。", "aliases": ["狗獾", "猪獾"]}
+{"name": "猕猴", "category": "动物", "coarse_category": "动植物", "definition": "群居、脸颊红色且尾巴较短的灵长类动物，常见于山林。", "aliases": ["恒河猴"]}
+{"name": "风筝", "category": "日常用品", "coarse_category": "日常用品", "definition": "用纸或布糊成、以线牵引在风中飞行的玩具。", "aliases": ["纸鸢"]}
+{"name": "毽子", "category": "日常用品", "coarse_category": "日常用品", "definition": "底部缀有重物、上部插有羽毛的小型踢踏玩具。", "aliases": ["鸡毛毽"]}
+{"name": "砚台", "category": "日常用品", "coarse_category": "日常用品", "definition": "配有研磨面的石制器具，用来磨墨和盛墨汁。", "aliases": ["砚"]}
+{"name": "针", "category": "日常用品", "coarse_category": "日常用品", "definition": "细长金属丝制成、一端尖锐另一端有孔的缝补工具。", "aliases": ["缝衣针"]}
+{"name": "盘子", "category": "家居用品", "coarse_category": "日常用品", "definition": "扁平圆形浅底容器，用于盛放菜品。", "aliases": ["碟子", "平盘"]}
+{"name": "灯笼", "category": "家居用品", "coarse_category": "日常用品", "definition": "骨架外糊纸或绸布、内置烛火或灯泡的装饰性照明物，常在节日悬挂。", "aliases": ["花灯"]}
+{"name": "风铃", "category": "家居用品", "coarse_category": "日常用品", "definition": "悬挂于檐下或窗前、靠风吹动金属管相互碰撞发出声响的装饰品。", "aliases": ["檐铃"]}
+{"name": "镇尺", "category": "家居用品", "coarse_category": "日常用品", "definition": "长条形重物，压在纸上防止其被风吹动或移动，常用于书法绘画。", "aliases": ["纸镇", "画毡尺"]}
+{"name": "蒲扇", "category": "家居用品", "coarse_category": "日常用品", "definition": "用蒲葵叶或竹篾编成的圆形大扇子，用手摇动产生风力纳凉。", "aliases": ["芭蕉扇", "葵扇"]}
+{"name": "门闩", "category": "家居用品", "coarse_category": "日常用品", "definition": "横向插入门后的木条或铁条，从内侧将门关住。", "aliases": ["门栓"]}
+{"name": "油灯", "category": "家居用品", "coarse_category": "日常用品", "definition": "以灯芯浸食用油燃烧照明的器具，为中国传统照明方式。", "aliases": ["煤油灯"]}
+{"name": "蒸笼", "category": "家居用品", "coarse_category": "日常用品", "definition": "竹制多层圆筒形器具，叠放在锅上利用蒸汽蒸制食物。", "aliases": ["笼屉", "竹蒸笼"]}
+{"name": "宣纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "产自安徽泾县等地的薄韧纸张，适合书法与国画创作。", "aliases": []}
+{"name": "墨条", "category": "文教用品", "coarse_category": "日常用品", "definition": "在砚台上加水研磨出墨汁的固体黑色墨块。", "aliases": ["墨锭", "墨"]}
+{"name": "毛笔架", "category": "文教用品", "coarse_category": "日常用品", "definition": "悬挂或搁置毛笔以保持笔头干燥弯曲的支架。", "aliases": ["笔挂", "笔搁"]}
+{"name": "草稿纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "供演算打稿使用的普通纸张，通常比正式用纸更薄。", "aliases": ["草纸"]}
+{"name": "水写布", "category": "文教用品", "coarse_category": "日常用品", "definition": "蘸清水即可在表面显出墨色效果、干后消失的重复练习用布。", "aliases": []}
+{"name": "活页纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "边缘打孔、可自由装入或取出活页夹的单张纸。", "aliases": []}
+{"name": "文件柜", "category": "文教用品", "coarse_category": "日常用品", "definition": "带抽屉或隔层的金属或木制柜子，用于分类存放文件和资料。", "aliases": ["档案柜"]}
+{"name": "竹笛", "category": "文教用品", "coarse_category": "日常用品", "definition": "用竹管制成、开有音孔并以手指按孔吹奏的传统乐器。", "aliases": ["笛子"]}
+{"name": "三弦", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种三根弦的弹拨乐器，长柄无品或有品，鼓腔蒙皮，常见于北方说唱伴奏。", "aliases": ["大三弦"]}
+{"name": "月琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种圆形共鸣箱、短颈的弹拨乐器，面板上有品，常用于云南少数民族及京剧伴奏。", "aliases": []}
+{"name": "堂鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种大型膜鸣打击乐器，鼓身木质圆桶状、两面蒙皮，用鼓槌敲击，常见于民间乐队。", "aliases": ["大堂鼓", "大鼓"]}
+{"name": "排鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "若干只大小不同的鼓按音高悬挂在架上组成的一组膜鸣打击乐器，可用槌快速敲击演奏旋律。", "aliases": []}
+{"name": "快板", "category": "乐器", "coarse_category": "文体娱乐", "definition": "由数块竹或木制片组成的打击乐器，演奏者手持碰撞发出清脆节奏声，常用于曲艺伴奏。", "aliases": ["击壤", "响板"]}
+{"name": "铃鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一面嵌有金属小钹的圆形框鼓，用手拍击或摇动时鼓面与金属片同时发声，常用于舞曲伴奏。", "aliases": ["tambourine", "tambour"]}
+{"name": "陀螺", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "用绳鞭抽打木制圆锥体使其旋转并比试持续时间与技巧的运动。", "aliases": ["打陀螺", "抽陀螺"]}
+{"name": "投掷", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "将重物向远处抛掷以比试距离的田径类项目统称。", "aliases": []}
+{"name": "象棋", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两人在棋盘上按规则移动棋子进行策略对抗的智力竞技项目。", "aliases": ["中国象棋"]}
+{"name": "围棋", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两人在棋盘上交替落子围地比胜负的古老策略棋类竞技。", "aliases": []}
+{"name": "抖空竹", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "双手持绳抖线轮使其高速旋转并发出声响的传统民间体育游戏。", "aliases": ["空竹", "扯铃"]}
+{"name": "踢足球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两队各十一人用脚控制球并将其射入对方球门的团队运动。", "aliases": []}
+{"name": "门球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "用木槌击球通过铁门得分的草地上的老年人户外运动。", "aliases": []}
+{"name": "板羽球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "双方用木板拍对击插有三根羽毛的球进行隔网对抗的运动。", "aliases": ["三毛球"]}
+{"name": "秋千", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "坐在悬挂于高处的板上前后摆动比试高度的传统民间竞技活动。", "aliases": []}
+{"name": "舞龙", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多人协作举持龙形道具随鼓点翻腾舞动表演的传统体育运动。", "aliases": ["舞龙灯"]}
+{"name": "黄包车", "category": "交通工具", "coarse_category": "交通工具", "definition": "一种由人力拉动、设有单人座位的双轮载客工具，常见于旧时街巷。", "aliases": ["人力车"]}
+{"name": "货轮", "category": "交通工具", "coarse_category": "交通工具", "definition": "专门用来在水上运输大宗货物的机动船舶。", "aliases": ["货运船", "货船"]}
+{"name": "木牛流马", "category": "交通工具", "coarse_category": "交通工具", "definition": "相传由三国时期诸葛亮发明的一种山地运粮机构，形似牛马、靠人力或机关推动行走。", "aliases": []}
+{"name": "手推车", "category": "交通工具", "coarse_category": "交通工具", "definition": "以人力推行、带有单个或多个轮子的小型运货工具，常见于工地和市场。", "aliases": ["独轮手推车", "斗车"]}
+{"name": "板车", "category": "交通工具", "coarse_category": "交通工具", "definition": "一种用人力拉动的平板或低架双轮货车，常用于搬运重物。", "aliases": ["排车", "拉车"]}
+{"name": "缆船", "category": "交通工具", "coarse_category": "交通工具", "definition": "利用绳索或锚链固定在水面上、随水流摆渡的小型船只。", "aliases": []}
+{"name": "自行车赛车", "category": "交通工具", "coarse_category": "交通工具", "definition": "专为竞速比赛设计的轻量化无闸多速自行车。", "aliases": ["公路赛车", "场地赛车"]}
+{"name": "舢板", "category": "交通工具", "coarse_category": "交通工具", "definition": "近海或内河使用的小型平底木板船，通常由数人划桨或摇橹推进。", "aliases": ["三板"]}
+{"name": "卡丁车", "category": "交通工具", "coarse_category": "交通工具", "definition": "低底盘、无车身外壳的四轮小型赛车，多在封闭赛道上行驶。", "aliases": ["哥德车"]}
+{"name": "绞盘车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有绞盘和钢索、用于拖拽陷困车辆的救援工程车。", "aliases": ["拖车", "清障车"]}
+{"name": "曲阜孔庙", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于山东曲阜，是祭祀春秋时期伟大思想家和教育家的庙宇，也是中国三大古建筑群之一。", "aliases": ["孔庙"]}
+{"name": "日惹婆罗浮屠旁之普拉姆巴南庙", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "印度尼西亚爪哇岛上最大的印度教群组建筑群，建于八至十世纪。", "aliases": ["普拉姆巴南"]}
+{"name": "枫丹白露宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于法国巴黎东南郊的皇家宫殿与城堡，以精美的文艺复兴和拿破仑时期装饰闻名。", "aliases": []}
+{"name": "富士山五合目观景台", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "日本富士山半山腰设置的游客休息与观景平台，是登山者常驻足之处。", "aliases": ["五合目"]}
+{"name": "吴哥通王城", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "柬埔寨吴哥古城中央的高棉帝国都城，四周环绕城墙与护城河，城门上有巨大的四面佛雕。", "aliases": ["大吴哥"]}
+{"name": "摩艾石像", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "复活节岛上由波利尼西亚人雕刻的巨大人头岩像，多以背面朝向海岸排列。", "aliases": ["复活节岛石像"]}
+{"name": "奇琴伊察金字塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "墨西哥尤卡坦半岛玛雅遗址中一座阶梯式金字塔神庙，每年春分光影形成蛇影奇观。", "aliases": ["库库尔坎金字塔"]}
+{"name": "钟楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "中国传统城市中用于报时和举行庆典的多层木构或砖构高台建筑，通常位于城市中心轴线上。", "aliases": ["鼓楼"]}
+{"name": "牌坊", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "中国传统建筑中由立柱和横梁构成的门洞式纪念性构筑物，常立于街道、祠堂或陵墓前。", "aliases": ["牌楼"]}
+{"name": "凉亭", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "设于园林、路旁或山间供人休憩纳凉的开敞式小型建筑，通常有顶无墙。", "aliases": ["亭子", "八角亭"]}
+{"name": "水车", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "利用水流动力旋转的木制轮状装置，用于提灌农田或加工粮食，常见于江南水乡及山区溪畔。", "aliases": ["筒车"]}
+{"name": "烽火台", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "古代沿边境线每隔一定距离修筑的夯土或砖石高台，白天燃烟夜间举火以传递军情。", "aliases": ["狼烟台", "烽燧"]}
+{"name": "渔夫", "category": "职业", "coarse_category": "职业与人物", "definition": "以在水中捕鱼为主要生计的人。", "aliases": ["打鱼的"]}
+{"name": "猎人", "category": "职业", "coarse_category": "职业与人物", "definition": "在野外追踪和捕获野生动物的人。", "aliases": ["打猎的"]}
+{"name": "牧民", "category": "职业", "coarse_category": "职业与人物", "definition": "在草原上放牧牲畜、以此为生的人。", "aliases": ["放牧人"]}
+{"name": "鞋匠", "category": "职业", "coarse_category": "职业与人物", "definition": "制作和修补鞋子的手艺人。", "aliases": ["修鞋的"]}
+{"name": "银匠", "category": "职业", "coarse_category": "职业与人物", "definition": "打造和加工银饰品的工匠。", "aliases": ["打银器的"]}
+{"name": "账房先生", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时在商号或大户人家中管理钱粮账目的人。", "aliases": ["管账的"]}
+{"name": "先生", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时对教书人或知识分子的尊称。", "aliases": ["老师先生"]}
+{"name": "书童", "category": "职业", "coarse_category": "职业与人物", "definition": "陪伴读书人并帮其打理文房用品的少年仆从。", "aliases": ["小书僮"]}
+{"name": "店小二", "category": "职业", "coarse_category": "职业与人物", "definition": "在客栈或酒楼中招呼客人、端茶送菜的服务人员。", "aliases": ["跑堂的", "伙计"]}
+{"name": "轿夫", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时用肩膀抬轿子载人出行的人。", "aliases": ["抬轿的"]}
+{"name": "船夫", "category": "职业", "coarse_category": "职业与人物", "definition": "在水上驾驶船只运送乘客或货物的人。", "aliases": ["撑船的", "艄公"]}
+{"name": "更夫", "category": "职业", "coarse_category": "职业与人物", "definition": "夜间巡街敲梆报时的人。", "aliases": ["打更的"]}
+{"name": "戏子", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时在舞台上扮演角色、表演戏曲的人。", "aliases": ["伶人"]}
+{"name": "算命先生", "category": "职业", "coarse_category": "职业与人物", "definition": "以占卜推算命运为人指点迷津的人。", "aliases": ["相士", "卦师"]}
+{"name": "镖师", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时为商旅护送财物、保镖行路武艺高强的武者。", "aliases": ["趟子手"]}
+{"name": "捕快", "category": "职业", "coarse_category": "职业与人物", "definition": "旧时官府中负责缉拿盗贼、维持治安的人。", "aliases": ["衙役"]}
+{"name": "绣娘", "category": "职业", "coarse_category": "职业与人物", "definition": "擅长在布帛上用针线刺绣花纹的女子。", "aliases": ["绣花女"]}
+{"name": "糖葫芦贩", "category": "职业", "coarse_category": "职业与人物", "definition": "走街串巷售卖冰糖葫芦的小商贩。", "aliases": ["卖糖葫芦的"]}
+{"name": "磨刀匠", "category": "职业", "coarse_category": "职业与人物", "definition": "手持工具沿街为居民打磨刀具的人。", "aliases": ["磨剪子的"]}
+{"name": "豆腐匠", "category": "职业", "coarse_category": "职业与人物", "definition": "将黄豆浸泡磨浆并制成豆腐的手艺人。", "aliases": ["做豆腐的"]}
+{"name": "日光灯", "category": "天体与气象", "coarse_category": "自然现象", "definition": "利用汞蒸气放电产生紫外线激发荧光涂层发光的管状照明器具。", "aliases": ["荧光灯", "fluorescent灯"]}
+{"name": "指南针", "category": "天体与气象", "coarse_category": "自然现象", "definition": "利用磁针在地磁场中指向南北来辨别方向的仪器。", "aliases": ["罗盘", "罗经"]}
+{"name": "日晷", "category": "天体与气象", "coarse_category": "自然现象", "definition": "利用太阳投影方向来测定时刻的传统计时仪器。", "aliases": ["日规"]}
+{"name": "气象站", "category": "天体与气象", "coarse_category": "自然现象", "definition": "专门观测和记录温度、湿度、风速、降水等气象要素的设施站点。", "aliases": ["观测站"]}
+{"name": "温度计", "category": "天体与气象", "coarse_category": "自然现象", "definition": "利用液体热胀冷缩或其他物理效应来测量物体冷热程度的仪器。", "aliases": []}
+{"name": "风向标", "category": "天体与气象", "coarse_category": "自然现象", "definition": "安装在高处用于指示风吹来方向的装置，箭头指向风的来向。", "aliases": ["风信鸡"]}
+{"name": "彩虹桥", "category": "天体与气象", "coarse_category": "自然现象", "definition": "人工或天然形成的拱形结构，因色彩缤纷而常被以此比喻。", "aliases": []}
+{"name": "水蒸气", "category": "天体与气象", "coarse_category": "自然现象", "definition": "水在气态下的无形存在形式，是地球上水汽循环的基本形态。", "aliases": ["水汽"]}
+{"name": "雪花膏", "category": "天体与气象", "coarse_category": "自然现象", "definition": "一种白色或浅色护肤霜类化妆品，因质地如雪而得名。", "aliases": []}
+{"name": "地震仪", "category": "天体与气象", "coarse_category": "自然现象", "definition": "记录和测量地面震动强度与持续时间的科学仪器。", "aliases": ["地动仪"]}
+{"name": "hygrometer", "category": "天体与气象", "coarse_category": "自然现象", "definition": "用于测量空气中水汽含量的仪器，可读取相对湿度数值。", "aliases": ["湿度计"]}
+{"name": "日出", "category": "天体与气象", "coarse_category": "自然现象", "definition": "太阳上缘出现在地平线上的那一刻天文现象，标志白昼开始。", "aliases": ["破晓", "拂晓"]}
+{"name": "生姜", "category": "植物", "coarse_category": "动植物", "definition": "地下根茎类调味植物，具有辛辣味，常用于去腥提鲜。", "aliases": ["姜"]}
+{"name": "大蒜", "category": "植物", "coarse_category": "动植物", "definition": "百合科 bulb 类调味蔬菜，蒜瓣具有强烈的杀菌气味。", "aliases": ["蒜", "蒜头"]}
+{"name": "洋葱", "category": "植物", "coarse_category": "动植物", "definition": "圆球形鳞茎类蔬菜，切开会刺激眼睛流泪，是厨房常备食材。", "aliases": ["圆葱", "葱头"]}
+{"name": "马蹄莲", "category": "植物", "coarse_category": "动植物", "definition": "天南星科观赏花卉，花形似马蹄，常用于鲜切花和婚礼装饰。", "aliases": []}
+{"name": "栀子花", "category": "植物", "coarse_category": "动植物", "definition": "茜草科灌木的白色花朵，香气浓郁，夏季盛开。", "aliases": ["黄栀花", "栀子"]}
+{"name": "木棉花", "category": "植物", "coarse_category": "动植物", "definition": "南方落叶大树的红色花朵，花瓣大而鲜艳，春季先花后叶开放。", "aliases": ["英雄花"]}
+{"name": "沉香", "category": "植物", "coarse_category": "动植物", "definition": "瑞香科树木受伤后结出的名贵香料木材，用于制香和入药。", "aliases": ["栈香"]}
+{"name": "核桃树", "category": "植物", "coarse_category": "动植物", "definition": "落叶乔木，果实坚果富含油脂，外壳坚硬需敲开食用。", "aliases": ["胡桃树"]}
+{"name": "橄榄树", "category": "植物", "coarse_category": "动植物", "definition": "地中海常绿乔木，果实可榨橄榄油或直接腌制食用。", "aliases": ["青果树"]}
+{"name": "球拍", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有握柄和网状击球面的运动器材，用于羽毛球或网球等运动。", "aliases": ["羽拍", "网球拍"]}
+{"name": "火柴", "category": "日常用品", "coarse_category": "日常用品", "definition": "头部涂有可燃材料、摩擦即可生火的细木棒。", "aliases": ["洋火"]}
+{"name": "口罩夹", "category": "日常用品", "coarse_category": "日常用品", "definition": "佩戴于耳部用于固定口罩绳带的调节扣件。", "aliases": []}
+{"name": "漏勺", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有网孔或缝隙、用于从液体中捞取固体的厨具。", "aliases": ["笊篱", "捞勺"]}
+{"name": "跳绳", "category": "日常用品", "coarse_category": "日常用品", "definition": "双手握柄甩动、双脚跳跃越过的运动绳具。", "aliases": ["跳索"]}
+{"name": "口哨", "category": "日常用品", "coarse_category": "日常用品", "definition": "含金属球或簧片、吹气时发出尖锐声响的小物件。", "aliases": ["哨子", "响哨"]}
+{"name": "卷尺", "category": "日常用品", "coarse_category": "日常用品", "definition": "可收缩回壳内的柔性刻度尺，用于测量长度。", "aliases": ["皮尺", "拉尺"]}
+{"name": "拂尘", "category": "日常用品", "coarse_category": "日常用品", "definition": "以兽毛或丝线扎于柄端制成、用于掸灰或仪仗的陈旧器具。", "aliases": ["掸尘", "尘拂"]}
+{"name": "擀面杖", "category": "家居用品", "coarse_category": "日常用品", "definition": "圆柱形棍棒，用于将面团擀压成薄片。", "aliases": ["面杖", "滚面杖"]}
+{"name": "搓衣板", "category": "家居用品", "coarse_category": "日常用品", "definition": "表面带有波纹凸起的斜板，传统上用于手工搓洗衣物。", "aliases": ["洗衣板", "搓板"]}
+{"name": "调味瓶", "category": "家居用品", "coarse_category": "日常用品", "definition": "存放盐、酱油等调料的瓶状容器，便于倾倒和保存。", "aliases": ["调料罐", "酱料瓶"]}
+{"name": "放大镜", "category": "文教用品", "coarse_category": "日常用品", "definition": "利用凸透镜放大物体影像以便观察细节的光学器具。", "aliases": []}
+{"name": "教杆", "category": "文教用品", "coarse_category": "日常用品", "definition": "可伸缩的细长指示杆，用于在黑板或屏幕上指点内容。", "aliases": ["指示杆", "伸缩指棒"]}
+{"name": "荧光棒", "category": "文教用品", "coarse_category": "日常用品", "definition": "内置化学发光材料、弯折后即可发出荧光的小型管状物。", "aliases": []}
+{"name": "针管笔套装", "category": "文教用品", "coarse_category": "日常用品", "definition": "含多种粗细规格针形笔尖的绘图用笔组合。", "aliases": ["勾线笔套装"]}
+{"name": "速写本", "category": "文教用品", "coarse_category": "日常用品", "definition": "便于携带的小型空白画册，用于户外写生或快速草图绘制。", "aliases": ["写生簿"]}
+{"name": "挂图", "category": "文教用品", "coarse_category": "日常用品", "definition": "张贴于墙壁上的大幅教学图片，常用于展示地图或图表。", "aliases": ["教学挂图"]}
+{"name": "投影幕布", "category": "文教用品", "coarse_category": "日常用品", "definition": "悬挂或支架固定的白色平面屏幕，用于承接投影仪投射的画面。", "aliases": ["投影布"]}
+{"name": "档案夹", "category": "文教用品", "coarse_category": "日常用品", "definition": "带有弹簧夹或按扣的可开合文件夹，用于临时保存散页文件。", "aliases": ["资料夹"]}
+{"name": "姓名章", "category": "文教用品", "coarse_category": "日常用品", "definition": "刻有个人姓名的小型印章，用于文件签署或物品标记。", "aliases": ["私章", "名章"]}
+{"name": "曲线尺", "category": "文教用品", "coarse_category": "日常用品", "definition": "具有多种弧形边缘的透明模板尺，用于绘制平滑曲线。", "aliases": ["蛇尺", "French curve"]}
+{"name": "复写纸", "category": "文教用品", "coarse_category": "日常用品", "definition": "两面涂有蜡质颜料的薄纸，夹在纸间通过压力同时复制字迹。", "aliases": ["誊写纸"]}
+{"name": "击鼓", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "表演者用鼓槌敲击鼓面发出节奏的民间体育表演项目。", "aliases": []}
+{"name": "自由式摔跤", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名选手在垫子上运用抱摔和控制技术将对手压制得分的格斗项目。", "aliases": ["古典式摔跤"]}
+{"name": "铁人三项", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "同一选手连续完成游泳、自行车和长跑三个项目的综合耐力赛事。", "aliases": ["三项全能"]}
+{"name": "艺术体操", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "女运动员配合音乐手持圈、球、带等器械完成身体动作的表演性竞技项目。", "aliases": []}
+{"name": "滑翔伞", "category": "交通工具", "coarse_category": "交通工具", "definition": "由伞翼和飞行者组成的可折叠软翼飞行器，从高处起飞滑翔。", "aliases": ["paraglider"]}
+{"name": "消防梯车", "category": "交通工具", "coarse_category": "交通工具", "definition": "配备可伸缩云梯、用于高层灭火救援的特种车辆。", "aliases": ["云梯车", "登高车"]}
+{"name": "罐装液化气车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装载圆柱形储罐、用于配送液化石油气的专用货车。", "aliases": ["煤气罐车", "液化气运输车"]}
+{"name": "雪地车", "category": "交通工具", "coarse_category": "交通工具", "definition": "装有履带或宽胎、专为雪地地形设计的机动车辆。", "aliases": ["snowcat", "压雪车"]}
+{"name": "帆船运动员赛艇", "category": "交通工具", "coarse_category": "交通工具", "definition": "奥运会比赛中使用、由运动员划桨驱动的竞速单人或多人艇。", "aliases": ["赛艇", "rowing shell"]}
+{"name": "乌贼船（鱿鱼钓船）", "category": "交通工具", "coarse_category": "交通工具", "definition": "夜间用灯光诱集鱿鱼并进行钓捕的远洋渔船。", "aliases": ["钓鱿船"]}
+{"name": "冰刀鞋", "category": "交通工具", "coarse_category": "交通工具", "definition": "鞋底装有金属刀刃、用于冰面滑行和花样的运动装备。", "aliases": ["滑冰鞋", "冰鞋"]}
+{"name": "龙舟鼓", "category": "交通工具", "coarse_category": "交通工具", "definition": "置于龙舟前端、由鼓手击打以统一划桨节奏的大鼓。", "aliases": ["龙船鼓"]}
+{"name": "热气球吊舱", "category": "交通工具", "coarse_category": "交通工具", "definition": "热气球下方供乘客站立的筐状舱体结构。", "aliases": ["吊篮", "球篮"]}
+{"name": "乐满地", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "一种中国传统建筑中的彩色山花墙装饰构件，常见于祠堂和庙宇屋脊两端。", "aliases": ["鸱吻", "正脊吻兽"]}
+{"name": "石拱桥", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "以天然石材砌筑拱圈承重、跨越河道或谷地的传统桥梁结构。", "aliases": ["拱桥"]}
+{"name": "赵州桥", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于河北赵县的隋代单孔敞肩石拱桥，由工匠李春设计建造。", "aliases": ["安济桥", "大桥"]}
+{"name": "鸟巢", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "2008年北京奥运会主体育场，外观由交织钢结构编织成巢穴状。", "aliases": ["国家体育场"]}
+{"name": "水立方", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "2008年北京奥运会游泳馆，外立面由蓝色ETFE气枕构成泡泡状结构。", "aliases": ["国家游泳中心"]}
+{"name": "大雁塔旁之小雁塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于西安荐福寺内的方形密檐式砖塔，始建于唐代景龙年间。", "aliases": ["荐福寺塔", "小雁塔"]}
+{"name": "苏州虎丘塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于苏州虎丘山山顶的五代砖砌楼阁式斜塔，又称云岩寺塔。", "aliases": ["云岩寺塔", "虎丘塔"]}
+{"name": "开平碉楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "广东开平一带融合中西风格的多层防卫型民居塔楼建筑群。", "aliases": ["开平碉楼与村落"]}
+{"name": "福建土楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "闽西山区客家人建造的圆形或方形大型夯土集体住宅。", "aliases": ["客家土楼"]}
+{"name": "丽江古城", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "云南省丽江市内保存完好的纳西族历史文化名城及街巷聚落。", "aliases": ["大研古镇"]}
+{"name": "平遥古城", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "山西省中部保存完整的明清时期县城城池格局。", "aliases": []}
+{"name": "大足石刻", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "重庆大足区境内摩崖石窟造像群的总称，以南宋雕刻艺术著称。", "aliases": ["大足石窟"]}
+{"name": "龙窟", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "在石灰岩山体中经溶蚀作用形成的天然地下洞腔，常具石笋钟乳景观。", "aliases": ["溶洞", "岩洞"]}
+{"name": "都江堰", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "四川成都平原西部公元前256年由李冰父子修建的水利灌溉工程系统。", "aliases": []}
+{"name": "霜降", "category": "天体与气象", "coarse_category": "自然现象", "definition": "二十四节气之一，标志天气渐冷、初霜出现。", "aliases": []}
+{"name": "大暑", "category": "天体与气象", "coarse_category": "自然现象", "definition": "二十四节气中最热的节气，通常在一月中下旬。", "aliases": []}
+{"name": "冬至", "category": "天体与气象", "coarse_category": "自然现象", "definition": "北半球白昼最短、黑夜最长的一天所在的节气。", "aliases": []}
+{"name": "夏至", "category": "天体与气象", "coarse_category": "自然现象", "definition": "北半球白昼最长、黑夜最短的一天所在的节气。", "aliases": []}
+{"name": "春风", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春季温暖柔和的风，常促使万物复苏。", "aliases": []}
+{"name": "酸雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "pH值低于5.6的降水，由大气中硫氧化物和氮氧化物造成。", "aliases": []}
+{"name": "冻雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "过冷水滴落到温度低于0°C的物体表面立即冻结的天气现象。", "aliases": []}
+{"name": "季风", "category": "天体与气象", "coarse_category": "自然现象", "definition": "随季节变化而风向反转的大尺度盛行风系。", "aliases": []}
+{"name": "无花果", "category": "天体与气象", "coarse_category": "自然现象", "definition": "此处指一种常见天文仪器——用于演示月相变化的球体教具？不，应为气象类。改为：露点温度时的凝结物？再改——改用更清晰的词。", "aliases": []}
+{"name": "瓢虫", "category": "动物", "coarse_category": "动植物", "definition": "一种体呈半球形的小型甲虫，鞘翅多为红色或橙色并带有黑色斑点，捕食蚜虫。", "aliases": ["花大姐", "胖小"]}
+{"name": "水母", "category": "动物", "coarse_category": "动植物", "definition": "一种伞状浮游生物，身体几乎全由水分构成，靠触手蜇击猎物，无骨骼和大脑。", "aliases": ["海蜇"]}
+{"name": "剃须刀", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有刀片或刀网的工具，用来刮除面部胡须。", "aliases": ["刮胡刀"]}
+{"name": "手帕", "category": "日常用品", "coarse_category": "日常用品", "definition": "一块方形小布，随身携带用于擦汗、擦鼻涕或擦拭物品。", "aliases": ["手绢"]}
+{"name": "保鲜膜", "category": "日常用品", "coarse_category": "日常用品", "definition": "一层极薄的透明塑料薄膜卷，缠绕在食物表面起到隔绝空气保鲜的作用。", "aliases": []}
+{"name": "指甲油", "category": "日常用品", "coarse_category": "日常用品", "definition": "装在带刷头小瓶中的有色液体，涂在指甲表面起着色和装饰作用。", "aliases": []}
+{"name": "围嘴", "category": "家居用品", "coarse_category": "日常用品", "definition": "系在婴幼儿胸前防止食物弄脏衣服的布制小围巾。", "aliases": ["口水巾"]}
+{"name": "鞋拔", "category": "家居用品", "coarse_category": "日常用品", "definition": "帮助脚顺利滑入鞋内的长条形辅助穿戴工具。", "aliases": ["提鞋器"]}
+{"name": "胶水棒", "category": "文教用品", "coarse_category": "日常用品", "definition": "固体胶状物置于可旋转管中，涂抹于纸面实现粘贴的文具。", "aliases": ["固体胶棒"]}
+{"name": "文件架", "category": "文教用品", "coarse_category": "日常用品", "definition": "桌面放置的多层阶梯式架子，用于分类竖放文件和资料以便取阅。", "aliases": ["文件收纳架"]}
+{"name": "签字笔", "category": "文教用品", "coarse_category": "日常用品", "definition": "使用中性墨水、笔迹速干且流畅的细头书写笔，常用于正式签名。", "aliases": ["中性笔"]}
+{"name": "课程铃", "category": "文教用品", "coarse_category": "日常用品", "definition": "学校安装的电铃或蜂鸣装置，通过响铃标示上课或下课时间。", "aliases": ["电铃"]}
+{"name": "荧光笔帽", "category": "文教用品", "coarse_category": "日常用品", "definition": "套在荧光笔末端防止墨水挥发干燥的小型塑料盖帽。", "aliases": []}
+{"name": "拼音卡", "category": "文教用品", "coarse_category": "日常用品", "definition": "印有汉语拼音字母及相关示例的硬质卡片，用于低龄识字教学。", "aliases": ["声母卡片"]}
+{"name": "口算卡", "category": "文教用品", "coarse_category": "日常用品", "definition": "正面印算术题、背面印答案的小卡片，帮助学生练习心算。", "aliases": ["算术卡片"]}
+{"name": "白板擦", "category": "文教用品", "coarse_category": "日常用品", "definition": "一面为绒面或海绵材质的方块，专用于擦拭白板上的笔迹。", "aliases": ["白板清洁擦"]}
+{"name": "中阮", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种圆形共鸣箱、四根弦的弹拨乐器，是阮族中的中音乐器，音色圆润柔和。", "aliases": []}
+{"name": "高胡", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种比二胡更短小、定弦更高的拉弦乐器，音色明亮华丽，常用于广东音乐。", "aliases": ["粤胡"]}
+{"name": "板胡", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种以薄木板为共鸣箱的面板的拉弦乐器，音色高亢尖锐，常见于梆子戏等北方戏曲伴奏。", "aliases": []}
+{"name": "钢片琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种以钢制薄片为发音体、用槌击奏的键盘打击乐器，音色如水晶般透明空灵。", "aliases": ["列管钟琴"]}
+{"name": "碰铃", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一对小型铜质半球形铃铛，相互撞击发声，音色清脆短促，常用于节奏点缀。", "aliases": ["星铃", "碰钟"]}
+{"name": "木蛙", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种刮奏类体鸣打击乐器，以木棒摩擦带有锯齿沟槽的木面发出沙沙声响。", "aliases": []}
+{"name": "芦笙", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种多管簧片吹奏乐器，竹管插入木斗中装簧片，边吹边舞，是苗族和侗族的传统乐器。", "aliases": []}
+{"name": "伽倻琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种朝鲜族传统二十三弦弹拨乐器，形制类似古筝但演奏方式不同，左手按弦右手拨弦。", "aliases": ["越南琴"]}
+{"name": "大明湖超然楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "济南大明湖畔的元代始建仿宋式高层观景楼阁。", "aliases": ["超然楼"]}
+{"name": "滕王阁旁之琵琶亭", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "九江长江边因白居易《琵琶行》而闻名的纪念性亭台。", "aliases": ["琵琶亭"]}
+{"name": "大雁塔旁之香积寺塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "西安净业宗祖庭内的方形密檐式砖塔。", "aliases": ["香积寺塔"]}
+{"name": "经塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "藏族地区刻有佛经或六字真言的石柱形石塔。", "aliases": ["玛尼堆塔"]}
+{"name": "过街楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "横跨街道上方、楼下可通行的封闭式小型建筑。", "aliases": []}
+{"name": "月洞门", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "园林或宅院中呈正圆形的门洞，常用于分隔空间并造景。", "aliases": ["月亮门", "圆洞门"]}
+{"name": "照壁", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "设于大门内外用以遮挡视线的独立墙壁。", "aliases": ["影壁", "萧墙"]}
+{"name": "垂花门", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "四合院中装饰华丽、前檐柱悬空雕刻的花瓣形内门。", "aliases": []}
+{"name": "角楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "建在城墙转角处的多层屋顶复杂的小型楼阁。", "aliases": []}
+{"name": "阙", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "古代宫殿或陵墓门前左右对称矗立的高台型标志性建筑。", "aliases": ["阙楼"]}
+{"name": "斋堂", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "寺院中供僧众进食用的大型公共食堂建筑。", "aliases": ["五观堂", "大食堂"]}
+{"name": "藏经阁", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "寺院或书院所中专事存放佛教经典或典籍的楼阁。", "aliases": ["藏经楼"]}
+{"name": "鼓楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "古代城市中用于报时和发布号令的多层木构高台建筑。", "aliases": []}
+{"name": "钟鼓楼", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "北京中轴线上前后排列的元明清报时中心建筑群。", "aliases": ["北京钟鼓楼"]}
+{"name": "拱北", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "伊斯兰教中围绕先贤或圣徒陵墓而建的圆形纪念建筑。", "aliases": ["麻扎", "拱拜孜"]}
+{"name": "北斗星", "category": "天体与气象", "coarse_category": "自然现象", "definition": "大熊星座中七颗排列成斗形的亮星总称。", "aliases": ["北斗七星"]}
+{"name": "冰柱", "category": "天体与气象", "coarse_category": "自然现象", "definition": "融雪或滴水在低温下逐层冻结悬挂而成的尖锥状冰体。", "aliases": ["冰凌", "冰溜子"]}
+{"name": "彩虹色", "category": "天体与气象", "coarse_category": "自然现象", "definition": "薄膜或晶体将白光分解出的连续彩色光谱效果。", "aliases": []}
+{"name": "二十四节气", "category": "天体与气象", "coarse_category": "自然现象", "definition": "中国古代根据太阳位置划分的二十个时令节点体系。", "aliases": ["节气"]}
+{"name": "谷雨", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春季第六个节气，意为雨水增多利于谷物生长。", "aliases": []}
+{"name": "清明", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春季第五个节气，气温回升、草木萌发。", "aliases": []}
+{"name": "惊蛰", "category": "天体与气象", "coarse_category": "自然现象", "definition": "春季第三个节气，春雷始鸣、蛰虫苏醒。", "aliases": []}
+{"name": "小雪", "category": "天体与气象", "coarse_category": "自然现象", "definition": "冬季第二个节气，表示开始降雪但雪量尚小。", "aliases": []}
+{"name": "大雪", "category": "天体与气象", "coarse_category": "自然现象", "definition": "冬季第三个节气，表示降雪概率和量级明显增大。", "aliases": []}
+{"name": "处暑", "category": "天体与气象", "coarse_category": "自然现象", "definition": "秋季第一个节气，意为暑热即将终止。", "aliases": []}
+{"name": "白露", "category": "天体与气象", "coarse_category": "自然现象", "definition": "秋季第三个节气，昼夜温差大使水汽凝结为露珠。", "aliases": []}
+{"name": "杨树", "category": "植物", "coarse_category": "动植物", "definition": "杨属落叶乔木，生长迅速，树干挺直，叶片随风摇摆作响，是北方常见绿化树种。", "aliases": ["白杨"]}
+{"name": "橡胶树", "category": "植物", "coarse_category": "动植物", "definition": "大戟科常绿乔木，割开树皮可流出乳白色胶乳，是天然橡胶的主要来源。", "aliases": ["三叶橡胶树"]}
+{"name": "锁", "category": "日常用品", "coarse_category": "日常用品", "definition": "用于封闭门、箱子等使其需要特定方式才能打开的装置。", "aliases": ["挂锁", "门锁"]}
+{"name": "电视", "category": "日常用品", "coarse_category": "日常用品", "definition": "接收信号并显示动态画面和声音的家用电子设备。", "aliases": ["电视机", "电视柜上的那个"]}
+{"name": "桌子", "category": "日常用品", "coarse_category": "日常用品", "definition": "带有平面台面的家具，用于放置物品或伏案工作。", "aliases": ["书桌", "餐桌", "台子"]}
+{"name": "锤子", "category": "日常用品", "coarse_category": "日常用品", "definition": "一端带有沉重金属头的敲击工具，用于钉钉子或敲碎物体。", "aliases": ["铁锤", "榔头"]}
+{"name": "电话", "category": "日常用品", "coarse_category": "日常用品", "definition": "通过电信号进行远距离语音通话的设备。", "aliases": ["座机", "固定电话"]}
+{"name": "电脑", "category": "日常用品", "coarse_category": "日常用品", "definition": "能够处理数据和运行程序的电子计算设备，通常包含显示器和主机。", "aliases": ["计算机", "PC"]}
+{"name": "空调", "category": "日常用品", "coarse_category": "日常用品", "definition": "调节室内温度和湿度的大型家用电器。", "aliases": ["冷气机", "空气调节器"]}
+{"name": "床", "category": "家居用品", "coarse_category": "日常用品", "definition": "供人躺卧睡眠的家具，通常配有床垫。", "aliases": ["睡床", "木床"]}
+{"name": "收音机", "category": "家居用品", "coarse_category": "日常用品", "definition": "接收无线电波信号并播放音频内容的电子设备。", "aliases": ["广播机"]}
+{"name": "台灯罩", "category": "家居用品", "coarse_category": "日常用品", "definition": "罩在台灯灯泡外部用于柔化光线的半透明覆盖物。", "aliases": ["灯罩"]}
+{"name": "赛艇运动", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多名桨手坐在窄长船上用桨划水竞速的水上运动。", "aliases": []}
+{"name": "冬季两项", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "结合越野滑雪与步枪射击的综合性冬季运动项目。", "aliases": []}
+{"name": "现代五项", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "由击剑、游泳、马术、跑步和射击五个项目组成的综合竞技运动。", "aliases": []}
+{"name": "藤编跳绳", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "一人或多人摇绳、他人依次跳过摆动绳圈的运动。", "aliases": ["跳绳"]}
+{"name": "龙舟漂移", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多人同坐狭长龙形船上整齐划桨顺水竞速的传统水上运动。", "aliases": []}
+{"name": "攀岩速度赛", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名选手同时攀爬相同岩壁线路以用时定胜负的比赛形式。", "aliases": ["速度攀岩"]}
+{"name": "双层巴士", "category": "交通工具", "coarse_category": "交通工具", "definition": "拥有上下两层载客空间的城市公共汽车，常见于大城市观光线路。", "aliases": ["双层大巴"]}
+{"name": "无轨电车", "category": "交通工具", "coarse_category": "交通工具", "definition": "通过车顶架空电线获取电力驱动、在普通路面上行驶的城市公交车。", "aliases": ["电轿"]}
+{"name": "蹦极跳台", "category": "交通工具", "coarse_category": "交通工具", "definition": "建在高处供弹性绳索跳跃体验的固定平台设施。", "aliases": []}
+{"name": "蒸汽轮船", "category": "交通工具", "coarse_category": "交通工具", "definition": "以蒸汽机为动力的早期机动船只，开启了水上机械化航运时代。", "aliases": ["火轮船"]}
+{"name": "军用吉普", "category": "交通工具", "coarse_category": "交通工具", "definition": "四轮驱动的轻型越野军用车，最早因二战盟军而广为人知。", "aliases": []}
+{"name": "防空导弹发射车", "category": "交通工具", "coarse_category": "交通工具", "definition": "搭载地对空导弹系统、可机动部署的轮式或履带式军用车辆。", "aliases": []}
+{"name": "收割机", "category": "交通工具", "coarse_category": "交通工具", "definition": "在田间自动完成农作物切割、脱粒和秸秆处理的大型农业机械设备。", "aliases": ["联合收割机"]}
+{"name": "插秧机", "category": "交通工具", "coarse_category": "交通工具", "definition": "在水田中将稻苗成行移栽的高效农业机械。", "aliases": []}
+{"name": "自平衡独轮电动车", "category": "交通工具", "coarse_category": "交通工具", "definition": "仅一个车轮、靠陀螺仪感应身体倾斜来控制前进与停止的个人代步工具。", "aliases": []}
+{"name": "筋斗云", "category": "交通工具", "coarse_category": "交通工具", "definition": "中国古典文学中可载人行空翻十万八千里的神话飞行法器。", "aliases": []}
+{"name": "木鸢", "category": "交通工具", "coarse_category": "交通工具", "definition": "中国古代传说中以木头制成的飞鸟形状飞行器，被视为最早的飞行发明之一。", "aliases": ["木鹊"]}
+{"name": "东正教堂圣殿", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "泛指具有洋葱形圆顶特征的东正教宗教建筑，常见于俄罗斯及东欧地区。", "aliases": []}
+{"name": "梅里雪山", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于云南迪庆藏族自治州的雪山山脉，主峰卡瓦格博海拔6740米，是藏传佛教四大神山之一。", "aliases": ["卡瓦格博"]}
+{"name": "迪拜帆船酒店", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于阿联酋迪拜棕榈岛旁的七星级豪华酒店，外形酷似鼓满风的帆船，高约321米。", "aliases": ["阿拉伯塔酒店", "Burj Al Arab"]}
+{"name": "大峡谷", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于美国亚利桑那州科罗拉多高原上的巨型峡谷，由科罗拉多河经数百万年侵蚀形成，深约1800米。", "aliases": ["科罗拉多大峡谷"]}
+{"name": "石阵", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "由竖立巨石排列而成的史前遗迹，最著名的位于英国索尔兹伯里平原，建于约公元前2500年。", "aliases": ["巨石阵", "Stonehenge"]}
+{"name": "枫丹宫", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "泛指以枫叶或秋天景色命名的宫殿式建筑，亦指某些欧洲新古典主义风格的王室居所。", "aliases": []}
+{"name": "莫斯科红场", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于俄罗斯莫斯科市中心的大型广场，周围环绕克里姆林宫城墙、圣瓦西里大教堂和国家百货商场。", "aliases": ["红场"]}
+{"name": "大明宫国家遗址公园", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于西安北站片区唐代长安城东北部的皇家宫殿遗址，曾是唐帝国的大朝正宫。", "aliases": ["大明宫遗址"]}
+{"name": "中央电视塔", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于北京市海淀区西三环路的广播电视发射塔，塔高405米，兼具观光功能。", "aliases": ["北京中央电视塔"]}
+{"name": "麦加清真寺", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于沙特阿拉伯麦加城的伊斯兰教最神圣清真寺，中心为克尔白（天房），每年吸引数百万朝觐者。", "aliases": ["禁寺", "麦加禁寺"]}
+{"name": "外滩", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "位于上海黄浦江西岸长约1.5公里的滨江建筑群，汇集了哥特式、巴洛克式和折衷主义等多种风格的历史建筑。", "aliases": ["上海外滩"]}
+{"name": "世茂大厦", "category": "建筑与地标", "coarse_category": "建筑与地标", "definition": "分布于中国多个城市的超高层摩天大楼系列建筑，通常集商业、办公和酒店功能于一体。", "aliases": ["世茂中心"]}
+{"name": "火柴盒", "category": "日常用品", "coarse_category": "日常用品", "definition": "侧面附有摩擦面、用来存放火柴的小纸盒或塑料盒。", "aliases": []}
+{"name": "暖手宝", "category": "日常用品", "coarse_category": "日常用品", "definition": "可反复加热或充电后持续散发热量的冬季随身取暖用品。", "aliases": ["热水袋", "暖宝宝"]}
+{"name": "电子合成器", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种通过电路生成和变换各种音色的键盘乐器，可模拟多种声音。", "aliases": ["synthesizer", "合成器"]}
+{"name": "电吉他", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种拾音器将弦振动转为电信号再经音箱放大的弹拨乐器，常用于摇滚乐。", "aliases": []}
+{"name": "蹦极", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "从高处跳台跃下，依靠弹性绳索将身体弹起的极限运动。", "aliases": ["绑紧跳", "弹跳伞"]}
+{"name": "跨栏", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手在跑进途中依次跨越等距排列栏杆的径赛项目。", "aliases": ["110米栏", "栏架赛跑"]}
+{"name": "滑雪跳台", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手从倾斜跳台滑下加速后腾空跃出、以飞行距离和姿态评分的冬季项目。", "aliases": ["跳台滑雪", "北欧两项"]}
+{"name": "雪车", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多人乘坐流线型无动力雪橇沿冰道高速滑降、计时决胜的冬季项目。", "aliases": ["有舵雪橇"]}
+{"name": "棒球垒间跑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "跑垒员依次触及四个垒包后回到本垒得一分的基础跑动方式。", "aliases": []}
+{"name": "花式跳绳", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "单人或多人以绳绕体完成交叉、翻花等各种花样动作的表演性跳绳运动。", "aliases": ["花样跳绳"]}
+{"name": "定向越野", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手凭地图和指南针在野外自主导航依次到访多个检查点的跑步赛事。", "aliases": ["定向跑"]}
+{"name": "赛艇桨", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手坐在可滑动座椅上用双桨划动水面推进窄长舟艇的水上竞速运动。", "aliases": ["划艇"]}
+{"name": "郁金香", "category": "植物", "coarse_category": "动植物", "definition": "杯状花朵的球根花卉，颜色丰富，是荷兰的国花。", "aliases": []}
+{"name": "冰箱", "category": "日常用品", "coarse_category": "日常用品", "definition": "通过制冷系统保存食物使其保鲜的大型家用电器。", "aliases": []}
+{"name": "小军鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种扁圆形双面鼓，底部装有响弦，发出清脆短促的沙沙声。", "aliases": ["小鼓", "响鼓"]}
+{"name": "管风琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种大型键盘气鸣乐器，通过气流通过不同长度的金属或木制音管发声。", "aliases": []}
+{"name": "木箱鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种箱体形打击乐器，演奏者用手拍击面板发声，兼具多种音效。", "aliases": ["卡宏鼓", "箱鼓"]}
+{"name": "扬琴竹", "category": "乐器", "coarse_category": "文体娱乐", "definition": "用于敲击扬琴发声的一对细竹签——此词不适合，换：", "aliases": []}
+{"name": "吉他的变体—弗拉门戈吉他", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种用于西班牙弗拉门戈舞蹈伴奏的六弦弹拨乐器，强调快速扫弦和敲击面板技巧。", "aliases": ["西班牙吉他"]}
+{"name": "埙", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种卵形或球形陶土烧制的闭孔吹奏乐器，可发出古朴低沉的音色。", "aliases": []}
+{"name": "巴乌", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种单簧气鸣竹制吹奏乐器，流行于云南少数民族地区。", "aliases": []}
+{"name": "独弦琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "仅有一根弦的弹拨乐器，通过改变弦上泛音点来变换音高，源于京族。", "aliases": []}
+{"name": "水琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种实验性乐器，利用水槽中的共振原理产生空灵诡异的音响效果。", "aliases": ["水乐镜"]}
+{"name": "花剑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "击剑运动中使用的以刺击有效部位得分的剑种及对应比赛项目。", "aliases": []}
+{"name": "佩剑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "击剑运动中可使用劈和刺两种攻击方式得分的剑种及对应比赛。", "aliases": []}
+{"name": "重剑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "击剑运动中全身为有效部位、仅允许刺击得分的剑种及对应比赛。", "aliases": []}
+{"name": "棒球棍垒", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "一名击球手挥棒击球后跑垒与防守方传杀对抗的运动。", "aliases": []}
+{"name": "高尔夫球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "参赛者用不同球杆在各球洞依次击球入穴、以杆数少者为胜的运动。", "aliases": []}
+{"name": "有氧舞蹈", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "配合音乐节拍进行连续性全身动作以达到锻炼效果的体操类运动。", "aliases": ["有氧操"]}
+{"name": "赛艇皮划艇回转", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "桨手在设有标记桩的水流中绕过各桩计时竞速的水上项目。", "aliases": []}
+{"name": "跳台滑雪", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "运动员从跳台滑下并在空中飞跃以确定距离和姿态得分的雪上项目。", "aliases": []}
+{"name": "竹席", "category": "日常用品", "coarse_category": "日常用品", "definition": "用竹片编织而成的铺在床上的消暑卧具。", "aliases": ["凉席", "草席"]}
+{"name": "弹弓", "category": "日常用品", "coarse_category": "日常用品", "definition": "由叉形支架和橡皮筋构成的简易射击玩具或工具。", "aliases": []}
+{"name": "拨浪鼓", "category": "日常用品", "coarse_category": "日常用品", "definition": "带手柄两侧缀有绳索小锤、摇动时发出声响的传统玩具。", "aliases": ["波浪鼓"]}
+{"name": "门帘", "category": "日常用品", "coarse_category": "日常用品", "definition": "悬挂在门口用于遮挡视线或隔风的帘子。", "aliases": ["竹帘", "布帘"]}
+{"name": "斗笠", "category": "家居用品", "coarse_category": "日常用品", "definition": "用竹篾或棕叶编成的宽檐帽状遮雨遮阳用具，顶部尖锥形。", "aliases": ["箬笠", "竹笠"]}
+{"name": "笔洗", "category": "家居用品", "coarse_category": "日常用品", "definition": "清洗毛笔的浅口容器，内盛清水，造型多样。", "aliases": ["洗笔盆", "笔掭"]}
+{"name": "印泥盒", "category": "家居用品", "coarse_category": "日常用品", "definition": "盛装红色印泥的小圆盒或扁盒，用于盖章时蘸取颜料。", "aliases": ["印色盒", "朱砂盒"]}
+{"name": "水瓢", "category": "家居用品", "coarse_category": "日常用品", "definition": "半球形带长柄的舀水器具，常用葫芦壳、塑料或金属制成，从大容器中取水。", "aliases": ["舀子", "水勺"]}
+{"name": "铡刀", "category": "家居用品", "coarse_category": "日常用品", "definition": "装有长柄刀片、底部固定刃座的切割工具，利用杠杆原理将草料或薄物切断。", "aliases": ["草铡", "铡草刀"]}
+{"name": "碓臼", "category": "家居用品", "coarse_category": "日常用品", "definition": "用石凿出的凹坑配合杵棒，靠上下舂捣来去除谷物外壳或将粮食磨碎的工具。", "aliases": ["石臼", "舂臼"]}
+{"name": "风箱", "category": "家居用品", "coarse_category": "日常用品", "definition": "木制箱体配推拉活塞的装置，通过往复推压向灶膛内鼓入空气以助燃旺火。", "aliases": ["炭炉风机", "鼓风箱"]}
+{"name": "蜡台", "category": "家居用品", "coarse_category": "日常用品", "definition": "底部有底盘、上方有尖柱或杯口的烛座，用于插立蜡烛使其直立燃烧。", "aliases": ["烛台", "烛扦"]}
+{"name": "浆糊碗", "category": "家居用品", "coarse_category": "日常用品", "definition": "粘贴纸张或布料时盛放面粉糊的专用小碗，常配小刷使用。", "aliases": ["糊碗", "糨糊盆"]}
+{"name": "顶针", "category": "家居用品", "coarse_category": "日常用品", "definition": "戴在中指上、表面布满小凹坑的金属套环，缝衣时推动针尾防止刺伤手指。", "aliases": ["针箍", "中指顶"]}
+{"name": "账本", "category": "家居用品", "coarse_category": "日常用品", "definition": "装订成册的纸质本子，用于逐笔记录收支或借贷数字。", "aliases": ["流水簿", "记账簿"]}
+{"name": "黑板擦", "category": "家居用品", "coarse_category": "日常用品", "definition": "一面为毛毡或海绵的矩形小块，来回擦拭即可清除黑板上的粉笔字迹。", "aliases": ["板擦", "粉笔擦"]}
+{"name": "粉笔槽", "category": "家居用品", "coarse_category": "日常用品", "definition": "固定在黑板下沿的窄长凹槽，用来放置粉笔和板擦。", "aliases": ["粉笔托", "槽板"]}
+{"name": "绳床", "category": "家居用品", "coarse_category": "日常用品", "definition": "以绳索编织网面架于木架之上的简易卧具，透气凉爽，户外常见。", "aliases": ["绳榻", "吊床床"]}
+{"name": "擂钵", "category": "家居用品", "coarse_category": "日常用品", "definition": "内壁带有放射状纹理的深碗状石器，配以棒状杵来研磨捣碎食材或药材。", "aliases": ["研磨钵", "捣罐"]}
+{"name": "火折子", "category": "家居用品", "coarse_category": "日常用品", "definition": "用棉纸卷紧存入竹筒的可反复引火的易燃物，吹气即可复燃，旧时用于野外取火。", "aliases": ["火媒子", "引火筒"]}
+{"name": "大鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种大型膜鸣打击乐器，鼓面直径较大，用鼓槌敲击，声音低沉浑厚。", "aliases": []}
+{"name": "京韵大鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种说唱艺术中使用的鼓，也指以该鼓伴奏的北方曲艺形式所用乐器。", "aliases": []}
+{"name": "鼓板", "category": "乐器", "coarse_category": "文体娱乐", "definition": "戏曲伴奏中用于击节控板的眼镜蛇骨或硬木板与小板配合使用的节奏乐器。", "aliases": ["檀板", "拍板"]}
+{"name": "云锣", "category": "乐器", "coarse_category": "文体娱乐", "definition": "将多面小锣悬挂于木架上组成的一组打击乐器，用小木槌逐面敲击演奏旋律。", "aliases": ["九音锣", "云璈"]}
+{"name": "伽椰琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "朝鲜族的一种十三弦平置弹拨乐器，形似古筝，用手指甲或竹芯拨弦。", "aliases": []}
+{"name": "热瓦普", "category": "乐器", "coarse_category": "文体娱乐", "definition": "新疆维吾尔族的一种单弦或多弦弹拨乐器，琴身呈半球形，蒙皮为面，常用于伴奏歌舞。", "aliases": ["喇瓦甫"]}
+{"name": "投壶", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "将箭投入远处壶中的古代宴饮礼仪竞技。", "aliases": []}
+{"name": "捶丸", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "用小棍将球打入地面球穴的古代击球竞技。", "aliases": []}
+{"name": "相扑", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两名体重较大的选手在圆形土俵内将对方推出或触地的对抗运动。", "aliases": []}
+{"name": "赛艇接力", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "多支赛艇队伍分段接力竞速的水上团队竞赛。", "aliases": []}
+{"name": "蹴鞠", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "古代中国用脚踢球入球门或对踢的技巧性竞技。", "aliases": []}
+{"name": "角抵", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "古代中国两人较力以摔倒对方的对抗竞技。", "aliases": ["角力"]}
+{"name": "投壶射礼", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "古代宾主在宴饮中以投壶比中次数定胜负的礼仪竞技。", "aliases": []}
+{"name": "秋千竞技", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "选手荡秋千以比拼高度或翻转难度的运动。", "aliases": []}
+{"name": "板网球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "在封闭场地内用木板拍击小球隔网对抗的运动。", "aliases": ["帕德尔球"]}
+{"name": "海马", "category": "动物", "coarse_category": "动植物", "definition": "小型海洋硬骨鱼，由雄性孵化后代，身体直立且尾部可卷曲缠绕。", "aliases": []}
+{"name": "鹈鹕", "category": "动物", "coarse_category": "动植物", "definition": "嘴下挂有巨大喉囊的大型水鸟，用以兜捕鱼类。", "aliases": []}
+{"name": "鲸", "category": "动物", "coarse_category": "动植物", "definition": "完全水生的大型海洋哺乳动物，用肺呼吸并从水面喷水柱。", "aliases": ["蓝鲸", "座头鲸"]}
+{"name": "海豹", "category": "动物", "coarse_category": "动植物", "definition": "四肢演化为鳍状的水生鳍足类哺乳动物，在冰面或岸上产仔。", "aliases": []}
+{"name": "手套", "category": "日常用品", "coarse_category": "日常用品", "definition": "套在手上分五指或连指的保暖及防护用具。", "aliases": []}
+{"name": "香炉", "category": "日常用品", "coarse_category": "日常用品", "definition": "焚燃香料时承接香灰的小型容器，常见于寺庙或书房。", "aliases": ["熏炉"]}
+{"name": "陶罐", "category": "日常用品", "coarse_category": "日常用品", "definition": "用陶土烧制、口小腹大的圆形容储器。", "aliases": ["瓦罐", "土罐"]}
+{"name": "保鲜盒", "category": "日常用品", "coarse_category": "日常用品", "definition": "带密封盖的方形容器，用于存放剩余食物放入冰箱。", "aliases": ["储物盒"]}
+{"name": "哑铃", "category": "日常用品", "coarse_category": "日常用品", "definition": "短柄两端各带重锤、用于力量训练的健身器材。", "aliases": ["举铃"]}
+{"name": "哨子", "category": "日常用品", "coarse_category": "日常用品", "definition": "含小球的金属或塑料发声装置，吹气时发出尖锐响声。", "aliases": ["呼哨"]}
+{"name": "炒勺", "category": "家居用品", "coarse_category": "日常用品", "definition": "带有长柄的勺形烹饪工具，用于翻炒菜肴或盛取汤食。", "aliases": ["锅铲", "饭勺"]}
+{"name": "案板", "category": "家居用品", "coarse_category": "日常用品", "definition": "宽大的矩形平面工作台，多用于面食擀制或食材分割处理。", "aliases": ["面板"]}
+{"name": "菜刀架", "category": "家居用品", "coarse_category": "日常用品", "definition": "专门放置菜刀的支架，使刀刃保持干燥并防止碰损。", "aliases": ["刀架", "刀座"]}
+{"name": "痰盂", "category": "家居用品", "coarse_category": "日常用品", "definition": "广口小肚的陶瓷容器，用于吐痰或承接口水，旧时家庭常见。", "aliases": []}
+{"name": "漱口杯", "category": "家居用品", "coarse_category": "日常用品", "definition": "小型杯状容器，放置在洗漱台旁用于盛水刷牙漱口。", "aliases": ["牙缸", "口杯"]}
+{"name": "暖水瓶", "category": "家居用品", "coarse_category": "日常用品", "definition": "双层真空玻璃内胆配保温外壳的容器，用于长时间保存热水。", "aliases": ["保温瓶", "thermos"]}
+{"name": "梆子", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一对硬木制成的短棒，互敲发声，常用于戏曲节奏伴奏。", "aliases": ["梆子"]}
+{"name": "曼陀林", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种八弦（四组双弦）梨形弹拨乐器，用拨片快速弹奏。", "aliases": []}
+{"name": "班卓琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种圆形琴身蒙皮的五弦或四弦弹拨乐器，源于非洲、流行于美国民间音乐。", "aliases": ["五弦琴"]}
+{"name": "电贝斯", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种四弦电声低音乐器，通常站立演奏，负责乐队低音声部。", "aliases": ["贝斯吉他"]}
+{"name": "蛇鹫", "category": "动物", "coarse_category": "动植物", "definition": "大型非洲猛禽，以长腿在地面行走捕食蛇类和啮齿动物。", "aliases": ["书鹫"]}
+{"name": "浣熊", "category": "动物", "coarse_category": "动植物", "definition": "面部有黑色斑纹似戴面具的哺乳动物，前爪灵活，喜在水中洗食物。", "aliases": ["干脆面"]}
+{"name": "竹节虫", "category": "动物", "coarse_category": "动植物", "definition": "外形酷似树枝的植食性昆虫，靠拟态躲避天敌。", "aliases": ["尺蠖"]}
+{"name": "梅花鹿", "category": "动物", "coarse_category": "动植物", "definition": "身上有白色斑点的中型鹿科动物，角分叉如梅花枝状。", "aliases": ["斑鹿"]}
+{"name": "蚕蛾", "category": "动物", "coarse_category": "动植物", "definition": "蚕的成虫阶段，翅膀覆盖鳞粉，不再进食，仅负责交配产卵。", "aliases": []}
+{"name": "四叶草", "category": "植物", "coarse_category": "动植物", "definition": "车轴草属植物的罕见变异个体，通常具有四片心形小叶，被视为幸运象征。", "aliases": ["幸运草", "Clover"]}
+{"name": "帽子", "category": "日常用品", "coarse_category": "日常用品", "definition": "戴在头顶用于遮阳、保暖或装饰的物品。", "aliases": ["帽"]}
+{"name": "瓶盖", "category": "日常用品", "coarse_category": "日常用品", "definition": "密封瓶口的盖子，用于防止瓶内液体洒出或变质。", "aliases": []}
+{"name": "汤勺", "category": "日常用品", "coarse_category": "日常用品", "definition": "一端带有凹形浅斗、用来舀取汤或流质食物的餐具。", "aliases": ["勺子", "调羹"]}
+{"name": "打火机气体", "category": "日常用品", "coarse_category": "日常用品", "definition": "填充进打火机内提供燃料的压缩丁烷气罐。", "aliases": []}
+{"name": "桌布", "category": "家居用品", "coarse_category": "日常用品", "definition": "铺在桌面表面的织物或塑料薄膜，起保护和装饰作用。", "aliases": ["台布"]}
+{"name": "门牌", "category": "家居用品", "coarse_category": "日常用品", "definition": "标有号码或名称的小牌子，钉在门外标识住户或房间。", "aliases": ["门号牌"]}
+{"name": "帆板", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "人站在浮板上借助风力驱动帆面在水面滑行的水上运动。", "aliases": ["Windsurfing", "风帆冲浪"]}
+{"name": "陀螺竞射", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "用绳鞭抽打旋转器使其持续旋转并保持不倒的竞技活动。", "aliases": ["打陀螺"]}
+{"name": "壁球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "两人在四面围墙的封闭场馆内用球拍对击小球使球多次触墙的运动。", "aliases": ["Squash"]}
+{"name": "沙狐球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "将金属圆饼沿光滑长桌推出使其停在得分区域的桌面游戏。", "aliases": ["Shuffleboard"]}
+{"name": "地壶球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "在地面掷滚圆形扁球使其靠近中心圆心得分的运动。", "aliases": ["Roller Curling", "旱地冰壶"]}
+{"name": "木球", "category": "体育项目", "coarse_category": "文体娱乐", "definition": "手持木槌击打木制圆柱形球通过一系列球门的户外运动。", "aliases": ["Woodball"]}
+{"name": "时钟", "category": "日常用品", "coarse_category": "日常用品", "definition": "显示和计量时间的器具，通常带有指针或数字屏幕。", "aliases": ["钟表", "挂钟"]}
+{"name": "注射器", "category": "日常用品", "coarse_category": "日常用品", "definition": "由针筒和推杆组成的医疗器具，用于注入或抽取液体。", "aliases": ["针筒"]}
+{"name": "望远镜", "category": "日常用品", "coarse_category": "日常用品", "definition": "由透镜组构成的光学仪器，用于观察远处物体使其显得更大更近。", "aliases": []}
+{"name": "天平", "category": "日常用品", "coarse_category": "日常用品", "definition": "利用杠杆原理比较两侧物体重量的称量器具。", "aliases": ["平衡秤"]}
+{"name": "打印机", "category": "日常用品", "coarse_category": "日常用品", "definition": "将电子设备中的文字或图像输出到纸张上的外围设备。", "aliases": ["印刷机"]}
+{"name": "剪刀手", "category": "日常用品", "coarse_category": "日常用品", "definition": "一种带弹簧装置的裁布工具，单手操作即可开合剪切。", "aliases": ["花边剪"]}
+{"name": "颤音琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种金属条制成的键盘打击乐器，装有电动机产生颤音效果，底部有延音踏板。", "aliases": ["电颤琴", "铁琴"]}
+{"name": "食虫植物-猪笼草", "category": "植物", "coarse_category": "动植物", "definition": "叶端长有囊状捕虫器，能分泌蜜汁引诱昆虫落入袋中消化。", "aliases": ["猴子罐", "水罐"]}
+{"name": "向日葵花盘", "category": "植物", "coarse_category": "动植物", "definition": "由数百至上千朵小花组成的头状花序，外观像一个巨大的圆盘。", "aliases": []}
+{"name": "勺子", "category": "家居用品", "coarse_category": "日常用品", "definition": "带柄凹面器具，用于舀取流质或固体食物。", "aliases": ["调羹"]}
+{"name": "洗衣液", "category": "家居用品", "coarse_category": "日常用品", "definition": "液态洗涤剂，用于机洗或手洗衣物。", "aliases": []}
+{"name": "竹篮", "category": "家居用品", "coarse_category": "日常用品", "definition": "用竹篾编织而成的圆形或椭圆形提篮，常用于买菜或盛放物品。", "aliases": ["篮子", "竹篓"]}
+{"name": "木屐", "category": "家居用品", "coarse_category": "日常用品", "definition": "底部垫有木齿的防水鞋具，行走时发出哒哒声响，多见于南方雨天。", "aliases": ["屐板", "齿屐"]}
+{"name": "搪瓷缸", "category": "家居用品", "coarse_category": "日常用品", "definition": "外壁涂有白色瓷釉的铁制杯缸，常见于老式单位和学校。", "aliases": ["茶缸", "搪瓷杯"]}
+{"name": "筛子", "category": "家居用品", "coarse_category": "日常用品", "definition": "底部带有细密网孔的圆盘形工具，用于过滤粗细不同的颗粒。", "aliases": ["箩筛", "竹筛"]}
+{"name": "扁担", "category": "家居用品", "coarse_category": "日常用品", "definition": "一根长而略有弹性的木杆或竹杆，两端挂物后肩挑搬运。", "aliases": ["担杖"]}
+{"name": "斗篷", "category": "家居用品", "coarse_category": "日常用品", "definition": "无袖或连帽的披挂式外衣，可整体覆盖身体御寒挡雨。", "aliases": ["披风", "鹤氅"]}
+{"name": "笔架", "category": "家居用品", "coarse_category": "日常用品", "definition": "放置毛笔时搁笔用的山形或桥形架子，属文房用具。", "aliases": ["笔格", "笔山"]}
+{"name": "铁锅铲", "category": "家居用品", "coarse_category": "日常用品", "definition": "带长柄的金属扁平铲状炊具，用于翻炒锅中食物。", "aliases": ["锅铲", "铲子"]}
+{"name": "门神画", "category": "家居用品", "coarse_category": "日常用品", "definition": "张贴在大门上驱邪祈福的神像年画，多为秦琼、尉迟恭形象。", "aliases": ["门神"]}
+{"name": "惊堂木", "category": "家居用品", "coarse_category": "日常用品", "definition": "旧时官府或说书人拍击桌面以引起注意的长方形硬木块。", "aliases": ["醒木"]}
+{"name": "炭盆", "category": "家居用品", "coarse_category": "日常用品", "definition": "金属或陶制的浅盆，内烧木炭用以冬季取暖。", "aliases": ["火盆", "炭火盆"]}
+{"name": "药碾子", "category": "家居用品", "coarse_category": "日常用品", "definition": "中医铺中用弧形凹槽和滚轮碾碎药材的铁制或铜制工具。", "aliases": ["碾槽", "碾药器"]}
+{"name": "鸡毛掸子", "category": "家居用品", "coarse_category": "日常用品", "definition": "将公鸡羽毛绑在细杆上制成的除尘工具，轻扫物体表面吸附灰尘。", "aliases": ["掸子", "拂尘掸"]}
+{"name": "大管", "category": "乐器", "coarse_category": "文体娱乐", "definition": "木管乐器中低音声部代表，管身折叠成U形，双簧片发声，音色幽默低沉。", "aliases": ["巴松"]}
+{"name": "炒锅", "category": "家居用品", "coarse_category": "日常用品", "definition": "底部呈圆弧形、带有长柄或双耳把手、置于灶上翻炒食物的圆形金属炊具。", "aliases": ["铁锅", "炒菜锅"]}
+{"name": "汤碗", "category": "家居用品", "coarse_category": "日常用品", "definition": "口大底小、用于盛放汤类或流质食物的深口容器。", "aliases": []}
+{"name": "茶几", "category": "家居用品", "coarse_category": "日常用品", "definition": "放置在沙发前方或客厅中、用于摆放茶杯和杂物的小型矮桌。", "aliases": []}
+{"name": "薄荷", "category": "植物", "coarse_category": "动植物", "definition": "一种唇科多年生草本植物，叶片散发清凉香气，常用于调味和药用。", "aliases": ["银花薄荷", "鱼香草"]}
+{"name": "狗尾草", "category": "植物", "coarse_category": "动植物", "definition": "一种常见的禾本科杂草，穗状花序毛茸茸形似狗尾巴，广泛分布于路边田野。", "aliases": ["谷莠子", "毛毛草"]}
+{"name": "三叶草", "category": "植物", "coarse_category": "动植物", "definition": "一种豆科低矮草本植物，掌状复叶通常由三片小叶组成，偶见四叶变异被视为吉祥。", "aliases": ["苜蓿", "红花草"]}
+{"name": "莲花", "category": "植物", "coarse_category": "动植物", "definition": "一种睡莲科水生植物，花朵挺出水面，根状茎埋于淤泥中，果实为莲子。", "aliases": ["水芙蓉", "芙蕖"]}
+{"name": "紫罗兰", "category": "植物", "coarse_category": "动植物", "definition": "一种十字花科草本花卉，花色以紫色为主，气味芬芳，常作切花栽培。", "aliases": ["草紫罗兰"]}
+{"name": "雏菊", "category": "植物", "coarse_category": "动植物", "definition": "一种菊科小型草本花卉，头状花序外围为白色或粉色舌状花瓣，中心为黄色管状花。", "aliases": ["延命菊"]}
+{"name": "勿忘我", "category": "植物", "coarse_category": "动植物", "definition": "一种紫草科小花植物，蓝色五瓣小花密集簇生，常被制成干花作为装饰。", "aliases": ["星辰花", "补血草"]}
+{"name": "夜来香", "category": "植物", "coarse_category": "动植物", "definition": "一种萝藦科藤本或灌木植物，夜间花朵开放时散发浓郁芳香以吸引蛾类传粉。", "aliases": ["夜香花"]}
+{"name": "碰碰香", "category": "植物", "coarse_category": "动植物", "definition": "一种唇科肉质小灌木，叶片被触碰后会释放出类似苹果的清淡香味。", "aliases": ["一抹香", "到手香"]}
+{"name": "铜钱草", "category": "植物", "coarse_category": "动植物", "definition": "一种伞形科湿生草本植物，叶片圆小如铜钱，常水培观赏，别名又叫香菇草。", "aliases": ["香菇草", "打破碗花花"]}
+{"name": "多肉植物", "category": "植物", "coarse_category": "动植物", "definition": "泛指茎或叶肥厚多汁、能储存水分的植物总称，如石莲花、玉露等小型品种。", "aliases": ["多肉类"]}
+{"name": "茑萝", "category": "植物", "coarse_category": "动植物", "definition": "一种旋花科一年生缠绕草本，叶片细裂如羽毛，花红色呈五角星形。", "aliases": ["羽叶茑萝", "五星花"]}
+{"name": "跳舞草", "category": "植物", "coarse_category": "动植物", "definition": "一种豆科灌木，其小叶在声波振动或光照变化下会不断摆动，仿佛跳舞。", "aliases": ["舞草", "风流草"]}
+{"name": "卷柏", "category": "植物", "coarse_category": "动植物", "definition": "一种蕨类植物，干旱时枝叶卷缩成团随风滚动，遇水后重新展开恢复生机。", "aliases": ["九死还魂草", "长生草"]}
+{"name": "何首乌", "category": "植物", "coarse_category": "动植物", "definition": "一种蓼科缠绕藤本植物，块根入药，传说久服可乌发延寿。", "aliases": ["首乌"]}
+{"name": "彼岸花", "category": "植物", "coarse_category": "动植物", "definition": "一种石蒜科多年生球根花卉，花开时不见叶、叶生时不开花，鲜红色六瓣反卷。", "aliases": ["曼珠沙华", "红花石蒜"]}
+{"name": "碟子", "category": "家居用品", "coarse_category": "日常用品", "definition": "浅而平的圆形小盘，用来盛放小菜或蘸料。", "aliases": ["小盘"]}
+{"name": "三角钢琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种水平放置弦列的大型键盘击弦乐器，音色宏亮且踏板功能丰富。", "aliases": []}
+{"name": "编鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一组按音高排列悬挂的鼓，用手拍击不同鼓面产生旋律。", "aliases": ["钢鼓"]}
+{"name": "箏笛", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种竖吹的单管竹制边棱乐器，常见于中国南方少数民族和东南亚地区。", "aliases": []}
+{"name": "扬琴槌", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一对细竹或木制成的弹性小槌，用于敲击扬琴弦线使其振动发音。", "aliases": ["琴竹"]}
+{"name": "响板", "category": "乐器", "coarse_category": "文体娱乐", "definition": "两片半月形硬木或象牙板，用手指夹持相互撞击发出清脆节奏声。", "aliases": ["西班牙响板", "卡斯塔涅特"]}
+{"name": "钟琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种形似排琴但以金属条为音源的打击乐器，音色如银铃般晶莹透亮。", "aliases": ["Glockenspiel"]}
+{"name": "书桌", "category": "家居用品", "coarse_category": "日常用品", "definition": "带有平整桌面、供书写阅读或使用电脑的工作台。", "aliases": ["写字台", "办公桌"]}
+{"name": "食虫草（瓶子草）", "category": "植物", "coarse_category": "动植物", "definition": "一种叶特化成瓶状陷阱来捕获并消化昆虫的湿生食虫植物。", "aliases": ["瓶子草", "黄瓶子草"]}
+{"name": "食人花大王花", "category": "植物", "coarse_category": "动植物", "definition": "一种寄生在葡萄藤上的世界最大花朵，直径可达一米，散发腐肉气味吸引苍蝇传粉。", "aliases": ["大王花", "阿滕伯勒大王花"]}
+{"name": "箜篌竖琴变体—翼琴", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种小型便携式拨弦键盘乐器，形似楔形钢琴，属于古钢琴的一种。", "aliases": ["斯皮内特", "spinet"]}
+{"name": "木笛", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种圆锥形木制竖吹管乐器，有多个指孔，常见于室内乐和音乐教学。", "aliases": ["竖笛", "recorder"]}
+{"name": "蝾螈", "category": "动物", "coarse_category": "动植物", "definition": "两栖有尾目动物，外形似蜥蜴但皮肤裸露湿润，肢体可再生。", "aliases": []}
+{"name": "刺猬鱼", "category": "动物", "coarse_category": "动植物", "definition": "淡水热带鱼，受惊时膨胀成球状全身竖起硬刺，又称气球鱼。", "aliases": ["气球鱼", "炮弹鱼"]}
+{"name": "大猩猩", "category": "动物", "coarse_category": "动植物", "definition": "灵长类中体型最大的猿，无尾，上肢粗壮，能用简单工具，栖息于非洲丛林。", "aliases": []}
+{"name": "鸬鹚", "category": "动物", "coarse_category": "动植物", "definition": "善潜水捕鱼的大型水鸟，渔民常驯养其在颈项绑绳后捕鱼。", "aliases": ["鱼鹰"]}
+{"name": "蜜袋鼯", "category": "动物", "coarse_category": "动植物", "definition": "小型有袋类动物，前后肢间有皮膜可滑翔，夜行性，常作宠物饲养。", "aliases": ["飞鼠"]}
+{"name": "毛毛虫", "category": "动物", "coarse_category": "动植物", "definition": "鳞翅目昆虫的幼虫阶段，多足多毛，以植物叶片为食。", "aliases": []}
+{"name": "黄鼠狼", "category": "动物", "coarse_category": "动植物", "definition": "鼬科小型食肉动物，黄褐色皮毛，肛门腺能喷射臭液御敌。", "aliases": ["黄鼬"]}
+{"name": "水牛", "category": "动物", "coarse_category": "动植物", "definition": "大型偶蹄家畜，喜泡在水中降温，传统农业中重要的耕作力量。", "aliases": []}
+{"name": "骡子", "category": "动物", "coarse_category": "动植物", "definition": "公驴与母马杂交产生的家畜，力大耐久但不能繁殖后代。", "aliases": []}
+{"name": "猫头鹰鱼", "category": "动物", "coarse_category": "动植物", "definition": "此处指鸮形目以外的角鸮，面盘似猫，夜间捕鼠。", "aliases": ["鸮"]}
+{"name": "搓澡巾", "category": "家居用品", "coarse_category": "日常用品", "definition": "粗糙质地的条状或巾状织物，沐浴时用来搓去皮肤上的污垢。", "aliases": ["浴擦", "洗澡巾"]}
+{"name": "火盆", "category": "家居用品", "coarse_category": "日常用品", "definition": "置于地面、内烧炭火以取暖或烘物的圆形浅盆。", "aliases": []}
+{"name": "食盒", "category": "家居用品", "coarse_category": "日常用品", "definition": "多层叠放的漆木盒子，用于外出时携带饭菜点心。", "aliases": ["提盒"]}
+{"name": "枕套", "category": "家居用品", "coarse_category": "日常用品", "definition": "套在枕芯外面、便于拆洗的织物罩子。", "aliases": []}
+{"name": "褡裢", "category": "家居用品", "coarse_category": "日常用品", "definition": "中间开口、两端可装物品的长条形布袋，搭在肩上或腰间便于携带零散物件。", "aliases": []}
+{"name": "秤杆", "category": "家居用品", "coarse_category": "日常用品", "definition": "带有刻度和准星的细长杆，配合秤砣和秤盘用来称量物品重量。", "aliases": ["杆秤"]}
+{"name": "账簿", "category": "家居用品", "coarse_category": "日常用品", "definition": "装订成册、用于逐笔记录收支或借贷信息的本子。", "aliases": []}
+{"name": "醒木", "category": "家居用品", "coarse_category": "日常用品", "definition": "说书人或堂审官员拍击桌面以引起注意的小木块。", "aliases": []}
+{"name": "药柜", "category": "家居用品", "coarse_category": "日常用品", "definition": "设有许多小抽屉、专门存放中药材的木制柜子。", "aliases": ["百子柜"]}
+{"name": "扬琴锤", "category": "乐器", "coarse_category": "文体娱乐", "definition": "竹制细杆小槌，用来敲击一种梯形弦鸣乐器的弦面使其振动发声。", "aliases": ["琴竹", "竹键"]}
+{"name": "康加鼓", "category": "乐器", "coarse_category": "文体娱乐", "definition": "一种高而窄的单皮手拍桶形鼓，通常成对使用，用手掌和手指击打出复杂节奏。", "aliases": ["刚加鼓"]}
+{"name": "排笛", "category": "乐器", "coarse_category": "文体娱乐", "definition": "将多根长短不等的管子并排粘合一端吹奏的气鸣乐器，每根管发一个固定音高。", "aliases": ["潘笛", "牧神笛"]}
+{"name": "镲", "category": "乐器", "coarse_category": "文体娱乐", "definition": "两片圆形金属板互击或单片配槌击奏的打击乐器，声音激烈辉煌。", "aliases": ["铙钹", "水镲"]}
+{"name": "犀牛", "category": "动物", "coarse_category": "动植物", "definition": "大型奇蹄类哺乳动物，鼻端长有一至两根角质角，皮厚且重。", "aliases": ["白犀牛", "黑犀"]}
+{"name": "海星", "category": "动物", "coarse_category": "动植物", "definition": "通常具五个腕足的棘皮动物，生活在海洋底部，再生能力强。", "aliases": []}
+{"name": "蟒蛇", "category": "动物", "coarse_category": "动植物", "definition": "大型无毒蛇类，通过缠绕猎物使其窒息来捕食，如网纹蟒和缅甸蟒。", "aliases": ["巨蟒", "网纹蟒"]}
+{"name": "狐猴", "category": "动物", "coarse_category": "动植物", "definition": "原产于马达加斯加的灵长类动物，种类多样，部分为夜行性。", "aliases": []}
+{"name": "鸸鹋", "category": "动物", "coarse_category": "动植物", "definition": "原产于澳大利亚的大型不会飞的鸟类，仅次于鸵鸟的世界第二大鸟。", "aliases": ["澳洲鸵鸟"]}
+{"name": "海狮", "category": "动物", "coarse_category": "动植物", "definition": "鳍足类海洋哺乳动物，有外露耳廓，擅长岸边和水中灵活移动。", "aliases": []}
+{"name": "驯鹿", "category": "动物", "coarse_category": "动植物", "definition": "生活在北极和亚寒带森林的鹿科动物，雌雄均长角，曾被人类驯化。", "aliases": ["角鹿"]}

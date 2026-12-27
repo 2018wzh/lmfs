@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有一物，早晨四条腿走路，中午两条腿走路，傍晚三条腿走路，它是什么？\n只输出最简答案。","target":"人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园小路上有一串脚印，向前走却永远踩不到自己的脚印，这是为什么？\n只输出最简答案。","target":"倒着走","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里种了一排花，每天浇两次水却越长越矮，为什么？\n只输出最简答案。","target":"剪枝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有个东西，你越靠近它越小，它是什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的池塘里，荷叶上站着什么，下雨时反而不会湿？\n只输出最简答案。","target":"伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里的钟表停了，园丁却仍知道时间，靠什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有一物，白天睡觉晚上工作，不喝水也不吃饭，是什么？\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的篱笆上有一物，风吹它不动，人碰它就响，是什么？\n只输出最简答案。","target":"门铃","meta":{"family":"synthetic"}}

@@ -1,0 +1,22 @@
+{
+  "tag": "p0",
+  "count": 2400,
+  "sha256": "f9374ae9b20fe7fba821c0d6ad30adeabd014c210a6b3203044f108af98dd70b",
+  "input_sha256": "f8e17a24beb3d9bf6c817804d424a91be549ccaa4c8709c28f9b06e6467deadd",
+  "kinds": {
+    "poem": 1750,
+    "arc": 100,
+    "riddle": 80,
+    "object": 50,
+    "code": 100,
+    "picture": 100,
+    "math": 110,
+    "cast": 110
+  },
+  "modes": {
+    "context": 1590,
+    "recall": 160
+  },
+  "changed_targets": 1173,
+  "training_groups": 228
+}

@@ -1,0 +1,230 @@
+{"id": "v5_math_f3848a1b321391834ce7", "code": "x = 180 - 65 - 71\nresult = x"}
+{"id": "v5_math_3388ee7541c916c184ca", "code": "x = 180 - 42 - 35\nresult = x"}
+{"id": "v5_math_c7658c0e9047b1a965f0", "code": "a = 41\nb = 76\nresult = a + b"}
+{"id": "v5_math_38998fb7c1ee2009673c", "code": "x = 180 - 56 - 71\nresult = x"}
+{"id": "v5_math_48c2cb9402a690f92bd6", "code": "x = 180 - 51 - 35\nresult = x"}
+{"id": "v5_math_34e371fa5d4a60f10c15", "code": "# The triangle is isosceles (two marked sides are equal)\n# Base angles of an isosceles triangle are equal\nbase_angle = 65\n\n# Sum of angles in a triangle = 180\n# x + 65 + 65 = 180\nx = 180 - 2 * base_angle\nprint(x)  # 50"}
+{"id": "v5_math_2250d013b950e4f55b83", "code": "x = (180 - 104) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_cd139fe531a8505373fa", "code": "x = (180 - 42) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_58b829b3e39bc531ae69", "code": "x = 180 - 66 - 49\nresult = x\nprint(result)"}
+{"id": "v5_math_82b4b314a4e1b3abfc71", "code": "x = 180 - 40 - 42\nresult = x"}
+{"id": "v5_math_f898449777d6276079e4", "code": "x = 180 - 44 - 71\nresult = x"}
+{"id": "v5_math_7b5a2103435923eba41f", "code": "x = (180 - 84) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_8f5210b198ad11cff4cd", "code": "x = 180 - 54 - 74\nprint(x)"}
+{"id": "v5_math_a71d2235a16fa73d4c2a", "code": "x = 180 - 70 - 65\nresult = x"}
+{"id": "v5_math_343e687cb70ca7aede95", "code": "x = 180 - 46 - 67\nresult = x"}
+{"id": "v5_math_b54c722fcd6a6fe099b3", "code": "# The triangle is isosceles (two marked sides are equal)\n# Base angles are equal: both are 54°\n# Sum of angles in a triangle = 180°\nbase_angle = 54\nx = 180 - 2 * base_angle\nresult = x"}
+{"id": "v5_math_f08366be58f7ba12ad7a", "code": "x = 180 - 70 - 64\nresult = x"}
+{"id": "v5_math_5f22574aefe9ea8888a6", "code": "x = 180 - 57 - 52\nresult = x\nprint(result)"}
+{"id": "v5_math_d2218d4fce0f8733df72", "code": "x = 56 + 49\nresult = x\nprint(result)"}
+{"id": "v5_math_6680178d35c6e8a6d5b2", "code": "# Exterior angle theorem: the exterior angle of a triangle\n# equals the sum of the two non-adjacent (remote) interior angles.\nx = 60 + 68\nresult = x"}
+{"id": "v5_math_8038cba0e0cabe9f4335", "code": "# Exterior angle theorem: the exterior angle of a triangle\n# equals the sum of the two non-adjacent (remote) interior angles.\n# Remote interior angles are 60° and 55°.\nx = 60 + 55\nresult = x"}
+{"id": "v5_math_5c52674671002ba461a6", "code": "x = 180 - 60 - 62\nresult = x\nprint(result)"}
+{"id": "v5_math_0c284481d90e91a302ae", "code": "x = 180 - 65 - 54\nresult = x"}
+{"id": "v5_math_5e6c96fb72ac005ad6f4", "code": "x = (180 - 78) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_cf24984d0a572c1d74a1", "code": "x = 180 - 53 - 54\nresult = x"}
+{"id": "v5_math_56a2e8934cd82f191479", "code": "# Exterior angle theorem: the exterior angle of a triangle\n# equals the sum of the two non-adjacent (remote) interior angles.\nx = 50 + 58\nresult = x"}
+{"id": "v5_math_dec79fbd19d28f45c877", "code": "x = 180 - 66 - 46\nresult = x"}
+{"id": "v5_math_3b90e9bbcd16b2e6cdbb", "code": "x = 180 - 63 - 47\nresult = x\nprint(result)"}
+{"id": "v5_math_9eb60d2f32dc08454f1d", "code": "x = 51 + 48\nresult = x"}
+{"id": "v5_math_77f48fdf244a804bdc20", "code": "# Exterior angle theorem: the exterior angle of a triangle\n# equals the sum of the two non-adjacent (remote) interior angles.\nx = 50 + 65\nresult = x"}
+{"id": "v5_math_304986bb9a16630b082d", "code": "x = (180 - 58) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_a9703e8551c321cd6c5f", "code": "x = 180 - 57 - 34\nresult = x"}
+{"id": "v5_math_8d8b5e43637dcc75ad38", "code": "x = (180 - 48) / 2\nresult = x"}
+{"id": "v5_math_738b8ef3cb8fca1eaac5", "code": "x = 180 - 62 - 63\nprint(x)"}
+{"id": "v5_math_2ea6d05d75f981d7f176", "code": "x = (180 - 86) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_42d90a2c38cc57be06cc", "code": "x = 180 - 42 - 58\nresult = x"}
+{"id": "v5_math_6c1d3e1c31da03b6c7b5", "code": "x = 180 - 42 - 63\nresult = x"}
+{"id": "v5_math_3b1c082775796fd441de", "code": "x = 180 - 46 - 70\nresult = x\nprint(result)"}
+{"id": "v5_math_ccfce93671e94e3820e3", "code": "x = 180 - 37 - 38\nresult = x"}
+{"id": "v5_math_0b04ede95b9b097a07a8", "code": "x = 180 - 45 - 49\nresult = x"}
+{"id": "v5_math_8f71b2291c79e99315a9", "code": "x = (180 - 54) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_c45b3f2e8b0ae0603036", "code": "# Exterior angle theorem: the exterior angle of a triangle\n# equals the sum of the two non-adjacent (remote) interior angles.\nx = 80 + 45\nresult = x"}
+{"id": "v5_math_937ec42c212a2dc51b6b", "code": "x = 180 - 53 - 70\nresult = x\nprint(result)"}
+{"id": "v5_math_a899f75f8440b475b5ea", "code": "x = (180 - 44) / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_4562bcea3e739a206b4b", "code": "x = 90 - 30\nresult = x"}
+{"id": "v5_math_5fdeb687fa5fcabb0e8b", "code": "x = 180 - 42\nresult = x\nprint(result)"}
+{"id": "v5_math_1991b982766a500fcc85", "code": "# Two parallel lines crossed by a transversal.\n# The angle 73° and angle x° are alternate interior angles.\n# Alternate interior angles are equal when lines are parallel.\nx = 73\nresult = x\nprint(result)"}
+{"id": "v5_math_47a943b0d12140ec0a0e", "code": "# The angle 125° and angle x° are alternate interior angles\n# formed by a transversal crossing two parallel lines.\n# Alternate interior angles are equal.\nresult = 125"}
+{"id": "v5_math_836863c746a5510d302b", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The 110° angle and the x° angle are same-side interior angles.\n# Same-side interior angles between parallel lines are supplementary.\nx = 180 - 110\nresult = x"}
+{"id": "v5_math_3c72c0d45eaf33e0a9d9", "code": "x = 90 - 57\nresult = x\nprint(result)"}
+{"id": "v5_math_95671d9ed3d0651cea26", "code": "# The angle marked 115° and the angle marked x° are alternate interior angles\n# formed by a transversal crossing two parallel lines.\n# Alternate interior angles are equal.\nresult = 115\nprint(result)"}
+{"id": "v5_math_8faf2213f05e854bc3aa", "code": "x = 180 - 90\nresult = x\nprint(result)"}
+{"id": "v5_math_46c4898d18aae39459d6", "code": "result = 180 - 67"}
+{"id": "v5_math_8bc68f028afaacb8ff97", "code": "x = 90 - 28\nresult = x\nprint(result)"}
+{"id": "v5_math_383187aa5e2a45bf06f2", "code": "result = 180 - 87"}
+{"id": "v5_math_79e200316e3ac58496dc", "code": "# Two parallel lines crossed by a transversal.\n# The 84° angle and x° are alternate interior angles.\n# Alternate interior angles are equal when lines are parallel.\nx = 84\nresult = x"}
+{"id": "v5_math_2c7272d50f696f51c4ae", "code": "x = 90 - 38\nresult = x"}
+{"id": "v5_math_89c58fe9838ff0d835ee", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The 69° angle and the x° angle are same-side interior angles.\n# Same-side interior angles are supplementary (sum to 180°).\nx = 180 - 69\nresult = x"}
+{"id": "v5_math_840afb32de3d7ad75ebe", "code": "result = 180 - 107"}
+{"id": "v5_math_c2a889713aa62162ed38", "code": "# Two parallel lines crossed by a transversal.\n# The angle marked 67° and the angle marked x° are alternate interior angles.\n# Alternate interior angles are equal when lines are parallel.\nx = 67\nresult = x"}
+{"id": "v5_math_3f6a3686e37f2c0adc4a", "code": "# Two parallel lines crossed by a transversal.\n# The 50° angle and x° are alternate interior angles.\n# Alternate interior angles are equal when lines are parallel.\nresult = 50\nprint(result)"}
+{"id": "v5_math_ae2e2d3270ec4aee70d2", "code": "# The angle marked 112° and the angle marked x° are alternate interior angles.\n# Alternate interior angles are equal when two parallel lines are crossed by a transversal.\n# Therefore, x = 112.\n\nresult = 112"}
+{"id": "v5_math_eb1d953c969c4452e1f1", "code": "x = 90 - 45\nresult = x\nprint(result)"}
+{"id": "v5_math_b8e2ec58390263e42c70", "code": "# The angle marked 119° and the angle marked x° are alternate interior angles.\n# Alternate interior angles are equal when two parallel lines are crossed by a transversal.\n# Therefore, x = 119.\n\nresult = 119"}
+{"id": "v5_math_4143bdf854096c16fcca", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The 77° angle and the x° angle are same-side interior angles.\n# Same-side interior angles are supplementary (sum to 180°).\nx = 180 - 77\nresult = x"}
+{"id": "v5_math_c5fdd718df7b7aec1442", "code": "x = 90 - 27\nresult = x\nprint(result)"}
+{"id": "v5_math_a6df086bed9e0e20a102", "code": "x = 90 - 44\nresult = x\nprint(result)"}
+{"id": "v5_math_1958c495af73bea3df7b", "code": "# The angle 123° and angle x° are alternate interior angles\n# Alternate interior angles are equal when two parallel lines are crossed by a transversal\nresult = 123"}
+{"id": "v5_math_a1e9e4354a985043a94a", "code": "x = 90 - 20\nresult = x\nprint(result)"}
+{"id": "v5_math_97e11cff2fe3f9cfc568", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The angle 128° and angle x° are same-side interior angles (co-interior angles).\n# Same-side interior angles between parallel lines are supplementary (sum to 180°).\n\nx = 180 - 128\nresult = x"}
+{"id": "v5_math_37446a059cc1a96fa1e6", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The 62° angle and the x° angle are same-side interior angles.\n# Same-side interior angles between parallel lines are supplementary.\nx = 180 - 62\nresult = x"}
+{"id": "v5_math_4d587f6c3827f93e3069", "code": "# The two horizontal lines are parallel, cut by a transversal.\n# The 84° angle and the x° angle are same-side interior angles.\n# Same-side interior angles are supplementary (sum to 180°).\nx = 180 - 84\nresult = x"}
+{"id": "v5_math_a6b8f329befa6545465e", "code": "# The blue line is tangent at T, so the radius OT is perpendicular to it (90°).\n# The angle between the tangent and the chord is 74°.\n# Therefore, the angle between the radius OT and the chord is:\nangle_OT_chord = 90 - 74  # 16°\n\n# The triangle formed by the center O and the two endpoints of the chord\n# is isosceles (two sides are radii).\n# The base angles are equal, so the other base angle is also 16°.\nbase_angle = angle_OT_chord\n\n# The central angle x is the third angle of this triangle:\nx = 180 - 2 * base_angle\n\nresult = x"}
+{"id": "v5_math_2842184add71ea29879f", "code": "import math\n\n# Angle between the tangent line and the vertical radius OT is 90 degrees.\n# The angle between the tangent line and the chord is given as 55 degrees.\n# Therefore, the angle between the vertical radius OT and the chord is:\nangle_O = 90 - 55  # 35 degrees\n\n# Let P be the point on the circle where the chord intersects.\n# Triangle OTP is isosceles because OT and OP are both radii of the circle.\n# The base angles of an isosceles triangle are equal.\nangle_P = angle_O  # 35 degrees\n\n# The central angle x is the third angle in triangle OTP.\n# The sum of angles in a triangle is 180 degrees.\nx = 180 - angle_O - angle_P\n\nresult = x"}
+{"id": "v5_math_6380791dccdca3719062", "code": "# The angle between the tangent and the chord is 72°\n# By the tangent-chord angle theorem, this equals the inscribed angle\n# subtending the chord from the opposite arc.\n# The inscribed angle = 72°\n# The central angle subtending the same chord = 2 × inscribed angle\n# But we need to be careful about which arc.\n\n# The tangent-chord angle (72°) equals half the intercepted arc.\n# So the intercepted arc = 2 × 72° = 144°\n# The central angle x subtending the chord corresponds to this arc.\n# Therefore x = 144°\n\nresult = 144"}
+{"id": "v5_math_60657d0d18e3d375d267", "code": "inscribed = 52\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_b01d6c7e602c2c23fd49", "code": "# The blue line is tangent at T, so the radius OT is perpendicular to it.\n# The angle between the tangent and the chord is 70°.\n# The angle between the radius OT and the chord = 90° - 70° = 20°.\n#\n# Triangle OCT is isosceles (OC = OT = radius), so the base angles are equal.\n# Angle OCT = angle OTC = 20°.\n#\n# Central angle x = 180° - 2 * 20° = 140°.\n\nresult = 180 - 2 * (90 - 70)\nprint(result)"}
+{"id": "v5_math_37d9c92e692c787cf945", "code": "# The angle between the tangent line and the radius at the point of tangency is 90°.\n# The angle between the tangent line and the chord is given as 62°.\n# Therefore, the angle between the radius and the chord is:\nangle_between_radius_and_chord = 90 - 62\n\n# The triangle formed by the center O, the point of tangency T, and the other end of the chord\n# is an isosceles triangle (two sides are radii of the circle).\n# The base angles of this isosceles triangle are equal.\n# So, the other base angle is also equal to angle_between_radius_and_chord.\nother_base_angle = angle_between_radius_and_chord\n\n# The sum of angles in a triangle is 180°.\n# The central angle x is the vertex angle of this triangle.\nx = 180 - (angle_between_radius_and_chord + other_base_angle)\n\nresult = x"}
+{"id": "v5_math_355ceb2c9d941bf55fea", "code": "x = 44 * 2\nresult = x\nprint(result)"}
+{"id": "v5_math_7b9c2c98f7fc0072d43f", "code": "# The inscribed angle x is half the central angle that intercepts the same arc.\n# The central angle is given as 102 degrees.\n# Therefore, x = 102 / 2\nresult = 102 / 2\nprint(result)"}
+{"id": "v5_math_9d2c9284f5af55f0097f", "code": "import math\n\n# The angle between the tangent line and the chord is 53 degrees.\n# By the tangent-chord theorem, this angle equals half the central angle\n# subtending the chord.\n# Therefore, x = 2 * 53.\nx = 2 * 53\nresult = x"}
+{"id": "v5_math_a26c02d102ae321c9bf0", "code": "# The blue line is tangent at T, so the radius OT is perpendicular to it (90°).\n# The angle between the tangent and the chord is 66°.\n# Therefore, the angle between the radius OT and the chord is:\nangle_OT_chord = 90 - 66  # 24°\n\n# The triangle formed by O, T, and the other endpoint of the chord is isosceles\n# (OT and the other radius are both equal to the circle's radius).\n# So the base angles are equal:\nangle_chord_radius = angle_OT_chord  # 24°\n\n# The central angle x is the third angle of this triangle:\nx = 180 - angle_OT_chord - angle_chord_radius  # 180 - 24 - 24 = 132\n\nresult = x"}
+{"id": "v5_math_11c8ce249274656b1add", "code": "# Tangent-chord angle = 63°\n# Tangent-chord angle = half the intercepted arc\n# Intercepted arc = 2 * 63 = 126°\n# Central angle x = intercepted arc = 126°\nresult = 2 * 63"}
+{"id": "v5_math_37f4f9247f4925e60b0f", "code": "inscribed_angle = 33\nx = 2 * inscribed_angle\nresult = x\nprint(result)"}
+{"id": "v5_math_4304ef691d7ad3736946", "code": "central_angle = 74\nx = central_angle / 2\nresult = x"}
+{"id": "v5_math_9f055e1a2571a67ca9c5", "code": "import math\n\n# The blue line is tangent at T, so the radius OT is perpendicular to it.\n# The angle between the tangent and the chord is 43 degrees.\n# Therefore, the angle between the radius OT and the chord is 90 - 43 = 47 degrees.\nangle_radius_chord = 90 - 43\n\n# The triangle formed by the center O and the two endpoints of the chord\n# is isosceles (two sides are radii).\n# The base angles of this isosceles triangle are equal.\n# So, the other base angle is also 47 degrees.\nbase_angle = angle_radius_chord\n\n# The central angle x is the vertex angle of this triangle.\n# The sum of angles in a triangle is 180 degrees.\nx = 180 - 2 * base_angle\n\nresult = x\nprint(result)"}
+{"id": "v5_math_a2f6efb7e7e401ed170d", "code": "inscribed = 34\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_8db38c7571ff3ea2d818", "code": "central_angle = 60\nx = central_angle / 2\nresult = x"}
+{"id": "v5_math_e911a06942867b34975a", "code": "import math\n\n# Angle between tangent and chord = 33 degrees\n# By tangent-chord theorem, inscribed angle = 33 degrees\n# Central angle = 2 * inscribed angle\ninscribed_angle = 33\nx = 2 * inscribed_angle\nresult = x"}
+{"id": "v5_math_76d02aa0ed605d799d62", "code": "inscribed_angle = 28\nx = 2 * inscribed_angle\nresult = x"}
+{"id": "v5_math_24b370944e11acdeb63b", "code": "inscribed_angle = 40\nx = 2 * inscribed_angle\nresult = x"}
+{"id": "v5_math_0ea6519f8ea362ddeb03", "code": "x = 30 * 2\nresult = x"}
+{"id": "v5_math_8caa8f64c7a1f4dca401", "code": "x = 98 / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_46dc31917c287c8bcd89", "code": "inscribed_angle = 60\nx = 2 * inscribed_angle\nresult = x\nprint(result)"}
+{"id": "v5_math_42e499564c3a47525314", "code": "inscribed = 53\nx = 2 * inscribed\nresult = x\nprint(result)"}
+{"id": "v5_math_9822d413bad75fb1c2b3", "code": "inscribed = 46\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_c2e35e49837652bd3bce", "code": "inscribed_angle = 26\nx = 2 * inscribed_angle\nresult = x"}
+{"id": "v5_math_182893c9609643ee31bf", "code": "x = 118 / 2\nprint(x)"}
+{"id": "v5_math_dc5809d2154d7ee22caf", "code": "from math import isclose\n\n# The angle between the tangent and the chord is 59°.\n# By the tangent-chord theorem, this equals the inscribed angle\n# subtending the chord from the opposite arc.\n# The central angle x subtending the same chord is twice the inscribed angle.\nx = 2 * 59\n\n# Verify: the triangle formed by the two radii and the chord is isosceles,\n# so the base angles are (180 - x) / 2 = (180 - 118) / 2 = 31°.\n# The angle between the radius (perpendicular to tangent) and the chord\n# should be 90 - 59 = 31°. ✓\nassert isclose((180 - x) / 2, 90 - 59)\n\nresult = x"}
+{"id": "v5_math_6c54680a7ab7d91e9c3e", "code": "x = 61 * 2\nresult = x\nprint(result)"}
+{"id": "v5_math_9d0635a5a37401109bb5", "code": "central_angle = 90\nx = central_angle / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_6d56993386879120fb95", "code": "import math\n\n# The blue line is tangent at T, so the radius OT is perpendicular to it.\n# The angle between the tangent and the chord is 60 degrees.\n# The angle between the radius OT and the chord is therefore 90 - 60 = 30 degrees.\n# The triangle formed by the center O and the two endpoints of the chord is isosceles\n# (two sides are radii).\n# The base angles of this isosceles triangle are both 30 degrees.\n# The central angle x is the vertex angle: x = 180 - 30 - 30 = 120 degrees.\n\nresult = 180 - 2 * (90 - 60)\nprint(result)"}
+{"id": "v5_math_47e149d242231b31391b", "code": "x = 94 / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_1dbfa8ed313fc230f39e", "code": "x = 58 / 2\nprint(x)"}
+{"id": "v5_math_bc0ab792bdfd0b835db9", "code": "inscribed = 57\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_91b74d190420ae12cbdd", "code": "central_angle = 124\nx = central_angle / 2\nresult = x"}
+{"id": "v5_math_3176cfe6affa110e05dc", "code": "from math import isclose\n\n# The blue line is tangent at T, so the radius OT is perpendicular to it.\n# The angle between the tangent and the chord is 64 degrees.\n# Therefore, the angle between the radius OT and the chord is 90 - 64 = 26 degrees.\nangle_between_radius_and_chord = 90 - 64\n\n# The triangle formed by the center O and the two endpoints of the chord\n# is isosceles, since two of its sides are radii of the circle.\n# The base angles of this isosceles triangle are equal.\n# So, the other base angle is also 26 degrees.\nother_base_angle = angle_between_radius_and_chord\n\n# The sum of angles in a triangle is 180 degrees.\n# The central angle x is the vertex angle of this triangle.\nx = 180 - angle_between_radius_and_chord - other_base_angle\n\nresult = x"}
+{"id": "v5_math_07e59a80676fdd702767", "code": "inscribed = 62\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_e49dfaecd038070bbc90", "code": "inscribed_angle = 55\nx = 2 * inscribed_angle\nresult = x\nprint(result)"}
+{"id": "v5_math_c4e1525e2b2684e31cda", "code": "x = 2 * 63\nresult = x\nprint(result)"}
+{"id": "v5_math_a3c92b13ed0ca6f8deb6", "code": "inscribed = 58\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_6cf1c02f9010f96ec811", "code": "x = 86 / 2\nresult = x\nprint(result)"}
+{"id": "v5_math_ee0dc1500ee80d9ecccc", "code": "inscribed = 38\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_78608a3b176ab6c46fe2", "code": "inscribed = 59\nx = 2 * inscribed\nresult = x"}
+{"id": "v5_math_471a29649f8d034b88fa", "code": "# The central angle is 54 degrees.\n# The inscribed angle x intercepting the same arc is half the central angle.\ncentral_angle = 54\nx = central_angle / 2\nresult = x"}
+{"id": "v5_math_2d9c044ed72c441757de", "code": "import math\n\n# The angle between the tangent line and the chord is 44 degrees.\n# By the tangent-chord theorem (or alternate segment theorem),\n# the angle between the tangent and the chord equals the inscribed angle\n# in the alternate segment.\n#\n# Let the inscribed angle be 44 degrees.\n# The central angle subtending the same chord is twice the inscribed angle.\n# x = 2 * 44\n\nresult = 2 * 44\nprint(result)"}
+{"id": "v5_math_91677bc257c2e65cecea", "code": "# Inscribed angle theorem: the inscribed angle is half the central angle\n# subtending the same arc.\ncentral_angle = 96\nx = central_angle / 2\nresult = x"}
+{"id": "v5_math_395936062c79a6912534", "code": "# Count the boundary edges of the blue shape\n# Top row: 3 cells -> top edges = 3\n# Middle row: 3 cells -> top edges covered by top row, bottom edges: 1 exposed (left cell)\n# Bottom row: 2 cells -> top edges: 2 exposed (middle and right cells), bottom edges = 2\n\n# Vertical edges:\n# Left side: 2 edges (top and middle rows of left column)\n# Right side: 3 edges (all three rows of right column)\n# Internal step: 1 edge (between bottom-left empty and bottom-middle filled)\n\ntop = 3\nbottom = 1 + 2  # middle row left cell + bottom row both cells\nleft = 2\nright = 3\nstep = 1\n\nresult = top + bottom + left + right + step"}
+{"id": "v5_math_82094340fbb88e79cf87", "code": "# Count the unit segments along the blue boundary\n# Top: 1\n# Right side going down: 1 + 1 + 1 + 1 = 4\n# Bottom: 2\n# Left side going up: 1 + 1 + 1 = 3\n# Step left: 1\n# Step up: 1\n# Step right: 1\n# Step up: 1\nperimeter = 1 + 4 + 2 + 3 + 1 + 1 + 1 + 1\nresult = perimeter"}
+{"id": "v5_math_ac089cb5555110af377e", "code": "# Count the unit squares in the blue figure\n# Row 1 (top): 1 square\n# Row 2: 4 squares\n# Row 3: 4 squares\n# Total: 1 + 4 + 4 = 9\n\nresult = 1 + 4 + 4"}
+{"id": "v5_math_049b3b005f3d9f502924", "code": "# Count the unit squares in the blue figure\n# Row 1 (top): 1 square\n# Row 2: 2 squares\n# Row 3: 3 squares\n# Row 4: 2 squares\n# Total\nresult = 1 + 2 + 3 + 2\nprint(result)"}
+{"id": "v5_math_d0515ebf19f6ae8acdc3", "code": "# The blue figure consists of:\n# - A large rectangle: 3 columns wide × 4 rows tall = 12 unit squares\n# - A protrusion at the bottom: 1 column wide × 1 row tall = 1 unit square\n# - A hole (white square) inside: 1 × 1 = 1 unit square\n\nrectangle_area = 3 * 4  # 12\nprotrusion_area = 1 * 1  # 1\nhole_area = 1 * 1  # 1\n\nresult = rectangle_area + protrusion_area - hole_area\nprint(result)"}
+{"id": "v5_math_28bcbe622f811cd5019c", "code": "# Count the unit segments forming the perimeter of the blue shape\n# by walking along the boundary of the filled cells.\n\nfilled = {\n    (1, 0),  # (col, row) top protrusion\n    (0, 1), (1, 1), (2, 1), (3, 1), (4, 1),\n    (1, 2), (2, 2), (3, 2),\n    (3, 3),\n}\n\n# For each filled cell, each of its 4 edges contributes 1 to the\n# perimeter if the neighbouring cell is NOT filled.\nperimeter = 0\nfor (c, r) in filled:\n    for dc, dr in [(1, 0), (-1, 0), (0, 1), (0, -1)]:\n        if (c + dc, r + dr) not in filled:\n            perimeter += 1\n\nresult = perimeter"}
+{"id": "v5_math_47c8cd19611a06706afc", "code": "# Count the filled unit squares row by row (top to bottom)\nrow1 = 2  # top row: 2 squares\nrow2 = 2  # second row: 2 squares\nrow3 = 3  # third row: 3 squares\nrow4 = 1  # bottom row: 1 square\n\nresult = row1 + row2 + row3 + row4"}
+{"id": "v5_math_bd07be1eb968d6a7e3cb", "code": "# Identify the cells that make up the blue shape (row, col) from top-left\ncells = [\n    (0, 0), (1, 0),\n    (2, 0), (2, 1),\n    (3, 1), (3, 2),\n    (4, 2)\n]\n\n# Count exposed edges (edges not shared between two cells)\n# Horizontal edges: top and bottom of each cell\n# Vertical edges: left and right of each cell\nperimeter = 0\nfor r, c in cells:\n    # Top edge\n    if (r - 1, c) not in cells:\n        perimeter += 1\n    # Bottom edge\n    if (r + 1, c) not in cells:\n        perimeter += 1\n    # Left edge\n    if (r, c - 1) not in cells:\n        perimeter += 1\n    # Right edge\n    if (r, c + 1) not in cells:\n        perimeter += 1\n\nresult = perimeter"}
+{"id": "v5_math_1d4058cc45188845b7bc", "code": "# The blue figure is a rectangle of width 4 and height 3, minus a 1x1 square at the bottom-right corner.\n# Area of the full rectangle:\nfull_rect_area = 4 * 3\n# Area of the missing square:\nmissing_square_area = 1 * 1\n# Total area:\nresult = full_rect_area - missing_square_area\nprint(result)"}
+{"id": "v5_math_1825b29ae211af2818e7", "code": "# Count the filled unit squares row by row\nrow1 = 4  # top row: 4 squares\nrow2 = 4  # second row: 4 squares\nrow3 = 2  # third row: 2 squares (right side only)\nrow4 = 1  # fourth row: 1 square\n\nresult = row1 + row2 + row3 + row4"}
+{"id": "v5_math_cfe17bb0b4f1b84e365a", "code": "# Count the filled unit squares row by row from the image.\n# Row 1 (top of figure): 3 squares\nrow1 = 3\n# Row 2: 4 squares\nrow2 = 4\n# Row 3: 2 squares\nrow3 = 2\nresult = row1 + row2 + row3"}
+{"id": "v5_math_e9a944fac17fcd074134", "code": "# Count the filled unit squares row by row (top to bottom)\nrow_counts = [0, 0, 3, 5, 3]\nresult = sum(row_counts)"}
+{"id": "v5_math_9bfca000beb6715ba176", "code": "# Count the blue squares row by row from the image\n# Row 1 (top): 3 squares\n# Row 2: 3 squares\n# Row 3: 2 squares\n# Row 4: 3 squares\n# Row 5: 1 square\n# Row 6 (bottom): 1 square\nresult = 3 + 3 + 2 + 3 + 1 + 1"}
+{"id": "v5_math_e7fb7b627946eb552606", "code": "# Count the filled blue squares from the diagram\n# Row 1 (top): 2 squares\n# Row 2: 3 squares\n# Row 3: 2 squares (one is a hole/white square)\n# Row 4 (bottom): 2 squares\nfilled = 2 + 3 + 2 + 2\nresult = filled"}
+{"id": "v5_math_6e81503db5224222c414", "code": "# Count the unit squares in the blue figure\n# From the image, the blue figure consists of:\n# - 1 square at top (row 2, col 5)\n# - 2 squares in row 3 (cols 4, 5)\n# - 2 squares in row 4 (cols 4, 5)\n# - 2 squares in row 5 (cols 5, 6)\n# Total = 1 + 2 + 2 + 2 = 7\n\nresult = 7"}
+{"id": "v5_math_b99ed8a91ab1173a0a41", "code": "# Count the perimeter segments by tracing the boundary\n# Horizontal segments:\n# Top edges: 1 (col1) + 2 (col5-6) = 3\n# Step edges: 1 (col1) + 1 (col5) + 1 (col6) = 3\n# Bottom edges: 2 (col3-4) + 2 (col4-5) = 4\n# Total horizontal = 3 + 3 + 4 = 10\n\n# Vertical segments:\n# Left edges: 2 (col1) + 1 (col3) + 2 (col4) = 5\n# Right edges: 1 (col1) + 1 (col6) + 2 (col5) + 1 (col3) = 5\n# Total vertical = 5 + 5 = 10\n\n# Perimeter = 10 + 10 = 20\nresult = 20"}
+{"id": "v5_math_d60ae0032656601a91cf", "code": "# Count the unit squares in the blue figure\n# Row 1 (top): 2 squares\n# Row 2: 4 squares\n# Row 3: 2 squares\narea = 2 + 4 + 2\nresult = area"}
+{"id": "v5_math_0b7c35cf6b69032974f4", "code": "# Count the filled unit squares row by row (top to bottom)\nrow1 = 4  # top row of the T-shape\nrow2 = 4  # second row of the T-shape\nrow3 = 2  # stem, left 2 columns\nrow4 = 1  # stem, left 1 column (right side is cut out)\nrow5 = 2  # stem, left 2 columns\nrow6 = 0  # empty\n\narea = row1 + row2 + row3 + row4 + row5 + row6\nresult = area"}
+{"id": "v5_math_3fc23b1323af636adea9", "code": "# Count the unit squares in the blue figure\n# Row 1 (top): 1 square\n# Row 2: 3 squares\n# Row 3: 2 squares\n# Row 4 (bottom): 1 square\nresult = 1 + 3 + 2 + 1"}
+{"id": "v5_math_ed2bc6538589e37e82ed", "code": "# Count unit segments along the blue boundary by tracing the shape.\n# Horizontal segments:\n#   top edge of row 1: 2\n#   top edge of row 2 (left protrusion): 1\n#   bottom edge of row 2 (left protrusion): 1\n#   bottom edge of row 3 (right protrusion): 1\n#   bottom edge of row 4: 3\n# Total horizontal = 2 + 1 + 1 + 1 + 3 = 8\nh = 8\n\n# Vertical segments:\n#   left side of row 1: 1\n#   left side of row 2: 1\n#   left side of row 3: 1\n#   left side of row 4: 1\n#   right side of row 1: 1\n#   right side of row 2: 1\n#   right side of row 3: 1\n#   right side of row 4: 1\n# Total vertical = 8\nv = 8\n\nresult = h + v"}
+{"id": "v5_math_ecb76609884ad547d8f7", "code": "# Count the filled unit squares row by row from the diagram.\n# Row 1 (top):    4 squares\n# Row 2:          3 squares\n# Row 3:          4 squares\n# Row 4 (bottom): 2 squares\nresult = 4 + 3 + 4 + 2"}
+{"id": "v5_math_1a3888e03368c5eeee61", "code": "# Count the filled unit squares row by row (top to bottom)\nrow1 = 1  # single square at column 3\nrow2 = 3  # squares at columns 1, 2, 3\nrow3 = 5  # squares at columns 1, 2, 3, 4, 5\nrow4 = 3  # squares at columns 1, 2, 3\n\nresult = row1 + row2 + row3 + row4"}
+{"id": "v5_math_f900afebf792a17bbbdd", "code": "# Count the perimeter segments by tracing the blue outline\n# Top edge: 2 units (columns 0-1)\n# Right side going down: 1 unit (column 1, row 0)\n# Step right: 1 unit (row 1, column 1-2)\n# Right side of column 2: 2 units (rows 1-2)\n# Step left: 1 unit (row 3, column 2)\n# Right side of column 1: 1 unit (row 3)\n# Bottom edge: 2 units (columns 0-1)\n# Left side: 4 units (rows 0-3)\n\nperimeter = 2 + 1 + 1 + 2 + 1 + 1 + 2 + 4\nresult = perimeter"}
+{"id": "v5_math_b60035c8517037bd0be0", "code": "# Count the blue squares row by row from top to bottom\n# Row 1: 3 squares\n# Row 2: 3 squares\n# Row 3: 3 squares\n# Row 4: 1 square\n# Row 5: 2 squares\n# Row 6: 0 squares\n\narea = 3 + 3 + 3 + 1 + 2 + 0\nresult = area"}
+{"id": "v5_math_37e842b29e6ca91bc2e2", "code": "# Grid coordinates (col, row) of filled cells, 0-indexed from top-left\nfilled = {\n    (3, 0),\n    (0, 1), (1, 1), (3, 1), (4, 1),\n    (1, 2), (2, 2), (3, 2), (4, 2),\n    (1, 3), (2, 3), (4, 3),\n}\n\n# Perimeter = count of cell edges not shared with another filled cell\nperimeter = 0\nfor (c, r) in filled:\n    for dc, dr in [(-1, 0), (1, 0), (0, -1), (0, 1)]:\n        if (c + dc, r + dr) not in filled:\n            perimeter += 1\n\nresult = perimeter"}
+{"id": "v5_math_7019f2c7d8723202cc37", "code": "large_area = 18 * 15\nsmall_area = 5 * 12\nresult = large_area - small_area"}
+{"id": "v5_math_c056e225dec4b3548f21", "code": "large_area = 20 * 12\nsmall_area = 6 * 7\nresult = large_area - small_area"}
+{"id": "v5_math_abc951a4361d519fd84c", "code": "large_area = 10 * 17\nsmall_area = 3 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_b20ccc6e843433ddf258", "code": "large_area = 21 * 10\nsmall_area = 13 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_d6c5a10311d17ceeed20", "code": "large_area = 13 * 9\nsmall_area = 7 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_bb62cd9dea6333a880ad", "code": "large_area = 20 * 16\nsmall_area = 3 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_d11f2daa48d9199198c8", "code": "large_area = 19 * 8\nsmall_area = 3 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_2d443b97538aaf2f5c1c", "code": "large_area = 22 * 10\nsmall_area = 15 * 7\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_645070a5aecb701a8584", "code": "large_area = 16 * 9\nsmall_area = 10 * 6\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_17e618722c09aab14971", "code": "large_area = 17 * 12\nsmall_area = 7 * 9\nresult = large_area - small_area"}
+{"id": "v5_math_bc29da5da18dc2d2f521", "code": "large_area = 19 * 17\nsmall_area = 5 * 12\nresult = large_area - small_area"}
+{"id": "v5_math_f4aae0cd1e020ce04dd2", "code": "large_area = 21 * 15\nsmall_area = 11 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_a5b076bc8780e5aeef72", "code": "large_area = 20 * 11\nsmall_area = 5 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_64c03512bc4afd40d6d5", "code": "large_area = 13 * 10\nsmall_area = 5 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_d1255163bcc284bd872e", "code": "large_area = 18 * 17\nsmall_area = 6 * 11\nresult = large_area - small_area"}
+{"id": "v5_math_57f137fa933078e83d27", "code": "large_area = 11 * 10\nsmall_area = 7 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_e142a84402dff9e02633", "code": "large_area = 21 * 10\nsmall_area = 9 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_61755a13333d7548a051", "code": "large_area = 12 * 13\nsmall_area = 7 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_f510969d71a59542cc11", "code": "large_area = 17 * 10\nsmall_area = 8 * 7\nresult = large_area - small_area"}
+{"id": "v5_math_589c8d693a837e28445b", "code": "large_area = 15 * 9\nsmall_area = 4 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_136d7dc6c05f2edb435c", "code": "large_area = 15 * 9\nsmall_area = 9 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_29837f1eeccece0cb235", "code": "large_area = 13 * 11\nsmall_area = 5 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_89bdc5aa02ca64783c3c", "code": "large_area = 15 * 10\nsmall_area = 12 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_862b8c6ce460efdd333c", "code": "large_area = 14 * 12\nsmall_area = 7 * 8\nresult = large_area - small_area"}
+{"id": "v5_math_9d23022936f80d96ab77", "code": "large_area = 20 * 9\nsmall_area = 9 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_577c8b38486cb534e738", "code": "large_area = 11 * 17\nsmall_area = 7 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_b74783c1230307822cd9", "code": "large_area = 18 * 16\nsmall_area = 6 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_402d040019070aa1d12e", "code": "large_area = 10 * 8\nsmall_area = 6 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_f625034be5bb23ccdc83", "code": "large_area = 13 * 9\nsmall_area = 7 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_848aa81ac3bbcd7623a2", "code": "large_area = 21 * 14\nsmall_area = 13 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_72adb7349d72a9aebf12", "code": "large_area = 13 * 18\nsmall_area = 9 * 7\nresult = large_area - small_area"}
+{"id": "v5_math_4bc4af6ef7c3dd463a87", "code": "large_area = 17 * 16\nsmall_area = 7 * 9\nresult = large_area - small_area"}
+{"id": "v5_math_62fb6f55daf7baca77b1", "code": "large_area = 11 * 17\nsmall_area = 4 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_6f4c7cc05c7f3cb33414", "code": "large_area = 12 * 18\nsmall_area = 4 * 8\nresult = large_area - small_area"}
+{"id": "v5_math_78e06d9306beb7da6d26", "code": "large_area = 22 * 12\nsmall_area = 11 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_24c852282b9563abd81b", "code": "large_area = 12 * 16\nsmall_area = 6 * 13\nresult = large_area - small_area"}
+{"id": "v5_math_707d4cfe326295304516", "code": "large_area = 13 * 8\nsmall_area = 8 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_e980e4cf9b21029e90bb", "code": "large_area = 18 * 12\nsmall_area = 11 * 7\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_6bdfec0c1e9059e40d01", "code": "large_area = 18 * 9\nsmall_area = 13 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_6390e6511e1553606c96", "code": "large_area = 11 * 14\nsmall_area = 5 * 9\nresult = large_area - small_area"}
+{"id": "v5_math_2fabea9ba672cf6a55d4", "code": "large_area = 13 * 8\nsmall_area = 6 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_a1ba7e035de3023043e9", "code": "large_area = 16 * 10\nsmall_area = 4 * 7\nresult = large_area - small_area"}
+{"id": "v5_math_141950bd5416ef5e5d18", "code": "large_area = 13 * 11\nsmall_area = 7 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_66bc574a1cacb485be08", "code": "large_area = 16 * 14\nsmall_area = 7 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_d9d89e59104e41242596", "code": "large_area = 22 * 13\nsmall_area = 17 * 7\nresult = large_area - small_area"}
+{"id": "v5_math_257614d941e2a55b3799", "code": "large_area = 10 * 15\nsmall_area = 6 * 9\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_72aa62c87a6ecca6613c", "code": "large_area = 18 * 16\nsmall_area = 9 * 9\nresult = large_area - small_area"}
+{"id": "v5_math_214e6103d351d2d66d19", "code": "large_area = 21 * 14\nsmall_area = 3 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_75f82a8c0ecfc63cc883", "code": "large_area = 20 * 17\nsmall_area = 10 * 3\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_2c5b9640f595489e28c3", "code": "large_area = 15 * 13\nsmall_area = 12 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_bd4a37f56067e39a4f69", "code": "large_area = 13 * 16\nsmall_area = 3 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_eb9946adf1339d353bf0", "code": "large_area = 18 * 15\nsmall_area = 4 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_fa36f6652276b3ab3f86", "code": "large_area = 17 * 16\nsmall_area = 9 * 9\nresult = large_area - small_area"}
+{"id": "v5_math_2e9e971c98d8746be767", "code": "large_area = 14 * 13\nsmall_area = 4 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_a9b2bb962a20dd79c08b", "code": "large_area = 15 * 13\nsmall_area = 8 * 4\nresult = large_area - small_area"}
+{"id": "v5_math_c7c954d04fb888f34087", "code": "large_area = 22 * 8\nsmall_area = 18 * 3\nresult = large_area - small_area"}
+{"id": "v5_math_a850f9f24d21f2080475", "code": "large_area = 17 * 18\nsmall_area = 6 * 6\nresult = large_area - small_area"}
+{"id": "v5_math_3984e53701fd9dc17dc5", "code": "large_area = 11 * 17\nsmall_area = 4 * 13\nresult = large_area - small_area\nprint(result)"}
+{"id": "v5_math_14f091c85ba1c51bd6d4", "code": "large_area = 22 * 9\nsmall_area = 18 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_b00a9a4a32a9cafa2311", "code": "large_area = 15 * 16\nsmall_area = 10 * 5\nresult = large_area - small_area"}
+{"id": "v5_math_4a4a5460b6698472dc4b", "code": "r = 8\nR = 14\nresult = (R**2 - r**2)"}
+{"id": "v5_math_3d0fe78fa9de1019a1bd", "code": "r = 3\nR = 9\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_efc2a262ce70f8a82447", "code": "r = 4\nR = 13\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_4049d57a217a4b8262f0", "code": "R = 8\nr = 2\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_1075de186c59534042df", "code": "R = 8\nr = 3\nresult = (R**2 - r**2)"}
+{"id": "v5_math_8d5fe6ec1af5ced426a4", "code": "R = 7\nr = 2\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_daab1872d4780e526b17", "code": "R = 8\nr = 5\nresult = R**2 - r**2"}
+{"id": "v5_math_4325d441592c7e4347d6", "code": "R = 13\nr = 3\nresult = R**2 - r**2"}
+{"id": "v5_math_a70bf20c2a3ac8e29b79", "code": "R = 6\nr = 3\nresult = (R**2 - r**2)"}
+{"id": "v5_math_ea4ad538e8ba0f4785ab", "code": "R = 7\nr = 3\nresult = (R**2 - r**2)"}
+{"id": "v5_math_cf85e6d28f519c2b7d3b", "code": "R = 10\nr = 5\nresult = (R**2 - r**2)"}
+{"id": "v5_math_297f28e18fbbc0e9c848", "code": "R = 15\nr = 12\nresult = R**2 - r**2"}
+{"id": "v5_math_475e13d3861022f1e0d0", "code": "r = 8\nR = 13\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_571371898f3e86f1b43a", "code": "R = 10\nr = 2\nresult = R**2 - r**2\nprint(result)"}
+{"id": "v5_math_6fbcef1ba444342e30ac", "code": "r = 9\nR = 12\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_35bd3479b055a0238d83", "code": "R = 10\nr = 7\nresult = (R**2 - r**2)"}
+{"id": "v5_math_aa814ed5c92e83b048ca", "code": "r = 6\nR = 9\nresult = R**2 - r**2\nprint(result)"}
+{"id": "v5_math_c9bb515d9a19e89f0a3c", "code": "R = 14\nr = 7\nresult = R**2 - r**2\nprint(result)"}
+{"id": "v5_math_2149809042508514370c", "code": "R = 15\nr = 7\nresult = R**2 - r**2"}
+{"id": "v5_math_d0dc49173c14eb9c7f3e", "code": "R = 12\nr = 5\nresult = (R**2 - r**2)"}
+{"id": "v5_math_1a988237ca5cd61ffce2", "code": "R = 10\nr = 3\nresult = R**2 - r**2\nprint(result)"}
+{"id": "v5_math_a466283026a483e1f411", "code": "R = 5\nr = 3\nresult = R**2 - r**2"}
+{"id": "v5_math_611e4f3480bf6029467b", "code": "R = 14\nr = 6\nresult = R**2 - r**2"}
+{"id": "v5_math_8f78f979ebd56e113cc6", "code": "r = 5\nR = 15\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_7ff13beaf6faf0166954", "code": "R = 13\nr = 6\nresult = R**2 - r**2\nprint(result)"}
+{"id": "v5_math_eb66b1b0820df1882abc", "code": "R = 6\nr = 2\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_0446e6ce80447b032d54", "code": "r = 4\nR = 12\nresult = (R**2 - r**2)\nprint(result)"}
+{"id": "v5_math_38bc37153cdccc5604d2", "code": "r = 10\nR = 12\nresult = (R**2 - r**2)\nprint(result)"}

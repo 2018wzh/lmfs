@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处有座棚，不用木来不用铜，白天收起夜里撑，挡住露水挡寒风。\n只输出最简答案。","target":"帐篷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n生在岩缝不怕寒，四季常青叶如针，山中人家门前种，年年绿意守家园。\n只输出最简答案。","target":"松树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一物圆圆挂山腰，白天不见夜里高，照亮归人回家路，无声无息守林梢。\n只输出最简答案。","target":"月亮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间小径一条条，蜿蜒曲折通山腰，行人踏过千百遍，雨打风吹不弯腰。\n只输出最简答案。","target":"山路","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中石头会唱歌，敲它一下响叮当，清清脆脆传得远，引得山鸟也张望。\n只输出最简答案。","target":"石磬","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n腰间挂个小葫芦，装满清水不装油，走山路时抿一口，解渴提神精神足。\n只输出最简答案。","target":"水壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上人家屋顶盖，层层叠叠像鱼鳞，下雨不漏晴天晒，冬暖夏凉好安身。\n只输出最简答案。","target":"瓦片","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有鸟不会飞，停在枝头不喝醉，风吹雨打都不动，专等人来把它追。\n只输出最简答案。","target":"风筝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山涧流水哗哗响，一物横跨在中央，两岸行人从此过，不用脱鞋不用忙。\n只输出最简答案。","target":"木桥","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山坡上面一块田，不用犁来不用翻，春天撒下小种子，秋天满山红艳艳。\n只输出最简答案。","target":"野果","meta":{"family":"synthetic"}}

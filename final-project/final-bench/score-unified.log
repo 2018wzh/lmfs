@@ -1,0 +1,4 @@
+Qwen3.5-4B-Base 832 Counter({'semantic_check': 124})
+gemma-3-4b-pt 832 Counter({'semantic_check': 157, 'unknown_alias': 8})
+ecnu-plus 832 Counter({'semantic_check': 80})
+ecnu-max 832 Counter({'semantic_check': 48})

@@ -1,0 +1,18 @@
+{
+  "tag": "c1",
+  "n": 512,
+  "kinds": {
+    "cast": 130,
+    "code": 42,
+    "poem": 144,
+    "riddle": 31,
+    "object": 16,
+    "math": 63,
+    "picture": 46,
+    "arc": 40
+  },
+  "images": 235,
+  "new_cast": 90,
+  "new_pick": 0,
+  "sha256": "bc481d243ccbd7d15f95c5092c2328804adfdc410cd762b3ed43f8184b15e0bb"
+}

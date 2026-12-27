@@ -1,0 +1,60 @@
+{
+  "teacher": "Qwen4-35B-A3B KF4",
+  "engine": "QEngine 1.7.4",
+  "pins": {
+    "/app/build/libqflash_q35.so": "619cde9123454fc695869d1c65f61a183b1718e8ce934477ecda110bc30bffda",
+    "/app/server/vision.py": "200dee34e5710d537ed2a3180f98fa6e301ccfad6f532faddc5f7c69528634cc",
+    "/app/server/engine.py": "13862c13e9e64600573c8b3ab12a1892506713a62422e7a0fbb0fe841e568fd4",
+    "/app/server/steering.py": "5263e5ad94844da4461ed40db22b0f760005b6fbeea21030dd00090b8b1f8116",
+    "/teacher/config.json": "f837ec8ac1a5b5d09e485027c6a5f4f075d547d62e87360f5b9e717a6cbf6711",
+    "/teacher/tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+  },
+  "source": "f40122aefafd9d63fddcfd782217dcbf3df83a5716b4f52e6fec23ae5d984076",
+  "inputs": "ec508de0584e968144d5f8fc508cfb81967ea182eabe15304bbfbf37a2fab8ac",
+  "language": {
+    "payload_sha256": "ec508de0584e968144d5f8fc508cfb81967ea182eabe15304bbfbf37a2fab8ac",
+    "source": "f40122aefafd9d63fddcfd782217dcbf3df83a5716b4f52e6fec23ae5d984076",
+    "sha256": "099b6552c94a99c4c311331e88d4b2818970bc658529a6101925624b2e6c7377",
+    "shape": [
+      2,
+      2,
+      31125
+    ],
+    "dtype": "float16",
+    "sd": 0.424560546875,
+    "network": "Qwen4-35B-A3B-KF4",
+    "blocks": [
+      20,
+      36
+    ],
+    "input_channels": 2048,
+    "scope": "text plus verified grid, mean over target, no EOS",
+    "arms": [
+      "reader",
+      "script"
+    ],
+    "residual_stream_sha256": "e6a5720e1202023b1bb6ff76aa4746670fad0120c05a764be0654a3aee5ecf6a"
+  },
+  "visual": {
+    "payload_sha256": "ec508de0584e968144d5f8fc508cfb81967ea182eabe15304bbfbf37a2fab8ac",
+    "source": "f40122aefafd9d63fddcfd782217dcbf3df83a5716b4f52e6fec23ae5d984076",
+    "sha256": "503172ea36b9c20232b4ffffe9b2ffae00079c341ad4ad5551fda92b2f25053a",
+    "shape": [
+      250,
+      2,
+      120
+    ],
+    "dtype": "float16",
+    "sd": 0.74365234375,
+    "tower": "Qwen4-ViT",
+    "blocks": [
+      13,
+      27
+    ],
+    "patch_grid": 4,
+    "input_channels": 1152,
+    "residual_stream_sha256": "150fea968365bbc7e49fdee6d655cdf391f7ef3a349ee207a25648a71bd44228",
+    "unchanged_forward": true
+  },
+  "npz_sha256": "0537df8a32442ff87927adc2d156f53ff32e30f155e00a628d8d86cceb7586a8"
+}

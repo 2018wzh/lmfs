@@ -1,0 +1,13 @@
+{
+  "grid": {
+    "wrong": 358,
+    "overlength": 81,
+    "correct": 37,
+    "invalid_grid": 4
+  },
+  "one_step_verified": 19,
+  "two_step_verified": 11,
+  "direct_or_program": 49,
+  "two_step_unique": 3,
+  "verified_grid_records": 37
+}

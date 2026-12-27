@@ -1,0 +1,6 @@
+{
+  "success": false,
+  "stdout": "",
+  "stderr": "Warning: Permanently added '[120.224.203.37]:10052' (ED25519) to the list of known hosts.\n",
+  "exit_code": 4294967295
+}

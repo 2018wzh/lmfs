@@ -1,0 +1,8 @@
+s3_mix.jsonl: OK
+full2/checkpoint-epoch-000001/adapter_model.safetensors: OK
+{"n": 376, "max_length": 1474, "kind": {"code": 54, "arc": 74, "object": 20, "poem": 72, "picture": 38, "math": 54, "riddle": 24, "cast": 40}, "sha256": "982d88972f0dd9d4a012a50ed94f98e4169da992a23e2499c517eaa79aeac9d3"}
+NVIDIA L40, 17, 0
+train 2026-12-24T00:15:05+08:00
+merge 2026-12-24T00:18:35+08:00
+eval 2026-12-24T00:22:29+08:00
+S3 done exit=0 2026-12-24T00:27:16+08:00

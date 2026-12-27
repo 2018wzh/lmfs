@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>V7 · 逐题复盘</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f2,#181b1b);--paper:light-dark(#fff,#212525);--fg:light-dark(#182729,#ecf0ed);--dim:light-dark(#50605f,#bac7c4);--line:light-dark(#dce3df,#394341);--p:light-dark(#00695b,#75d7c2);--tint:light-dark(#e4f3ed,#1f3933);--bad:light-dark(#aa3820,#ff9d85);--amber:light-dark(#935604,#f7c273);--soft:light-dark(#f1f4f3,#2b3231);--blue:light-dark(#13548a,#90ceff)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1480px;margin:auto;padding:26px min(3.4vw,50px) 32px}header,.row,.topline,.tagrow,.result,.pages{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.topline,.pages{justify-content:space-between}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.5px}h2{font-size:21px}h3{font-size:16px}p{overflow-wrap:anywhere}header{margin-bottom:20px}.small,small,summary{font-size:13px}.dim,small{color:var(--dim)}.brand{letter-spacing:2px;font-size:12px;color:var(--p);font-weight:650;margin-bottom:4px}.big{font-size:32px;line-height:1.25;letter-spacing:-1px;font-weight:600}.numbers{display:flex;flex-wrap:wrap;gap:clamp(16px,3.1vw,46px)}.numbers small{display:block}.mono{font-family:Consolas,ui-monospace,monospace;letter-spacing:.15px}.ok,.accent{color:var(--p)}.miss,.wrong{color:var(--bad)}.review{color:var(--amber)}.swing{color:var(--blue)}
+button,input,select{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:8px 11px;min-height:40px;max-width:100%}button,summary,select{cursor:pointer}button:hover,select:hover{border-color:var(--p)}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--p);outline-offset:2px}button[aria-pressed=true]{border-color:var(--p);background:var(--tint);color:var(--p)}.kinds{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px}.kinds button{text-align:left;padding:10px 13px}.kinds b,.kinds small{display:block;white-space:nowrap}.kinds b{font-size:15px}.kinds small{margin-top:3px}.filters{display:grid;grid-template-columns:1fr minmax(12em,auto) minmax(11em,auto) auto;gap:8px;margin-top:15px}.filters>*{min-width:0}.intro{margin:9px 0 14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--dim);font-size:13px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:12px;min-width:0}.layout{display:grid;grid-template-columns:minmax(255px,26%) minmax(0,1fr);gap:16px;align-items:start}.index{padding:9px}.index>.topline{padding:5px 6px 9px}.items{display:grid;gap:4px}.items button{line-height:1.55;min-width:0;width:100%;text-align:left;padding:10px 11px;border-color:transparent;overflow-wrap:anywhere}.items button:hover{background:var(--soft)}.items button[aria-pressed=true]{border-color:var(--p);background:var(--tint)}.items button strong{font-size:14px;line-height:1.5}.items .mono{color:var(--dim);font-size:12px}.items button .topline{gap:4px;margin-bottom:1px}.pages{padding:10px 3px 2px;gap:4px}.pages button{padding:5px 10px;font-size:13px}.pages span{font-size:13px}.label,.flag{display:inline-block;font-size:12px;border-radius:4px;padding:2px 6px;background:var(--soft);font-weight:550}.flag{background:var(--tint);color:var(--p)}article{padding:clamp(14px,2vw,26px)}.tagrow{gap:7px;align-items:center}.tagrow .mono{font-size:14px}.tagrow b{font-size:16px}.finding{padding:15px 0 14px}.finding h2{margin:0 0 8px}.finding p{line-height:1.75}.callout{border-inline-start:3px solid var(--p);margin-top:13px;padding:9px 13px;background:var(--tint);font-size:14px}.callout b{color:var(--p);margin-right:10px}.rounds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:6px}.run{border-top:1px solid var(--line);padding-top:13px;min-width:0}.result{gap:5px;font-size:14px}.result span{font-weight:600}.run .data{font-size:13px;color:var(--dim);margin-top:4px}.sec{margin-top:14px}.sec b{display:block;font-size:13px;letter-spacing:.3px;color:var(--dim);margin-bottom:4px}.sec p{font-size:14px;line-height:1.75}.sec .gate{margin-top:4px;font-weight:550}.details,details{margin:14px 0 0}summary{color:var(--p);overflow-wrap:anywhere;font-weight:550}summary:hover{text-decoration:underline}.detailtext{padding:9px 0 0;font-size:13px;color:var(--dim)}.call{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px;padding:6px 0;border-bottom:1px solid var(--line);font-size:12px}.call span{overflow-wrap:anywhere}.call small{display:block;font-size:12px}.trail{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.trail .row{gap:7px 19px;font-size:13px;margin:5px 0}.trail p{font-size:13px;line-height:1.75;color:var(--dim)}.empty{padding:30px}.hint{margin-top:20px;line-height:1.85}footer{font-size:13px;color:var(--dim);margin-top:15px}footer p{margin-top:7px}button.minor{font-size:13px;padding:5px 10px;min-height:34px}.only-mobile{display:none}
+@media(max-width:1100px){.kinds{grid-template-columns:repeat(5,minmax(0,1fr))}.kinds button{padding:7px 11px}.rounds{gap:14px}.layout{gap:10px}.index{padding:6px}}
+@media(max-width:910px){.rounds{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:1/-1}.filters button{grid-column:1/-1}.kinds{gap:5px}.layout{grid-template-columns:240px minmax(0,1fr)}}
+@media(max-width:680px){main{padding:16px 12px}.layout{grid-template-columns:minmax(0,1fr)}h1{font-size:23px}.big{font-size:25px}.numbers{gap:9px;justify-content:space-between;width:100%}.kinds{grid-template-columns:repeat(3,minmax(0,1fr))}.kinds button{padding:6px 9px}.kinds small{font-size:12px;margin-top:0}.kinds b{font-size:14px}.filters{grid-template-columns:minmax(0,1fr) auto;gap:5px}.filters select:first-of-type{grid-column:1/-1}.filters button{grid-column:auto}button,input,select{min-height:44px;font-size:16px}.only-mobile{display:block}.items{grid-template-columns:repeat(2,minmax(0,1fr))}.items button{padding:6px;overflow-wrap:anywhere}.items button strong{font-size:13px}.items button .topline{gap:2px}.label,.flag{padding:1px 4px}.intro{margin-bottom:9px}.run .topline{gap:5px}button.minor{min-height:40px}.intro span:nth-child(2){display:none}.small{font-size:12px}header{margin-bottom:13px}.pages{padding-top:5px}}
+@media(max-width:375px){.items{grid-template-columns:1fr}.numbers small{font-size:12px}.big{font-size:22px}.kinds button{padding:6px}.kinds small{font-size:11px}.filters select{padding:6px 5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="brand">LMFS　/　V7 FINAL NOON</div><h1>逐题复盘</h1><small>冻结 Dev 28　·　两轮首答与复核</small></div>
+<div class="numbers"><div><small>七科均分 / 160</small><div class="big">104.46</div></div><div><small>七科失分或待审</small><div class="big">141 <small style="display:inline">题</small></div></div><div><small>七科有漏选</small><div class="big accent">22 <small style="display:inline">题</small></div></div></div>
+</header>
+<nav id="kinds" class="kinds" aria-label="科目与两轮命中数"></nav>
+<div class="filters"><input id="query" type="search" placeholder="查匿名题号、诊断、决策或线索" aria-label="查匿名题号、诊断、决策或线索">
+<select id="mode" aria-label="查看范围"><option value="loss">至少一轮未计分</option><option value="spare">有未选命中候选</option><option value="nativelost">原生末答命中却没选</option><option value="cost">原生末答未中，终答命中</option><option value="swing">两轮得分分歧</option><option value="miss">两轮判错</option><option value="review">两轮待审</option><option value="native">尝试原生思考</option><option value="open">原生未通过解析</option><option value="rescued">复核改对</option><option value="never">189 轮终答均未中</option><option value="game">有本机练习记录</option><option value="ok">两轮均命中</option><option value="all">全部题目</option></select>
+<select id="cause" aria-label="诊断标签"></select><button id="reset">重置</button></div>
+<div class="intro"><span id="scope"></span><span>6101 → 6102　·　标签来自审阅，未改动判分</span></div>
+<div class="layout">
+<aside class="panel index" id="index">
+<div class="topline"><b id="count" aria-live="polite"></b><small>先列漏选与分歧</small></div>
+<div class="items" id="items"></div>
+<div class="pages"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+</aside>
+<article class="panel" id="article" aria-live="polite"></article>
+</div>
+<footer>
+<details><summary>如何阅读判分、轨迹和反事实</summary>
+<p>七科每轮 392 题，角色和代码每题 15 分，其他每题 10 分。原始总分除以 28。待审表示自动匹配没有计分，语义对错仍需裁决。猜物只列单次猜测和本机练习，不计入均分。</p>
+<p>遗漏候选只统计本题同轮已保存且能通过相应判分的其他输出。数学看数值簇代表，ARC 通过提示摘要与请求编号还原方向，角色只检查原三序的第一名，代码只认同题另有已获分同文程序。没有查到不意味着其他程序一定错误。原生段仅核算通过原解析器且有末答的输出。</p>
+<p>逐题说明来自学生实际生成的文本、程序、投票、公开约束和阶段事件。没有生成自然语言时按真实路径复盘。摘要不替学生补写思路。原生段按可观察的主题和标记概括。正文词类按首次命中排列，最多七类，仅表示出现相关字词，不能据此断言已经核对或算对。程序结构相同、命中候选未选和原生模板出错均可共存。筛选项有重合。</p>
+<p>历史共 189 次同批 Dev 观察，包含当前两轮。反复选版，卡位与种子耦合，不能当作独立证据。两个角色共用同一后端的本机练习与首次离线作答口径不同。题号仅供定位。页面未包含题面、图像、答案或原始返回，禁止用于训练和在线选答。</p>
+</details><p>全程离线　·　2026-12-25 封版　·　原生路径 native85　·　MB 合并权重</p></footer>
+</main>
+<script id="data" type="application/json">@@EVIDENCE@@</script>
+<script>
+'use strict';
+const $=x=>document.getElementById(x), data=JSON.parse($('data').textContent);
+const {names,states,status:labels,metrics,cases}=data, seeds=['a','b'], each=(c,f)=>seeds.some(s=>f(c[s]));
+const key=c=>c.k==='object'?'object':'main';
+const flags={all:c=>true,loss:c=>c.state!=='ok',spare:c=>c.unselected,nativelost:c=>each(c,r=>r.proof.reserve.includes('native')),cost:c=>each(c,r=>r.proof.native_match===false&&r.final==='correct'),swing:c=>c.state==='swing',miss:c=>c.state==='miss',review:c=>c.state==='review',native:c=>each(c,r=>r.detail),open:c=>each(c,r=>r.detail&&!r.gate),rescued:c=>each(c,r=>r.final==='correct'&&r.fast!=='correct'),never:c=>c.history.count===0,game:c=>c.game,ok:c=>c.state==='ok'};
+const priority=c=>flags.nativelost(c)?0:c.unselected?1:c.state==='swing'?2:c.state==='miss'?3:c.state==='review'?4:5;
+cases.sort((a,b)=>priority(a)-priority(b)||Object.keys(names).indexOf(a.k)-Object.keys(names).indexOf(b.k)||a.id.localeCompare(b.id));
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const search=c=>[c.id,names[c.k],c.cause,c.diagnosis,c.next,...seeds.flatMap(s=>[c[s].path,c[s].detail,c[s].keywords,c[s].decision,c[s].finding,c[s].last])].join(' ').toLowerCase();
+const corpus=new Map(cases.map(c=>[c.id,search(c)]));
+let kind='main',chosen='',page=0,visible=[],limit=innerWidth<681?4:8;
+function nav(){
+  $('kinds').innerHTML=Object.entries({main:'七科',...names}).map(([k,name])=>{
+    const vals=k==='main'?[252,254]:metrics.details[k].rawhits;
+    return '<button data-k="'+k+'" aria-pressed="'+(k===kind)+'"><b>'+name+'</b><small>'+vals.join(' → ')+' / '+(k==='main'?392:56)+'</small></button>'
+  }).join('');
+  $('kinds').querySelectorAll('button').forEach(b=>b.onclick=()=>{kind=b.dataset.k;$('query').value='';$('cause').value='';$('mode').value=kind==='object'?'all':'loss';render()});
+}
+const chip=c=>'<span class="label '+c.state+'">'+states[c.state]+'</span>';
+function render(wanted=''){
+  const s=$('query').value.toLowerCase().trim(),op=$('mode').value,tag=$('cause').value;
+  const byid=s.length>=4&&/^[a-f0-9]+$/.test(s);
+  const all=cases.filter(c=>byid?c.id.includes(s):((kind==='main'?key(c)==='main':kind===c.k)&&flags[op](c)&&(!s||corpus.get(c.id).includes(s))));
+  if(byid){kind=all.length===1?all[0].k:'main';$('mode').value='all'}
+  const tags=[...new Set(all.map(c=>c.cause))].sort((a,b)=>a.localeCompare(b,'zh'));
+  $('cause').replaceChildren(new Option('全部诊断标签',''),...tags.map(t=>new Option(t,t)));
+  if(!byid&&tags.includes(tag))$('cause').value=tag;
+  visible=all.filter(c=>!$('cause').value||c.cause===$('cause').value);
+  chosen=visible.find(c=>c.id===wanted)?.id||visible[0]?.id||'';
+  page=Math.max(0,Math.floor(visible.findIndex(c=>c.id===chosen)/limit));
+  nav();draw();
+}
+function draw(){
+  const ix=visible.findIndex(c=>c.id===chosen),arr=visible.slice(page*limit,(page+1)*limit);
+  $('count').textContent=visible.length+' 题';
+  const allLost=visible.reduce((n,c)=>n+seeds.filter(s=>c[s].final!=='correct').length,0);
+  $('scope').textContent=kind==='object'?'猜物仅作单次代理诊断，不计七科分。':'当前范围有 '+allLost+' 次未计分，其中 '+visible.filter(c=>c.unselected).length+' 道题确认漏选。';
+  $('items').innerHTML=arr.map(c=>'<button aria-pressed="'+(c.id===chosen)+'" data-id="'+c.id+'"><div class="topline"><span class="mono">'+c.id+'</span>'+chip(c)+'</div><strong>'+names[c.k]+' · '+esc(c.cause)+'</strong>'+(c.unselected?' <span class="flag">漏选</span>':'')+'</button>').join('');
+  $('items').querySelectorAll('button').forEach(b=>b.onclick=()=>{chosen=b.dataset.id;draw();if(innerWidth<=680)$('article').scrollIntoView()});
+  $('page').textContent=(visible.length?page+1:0)+' / '+Math.ceil(visible.length/limit);
+  $('prev').disabled=page===0;$('next').disabled=(page+1)*limit>=visible.length;
+  if(ix<0){$('article').innerHTML='<p class="empty">此范围没有匹配的记录。可更换筛选或重置。</p>';return}
+  detail(visible[ix],ix)
+}
+function jump(ix){if(ix<0||ix>=visible.length)return;chosen=visible[ix].id;page=Math.floor(ix/limit);draw()}
+const stage={fast:'快答',calc:'程序',branch:'分支',repair:'复核',continuation:'续写',score:'打分',native:'原生文本',native_continuation:'原生续推',native_choice:'限选位置'};
+const view={both:'双图',full:'全图',zoom:'局部',text:'文本',image:'图像'};
+const term={absent:'未留返回',expired:'已过期',missing:'缺返回',no_result:'没有数值',valid:'有有效值',duplicate:'程序重复',matches_final:'与终答相符',dissent:'与终答不同'};
+function showCalls(r){
+  return r.calls.map((c,j)=>{
+    let title=(c.order??j+1)+'　'+(stage[c.stage]||'派发')+(c.slot!=null?' C'+c.slot:'')+(view[c.view]?' · '+view[c.view]:'');
+    let note=[c.start!=null?'起始 '+Math.round(c.start)+' ms':'',c.cluster!=null?'簇 '+c.cluster:'',term[c.check],c.check!==c.disposition?term[c.disposition]:'',c.finish==='length'?(c.stage==='native_choice'?'单令牌限选':'达到上限'):(c.finish==='stop'?'正常停':(c.status!==c.check?(term[c.status]||c.status):''))].filter(Boolean).join(' · ');
+    return '<div class="call"><span>'+esc(title)+'<small>'+esc(note)+'</small></span><span>'+(c.tokens!=null?c.tokens+' / '+(c.limit??'–'):'')+(c.ms!=null?'<small>'+Math.round(c.ms)+' ms</small>':'')+'</span></div>'
+  }).join('')
+}
+function run(c,s){
+  const r=c[s],seed=s==='a'?'A · 6101':'B · 6102',t=r.native,lab=g=>'<span class="'+(g==='correct'?'ok':g)+'">'+labels[g]+'</span>';
+  const closed=t.state==='closed',nat=r.detail?'<div class="sec"><b>原生'+(t.action?'双图 · 选区 '+esc(t.action):'文本')+' · '+(closed?'闭合 · 正文 '+t.thought_tokens+' / 末答 '+t.answer_tokens+' token':'未通过解析')+'</b><p>'+esc(r.detail)+'</p>'+(r.keywords?'<p class="detailtext">'+esc(r.keywords)+'</p>':'')+(r.decision?'<p class="gate">'+esc(r.decision)+'</p>':'')+'</div>':'';
+  return '<section class="run"><div class="topline"><h3>'+seed+'</h3><div class="result">快答 '+lab(r.fast)+' → 终答 '+lab(r.final)+'</div></div><p class="data">'+r.n+' 次留存调用　'+(r.tokens?r.tokens+' token':'只打分')+'　'+Math.round(r.ms)+' ms</p><div class="sec"><b>学生输出与决策</b><p>'+esc(r.path)+'</p></div>'+nat+'<div class="sec"><b>独立核验</b><p class="'+(r.proof.reserve.length?'accent':'')+'">'+esc(r.finding)+'</p></div><details><summary>查看请求与选答路径</summary><div class="detailtext"><p>终答来源 <span class="mono">'+esc(r.last)+'</span></p>'+(r.proposal&&r.proposal!==r.last?'<p>复核提案 <span class="mono">'+esc(r.proposal)+'</span></p>':'')+'<p>生成量 / 上限。未留返回的派发另列，打分请求没有生成量。并行耗时不可相加。</p></div>'+showCalls(r)+'</details></section>'
+}
+function detail(c,ix){
+ const h=c.history,g=c.game;
+ const past=c.k==='object'?'':('<div class="trail"><b>同一题的历史终答</b><div class="row">'+[['mb','原 MB'],['control','关闭原生'],['main','封版'],['lab','自主取图']].map(([k,n])=>'<span>'+n+'　'+h[k].map(v=>v?'中':'未中').join(' / ')+'</span>').join('')+'</div><p>同一批题的 189 轮记录中有 '+h.count+' 轮计分。'+(h.stable.length?'整组运行都命中的配方有 '+h.stable.length+' 组。':'没有配方在计入的完整组内每轮命中。')+' 仅作诊断参考。</p></div>');
+ const practice=g?'<div class="trail"><b>同题本机联调</b><p>双方合计提问 '+g.ask+' 次，提交 '+g.guesses+' 次，裁判记中 '+g.correct+' 次。'+(g.ask?'猜测出现在第 '+g.guess_turns.join('、')+' 轮。':'')+(g.native?'原生段 '+g.closed+' / '+g.native+' 闭合。':'')+' 两端共享学生，独立于上方 Dev 判分。</p></div>':'';
+ $('article').innerHTML='<div class="topline"><div class="tagrow"><b>'+names[c.k]+'</b><span class="mono">'+c.id+'</span>'+chip(c)+'</div><div class="tagrow"><button class="minor" id="back" '+(ix===0?'disabled':'')+'>上一题</button><button class="minor" id="forward" '+(ix+1===visible.length?'disabled':'')+'>下一题</button></div></div><div class="finding"><h2>'+esc(c.cause)+'</h2><p>'+esc(c.diagnosis)+'</p><div class="callout"><b>验证方向</b>'+esc(c.next)+'</div></div><div class="small dim">'+(c.same?'两轮终答同文':'两轮终答不同')+'　·　'+(c.quickSame?'快答相同':'快答不同')+'　·　'+(c.k==='object'?'不计七科分':((c.k==='code'||c.k==='cast')?'每轮 15 分':'每轮 10 分')+'，计入总分后除以 28')+'</div><div class="rounds">'+run(c,'a')+run(c,'b')+'</div>'+past+practice+'<button class="only-mobile" id="up">返回题目列表</button>';
+ $('back').onclick=()=>jump(ix-1);$('forward').onclick=()=>jump(ix+1);$('up').onclick=()=>$('index').scrollIntoView();
+}
+$('prev').onclick=()=>jump((page-1)*limit);$('next').onclick=()=>jump((page+1)*limit);
+$('query').oninput=()=>{if(!$('query').value.trim()){kind='main';$('mode').value='loss';$('cause').value=''}render()};$('cause').onchange=()=>render();$('mode').onchange=()=>{$('cause').value='';$('query').value='';render()};
+$('reset').onclick=()=>{kind='main';$('mode').value='loss';$('query').value='';$('cause').value='';render()};
+window.addEventListener('resize',()=>{const v=innerWidth<681?4:8;if(v!==limit){limit=v;render(chosen)}});
+function launch(){const target=location.hash.slice(1);if(cases.some(c=>c.id===target)){$('query').value=target;render(target)}else render()}
+window.addEventListener('hashchange',launch);launch();
+</script>
+</body></html>

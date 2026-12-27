@@ -1,0 +1,282 @@
+{"novel_agreement_lines": [1, 3], "source_hash": "2769407387b4be49225993f9cd3140438dd16b5f551242f86c4cd90ef9848b7f", "teacher_jsonl_line": 3}
+{"novel_agreement_lines": [2], "source_hash": "01547746c6a4ed7dff57c5e9c8d2e9269a4cc557536317e83c95ee075e703af5", "teacher_jsonl_line": 4}
+{"novel_agreement_lines": [11, 12, 13], "source_hash": "cf828d3c4e68768e7ea2b84e62b39ded43e35f7f4c01e6e14f57b773f59a39a3", "teacher_jsonl_line": 5}
+{"novel_agreement_lines": [2, 3], "source_hash": "fef530214163020c2150b72c4c49c7be0581f618c96ed7dbea63b9c0eab4440c", "teacher_jsonl_line": 6}
+{"novel_agreement_lines": [14], "source_hash": "23ad7545c7b19bab1e0d44a7ca3f3268ebbfe089d39af23435a8758c82668ac9", "teacher_jsonl_line": 8}
+{"novel_agreement_lines": [3], "source_hash": "d72e443a8123adfafdceab25e2854d7c96d04af0eb6b0a5a69d7d394d247e941", "teacher_jsonl_line": 10}
+{"novel_agreement_lines": [9, 10], "source_hash": "1f34c640e37aa2df6ab5eec01f14b93bd56bcd168d8627300aa75beca6454bc8", "teacher_jsonl_line": 11}
+{"novel_agreement_lines": [9, 10], "source_hash": "f7ffd0980c1767fba65b594dbe0d7e7787bc5d3ac9a14ccd848bc947845e6a88", "teacher_jsonl_line": 13}
+{"novel_agreement_lines": [9, 10], "source_hash": "6ffac8c1ec4aa6b44f8e0f67e7fdfaf02ab638ff5f2e9830a478c9ada58190ee", "teacher_jsonl_line": 14}
+{"novel_agreement_lines": [5, 6], "source_hash": "58d59c5905d0ec1737b6c25cd905e7d0c541d6d497d7dfdf7904e79ba978b076", "teacher_jsonl_line": 16}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "957e3bbbaa0d07f81305e8f8cbe0770709b21e44eac1d52364debd3750ec310e", "teacher_jsonl_line": 17}
+{"novel_agreement_lines": [12], "source_hash": "d945be847072fbaeaa240d125f8ed0c0f5012389452018ee9790102b3daa95d3", "teacher_jsonl_line": 18}
+{"novel_agreement_lines": [10, 11], "source_hash": "9a5b90817e44e290d781f5f16e3d302fe4994579d1c22db15f6af279637c6549", "teacher_jsonl_line": 19}
+{"novel_agreement_lines": [2], "source_hash": "ba561e0ecbe26703dce47a367729af52dfb4cc9bd85ab54a8db7af7ca7b83614", "teacher_jsonl_line": 21}
+{"known_failure_lines": [13, 15], "source_hash": "44898e1ef7387378f9cc1c510cf4450e505037fbb8b5fd8df8abc260f338e885", "teacher_jsonl_line": 22}
+{"novel_agreement_lines": [4, 6], "source_hash": "4d21b7d992960693e74e4673e8861af0e45fe9cdfd59736fd622d697c4c03286", "teacher_jsonl_line": 24}
+{"novel_agreement_lines": [1, 3], "source_hash": "313e5fe530d682d2ea08e68ce649cffe0d856e6e7e63d479e255413ae91d8a48", "teacher_jsonl_line": 25}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "84f92c40b0ee9761143cb1ee14d6d7963db4c7546998bb526401ef1cefe91e4a", "teacher_jsonl_line": 27}
+{"novel_agreement_lines": [2, 3], "source_hash": "b2aa7ccf1423a1559cbeb2259368e87d8c6bf2ed86de21e90173cd6c37ca87c3", "teacher_jsonl_line": 29}
+{"novel_agreement_lines": [5, 6], "source_hash": "17dcf96b92416be4610af3b11a48922793bf5eb98f991862067a514928de6bf3", "teacher_jsonl_line": 30}
+{"novel_agreement_lines": [4], "source_hash": "20025fd20a442844798696b2b987a2c8b150559ef5ae5d0d6711279bf259afab", "teacher_jsonl_line": 31}
+{"novel_agreement_lines": [1, 3], "source_hash": "b9c06e5735ce15e62f3a7a7f75f6fcec57d12b0eb7ce7518fa10094ea0663299", "teacher_jsonl_line": 32}
+{"novel_agreement_lines": [2], "source_hash": "d11f3266f768133c5e82faf314f3573598a85511dd74b4f98688f2366c06a913", "teacher_jsonl_line": 33}
+{"novel_agreement_lines": [8, 9], "source_hash": "8bbfbf0bfbfd69ba64e0e7ee2df678c779bc784202f78abf32b0bb1709804994", "teacher_jsonl_line": 34}
+{"novel_agreement_lines": [2, 3], "source_hash": "a47247346a5a38a262b1a1f34fc86ef320ca7d70494cb07e4aff7229f1b63e7a", "teacher_jsonl_line": 35}
+{"novel_agreement_lines": [2, 3], "source_hash": "8f2934341078f12c3b2c1b5334927d55afe784896da27f24d28c0058460b6075", "teacher_jsonl_line": 36}
+{"novel_agreement_lines": [4, 6], "source_hash": "53d66370d5cfefad555f9ea6ec29f36394f548dba4ae3097502201b73ce010e6", "teacher_jsonl_line": 37}
+{"novel_agreement_lines": [10, 11], "source_hash": "6473c572686ce3ce7cdbd910b15338f04dc706336c65265e0ccf07dd3bc0f954", "teacher_jsonl_line": 38}
+{"novel_agreement_lines": [5], "source_hash": "385509c195028578baa9e9eedeac3ae95c90df6cedb241761181632fd575bc9b", "teacher_jsonl_line": 39}
+{"novel_agreement_lines": [15, 16], "source_hash": "2b2ca351f2e99841fd54956c8814693a1bff42a0d0e5e8f698cc0180f4d27ee8", "teacher_jsonl_line": 40}
+{"known_failure_lines": [10, 12], "source_hash": "69819ec0b005311a2ba787ae8974c8ed106efc278cd0c75d14020df0dc3001b4", "teacher_jsonl_line": 41}
+{"novel_agreement_lines": [2, 3], "source_hash": "1fa02c2bcce46b839b2584bf615d81ee1072f3bf7c57b791994a039e2d6fcdc8", "teacher_jsonl_line": 42}
+{"novel_agreement_lines": [2, 3], "source_hash": "02485125a31e4d4c00713fa59401cc74117b20beb0f42844332425059a9ab598", "teacher_jsonl_line": 44}
+{"novel_agreement_lines": [2], "source_hash": "cdb04bd3591cd31ffe891043afc6969450e26fcbaf9629eb10ae5e73f9b69e1c", "teacher_jsonl_line": 45}
+{"novel_agreement_lines": [8, 9], "source_hash": "3ed2ce45ba1df9c4a3333c2a775ea3b4943314c2c63460753fa87fba5263b7b2", "teacher_jsonl_line": 46}
+{"novel_agreement_lines": [2, 3], "source_hash": "a6eb6caa0fd08da5a9942401a3c9519a5220a47b60effb6ab71da576c5703a66", "teacher_jsonl_line": 48}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "d46c26e406b11d7e859298c96824ff61f48b4878e9b494e1c9de48ee1a18a846", "teacher_jsonl_line": 50}
+{"novel_agreement_lines": [17], "source_hash": "647b9d3c04a43eb91ed16c1178cf22d483882980d30adcbb57d6a11ea6e3d49f", "teacher_jsonl_line": 51}
+{"novel_agreement_lines": [2, 3], "source_hash": "e243b86418f93618e5e62fb60303ef594a9467d4553f127ac05f912f672edefd", "teacher_jsonl_line": 52}
+{"novel_agreement_lines": [7, 8], "source_hash": "1ead8797fee2937c80a381dacfb99a2915c4a6fd26d80452d06e7ac90237a41e", "teacher_jsonl_line": 53}
+{"novel_agreement_lines": [2, 3], "source_hash": "0b94c760764dcb2d3c0ca215fc1d97abd35d94f21e4657f9a1ba7feff6c86368", "teacher_jsonl_line": 54}
+{"novel_agreement_lines": [1, 2], "source_hash": "815cdf3450282938ddf4abcc6e99bcae790deff5304b1997ec2230612f38d327", "teacher_jsonl_line": 55}
+{"novel_agreement_lines": [8, 10], "source_hash": "215a4c40a7d9bfce1255840095d8c30f7a75b43753a6a1d56d828015fee5428c", "teacher_jsonl_line": 56}
+{"novel_agreement_lines": [16, 17], "source_hash": "f2b00a0037b15f5571dd739a239b8762ea4226d40998ba4faa0fc16625c229e9", "teacher_jsonl_line": 57}
+{"known_failure_lines": [8, 9, 10], "source_hash": "2259feacb4a723777f70506e8d97c97d7f21dd2e0fbadccc00c8ff0f7fb5ae02", "teacher_jsonl_line": 58}
+{"novel_agreement_lines": [8, 9], "source_hash": "8598ab7821429e7004a75e6bbb5593f0949417367196a3f1e5269188c1c9893f", "teacher_jsonl_line": 61}
+{"novel_agreement_lines": [12, 13], "source_hash": "2344aa96dd78e579cb29ae6641cfb2635af1a3f0a00fad8f3b1b86e528ed359e", "teacher_jsonl_line": 62}
+{"novel_agreement_lines": [9, 10], "source_hash": "e0183a665ae02ad3b2b5c90e7f7da192bf78049c564c5cf0ba440436aa90bd75", "teacher_jsonl_line": 64}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "129d2821d6ba80b8fc279f3f4cb0cec0a830f6c311ddbbaf00695c0a0fa6ae28", "teacher_jsonl_line": 65}
+{"novel_agreement_lines": [11, 12, 13], "source_hash": "ea00c9679de2a542f2eb2c2ddbe416377ffc177172da47cb4955da325a090da3", "teacher_jsonl_line": 66}
+{"novel_agreement_lines": [3], "source_hash": "a93287b83d38daf3a1ddcd43cce05b3bfb94c5988a3bd0b3b66fa57c27c058a5", "teacher_jsonl_line": 67}
+{"novel_agreement_lines": [11], "source_hash": "d4088cdd6d5dc3e49dad2957863f7fcd1691453d4cf77640cbf5ed690ee0599f", "teacher_jsonl_line": 68}
+{"novel_agreement_lines": [9, 10], "source_hash": "3fd93e3f9d2eaee56224d4de8cbc67488eb6f564b966320ab52ef71c5c025e9a", "teacher_jsonl_line": 69}
+{"novel_agreement_lines": [2], "source_hash": "e2669d763cdef8808c256d00d90d22933fb998909aa7ddb9a1625b2bfbb3c131", "teacher_jsonl_line": 70}
+{"novel_agreement_lines": [3], "source_hash": "d35ecd1088de4da163cb67ce568ebfce918aa7a4890884702ba93c9126e14d0e", "teacher_jsonl_line": 71}
+{"novel_agreement_lines": [3], "source_hash": "6574843ca951dc2bf0929e4a6314f4cefcbe94e2415b43a29f537baf5460015a", "teacher_jsonl_line": 72}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "bc40d6d292c84f1a3af02f4178b29371a723b3a0a2d6bfa72121f1df2e370c85", "teacher_jsonl_line": 73}
+{"novel_agreement_lines": [1, 3], "source_hash": "c75000806f04316d27b1cda79c745840e285179ceb4046b6317f166a135d80d6", "teacher_jsonl_line": 74}
+{"known_failure_lines": [1, 2], "source_hash": "5bb74d29cb899096563b16d7b89b110c082e36466b58c1bd8e7170af66c34005", "teacher_jsonl_line": 75}
+{"novel_agreement_lines": [4, 6], "source_hash": "709acdb10dcf0d5df2c7680cf1a1f2b249eeae33afefaac7c4cbfcaaa529cd4b", "teacher_jsonl_line": 77}
+{"novel_agreement_lines": [2, 3], "source_hash": "b2e7096b89d95bdfd24660334b3da961bea2efd660cf3b94e739d5401812877e", "teacher_jsonl_line": 78}
+{"novel_agreement_lines": [16, 17], "source_hash": "077c5010b5702af79f23e4831a47af4ac6d174f345c11be7d8fa8129973f95b2", "teacher_jsonl_line": 79}
+{"novel_agreement_lines": [8, 9], "source_hash": "7ae4d4fe833c01916a98ba81728650642b12783b097b74245ea3ab63d311d35d", "teacher_jsonl_line": 80}
+{"novel_agreement_lines": [12, 13], "source_hash": "de23ebaf653824712c78b19cab1f4daf3cdf1ec6e2fb6745e77fdb1edc8abb53", "teacher_jsonl_line": 81}
+{"novel_agreement_lines": [2, 3], "source_hash": "efe269dfd712dddacbb7f5e37b136a4193d774fb028e98ce5fb54b2a0558eb7f", "teacher_jsonl_line": 82}
+{"novel_agreement_lines": [12, 13, 14], "source_hash": "ccf07e84143a29b5fb402fb1fe23483a06b4d155e4a512ef48627af8fbe20e87", "teacher_jsonl_line": 83}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "07d23510ba99820c33e3b18f624480edb7de9d9a18e3b5b400eab4708f543d0c", "teacher_jsonl_line": 84}
+{"novel_agreement_lines": [9], "source_hash": "43c897af4e0194d5013958c7d3b3eb2c3d891de6ff05d41923fdb55ad5aaf665", "teacher_jsonl_line": 85}
+{"novel_agreement_lines": [12, 14], "source_hash": "e345c0117908cd9cec8247658fad633ae5ff1421d6f396e4fc2ec070d8d06418", "teacher_jsonl_line": 86}
+{"novel_agreement_lines": [12, 13, 14], "source_hash": "512931be65655cd9013d0dca9b37b1a7aeecdf9ea8ed2bf1011e538969fc97f5", "teacher_jsonl_line": 87}
+{"novel_agreement_lines": [1, 3], "source_hash": "d79741b488cc7565f6a6c85e5801fdc73604b115e1af7bc7e55bc258dc4c6600", "teacher_jsonl_line": 88}
+{"novel_agreement_lines": [13, 14, 15, 17], "source_hash": "1cc33ad101034d73ad2441953691fd2f268b9eb605bb57623dd19a19b9f2e575", "teacher_jsonl_line": 89}
+{"novel_agreement_lines": [5, 6], "source_hash": "ccf7d67c6325129caf9e1f9c1184c4f84974522d9a461f6c64ef1b98e0ad3e98", "teacher_jsonl_line": 90}
+{"known_failure_lines": [12], "source_hash": "1ec0cb031a1592c838bf30060400b02ca0b53a950d9004d19467ad2bb97e7cba", "teacher_jsonl_line": 91}
+{"known_failure_lines": [22], "source_hash": "fee2c4cbad7621410527da87ecd2f49a04ad188d34a4c56fac48afebcbed7454", "teacher_jsonl_line": 93}
+{"novel_agreement_lines": [3], "source_hash": "99863bcebd5631a5fe8458c7208cd39464f24cc255cf7c7b73c7cbb3729577c1", "teacher_jsonl_line": 94}
+{"novel_agreement_lines": [1], "source_hash": "9b19ad28bc759acfde0967931129db11da1d50ff9283d04b028296c6440b227f", "teacher_jsonl_line": 96}
+{"novel_agreement_lines": [10, 11, 12, 14, 15], "source_hash": "d831a55309aad74c91935ab634946ec233655b6591b0c90efd9c9f88de77323e", "teacher_jsonl_line": 98}
+{"novel_agreement_lines": [7], "source_hash": "020d5a9a859deffb0589b76bea654132e96550191c890a54d4da1d74b50dfef7", "teacher_jsonl_line": 99}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "26df04f5f62b1735d89c767b397a61aa7f31236a000f505552ae1bd5f821af53", "teacher_jsonl_line": 100}
+{"novel_agreement_lines": [2, 3], "source_hash": "b4d46645e62bd0c9c1f83aaeb7b78b220dccedba34656c3e2986c75c497642ab", "teacher_jsonl_line": 101}
+{"novel_agreement_lines": [15], "source_hash": "fdea3b99faa72023af44ed2420d80a2d936a4a31f3e4625cb43569a430c59f7c", "teacher_jsonl_line": 103}
+{"novel_agreement_lines": [1, 2], "source_hash": "e2f7c06bed72082951499f46b418366c4f55a91bebf422e076f598e8987fda54", "teacher_jsonl_line": 105}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "0d5e9605de79963c19dba2c3b66814417af281d0178852520ffb37d81c7c86b6", "teacher_jsonl_line": 106}
+{"novel_agreement_lines": [2, 3], "source_hash": "974568b158faeece66f2b9fd624b623bee365561c7976b4533477976aa66cbef", "teacher_jsonl_line": 108}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "25b483ec2c35802aefe3a7b5720f266662dd352fa30fd2f7aad39c93f0ff22f9", "teacher_jsonl_line": 111}
+{"novel_agreement_lines": [9, 10], "source_hash": "ea386330b96468aac731f45a9f508707ae050a2f58602ff640ae6e8cf3065222", "teacher_jsonl_line": 112}
+{"novel_agreement_lines": [12, 13], "source_hash": "d06a02a1a82d39f038b89d98472da55babf6c03549ef1a65d535447a49996c4d", "teacher_jsonl_line": 113}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "1de8ce1a2cbfab75774a41945bcc86d16bbf8346946c1b5f972d46b16775876c", "teacher_jsonl_line": 114}
+{"novel_agreement_lines": [9, 10], "source_hash": "bb696989fabb8b1a65c22beddf3e989ea8e0ab2461a4a85f53496a3f92baaa30", "teacher_jsonl_line": 115}
+{"novel_agreement_lines": [1, 3], "source_hash": "66707bfda28f555b9300ba31f7d6f8915073c9f0137444a3d5900d1a2f12f889", "teacher_jsonl_line": 116}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "435959eb359e82d4a1efcd2d4fbf06aaf90b1b650ec79fb1ced5fb2d63580fbb", "teacher_jsonl_line": 117}
+{"novel_agreement_lines": [10, 11], "source_hash": "14bd4cceb6291e69461cc0bdbbac2c660d12b848b7c05068a3fec679db968970", "teacher_jsonl_line": 120}
+{"novel_agreement_lines": [10, 12], "source_hash": "bedc26c2a782f14a0e958d409079a32aed48d6012de0392471ef8e187830b792", "teacher_jsonl_line": 121}
+{"known_failure_lines": [13, 14, 15], "source_hash": "a4edcdff852eca7ffbcd1ccc010e70a5bd19d246eeee2a65d16637b9ec460e4c", "teacher_jsonl_line": 122}
+{"novel_agreement_lines": [12, 13], "source_hash": "6e8de6055a329dbb9c14426fbd429fc3169f69f25add455169cd09a3d314304a", "teacher_jsonl_line": 123}
+{"novel_agreement_lines": [2, 3], "source_hash": "c6a3bf1df2492a35cee98a9d4a1ab445deb725b39a690823fea8536e143cce81", "teacher_jsonl_line": 124}
+{"novel_agreement_lines": [5, 6], "source_hash": "63da51083696332c9105d9e62622cb8ed04b3753aadb0052236e29c5792f8725", "teacher_jsonl_line": 125}
+{"novel_agreement_lines": [13], "source_hash": "d9ca92d093fa77dc745eb2e75e431d1f8ac01b50421abe3bd66e81cc5036f3d2", "teacher_jsonl_line": 126}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "2377eed31d24e5f70c812c668b3534c6cbc482483f6cfa86cfbde69c32631ae9", "teacher_jsonl_line": 127}
+{"novel_agreement_lines": [9], "source_hash": "4a1a20305b76b4776cb7123bbadd50f1144dcac94d11b52f0d14c04df1f6c0f5", "teacher_jsonl_line": 130}
+{"novel_agreement_lines": [2, 3], "source_hash": "09d3b128ec5732a52a7a8d73aa266599023459a614b606ba24d961ac9729a63d", "teacher_jsonl_line": 131}
+{"known_failure_lines": [9, 10], "source_hash": "db2f313873427d65775af5037fc0b28a268843fdf8711c929f6d442885dd717e", "teacher_jsonl_line": 132}
+{"novel_agreement_lines": [2], "source_hash": "695ef0a75412c518fcbf4b828547bafce06d075b6e246302904a2462db839736", "teacher_jsonl_line": 134}
+{"novel_agreement_lines": [8, 10], "source_hash": "ea843e6d273a7be824f88c4df940179f09762b054c1cf842dec984cc663ecad3", "teacher_jsonl_line": 135}
+{"novel_agreement_lines": [13], "source_hash": "2b26da425049899110f211ea213a0ab663579f4d9016d1e0549b3551d277a567", "teacher_jsonl_line": 136}
+{"novel_agreement_lines": [16], "source_hash": "50e0cee6a12c4f297ffd397429d5d7b6a10c8eb893484350acb78a1e2648e1f7", "teacher_jsonl_line": 137}
+{"novel_agreement_lines": [2, 3], "source_hash": "ac627c84100378ff12cf03504238794ebbb6cf86124f39f6a0566ff9a5497638", "teacher_jsonl_line": 139}
+{"novel_agreement_lines": [11, 12], "source_hash": "e9eae0f4289c699f34ccda903a5e5fcca2b85b4b846f28e6f0c626c3a88ae4b9", "teacher_jsonl_line": 142}
+{"novel_agreement_lines": [12], "source_hash": "1df7f0e6ee5156362c2f49e564673c589f7e5ce126035f91522e1f7f3796f934", "teacher_jsonl_line": 143}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "122b1f71a47a1ebea3ef3d41ced70af1f5fbfc239e1924ce696d74ebcdab8415", "teacher_jsonl_line": 144}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "d9a40276841835e695982752a770d6af1207e0e6ad9a97fdf63c6548f8a3e6a0", "teacher_jsonl_line": 146}
+{"novel_agreement_lines": [8, 9], "source_hash": "ec717103db89d427412d1036c8f6e7f20338416ff91dd5bfd6cd0a41156fdb3e", "teacher_jsonl_line": 149}
+{"novel_agreement_lines": [14], "source_hash": "e69ced0ab4af0d6f29a343bc25f1b5a3b4466c5515a693adc5abf21c87b00c17", "teacher_jsonl_line": 150}
+{"novel_agreement_lines": [2, 3], "source_hash": "8f856d7831cdcc83b0c8882d5a549b37dc67facf2a0cf5021ea089f857e19672", "teacher_jsonl_line": 151}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "9c586a396e897792f014e6e2be354e2bf051e443fc0033969df2df818c0fb85d", "teacher_jsonl_line": 152}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "c28fb4d703967db0e464827bceaadc1ddd64d836bdda2bfb954fd4a8af2983b0", "teacher_jsonl_line": 153}
+{"novel_agreement_lines": [10, 11, 12], "source_hash": "4ab571261a1e95dda0f67dc9efb72bb57f51ead54a124ccf8b4e43580758e399", "teacher_jsonl_line": 154}
+{"novel_agreement_lines": [10, 11], "source_hash": "7e310b68b671bef5d5dd870b9a71d4224f4be243ebc097320966f8f5d7e9bea8", "teacher_jsonl_line": 155}
+{"novel_agreement_lines": [13], "source_hash": "8602ef7d75bb25514c5445a4c2490442fadc6b979740a9b81b215853acfde634", "teacher_jsonl_line": 157}
+{"novel_agreement_lines": [8, 10], "source_hash": "894f29a0158e171b9e57f39657b34f195cf8cb5cfe3619298a529e023c437c4d", "teacher_jsonl_line": 158}
+{"novel_agreement_lines": [3], "source_hash": "1b67979fe356e7dd2abaa8874b545325f7b2fc210b97f4418a85fc707643d159", "teacher_jsonl_line": 159}
+{"novel_agreement_lines": [3], "source_hash": "6125cafbd3da2b6a666c5ed7c38a867f3f37cb7df59cec1fc748efce8ef7e3fb", "teacher_jsonl_line": 161}
+{"novel_agreement_lines": [1, 2], "source_hash": "3051b4c2e5857e5c30cc1ef4fe41463a2f59956e9db9a8bddc539c6d947a2713", "teacher_jsonl_line": 162}
+{"novel_agreement_lines": [4, 6], "source_hash": "b602fdf4aaae9223aaca9257c8febf2d0ca8e439814f0c19b6a2626e63c25a31", "teacher_jsonl_line": 163}
+{"novel_agreement_lines": [2], "source_hash": "515b2373ece7aaa86686f063dbb57d74c72995ff710f05cc46d69ecc58359fc4", "teacher_jsonl_line": 164}
+{"novel_agreement_lines": [18, 19], "source_hash": "624a2fbaeef1ecfc8e7490473004d413eb24416c3e27166d6f58a8e48dda7f2d", "teacher_jsonl_line": 166}
+{"novel_agreement_lines": [11, 13], "source_hash": "43c0a8367dfb33438db72da5bcdbaf4f7a7dd48fbcf811be3941c9a601af7522", "teacher_jsonl_line": 167}
+{"novel_agreement_lines": [9, 10, 11], "source_hash": "265802f1e256f06f3b50348b211d9e98e8d0273d2b3459d3970aba0d228a7038", "teacher_jsonl_line": 168}
+{"novel_agreement_lines": [11, 12], "source_hash": "586a25d455ba877e5953d2f795cc36acc27f0606729dc0951bff3d55197d44fd", "teacher_jsonl_line": 169}
+{"novel_agreement_lines": [9, 10], "source_hash": "f6bcc724bdfe8e94bde284482dc4df72d65e4a7996cb9b50236ef70469861d1b", "teacher_jsonl_line": 171}
+{"novel_agreement_lines": [8, 9], "source_hash": "bd9cfdb4be73efa3b7feed0618e8f8b7826cbb4ab52b41034dfced3f2edd23aa", "teacher_jsonl_line": 172}
+{"novel_agreement_lines": [7, 8], "source_hash": "9460ad6ac66f444d15249e91d620f227fee1194c6d2c566aad48aeee60788a95", "teacher_jsonl_line": 173}
+{"novel_agreement_lines": [1, 2], "source_hash": "3090b007e819be2be7b29d68f7e814cdde44e0c3ba3fbc0b4dc3e2a5e0589ead", "teacher_jsonl_line": 174}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "2a07d58d15b5b49545470b8858309d9cc9fb202dbb9a198b3e7fe49246888281", "teacher_jsonl_line": 175}
+{"novel_agreement_lines": [1], "source_hash": "054b8fad4c17344bf43bc596db23ce64852fbd256d2f3fec00c0c28adf4f3171", "teacher_jsonl_line": 176}
+{"novel_agreement_lines": [9], "source_hash": "f4c2243a442850eb3354f4eb621e92ab78aeb2b756b2c75d99eb69c17ededbfe", "teacher_jsonl_line": 178}
+{"novel_agreement_lines": [2, 3], "source_hash": "49c43643dd5916a13468b00527fbf018dc6beda8264576251bb7c06305abd68d", "teacher_jsonl_line": 179}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "3699faece451709de6c0a31c76bfba37b8478b58722b81376c14ae3de043a410", "teacher_jsonl_line": 180}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "5161394a52301b97d3f3c1e2437830e04fe2d57aba0b82fb14b57923c49f166c", "teacher_jsonl_line": 181}
+{"novel_agreement_lines": [3], "source_hash": "45ac0868618d912bf81cbba5b5dc90bd3ace610d251adddeca17b22b22969de0", "teacher_jsonl_line": 183}
+{"novel_agreement_lines": [12], "source_hash": "fd205a0af884484196a78ff7141f0feb72a83c6dbc1ad12a26e5b57612f852fc", "teacher_jsonl_line": 184}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "ed5c3cbd3236945ace68a964b59f4c610fb605bf6a1c1f5a43f4ab7cb44e7a5a", "teacher_jsonl_line": 185}
+{"novel_agreement_lines": [2, 3], "source_hash": "b2259d50b2fe09ca72b5411aa30427dbc455467a10ded8c3aef42d959108e858", "teacher_jsonl_line": 187}
+{"novel_agreement_lines": [9, 11], "source_hash": "9b409d44606bdf5b5346e43c827664e6470694dcfb77808626903cedc7ec4cdc", "teacher_jsonl_line": 188}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "a88b2b7cf8990cdeba843e72cb9522472fda0acf30c56d0331105b58d9ed946c", "teacher_jsonl_line": 189}
+{"novel_agreement_lines": [7, 9], "source_hash": "02a27d0b74a796b4c928a9882f63fe89a5d3db74bca573b67c602db1a4a1634b", "teacher_jsonl_line": 190}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "89c639ca1780e9e404df6c9343441f57019137f4a0e9585b86685d3d668894a9", "teacher_jsonl_line": 191}
+{"novel_agreement_lines": [2], "source_hash": "48da0f6be9f7761df819c69db3f3b793a592201e5a26ebb3f5c68044d804569e", "teacher_jsonl_line": 192}
+{"novel_agreement_lines": [11], "source_hash": "3a03d4799583821eebcdec1f0cde9b8e793f27b14a3269bf54a4570a62a8cce2", "teacher_jsonl_line": 193}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "48e102a119f6e192f367ec54608eed331d5a0dfedb988f9c2a832c9a21debb33", "teacher_jsonl_line": 194}
+{"novel_agreement_lines": [1], "source_hash": "388e4832fc7f2d0e2fd058b0e990fa150be18a3025ca10cc3103e97c917b0746", "teacher_jsonl_line": 195}
+{"novel_agreement_lines": [8, 10], "source_hash": "7ca0955d5902f1966eb99a1c7df2da5453829256543f405bceb9fd199ac80b4a", "teacher_jsonl_line": 196}
+{"novel_agreement_lines": [11], "source_hash": "df7f5775bedbbedb949aee174ffaa17ab4eb47de0e876cb7094dd5a62aca8eef", "teacher_jsonl_line": 197}
+{"novel_agreement_lines": [5, 7, 8, 9, 10, 11], "source_hash": "6cc8ec6dc6581635ba99812df2fc59dd923b89c7188781adeff4bf857fcb873b", "teacher_jsonl_line": 200}
+{"novel_agreement_lines": [9], "source_hash": "6d2aac0f93fc8fbb2eb2c4b633992b4fc1149e2a2ae1f889e7e23094be609ef6", "teacher_jsonl_line": 201}
+{"novel_agreement_lines": [9, 10, 11, 12], "source_hash": "97994a3fa30728934e3256185709e5afbc60a2f87ec5a1f4931053119fe5769b", "teacher_jsonl_line": 202}
+{"novel_agreement_lines": [1, 3], "source_hash": "26230d9cb958910ad0e4bd8cfbfcc759e35d24e7964d5b3025f192979fa5c0bc", "teacher_jsonl_line": 203}
+{"novel_agreement_lines": [11], "source_hash": "f61ead25d94c985442fe99175dc5e8a97a4181817d6eb78baf46a9a23ad47dda", "teacher_jsonl_line": 204}
+{"novel_agreement_lines": [8, 9], "source_hash": "1fdd61a6950168b5a77ea6f7a8e1e8647b00b60dc73f1425fa6f101acd50fccb", "teacher_jsonl_line": 206}
+{"known_failure_lines": [14, 15], "source_hash": "415e6fb60c69a7f8055de89f5d2ffa40fdd99245b1be5727489ad0878b6c7284", "teacher_jsonl_line": 207}
+{"novel_agreement_lines": [10, 11], "source_hash": "a933a474d2af7b2ea31b2efa0461790bab44a2cec2cc1c0f8c5ef086fed2166c", "teacher_jsonl_line": 209}
+{"novel_agreement_lines": [3], "source_hash": "ef1785556f339a70b14fe0e96966dfb023835df0583e9db0fa383749359f8c23", "teacher_jsonl_line": 210}
+{"novel_agreement_lines": [14, 16], "source_hash": "1803b7fecef3f41803486210e6def1604cf07e53ac295aa64a75d5b2ba80b481", "teacher_jsonl_line": 213}
+{"novel_agreement_lines": [12], "source_hash": "952a098a01cc6cd45490430e9ae15ecd9fa16939536f2ede3ff067b33e7195c7", "teacher_jsonl_line": 214}
+{"novel_agreement_lines": [2, 3], "source_hash": "9101caa00fa0ca7e0a3cdb1fda98b773b66f4898ba03bb60fdb51a3f45dab08a", "teacher_jsonl_line": 215}
+{"novel_agreement_lines": [9, 11], "source_hash": "b87796d18c6538a23f52ea1bff14d5849b98fda2f63b5c8d3bc5f415fdad3131", "teacher_jsonl_line": 216}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "aa24c9f80bebc823d61109c94aeccefb4957d1ca7b7524534663e00cccb59286", "teacher_jsonl_line": 222}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "e94bb4c69e9add4dda4dc24ceb00300601db2bf9b840c92e715ba9ff4da96e4b", "teacher_jsonl_line": 224}
+{"novel_agreement_lines": [15, 16, 17], "source_hash": "2b1526ef691021dafdbc4412181f570d3162c61bf8d8ca8c964dbb4eb78e8f55", "teacher_jsonl_line": 225}
+{"novel_agreement_lines": [2, 3], "source_hash": "b0bc0265850cea961c6452b02a09b601508d990265043986efd2ae6b9768b12b", "teacher_jsonl_line": 227}
+{"known_failure_lines": [8, 9], "source_hash": "0d5337e49a1b3333d1b2f4dbc3a29892d93948fdc4a05e9d8b275bfab5f586dd", "teacher_jsonl_line": 228}
+{"novel_agreement_lines": [4, 5], "source_hash": "f1da28d5304b1bf76f3778e08e9e5b5e15119359280d3b427d604dc6bf7816fc", "teacher_jsonl_line": 229}
+{"novel_agreement_lines": [12], "source_hash": "e02de22453dd9d1a9f123341d5f797c790bf8bed3ed1f0c3b28769ee9ba0313b", "teacher_jsonl_line": 230}
+{"novel_agreement_lines": [12, 13, 14], "source_hash": "07d3e15b7aee100a0957ab4a0097d7d96df043c29de4d90c8fb535f146b9bb26", "teacher_jsonl_line": 231}
+{"novel_agreement_lines": [9, 10, 11], "source_hash": "a297985565d081ad9775d01dcc32016aa67810c879dff8f6c9341a4c0db1ad25", "teacher_jsonl_line": 232}
+{"novel_agreement_lines": [17, 18], "source_hash": "48f3755ec600867e318aeb2e35ed5577d9fd7b888059971180d37aacab62e1ac", "teacher_jsonl_line": 233}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "a15769396ad87ee51f4cead61030bb0eaecc1682340b8c6e57052fd2eb620513", "teacher_jsonl_line": 235}
+{"novel_agreement_lines": [8, 10], "source_hash": "2d307546cc6a5bc33dc38e9d58a880a84625e444793ad446407250e4bcbed508", "teacher_jsonl_line": 236}
+{"novel_agreement_lines": [1, 2], "source_hash": "50a15db223ed7bc8bbe4e8012ac9ba7b1f168eaa61166dbe350861e811662613", "teacher_jsonl_line": 237}
+{"novel_agreement_lines": [8, 9], "source_hash": "d24ccbce5e4d5e8b7163a2808dc964efa6c40df779ccbbe8d1565faff9bb8717", "teacher_jsonl_line": 239}
+{"novel_agreement_lines": [10, 11], "source_hash": "cfee0a2f1f1123ee8ce32f9565e36289b0eda88558e55eebd4f64e6fc8f4e184", "teacher_jsonl_line": 240}
+{"novel_agreement_lines": [1, 2], "source_hash": "889b160014bbccf7f545d1281ee6d86401923322b93da81696d5906a67fa1461", "teacher_jsonl_line": 241}
+{"novel_agreement_lines": [2, 3], "source_hash": "f36148b1443db9111af63cafc64f0886cb7858e13ab90edf70ba97498c4e3781", "teacher_jsonl_line": 242}
+{"novel_agreement_lines": [10, 11, 12], "source_hash": "5097faa1fdd7a80ce262d8cbcbb488e6bfd2b90c2889f1edb495c94456097b97", "teacher_jsonl_line": 243}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "09bdb3b4699436f871ff4a6e1342d179b1c0d7d32d07f9d53268c025f8e55415", "teacher_jsonl_line": 244}
+{"novel_agreement_lines": [7, 8, 9], "source_hash": "f03b4eae00ccb1f6e735ddad240ca3e177cba9df1c33b8e94e13b0f44ac7a16c", "teacher_jsonl_line": 245}
+{"novel_agreement_lines": [1, 3], "source_hash": "04cf0d6bce850cdfd08df7bc8fcdbcda32b689273772d439b072bb01b02aabb6", "teacher_jsonl_line": 246}
+{"novel_agreement_lines": [17, 18], "source_hash": "6f78403aa614c3cbf6789e9ad211b046c554c0c63a45cb3dd898a67de15e774e", "teacher_jsonl_line": 248}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "a6765769fe11432f81c6d588f70acc6ded129dde790d8ebfa31737bc840dac43", "teacher_jsonl_line": 249}
+{"novel_agreement_lines": [15], "source_hash": "8d513cb8d3f7c015491488d5d2f5d7c0b44b220ccd79fc5b50a8d1bc51e849b6", "teacher_jsonl_line": 250}
+{"novel_agreement_lines": [2, 4, 6], "source_hash": "f1a91e3f611b06549c36d30f8d5ee8a8ca3aedd04bfc6a37034b66f155dc6077", "teacher_jsonl_line": 251}
+{"novel_agreement_lines": [8, 10], "source_hash": "59ecf9a52a801b7f2c1dd962e95c09b7e32d26e41c932cf19a6223b83f7713ac", "teacher_jsonl_line": 252}
+{"novel_agreement_lines": [23], "source_hash": "f4d7a83f0679fd296c79a855d7936f3d300f38292a15474770bb721f479daaf5", "teacher_jsonl_line": 253}
+{"novel_agreement_lines": [1, 2], "source_hash": "86a80b560077453555381531114d2e8b9710b939af331c44759d57fe052048c1", "teacher_jsonl_line": 255}
+{"novel_agreement_lines": [18], "source_hash": "15195ecc58659c51520e696175e3169bd057bdb54a247a8c5d5b40facaacad84", "teacher_jsonl_line": 256}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "9e6aefe83d40e634cd8370df5b76500ea579ffe40a3cd7e13593a46aed162ee0", "teacher_jsonl_line": 258}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "2782ce4c7c4a4175d7266a0bf5d275ec68841b6dd1133d04b5d0960d7c36b253", "teacher_jsonl_line": 259}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "048a9527dd618618e82c1ceae6a3d05d6da59e728b09c9463b81c09c8c2562b7", "teacher_jsonl_line": 260}
+{"known_failure_lines": [14, 16], "source_hash": "502e238f22c53ddc131d81de6dacd7d0710fe704f888b84c2bfc7711a465e90d", "teacher_jsonl_line": 261}
+{"novel_agreement_lines": [2], "source_hash": "3ed06922fec4993385234f9d9e202e83421b78498e092cc95e57d31b6ba89b53", "teacher_jsonl_line": 262}
+{"novel_agreement_lines": [13], "source_hash": "1d698e419a69b52bbef6326a9db525a8416f7f8aa57b840dd8c8351e8d10f144", "teacher_jsonl_line": 264}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "443a612ab60d72c0bb29bf244c40bbe0e95ef9cdc703b56bfbd7b98f9dc3a05d", "teacher_jsonl_line": 265}
+{"novel_agreement_lines": [15, 16], "source_hash": "c57a0d322d2699e914ffedccca4435d4f85eef914343e95e0e93ffe3dbcfa1b6", "teacher_jsonl_line": 266}
+{"novel_agreement_lines": [10, 11, 12], "source_hash": "1e5674bf68a286542b090b0e45fffae71f6773004047d97b3fe1212a1b6e4a49", "teacher_jsonl_line": 270}
+{"novel_agreement_lines": [12], "source_hash": "5d46a7d83d36d36aaa96be5bbf459ec82f3e873370dfdc397914c8129ea333f1", "teacher_jsonl_line": 271}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "599caa3fa590e2b409deb95481141af529295b0457f6d366893c042b6c0c406a", "teacher_jsonl_line": 272}
+{"novel_agreement_lines": [2], "source_hash": "f5a43ee3802bab7135f588b46933cd3d69943791a619332354a80d5b401346a0", "teacher_jsonl_line": 273}
+{"novel_agreement_lines": [9, 10, 11, 12, 13], "source_hash": "34659ea0dfbff66b603f79c2441c16d3d56b3fc80aff5e2aae161909e605e5f7", "teacher_jsonl_line": 274}
+{"novel_agreement_lines": [7, 8], "source_hash": "baf339bf6ee1ac81319e63ecd312284296e875256ff1a127cec3f49b6452defa", "teacher_jsonl_line": 275}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "1567cac520c0d231502e4e911edfe4fb0c088296d64dc76686cdcb91a2dcc890", "teacher_jsonl_line": 277}
+{"novel_agreement_lines": [9], "source_hash": "1694b4d298fea4986ca762a2859996522c92e9961518fb1ba10ff338daac797c", "teacher_jsonl_line": 278}
+{"novel_agreement_lines": [5, 6], "source_hash": "5fc9e9e8aeafbc23c2b633168bf15e2aa0d1573ebd44da334567b872d23ce509", "teacher_jsonl_line": 279}
+{"novel_agreement_lines": [13], "source_hash": "8132c5260d863ab5c9259557eef56688477388d1c6efa4be2ad0fad3119011de", "teacher_jsonl_line": 280}
+{"novel_agreement_lines": [9], "source_hash": "9a2850b0c4c6fd3989278a7d28446ce72df91ff1f60757fa3b3330c1514ab229", "teacher_jsonl_line": 281}
+{"novel_agreement_lines": [3, 4], "source_hash": "4f21e9435967567215a73720cea0fc35623433b60b92b4f3b544e018cae1cd41", "teacher_jsonl_line": 282}
+{"known_failure_lines": [1, 2, 3], "source_hash": "e4750a8e021ca4b9a89bae457aa2b8a7177a1e0fee2b03ecf2762c47d5a2422c", "teacher_jsonl_line": 283}
+{"novel_agreement_lines": [3], "source_hash": "6c6ebf61e8df83f44ab88daa16778815fd5daa5c3618cdab123723e3266546b6", "teacher_jsonl_line": 284}
+{"novel_agreement_lines": [8], "source_hash": "547b5a3ba35d64096961e8efb91ea83efaf66a42e5ef07a73bfac2986d7a30d9", "teacher_jsonl_line": 285}
+{"novel_agreement_lines": [1], "source_hash": "e7c66d6d55634d9c3b987bcaf18e4b00212dd8686fcec03609399702022c59ca", "teacher_jsonl_line": 291}
+{"novel_agreement_lines": [15], "source_hash": "cc187d08dfba79818d2fa2c8f3918b337a3d6807ffe353414305a6518ad52047", "teacher_jsonl_line": 292}
+{"novel_agreement_lines": [8, 10], "source_hash": "394ae323db164acd52b6a5b8e71b86efb2354ed32983febc54656b1110a1cada", "teacher_jsonl_line": 293}
+{"novel_agreement_lines": [9], "source_hash": "8e4fe876327cba76cd203bc03df0d8ad2488e9b18ee0c990b692947737bd821a", "teacher_jsonl_line": 294}
+{"known_failure_lines": [14, 15, 16], "source_hash": "765a920d7c2474e2a69de36ce46236fc1de00088e0ac9fb92af6cb1c8530013e", "teacher_jsonl_line": 295}
+{"novel_agreement_lines": [2, 3, 4], "source_hash": "7fed19e86e170a3f765b6c2e8d2db749b7307d0ecf460bec3a5781094392d8cd", "teacher_jsonl_line": 296}
+{"novel_agreement_lines": [2], "source_hash": "dd378a8d336aed0ade1e73b91ad6c89e4b5e60e755b3671d53964087814eb00d", "teacher_jsonl_line": 300}
+{"novel_agreement_lines": [2, 3], "source_hash": "1b0029203d209435dc12ba5f3fe83a04c2a9480841160f24b4553de5be3f83b5", "teacher_jsonl_line": 301}
+{"novel_agreement_lines": [10], "source_hash": "8bf5fb28262a7c8f525c90cbce40b60318935eaf995c3a94e0f530ce31712738", "teacher_jsonl_line": 302}
+{"novel_agreement_lines": [2], "source_hash": "d7a87738922a9358ee55d268f20eed8daa6fdca6b4e5a38682b989b438a171a0", "teacher_jsonl_line": 303}
+{"novel_agreement_lines": [20], "source_hash": "dfa5fbd7d1afed292a607ae398297870b50f189bd61a2a2359d9307002ca149c", "teacher_jsonl_line": 304}
+{"novel_agreement_lines": [24], "source_hash": "a0cf1d7d3a8ac3f9ba77b41832fdfa4096b349d104ce1b242e36d2944f222f29", "teacher_jsonl_line": 305}
+{"novel_agreement_lines": [9, 10, 11, 12], "source_hash": "29582c200daabfbcbc012f9541e18bae0bf6182c99dc91526a8b44b0befda827", "teacher_jsonl_line": 306}
+{"novel_agreement_lines": [16], "source_hash": "523edf464640400bf134d4e9b42145b8410edee16abe02aaaf33d408c352a314", "teacher_jsonl_line": 307}
+{"novel_agreement_lines": [8, 9], "source_hash": "22cc6f831c97e02848529685b862cbf27407a9f6b8af68384855dfd013d6e0eb", "teacher_jsonl_line": 308}
+{"novel_agreement_lines": [15], "source_hash": "0684fbfe91b11be291b1e2ec093017fbbed8f689d072d002b2c49f5c98d3037b", "teacher_jsonl_line": 309}
+{"novel_agreement_lines": [12], "source_hash": "9ae488363185fb9199d0183e1cc083f1ec703124f7de90f512f466727a866ff2", "teacher_jsonl_line": 310}
+{"novel_agreement_lines": [9, 10], "source_hash": "e0d3e92a4c2bb0938b2aaa41b6f0813eb82b54684d06313d6f95724cd10b755e", "teacher_jsonl_line": 312}
+{"novel_agreement_lines": [4, 5], "source_hash": "36f1efbe075e5e01c40bb0d002471400340573f66ae5713f72216116e4227f20", "teacher_jsonl_line": 313}
+{"novel_agreement_lines": [4, 5], "source_hash": "7bd283d9a00ce68c050458b985a5316818ed117d86bad8e0156f33a010ee4088", "teacher_jsonl_line": 314}
+{"novel_agreement_lines": [2, 3], "source_hash": "4675083b4be326d3171f4f2ab3b487ad34c89be99afe7ace5ac1439aac232edc", "teacher_jsonl_line": 315}
+{"novel_agreement_lines": [10], "source_hash": "a14964ce94f615f9edd3dc5222b91a4b10345cdcf8404730c2d68bae77957642", "teacher_jsonl_line": 316}
+{"novel_agreement_lines": [13, 14, 15], "source_hash": "31bac288977223d95969d9be719475df30c41b2d9896772967d03aded7d985ae", "teacher_jsonl_line": 317}
+{"novel_agreement_lines": [6, 7], "source_hash": "331f571e61b7844bc03814ca21a67eaa0fcef303da123baeee903e1c7da1d21e", "teacher_jsonl_line": 318}
+{"novel_agreement_lines": [9], "source_hash": "d4cddc6c8b593b166665baf97f64ff20d7f3547fabae4bba7c51936fba31c985", "teacher_jsonl_line": 319}
+{"novel_agreement_lines": [9, 10], "source_hash": "cd04b8469478305316580383bd664c2cbcd37a9eacfde4b60ccee57a1625e022", "teacher_jsonl_line": 322}
+{"known_failure_lines": [11, 13], "source_hash": "883b22d0e94cba706641dffc9418dafbba08a868e3466e0a5823b5eb44bc1a69", "teacher_jsonl_line": 323}
+{"novel_agreement_lines": [6], "source_hash": "f3799d4fec52d3aff44a302283d2d7362e22eee845fac2f855d3a991a30b9d8f", "teacher_jsonl_line": 324}
+{"novel_agreement_lines": [11], "source_hash": "3e37438ce571d864440bf4a2e09b53762effe7f7a96908625cca287b07887eeb", "teacher_jsonl_line": 325}
+{"known_failure_lines": [13, 14, 15], "source_hash": "9806b15d33b68545cfdc8147593ba7b458a7864e7eb3290c20a589aad7f0f976", "teacher_jsonl_line": 326}
+{"novel_agreement_lines": [2], "source_hash": "cd57f0dabb9e2471749d0031d8605deb0f954ebe75efc4a7896da75e60954c8e", "teacher_jsonl_line": 327}
+{"known_failure_lines": [11], "source_hash": "f8baca98101e7cd16bf49c319d066cee3738f8e5465b6c4dd11a028666f245b5", "teacher_jsonl_line": 328}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "1fbd17f8caad768889d288e7e42d7c4cec059085bf223d5ff02d1a1cdc88feac", "teacher_jsonl_line": 329}
+{"known_failure_lines": [13], "source_hash": "c7e75871e8cdb75183d5e2b73af932af6ce3ccbd305e427dafe7a228f47b0641", "teacher_jsonl_line": 330}
+{"novel_agreement_lines": [4, 5], "source_hash": "d1c3889f6fd0a6b34cbd42d6764f38f4021d545f773a8a436a54f6bc1d4407f6", "teacher_jsonl_line": 332}
+{"novel_agreement_lines": [4, 5, 6], "source_hash": "3e008b33fb43df59fe98664f1faf60fe36ea1ed50895bb6b09a2ee25564651b1", "teacher_jsonl_line": 333}
+{"novel_agreement_lines": [10, 11], "source_hash": "e1b4d4f1b541e5f5fa2c893876f22d1b7657765a0f2c471487f1fce031173cd7", "teacher_jsonl_line": 334}
+{"novel_agreement_lines": [8, 9, 10], "source_hash": "111d68983a5c037ce2fdb63f7f2c7e323ae86ece8efe2d271d6f398c43b10a01", "teacher_jsonl_line": 336}
+{"novel_agreement_lines": [5, 6], "source_hash": "790fe263e19240244f01fb123db4a357e74bbcf0e93bcb4048cdd06bb587c131", "teacher_jsonl_line": 337}
+{"novel_agreement_lines": [7, 8, 9, 10, 12, 13], "source_hash": "8943da331510522f5d50cdb409b3e58cc6b41412eea685d400b8d58354bf9bbc", "teacher_jsonl_line": 338}
+{"novel_agreement_lines": [9, 10], "source_hash": "8e3c3814fd1b886b24783c3abc06900f1886fb341535e379e4639c6a80648598", "teacher_jsonl_line": 339}
+{"novel_agreement_lines": [2, 3], "source_hash": "cce1c80f781fd650a3ae147c6b6b83e311a80bc3e63ca6bf9175f2a8eb6260eb", "teacher_jsonl_line": 340}
+{"novel_agreement_lines": [2], "source_hash": "5be00df89baefb50e45aa604c2beaab50d005fce2b72e1cedbff83c708703b8a", "teacher_jsonl_line": 341}
+{"novel_agreement_lines": [6, 7, 8], "source_hash": "87002844aa80c21c74da93df5b4b60ea0a900727efbcbe113120398ba2bae48d", "teacher_jsonl_line": 342}
+{"known_failure_lines": [10], "source_hash": "ac569c6af1edc9cb33738462a85fd1d88e2c5e2a003003827fea574675f77f27", "teacher_jsonl_line": 343}
+{"novel_agreement_lines": [2, 3], "source_hash": "ad286110d017664a27062dca378cf13921c8de65df830891a66188973bb55116", "teacher_jsonl_line": 344}
+{"novel_agreement_lines": [2, 3], "source_hash": "a4208a01f01be8707fb27d183140728b6e9a78296e02450468fa8091af450054", "teacher_jsonl_line": 345}
+{"novel_agreement_lines": [2, 3], "source_hash": "16c13fdbc73b349a9acb82c754f7c5b3367deb66d5c2b1f355721941d06d23bd", "teacher_jsonl_line": 346}
+{"novel_agreement_lines": [8, 9], "source_hash": "1d7d15add42ca85840dd0abb5c67dfeadfd5cfa3f2ef26a15f3235c7aa460e5a", "teacher_jsonl_line": 347}
+{"novel_agreement_lines": [7, 8], "source_hash": "2cb6270fa90ad66e9daf74188e4ccc4ab0ce7602b7ef75f31ad5a8541c01fdda", "teacher_jsonl_line": 348}
+{"novel_agreement_lines": [12, 13, 14], "source_hash": "146c05b25ab47aa9f926a2351ae00d44181233e5f5874bb0053164105ce4fec9", "teacher_jsonl_line": 350}
+{"novel_agreement_lines": [2, 3], "source_hash": "98341b827ff0ac2b3a58d7c83e2849fd2ae4c1ba2b921d0a5ef58c67ce12dc6e", "teacher_jsonl_line": 351}
+{"novel_agreement_lines": [1, 2], "source_hash": "82d99767f80deb8d4b9b3dd2f8be806b7a188a20425418c897bb5c05b3e6b2f4", "teacher_jsonl_line": 352}
+{"novel_agreement_lines": [16], "source_hash": "f3c2ee012b9728387da1d78620be037ea6e692664439a397b645a9bf7cf4759b", "teacher_jsonl_line": 353}
+{"novel_agreement_lines": [9, 10], "source_hash": "74fb51d445e36888853b82a816bf0db3b06769a3037571e0d39fdb6f858d5ae2", "teacher_jsonl_line": 354}
+{"novel_agreement_lines": [13], "source_hash": "1260ddd4f3dd272bd7968f58ef6964ef5d3dca66be223eddfb7c1b6fd15658ac", "teacher_jsonl_line": 355}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "6e30147e6d95d90019438e45ce87611ed2f54ece521a24e1d748b91ab3f455e4", "teacher_jsonl_line": 356}
+{"novel_agreement_lines": [3], "source_hash": "e19938150595671fa2a94243e9eac039e4de93e81c6942216c54e720966ce451", "teacher_jsonl_line": 357}
+{"novel_agreement_lines": [9, 10], "source_hash": "dbdd81160850b6512bbaeefd823de2c076b07443c02b1436721e397ac2915952", "teacher_jsonl_line": 360}
+{"novel_agreement_lines": [1, 2, 3], "source_hash": "bb5b85da09cd48669c72b2a974aa506d845c47b2fe7c122a1874c40863fe8640", "teacher_jsonl_line": 361}
+{"novel_agreement_lines": [9, 10], "source_hash": "a8ccbee83abad6707fa0e2ae357466782d4a4c8a789024aeb0862bbe0dd82b09", "teacher_jsonl_line": 362}
+{"novel_agreement_lines": [15, 16], "source_hash": "a2d042e9bda53dae6f055cdb336830bee151c34f38a4b5bc6ca04e7ec684b896", "teacher_jsonl_line": 363}
+{"novel_agreement_lines": [1, 3], "source_hash": "17fd4548c86485474bb493e148fec8c4d503e1d331de84c01912c5a82c5e71c5", "teacher_jsonl_line": 364}

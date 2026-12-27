@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上，啦啦队喊得比赛场上的哨子还响，打一生活用品——把“声”压过“气”的东西是什么？\n只输出最简答案。","target":"气球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田径赛跑，枪响之后有人抢跑，裁判说“不算数”，打一厨房用具——把“抢跑”的“跑”去掉，剩下什么？\n只输出最简答案。","target":"锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n足球场上守门员扑球，十指全张开，打一日常动作——把“扑”换成用手，是什么？\n只输出最简答案。","target":"拍手","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n篮球场边有人喊“加油”，嗓子都哑了，打一调味品——声音“哑”了，尝起来是什么味？\n只输出最简答案。","target":"盐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跳高比赛，横杆一动不动，运动员却直摇头，打一交通工具——杆子“横”着不走，是什么“车”？\n只输出最简答案。","target":"自行车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n游泳池里没人下水，教练却在岸上急得跺脚，打一电器——水“冷”得没人碰，是什么“箱”？\n只输出最简答案。","target":"冰箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n乒乓球台上球来回飞，观众看得眼花，打一水果——球“转”得让人晕，是什么“果”？\n只输出最简答案。","target":"苹果","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长跑比赛跑到一半，选手说“我不行了”，打一中药——人“累”到极点，是什么“参”？\n只输出最简答案。","target":"人参","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n拔河比赛两队僵持，绳子中间的红布纹丝不动，打一生活用品——红布“不偏”，是什么“布”？\n只输出最简答案。","target":"抹布","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n体操比赛运动员落地站稳，裁判举起满分牌，打一数码产品——分数“满”了，是什么“机”？\n只输出最简答案。","target":"手机","meta":{"family":"synthetic"}}

@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"沙洲","meta":{"family":"teacher","caption":"图片显示一张班次信息表，左侧标注到站时间为12:51，右侧列出草坡、梅园、山泉、小溪、沙洲五个终点的发车时间。"},"image":"images/17fe9e33a22fcc86aaa7e4e9f4fa9eef9a86a408870d72f66abefb15bfd63473.png"}

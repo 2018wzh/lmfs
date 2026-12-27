@@ -1,0 +1,105 @@
+{
+  "source": "SSH console excerpts, manually transcribed. No raw event files downloaded.",
+  "remote_directory": "/data/lmfs2026/wzhgjz/final_project/lmfs-champ-reliability",
+  "run": "run-20261223-130625",
+  "version": "first run before poem, SHA guard, inline verdict and listener refinements",
+  "probe": "team-model /v1/completions HTTP 200, generated prefix 2",
+  "practice_pk_sha256": "ac8c7a9684d3a3434209496bc0c38918426be2344c8331817d59ab1689a8eae9",
+  "counts": {
+    "01": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 16,
+      "answer": 21,
+      "correct": 9,
+      "next": 16,
+      "wrong": 12,
+      "pick": 4,
+      "help": 4,
+      "ask": 40,
+      "no": 40
+    },
+    "03": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 16,
+      "answer": 22,
+      "correct": 9,
+      "next": 16,
+      "wrong": 13,
+      "help": 4,
+      "pick": 4,
+      "ask": 28,
+      "no": 24,
+      "yes": 4
+    },
+    "06": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 16,
+      "answer": 20,
+      "correct": 8,
+      "next": 16,
+      "wrong": 12,
+      "help": 4,
+      "pick": 3,
+      "ask": 40,
+      "no": 40
+    }
+  },
+  "help_by_bank": {
+    "01": {
+      "math": 0,
+      "cast": 4
+    },
+    "03": {
+      "math": 1,
+      "cast": 3
+    },
+    "06": {
+      "math": 2,
+      "cast": 2
+    }
+  },
+  "used_final_each_bank": {
+    "A": 2,
+    "B": 2
+  },
+  "illegal": null,
+  "stale_replies": "observed; count not collected",
+  "opponent_generation_cancellations": null,
+  "cleanup": [
+    [
+      2987996,
+      0
+    ],
+    [
+      2989028,
+      -15
+    ],
+    [
+      2989033,
+      -15
+    ],
+    [
+      2989040,
+      0
+    ]
+  ],
+  "final_revision": {
+    "tests": "Ran 7 tests in 0.879s OK",
+    "interrupted_before_match": true,
+    "stopped_launcher": 2993343,
+    "cleanup": [
+      [
+        2993364,
+        1
+      ]
+    ],
+    "gpu4_after": "2 MiB, 0%",
+    "manifest_rechecked": false
+  }
+}

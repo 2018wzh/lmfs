@@ -1,0 +1,50 @@
+{
+  "tag": "z7ymbpick_a",
+  "trial": "v7finalnoon",
+  "model_path": "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/candidate_v6_v7finalnoon",
+  "model_hash": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+  "manifest": "1400bc0bff2be6feccc2406fc83b3b47ea9c0d7ad53d251efb1fd05ba6c8eb5f",
+  "rehearsal": "904123ad7f870641f1bc37df938d7f67a27d9f5959dcb7dd6292e0b0b82a5e13",
+  "runtime": "375a436f422936c1af2f75a2b8cb7ba05f40b4827c393c628cf70a0c27c4754a",
+  "count": 48,
+  "calls": 555,
+  "actions": 169,
+  "cards": 48,
+  "repeats": {
+    "picture": 0,
+    "riddle": 0,
+    "math": 0,
+    "cast": 0
+  },
+  "stale": {
+    "buzz": 48
+  },
+  "dev": {
+    "mean": 104.464286,
+    "scores": [
+      103.9286,
+      105.0
+    ],
+    "lost": 0,
+    "retained": 244,
+    "vs_mb": {
+      "delta": 2.58929,
+      "lo": 0.71429,
+      "hi": 4.73214,
+      "improved": 7,
+      "worse": 1,
+      "unchanged": 20
+    },
+    "beats_both": true,
+    "candidate_gate": true,
+    "subject_avg": {
+      "poem": 51.0,
+      "math": 33.5,
+      "arc": 27.5,
+      "cast": 30.0,
+      "code": 49.0,
+      "picture": 34.0,
+      "riddle": 28.0
+    }
+  }
+}

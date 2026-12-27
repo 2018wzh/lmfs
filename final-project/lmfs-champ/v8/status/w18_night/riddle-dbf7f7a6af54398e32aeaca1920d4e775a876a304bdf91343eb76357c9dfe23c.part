@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的猴子每天都要做一件事，不做就浑身难受，是什么？\n只输出最简答案。","target":"睡觉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里的大象鼻子那么长，它最怕遇到什么？\n只输出最简答案。","target":"感冒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长颈鹿脖子最长，它最烦恼什么？\n只输出最简答案。","target":"低头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n熊猫只吃竹子却从不牙疼，为什么？\n只输出最简答案。","target":"不刷牙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的鹦鹉会说话，却从不接电话，为什么？\n只输出最简答案。","target":"没手","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n孔雀开屏最漂亮，它最怕什么？\n只输出最简答案。","target":"下雨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的河马一天泡在水里很久，它最怕什么？\n只输出最简答案。","target":"停电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的袋鼠妈妈带孩子从不买票，为什么？\n只输出最简答案。","target":"有口袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的乌龟走得慢，却从不迟到，为什么？\n只输出最简答案。","target":"住园里","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的狮子吼声最大，它却最怕什么？\n只输出最简答案。","target":"失声","meta":{"family":"synthetic"}}

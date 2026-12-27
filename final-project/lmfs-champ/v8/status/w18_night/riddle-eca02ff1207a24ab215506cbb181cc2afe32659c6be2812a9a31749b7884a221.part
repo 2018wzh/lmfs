@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅刚刷完漆，旁边立牌写着‘小心’，有人偏要坐，结果——打一饮品\n只输出最简答案。","target":"咖啡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园湖里荷叶比昨天高了一截，管理员说——打一成语\n只输出最简答案。","target":"长高一筹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里两个老人在亭子下摆棋，一人说‘你先’，另一人说‘不，你先’——打一礼貌用语\n只输出最简答案。","target":"对不起","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园花坛边，蜜蜂飞走后只留下嗡嗡声——打一交通工具\n只输出最简答案。","target":"飞机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园草坪上有人追着风筝跑，线断了还在跑——打一动作\n只输出最简答案。","target":"放风筝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园门口卖糖葫芦的喊‘甜’，小孩咬一口说酸——打一水果\n只输出最简答案。","target":"山楂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园假山上立着一块牌子写着‘危’，游客都绕着走——打一安全用语\n只输出最简答案。","target":"危险","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园树下有人拿扇子扇风，越扇越热——打一电器\n只输出最简答案。","target":"电风扇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园小路上有人边走边数步数，数到一万就停——打一数字\n只输出最简答案。","target":"万步","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园角落的垃圾桶满了没人倒，苍蝇绕圈飞——打一成语\n只输出最简答案。","target":"满载而归","meta":{"family":"synthetic"}}

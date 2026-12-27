@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁匠铺前悬此物，马蹄踏过响叮当，一钉一锤皆辛苦，行路千里靠它帮。\n只输出最简答案。","target":"马蹄铁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n货郎担上挂成串，红皮裹着甜心肠，孩童见了不肯走，一根竹签穿一双。\n只输出最简答案。","target":"糖葫芦","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n布庄门前立此物，量体裁衣不离它，一寸一分皆有数，长短宽窄问它家。\n只输出最简答案。","target":"尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茶肆炉边摆此物，肚大嘴小腹中空，沸水注入香四溢，客来先敬一盏中。\n只输出最简答案。","target":"茶壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n油坊门前转此物，驴儿蒙眼绕圈行，石盘压出金黄液，滴滴香浓入瓮中。\n只输出最简答案。","target":"石磨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n渡口船边系此物，麻绳编成铁钩连，抛入水中抓泥沙，船停岸稳靠它牵。\n只输出最简答案。","target":"锚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街角摊前撑此物，竹骨油纸遮骄阳，行人驻足避风雨，一把擎来半边凉。\n只输出最简答案。","target":"伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n医馆门前挂此物，葫芦盛药济世人，悬壶济世传佳话，病家闻香来问诊。\n只输出最简答案。","target":"药葫芦","meta":{"family":"synthetic"}}

@@ -1,0 +1,65 @@
+{
+  "version": "w9f_unseen_48_v1",
+  "scope": "Fresh unseen open-domain 20Q targets for Gate4 Stage 2 validation (0 overlap with object_facts_train.json and original 12 UNSEEN_TARGETS)",
+  "targets": [
+    {"name": "企鹅", "category": "动物", "subclass": "鸟类", "definition": "生活在南半球海域附近、不会飞但擅长游泳和潜水的黑白羽毛鸟类", "aliases": [], "attributes": {}},
+    {"name": "海豚", "category": "动物", "subclass": "海洋哺乳动物", "definition": "生活在海洋或江河中、智力较高且能用回声定位的水生哺乳动物", "aliases": [], "attributes": {}},
+    {"name": "袋鼠", "category": "动物", "subclass": "有袋哺乳动物", "definition": "原产澳大利亚、后肢强健擅长跳跃且腹部有育儿袋的动物", "aliases": [], "attributes": {}},
+    {"name": "变色龙", "category": "动物", "subclass": "爬行动物", "definition": "能随环境和情绪改变体色、舌头极长用于捕虫的树栖蜥蜴", "aliases": [], "attributes": {}},
+
+    {"name": "仙人掌", "category": "植物", "subclass": "多肉植物", "definition": "原产干旱地区、茎部肥厚储水且叶片退化成针刺的植物", "aliases": [], "attributes": {}},
+    {"name": "向日葵", "category": "植物", "subclass": "草本花卉", "definition": "花盘硕大呈金黄色、幼嫩时花盘会随太阳转动的油料和观赏植物", "aliases": ["太阳花"], "attributes": {}},
+    {"name": "竹子", "category": "植物", "subclass": "禾本科植物", "definition": "茎秆中空有节、生长迅速且常被大熊猫食用的常绿植物", "aliases": [], "attributes": {}},
+    {"name": "猪笼草", "category": "植物", "subclass": "食虫植物", "definition": "叶尖特化成瓶状捕虫笼、靠消化液捕捉昆虫补充养分的植物", "aliases": [], "attributes": {}},
+
+    {"name": "寿司", "category": "食品", "subclass": "日料主食", "definition": "以调味醋饭搭配生鱼片、海苔或蔬菜卷制而成的传统日本食品", "aliases": [], "attributes": {}},
+    {"name": "披萨", "category": "食品", "subclass": "烘焙西餐", "definition": "源自意大利、在扁圆面饼上铺满番茄酱、奶酪和配料烘烤的食品", "aliases": ["比萨", "比萨饼"], "attributes": {}},
+    {"name": "臭豆腐", "category": "食品", "subclass": "发酵小吃", "definition": "经发酵腌制后具有独特气味、常油炸佐以辣酱食用的传统豆腐小吃", "aliases": [], "attributes": {}},
+    {"name": "冰淇淋", "category": "食品", "subclass": "冷冻甜品", "definition": "由奶油、牛奶和糖经搅拌冷冻制成的冰凉甜品", "aliases": ["雪糕", "冰激凌"], "attributes": {}},
+
+    {"name": "雨伞", "category": "日常用品", "subclass": "防雨工具", "definition": "由可折叠骨架和防水伞面组成、用来遮雨或遮阳的便携器具", "aliases": [], "attributes": {}},
+    {"name": "指甲刀", "category": "日常用品", "subclass": "个人护理工具", "definition": "利用杠杆原理修剪手指甲和脚趾甲的小型金属工具", "aliases": ["指甲剪", "指甲钳"], "attributes": {}},
+    {"name": "保温杯", "category": "日常用品", "subclass": "饮水器具", "definition": "采用双层真空隔热结构以长时间保持饮品温度的便携水杯", "aliases": [], "attributes": {}},
+    {"name": "手电筒", "category": "日常用品", "subclass": "便携照明工具", "definition": "内装电池、可手持发射定向光束的便携式照明器具", "aliases": [], "attributes": {}},
+
+    {"name": "电风扇", "category": "家居用品", "subclass": "降温家电", "definition": "通过电机带动扇叶旋转加速空气流动以达到降温效果的家用电器", "aliases": ["风扇"], "attributes": {}},
+    {"name": "空气净化器", "category": "家居用品", "subclass": "环境改善家电", "definition": "通过滤网吸附或分解室内颗粒物与异味以净化空气的家用电器", "aliases": [], "attributes": {}},
+    {"name": "闹钟", "category": "家居用品", "subclass": "计时器具", "definition": "能设定时间并在到达设定时刻发出响声提醒人们起床的时钟", "aliases": [], "attributes": {}},
+    {"name": "衣架", "category": "家居用品", "subclass": "收纳晾晒用品", "definition": "呈三角形或肩形、用于悬挂晾晒或收纳衣物的器具", "aliases": ["晾衣架"], "attributes": {}},
+
+    {"name": "订书机", "category": "文教用品", "subclass": "办公装订工具", "definition": "利用金属订书钉将多张纸页装订在一起的办公文具", "aliases": [], "attributes": {}},
+    {"name": "圆规", "category": "文教用品", "subclass": "绘图工具", "definition": "由两脚铰接组成、用于在纸上画圆或量取等长线段的数学绘图工具", "aliases": [], "attributes": {}},
+    {"name": "橡皮擦", "category": "文教用品", "subclass": "修改文具", "definition": "用橡胶或合成材料制成、用来擦除铅笔字迹的文具", "aliases": ["橡皮"], "attributes": {}},
+    {"name": "量角器", "category": "文教用品", "subclass": "测量工具", "definition": "通常为半圆形并刻有度数刻度、用于测量或绘制角度的文具", "aliases": [], "attributes": {}},
+
+    {"name": "钢琴", "category": "乐器", "subclass": "键盘乐器", "definition": "有88个黑白琴键、通过击弦机敲击金属琴弦发声的大型乐器", "aliases": [], "attributes": {}},
+    {"name": "萨克斯", "category": "乐器", "subclass": "木管乐器", "definition": "通常用黄铜制成、管身弯曲并使用单簧片吹奏的爵士乐常用乐器", "aliases": ["萨克斯管", "萨克斯风"], "attributes": {}},
+    {"name": "口琴", "category": "乐器", "subclass": "簧片乐器", "definition": "体积小巧可放入口袋、靠吹气和吸气驱动内部金属簧片发声的乐器", "aliases": [], "attributes": {}},
+    {"name": "琵琶", "category": "乐器", "subclass": "弹拨乐器", "definition": "中国传统梨形共鸣箱四弦弹拨乐器，通常竖抱怀中演奏", "aliases": [], "attributes": {}},
+
+    {"name": "游泳", "category": "体育项目", "subclass": "水上运动", "definition": "人在水中利用四肢划水推进身体前行并竞速的体育运动", "aliases": [], "attributes": {}},
+    {"name": "射箭", "category": "体育项目", "subclass": "精准射击运动", "definition": "运动员使用弓将箭射向规定距离靶心以计分胜负的运动", "aliases": [], "attributes": {}},
+    {"name": "拳击", "category": "体育项目", "subclass": "格斗运动", "definition": "两名运动员戴着厚手套在拳击台上仅用拳头进行攻防对抗的运动", "aliases": [], "attributes": {}},
+    {"name": "跳水", "category": "体育项目", "subclass": "技巧水上运动", "definition": "运动员从跳板或跳台起跳、在空中完成翻腾转体动作后入水的运动", "aliases": [], "attributes": {}},
+
+    {"name": "自行车", "category": "交通工具", "subclass": "人力陆地车辆", "definition": "靠双脚踩踏脚踏板驱动链条带动两个车轮前进的代步工具", "aliases": ["单车", "脚踏车"], "attributes": {}},
+    {"name": "救护车", "category": "交通工具", "subclass": "特种应急车辆", "definition": "配备急救设备和警示灯警报器、用于紧急运送病患的专用车辆", "aliases": [], "attributes": {}},
+    {"name": "游轮", "category": "交通工具", "subclass": "大型水上客船", "definition": "配备住宿餐饮娱乐设施、用于海上长途观光度假的大型客船", "aliases": ["邮轮"], "attributes": {}},
+    {"name": "缆车", "category": "交通工具", "subclass": "索道交通工具", "definition": "悬挂或牵引在架空钢缆上、用于山地景区上下运送乘客的车厢", "aliases": ["索道缆车"], "attributes": {}},
+
+    {"name": "长城", "category": "建筑与地标", "subclass": "古代防御建筑", "definition": "位于中国北方、绵延数千公里的古代军事防御城墙工程", "aliases": ["万里长城"], "attributes": {}},
+    {"name": "悉尼歌剧院", "category": "建筑与地标", "subclass": "现代表演艺术建筑", "definition": "坐落于澳大利亚悉尼港畔、以白色帆船壳体屋顶著称的地标建筑", "aliases": [], "attributes": {}},
+    {"name": "泰姬陵", "category": "建筑与地标", "subclass": "古代陵墓建筑", "definition": "位于印度阿格拉、以白色大理石建造并拥有巨大圆顶的著名陵墓", "aliases": [], "attributes": {}},
+    {"name": "布达拉宫", "category": "建筑与地标", "subclass": "宫殿寺庙建筑", "definition": "矗立于中国西藏拉萨红山之上、依山而建的著名藏式宫堡建筑群", "aliases": [], "attributes": {}},
+
+    {"name": "消防员", "category": "职业", "subclass": "应急救援职业", "definition": "专门负责扑救火灾、处置灾害事故并实施人员救援的专业人员", "aliases": ["消防官兵"], "attributes": {}},
+    {"name": "厨师", "category": "职业", "subclass": "餐饮职业", "definition": "专门在餐厅或厨房中负责食材处理与菜肴烹饪的专业人员", "aliases": ["大厨"], "attributes": {}},
+    {"name": "飞行员", "category": "职业", "subclass": "航空职业", "definition": "接受专业训练并负责驾驶飞机等航空器的专业人员", "aliases": ["机长"], "attributes": {}},
+    {"name": "律师", "category": "职业", "subclass": "法律职业", "definition": "依法取得执业资格、为当事人提供法律咨询和诉讼代理的专业人员", "aliases": [], "attributes": {}},
+
+    {"name": "太阳", "category": "天体与气象", "subclass": "恒星", "definition": "位于太阳系中心、通过核聚变不断发光发热的恒星", "aliases": [], "attributes": {}},
+    {"name": "土星", "category": "天体与气象", "subclass": "气态巨行星", "definition": "太阳系第六颗行星，以巨大而明亮的行星环系统闻名", "aliases": [], "attributes": {}},
+    {"name": "台风", "category": "天体与气象", "subclass": "热带气旋", "definition": "形成于西北太平洋热带洋面、带来狂风暴雨的强烈旋转天气系统", "aliases": ["飓风"], "attributes": {}},
+    {"name": "彗星", "category": "天体与气象", "subclass": "太阳系小天体", "definition": "由冰和尘埃构成、接近太阳时会蒸发出明亮彗发和长长彗尾的天体", "aliases": ["扫把星"], "attributes": {}}
+  ]
+}

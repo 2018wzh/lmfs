@@ -1,0 +1,56 @@
+{"success": true, "tunnel_id": "RTX3090x2-via-n100-25180", "local_port": 25180, "remote_host": "127.0.0.1", "remote_port": 18080, "message": "Tunnel started: 127.0.0.1:25180 -> 127.0.0.1:18080"}
+{"success": true, "tunnel_id": "L40-via-wzh110-25181", "local_port": 25181, "remote_host": "127.0.0.1", "remote_port": 18575, "message": "Tunnel started: 127.0.0.1:25181 -> 127.0.0.1:18575"}
+{
+  "valid_games": 192,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 2,
+  "student_concurrency": 8,
+  "turn_budget_s": 2.5,
+  "interleave": true,
+  "elapsed_s": 629.58,
+  "summary": {
+    "Adaptive-EF": {
+      "games": 192,
+      "mean_net_score": 0.651,
+      "mean_self_score": 3.62,
+      "mean_opp_score": 2.969,
+      "win_rate": 0.25,
+      "loss_rate": 0.224,
+      "unresolved_rate": 0.526,
+      "loss_with_zero_guesses": 19,
+      "avg_turns": 16.49,
+      "avg_first_guess_turn": 11.24,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 248,
+      "no_count": 731,
+      "inappropriate_count": 18,
+      "first_turn_question_diversity": 0.0833,
+      "top8_coverage_rate": 0.0,
+      "pre_guess_top8_coverage_rate": 0.0,
+      "avg_first_top8_turn": null,
+      "avg_turn_latency_s": 0.2,
+      "avg_queue_ms": 0.01,
+      "avg_model_ms": 202.62,
+      "avg_turn_wall_ms": 202.87,
+      "p95_turn_wall_ms": 412.25,
+      "avg_candidate_ms": 0.0,
+      "avg_question_gen_ms": 0.0,
+      "avg_partition_ms": 0.0,
+      "degraded_rate": 0.0,
+      "degraded_reason_counts": {
+        "none": 1587
+      },
+      "opp_win_immediately_after_our_ask_rate": 0.1094
+    }
+  },
+  "paired_deltas_clustered_bootstrap_ci95": {},
+  "paired_delta_free_ride_minus_entropy": {
+    "pairs": 0,
+    "mean_net_delta": 0.0,
+    "free_ride_better": 0,
+    "entropy_first_better": 0,
+    "ties": 0
+  }
+}

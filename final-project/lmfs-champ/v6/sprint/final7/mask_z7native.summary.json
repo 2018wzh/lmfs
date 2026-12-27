@@ -1,0 +1,27 @@
+{
+  "scope": "Preselected 54 synthetic pairs. Same masked overview for two different expressions. A requested crop comes from the unmasked original versus the masked control, never a different question. Count answer changes after matched selection; no result on skipped actions.",
+  "n": 108,
+  "pairs": 54,
+  "weight": "373c301182cafd93d467ff5a2d0e6b5d66e7a38beaae2ea478599b9b1e16db84",
+  "sha": "e43a191f89a0853338fcb09cfbff742c884175550b31e12049bbc9198f757891",
+  "stats": {
+    "selected": 96,
+    "different_pixels": 86,
+    "contains_print": 84,
+    "low_hit": 0,
+    "low_closed": 96,
+    "high_hit": 84,
+    "high_closed": 96,
+    "won": 84,
+    "lost": 0,
+    "located": 84,
+    "same_action": 54,
+    "pairs_viewed": 48,
+    "low_both": 0,
+    "high_both": 42
+  },
+  "paired95_counts": [
+    74,
+    92
+  ]
+}

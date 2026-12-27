@@ -1,0 +1,13 @@
+Aligned Gen2 sources 19
+test_aliases (test_reliability.Tests.test_aliases) ... ok
+cast_refresh [1, 5] 0.2
+cast_refresh [1, 5, 6] 0.9
+test_cast (test_reliability.Tests.test_cast) ... ok
+test_events (test_reliability.Tests.test_events) ... ok
+test_health_fail_closed (test_reliability.Tests.test_health_fail_closed) ... ok
+test_wrong (test_reliability.Tests.test_wrong) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.876s
+
+OK

@@ -1,0 +1,229 @@
+{
+  "by_kind": {
+    "arc": {
+      "correct_both": 27,
+      "count": 56,
+      "never_correct": 28,
+      "raw_points": 10,
+      "seed_sensitive": 1,
+      "wrong_both": 28,
+      "wrong_both_repeated_right_elsewhere": 0,
+      "wrong_both_routes": {
+        "arc_cpu_solver": 2,
+        "arc_d4_vote_4": 6,
+        "arc_d4_vote_8": 8,
+        "arc_fast_grid": 40
+      },
+      "wrong_both_seen_right": 0
+    },
+    "cast": {
+      "correct_both": 30,
+      "count": 56,
+      "never_correct": 23,
+      "raw_points": 15,
+      "seed_sensitive": 0,
+      "wrong_both": 26,
+      "wrong_both_repeated_right_elsewhere": 3,
+      "wrong_both_routes": {
+        "cast_verify_excluded_rerank": 52
+      },
+      "wrong_both_seen_right": 3
+    },
+    "code": {
+      "correct_both": 48,
+      "count": 56,
+      "never_correct": 5,
+      "raw_points": 15,
+      "seed_sensitive": 2,
+      "wrong_both": 6,
+      "wrong_both_repeated_right_elsewhere": 1,
+      "wrong_both_routes": {
+        "code_fast": 12
+      },
+      "wrong_both_seen_right": 1
+    },
+    "math": {
+      "correct_both": 33,
+      "count": 56,
+      "never_correct": 13,
+      "raw_points": 10,
+      "seed_sensitive": 1,
+      "wrong_both": 22,
+      "wrong_both_repeated_right_elsewhere": 4,
+      "wrong_both_routes": {
+        "math_fast": 25,
+        "math_multi_calc:calc_majority": 6,
+        "math_multi_calc:fast_plus_multi_calc_agree": 2,
+        "math_multi_calc:multi_calc_consensus": 3,
+        "math_multi_calc:single_calc:accept_verified_calc": 7,
+        "math_multi_calc:single_calc:agree_boost": 1
+      },
+      "wrong_both_seen_right": 9
+    },
+    "picture": {
+      "correct_both": 34,
+      "count": 56,
+      "never_correct": 19,
+      "raw_points": 10,
+      "seed_sensitive": 0,
+      "wrong_both": 22,
+      "wrong_both_repeated_right_elsewhere": 2,
+      "wrong_both_routes": {
+        "picture_alt_review": 44
+      },
+      "wrong_both_seen_right": 3
+    },
+    "poem": {
+      "correct_both": 51,
+      "count": 56,
+      "never_correct": 4,
+      "raw_points": 10,
+      "seed_sensitive": 0,
+      "wrong_both": 5,
+      "wrong_both_repeated_right_elsewhere": 1,
+      "wrong_both_routes": {
+        "poem_fast": 2,
+        "verse_title": 8
+      },
+      "wrong_both_seen_right": 1
+    },
+    "riddle": {
+      "correct_both": 28,
+      "count": 56,
+      "never_correct": 27,
+      "raw_points": 10,
+      "seed_sensitive": 0,
+      "wrong_both": 28,
+      "wrong_both_repeated_right_elsewhere": 1,
+      "wrong_both_routes": {
+        "riddle_verify_rerank": 56
+      },
+      "wrong_both_seen_right": 1
+    }
+  },
+  "comparisons": {
+    "z7ymbpick_a_vs_ezoom": {
+      "delta": -0.17857142857142858,
+      "losses": {
+        "code": 1
+      },
+      "wins": {
+        "arc": 1
+      }
+    },
+    "z7ymbpick_a_vs_mb": {
+      "delta": 2.142857142857143,
+      "losses": {
+        "poem": 1
+      },
+      "wins": {
+        "arc": 4,
+        "math": 3
+      }
+    },
+    "z7ymbpick_b_vs_ezoom": {
+      "delta": 0.17857142857142858,
+      "losses": {
+        "poem": 1,
+        "riddle": 1
+      },
+      "wins": {
+        "code": 1,
+        "math": 1
+      }
+    },
+    "z7ymbpick_b_vs_mb": {
+      "delta": 3.0357142857142856,
+      "losses": {
+        "arc": 1
+      },
+      "wins": {
+        "arc": 3,
+        "code": 1,
+        "math": 5
+      }
+    }
+  },
+  "decisions": {
+    "confirmed": 15,
+    "keep_verified": 2,
+    "new_proposal": 9,
+    "no_consensus": 2,
+    "no_executable_support": 15,
+    "selected": 1
+  },
+  "overrides": [
+    {
+      "fast": "wrong",
+      "final": "correct",
+      "id": "88c630c6ec87",
+      "kind": "math",
+      "run": "z7ymbpick_b",
+      "versus_ezoom": "wrong"
+    }
+  ],
+  "recovered_math": [
+    {
+      "hits": [
+        true,
+        true
+      ],
+      "id": "05912865682b",
+      "methods": [
+        "math_multi_calc:calc_majority",
+        "math_multi_calc:calc_majority"
+      ]
+    },
+    {
+      "hits": [
+        true,
+        true
+      ],
+      "id": "0a857bda09a2",
+      "methods": [
+        "math_multi_calc:calc_majority",
+        "math_multi_calc:multi_calc_consensus"
+      ]
+    },
+    {
+      "hits": [
+        true,
+        true
+      ],
+      "id": "8c9acb49fa80",
+      "methods": [
+        "math_multi_calc:multi_calc_consensus",
+        "math_multi_calc:calc_majority"
+      ]
+    },
+    {
+      "hits": [
+        true,
+        true
+      ],
+      "id": "e1f77af6a8a9",
+      "methods": [
+        "math_multi_calc:calc_majority",
+        "math_multi_calc:calc_majority"
+      ]
+    }
+  ],
+  "regions": {
+    "A": 14,
+    "E": 66,
+    "F": 6,
+    "G": 35,
+    "H": 43
+  },
+  "rounds": 189,
+  "scope": "Post hoc error triage only. Never feed this report into inference or training. Repeated successes elsewhere are diagnostic, not an oracle policy.",
+  "stable_mb": 244,
+  "stable_release": 251,
+  "totals": {
+    "dropped": 0,
+    "instrumented": 68600,
+    "requests": 362653,
+    "rows": 74088,
+    "tokens": 15235794
+  }
+}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里那只大龟总把脖子缩进壳里，饲养员说它天生就爱“躲”，请问它在躲什么？\n只输出最简答案。","target":"龟躲","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n猴子抢了游客的帽子戴上就走，游客追着喊“还我”，请问猴子戴的是什么？\n只输出最简答案。","target":"猴戴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长颈鹿把脑袋伸过围栏，正好探到游客头顶上方，请问它这是把脖子伸到了哪儿？\n只输出最简答案。","target":"鹿上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n熊猫抱着竹子啃得满地碎屑，饲养员说它把竹子吃成了什么？\n只输出最简答案。","target":"熊猫竹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n大象用鼻子卷起一桶水往身上喷，请问它这是在用鼻子做什么？\n只输出最简答案。","target":"象喷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n孔雀开屏时尾巴上的花纹一圈圈展开，请问它把尾巴展成了什么？\n只输出最简答案。","target":"雀展","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老虎在笼子里来回踱步，饲养员说它心里想着“出笼”，请问它想干什么？\n只输出最简答案。","target":"虎出","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n袋鼠把幼崽装进育儿袋里，游客说它把孩子“揣”起来了，请问它揣的是什么？\n只输出最简答案。","target":"鼠揣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n企鹅排成一队从冰面滑下，请问它们这是在冰上做什么？\n只输出最简答案。","target":"鹅滑","meta":{"family":"synthetic"}}

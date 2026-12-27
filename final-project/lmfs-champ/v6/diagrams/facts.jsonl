@@ -1,0 +1,308 @@
+{"id": "d87efee87661cc453b06227a", "facts": [43, 57, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "49df39dc802ddec4ca158356", "facts": [43, 58, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "6e67f50baebf2d0d0549dba5", "facts": [54, -1, 35], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "8aaff5abaffdb8c53aa2c68e", "facts": [54, -1, 36], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "627e216381882ecf3ddb5b86", "facts": [-1, 41, 54], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "114efbe501b035e1a3ba6485", "facts": [-1, 41, 55], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "07045129a7f0b6c0d4ab692b", "facts": [36, 57, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "7f83ddd5f9b17f222571071d", "facts": [36, 58, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "2b0a8456face140b0b96fa31", "facts": [33, -1, 35], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "2fd07afdba0d16fddb0fcc2e", "facts": [33, -1, 36], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "50433b0e0c35add2030a9c25", "facts": [-1, 36, 32], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9b449de7e0a307aaf19f8c9c", "facts": [-1, 36, 33], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "989463d1dcbde633e73fd590", "facts": [53, 52, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "13a11de2bf610212dab50068", "facts": [53, 53, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "6195b590255509ec253cbb50", "facts": [33, -1, 59], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "5be0f6173724c64738fe3242", "facts": [33, -1, 60], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "fc785370bf306b63372c749a", "facts": [-1, 43, 42], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "39906668747cc528441ac938", "facts": [-1, 43, 43], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "c8460e511f673d374f36bcbf", "facts": [35, 44, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "9d66b04389c5ed5cb12370ff", "facts": [35, 45, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "971cea369ef2272723a8cca7", "facts": [61, -1, 34], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "15212a546044a082d6d18016", "facts": [61, -1, 35], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "01730bf572a8693e81399764", "facts": [-1, 53, 54], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "172fe94e237d8319f1045f4e", "facts": [-1, 53, 55], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f463b52167e8753336e42ce2", "facts": [55, 50, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9a675beeb2da683ea942156f", "facts": [55, 51, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "db4fa3516acd3fd076fdf0c8", "facts": [39, -1, 55], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "023aaccfbbc9c4bc619e01ab", "facts": [39, -1, 56], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "70978346e94729c3f4549ea8", "facts": [-1, 62, 33], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "023aa581aba4172191c20147", "facts": [-1, 62, 34], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "e689d9905b50cf856352b87c", "facts": [59, 41, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "6660d05d701948b6f481a925", "facts": [59, 42, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "0c0e7f6a96673f70d221ab33", "facts": [47, -1, 49], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "3167da45166612e77528e74e", "facts": [47, -1, 50], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "5d8f62987ed4e7c8bba73b00", "facts": [-1, 46, 49], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "7d475e73cbed839b53460efb", "facts": [-1, 46, 50], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "35a13b19f84b2e8baed05f82", "facts": [62, 58, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "b122fc4d574d3909df43bf68", "facts": [62, 59, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "34d0edf5db2c9aa9ce5dae5a", "facts": [51, -1, 45], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "33880060631f92af73617461", "facts": [51, -1, 46], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "f74e340d40b720c0d50caaf8", "facts": [-1, 38, 53], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ad82b61c1ad9ec344626301b", "facts": [-1, 38, 54], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "c2478dc6cd6a8932b4238a20", "facts": [60, 34, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "93ff430fa1f576a59657b62d", "facts": [60, 35, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "cc1587855eca7b567835ee74", "facts": [-1, 42, 49], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "03dd4c2638cbaac91ba40b45", "facts": [-1, 42, 50], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "46b4f9a49312adb9947701e2", "facts": [62, 37, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "efb73fefae65ba500dc09c34", "facts": [62, 38, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "b1b115e478bbb157fa4b145e", "facts": [40, -1, 51], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "0e261d4cfa2d7240ea32ccd7", "facts": [40, -1, 52], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "ab34f4a880867f40df7686cb", "facts": [-1, 52, 34], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "df8b6acc2cf260afb9ccb77f", "facts": [-1, 52, 35], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "4dca6892f795267bb456e641", "facts": [32, 56, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "562119b3a4390ef44ca1534d", "facts": [32, 57, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "d477c0c5c29ad91f72e1e3fc", "facts": [43, -1, 39], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "a37bb94d8be16b26667df020", "facts": [43, -1, 40], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "c8bd271ba609c7dfa9c18524", "facts": [-1, 44, 54], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "51d597a3d33add57f02dce51", "facts": [-1, 44, 55], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "a08fb83bd36dbf2f947e40ed", "facts": [32, 35, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "7423ae3132d52973b026c501", "facts": [32, 36, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "1c6f24f28772f2d9b50e9f7f", "facts": [60, -1, 45], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a1dd597aa8097fb228b7e35c", "facts": [60, -1, 46], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "8e9b2313fb47183308ef82e3", "facts": [51, 61, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "61c82058b437aaf3956d96fa", "facts": [51, 62, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "b8a130f18ec2a6c67b454190", "facts": [51, -1, 39], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "befc4ef347e4b7c923764b3d", "facts": [51, -1, 40], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "08bb78a6bb4ae4be68a8753c", "facts": [-1, 45, 56], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ab6b6b3164135e4188539221", "facts": [-1, 45, 57], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "90d912786603ec8fa4f487d9", "facts": [47, 36, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "85f1da2edcbdbf90ad83e838", "facts": [47, 37, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "301860491031f91bb729d992", "facts": [37, -1, 33], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "31a2dc13ce050ea00177dd19", "facts": [37, -1, 34], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "5ae89f80effecb5bf74ff69b", "facts": [-1, 46, 60], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "0478a1916a56035be57dbc8e", "facts": [-1, 46, 61], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "d12ac47e6823e07b8cce796d", "facts": [38, 38, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "4ee7adabd862a13ca03eb829", "facts": [38, 39, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "263e17064b55a10ab770f147", "facts": [37, -1, 53], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "b0b9ce94c90014dfc38d3831", "facts": [37, -1, 54], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "63f75711eda38806ef0e5aae", "facts": [-1, 50, 37], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "22bd9789397c9520cd3b9c94", "facts": [-1, 50, 38], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "3258599260981c55c10d5171", "facts": [50, 61, -1], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "2878fb0534c6429285fc4fd5", "facts": [50, 62, -1], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "991c4baa5b7e9be11c24752f", "facts": [61, -1, 59], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "4d6f999bbe0d7ab505f4eb36", "facts": [61, -1, 60], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "23c5837b3f46ee02de57b9cf", "facts": [[1, 1, 1, 0, 0, 1, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 0, 0, 0, 1], [1, 1, 1, 1, 1, 1, 1, 0, 1, 1], [0, 0, 0, 0, 0, 0, 0, 1, 1, 1], [1, 0, 0, 0, 0, 1, 1, 1, 1, 0]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "be9cc55e72db08c61e84444b", "facts": [[1, 1, 1, 1, 0, 1, 1, 1, 1, 1], [0, 1, 0, 1, 1, 1, 0, 0, 0, 1], [1, 1, 1, 1, 1, 1, 1, 0, 1, 1], [0, 0, 0, 0, 0, 0, 0, 1, 1, 1], [1, 0, 0, 0, 0, 1, 1, 1, 1, 0]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "4723799c3b71836f08aeddcb", "facts": [[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 1, 1, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 0, 1, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "2a8c32458a2142cc1ac8c110", "facts": [[1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 1, 1, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 0, 1, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "d3c51a6a4bd6a7f5c833f87b", "facts": [[1, 1, 1, 1, 1], [1, 0, 0, 1, 1], [1, 1, 1, 1, 1], [0, 1, 1, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "0930fa67c9130e7c90df4685", "facts": [[1, 1, 1, 1, 1], [1, 1, 0, 1, 1], [1, 1, 1, 1, 1], [0, 1, 1, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "c6806bc671549d762fbf663d", "facts": [[1, 1, 1, 1, 0, 0, 1, 0, 1, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 0, 0, 0, 1, 1, 0, 1, 1, 1], [1, 1, 0, 1, 1, 1, 1, 1, 1, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "bc31270ac0a9122b281299f6", "facts": [[1, 1, 1, 1, 1, 0, 1, 0, 1, 0], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1], [0, 0, 0, 0, 1, 1, 0, 1, 1, 1], [1, 1, 0, 1, 1, 1, 1, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "f3b73bc0e0ef0f39f3ffc35b", "facts": [[1, 1, 0, 1, 1], [1, 0, 1, 1, 1], [1, 1, 1, 0, 0], [1, 0, 1, 1, 1], [1, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "0070bc91fe24b1516514b914", "facts": [[1, 1, 1, 1, 1], [1, 0, 1, 1, 1], [1, 1, 1, 0, 0], [1, 0, 1, 1, 1], [1, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1ff1a908cc25844b0b07167b", "facts": [[0, 0, 0, 0, 0], [1, 1, 1, 0, 0], [1, 0, 0, 0, 0], [0, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "e2a011931e4eeb8a90571c38", "facts": [[1, 0, 0, 0, 0], [1, 1, 1, 0, 0], [1, 0, 0, 0, 0], [0, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "57b99c518525811c0ccf49e2", "facts": [[1, 0, 1, 0, 0, 0, 1, 1], [1, 0, 1, 0, 0, 1, 0, 0], [1, 0, 1, 1, 1, 1, 0, 0], [1, 0, 0, 1, 0, 1, 0, 1], [0, 0, 0, 0, 1, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "439bee1083a04a33e76e6d57", "facts": [[1, 1, 1, 0, 0, 0, 1, 1], [1, 0, 1, 0, 0, 1, 0, 0], [1, 0, 1, 1, 1, 1, 0, 0], [1, 0, 0, 1, 0, 1, 0, 1], [0, 0, 0, 0, 1, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "c89f6b1c3dbc005975c05dfa", "facts": [[1, 0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 1, 1, 0, 1, 1, 1, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 1, 1, 0, 1, 0, 0], [1, 1, 0, 0, 1, 1, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "464915eb9cda137497a813d9", "facts": [[1, 1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 1, 1, 0, 1, 1, 1, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 1], [1, 0, 0, 0, 1, 1, 0, 1, 0, 0], [1, 1, 0, 0, 1, 1, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "6364c21e3367396f7e941a19", "facts": [[1, 0, 0, 1, 0, 1, 1, 0, 1, 1], [1, 1, 0, 1, 1, 0, 1, 1, 0, 0], [0, 0, 1, 1, 1, 0, 0, 1, 1, 1], [1, 1, 1, 1, 1, 0, 1, 1, 1, 1], [0, 0, 1, 1, 0, 1, 0, 1, 0, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "255dd48dc182c2bdfb432b41", "facts": [[1, 1, 0, 1, 0, 1, 1, 0, 1, 1], [1, 1, 0, 1, 1, 0, 1, 1, 0, 0], [0, 0, 1, 1, 1, 0, 0, 1, 1, 1], [1, 1, 1, 1, 1, 0, 1, 1, 1, 1], [0, 0, 1, 1, 0, 1, 0, 1, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "5d378dbedb1bf9495e0b6a09", "facts": [[0, 1, 0, 1, 1, 1, 0, 0, 1, 0], [1, 0, 0, 1, 1, 0, 0, 1, 0, 0], [1, 1, 1, 0, 0, 0, 1, 0, 1, 1], [0, 1, 0, 0, 0, 1, 0, 0, 0, 1], [0, 1, 0, 1, 0, 1, 1, 1, 1, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "9da6fca9f9c928ad519426de", "facts": [[1, 1, 0, 1, 1, 1, 0, 0, 1, 0], [1, 0, 0, 1, 1, 0, 0, 1, 0, 0], [1, 1, 1, 0, 0, 0, 1, 0, 1, 1], [0, 1, 0, 0, 0, 1, 0, 0, 0, 1], [0, 1, 0, 1, 0, 1, 1, 1, 1, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "9299eaf76934e4fc9698383e", "facts": [[1, 0, 0, 1, 1], [1, 0, 1, 1, 0], [1, 1, 1, 1, 1], [1, 1, 0, 0, 1], [1, 1, 0, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "440f91521e8bdd28777e64d1", "facts": [[1, 1, 0, 1, 1], [1, 0, 1, 1, 0], [1, 1, 1, 1, 1], [1, 1, 0, 0, 1], [1, 1, 0, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "49d3c03ee2cbf6dfd71b5b83", "facts": [[1, 1, 1, 0, 0, 1, 0, 1], [1, 1, 1, 0, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1], [1, 0, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "6dd9ee6cfe45164d871ad405", "facts": [[1, 1, 1, 1, 0, 1, 0, 1], [1, 1, 1, 0, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1], [1, 0, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "95bf2799b534eba4d5f89e13", "facts": [[0, 0, 0, 1, 0, 1, 1, 0, 1, 1], [1, 0, 0, 0, 1, 1, 1, 1, 1, 0], [1, 1, 1, 1, 0, 1, 0, 1, 0, 0], [0, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "166c3e9c326e5e580b86712f", "facts": [[1, 0, 0, 1, 0, 1, 1, 0, 1, 1], [1, 0, 0, 0, 1, 1, 1, 1, 1, 0], [1, 1, 1, 1, 0, 1, 0, 1, 0, 0], [0, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 1, 0, 1, 0, 0, 0, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "99e2ba644a4c71a981b1c210", "facts": [[0, 0, 1, 1, 1, 1, 1, 1], [1, 0, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 0, 1], [1, 1, 0, 1, 0, 1, 1, 1], [1, 0, 1, 0, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "5bcd1b8baf0c741c134e148a", "facts": [[1, 0, 1, 1, 1, 1, 1, 1], [1, 0, 1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 0, 1], [1, 1, 0, 1, 0, 1, 1, 1], [1, 0, 1, 0, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "177ae08c093780b0118749bd", "facts": [[0, 1, 0, 1, 1, 0, 1, 0, 1, 0], [0, 0, 0, 0, 1, 0, 0, 1, 1, 0], [0, 1, 0, 1, 0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "9a1d2033ce66521194e758c3", "facts": [[1, 1, 0, 1, 1, 0, 1, 0, 1, 0], [0, 0, 0, 0, 1, 0, 0, 1, 1, 0], [0, 1, 0, 1, 0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "8050d1565209b4ea61758225", "facts": [[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 1], [1, 1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0, 0]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "cf0ab41bf91a48e5bf92cd15", "facts": [[1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 1], [1, 1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 0, 1, 0, 0, 0, 0, 0, 0]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "0850e15c6c65765535fc992a", "facts": [[0, 1, 1, 1, 0, 1, 1, 1, 0, 1], [1, 1, 1, 0, 1, 1, 0, 0, 0, 1], [1, 1, 0, 1, 1, 1, 1, 0, 1, 1], [0, 1, 0, 0, 0, 1, 0, 1, 0, 1], [1, 1, 0, 1, 1, 1, 1, 1, 1, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "a7718b245b03d6cfbfb246a4", "facts": [[1, 1, 1, 1, 0, 1, 1, 1, 0, 1], [1, 1, 1, 0, 1, 1, 0, 0, 0, 1], [1, 1, 0, 1, 1, 1, 1, 0, 1, 1], [0, 1, 0, 0, 0, 1, 0, 1, 0, 1], [1, 1, 0, 1, 1, 1, 1, 1, 1, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "3ff2f40ef6a702f011ac8f6b", "facts": [[1, 0, 0, 1, 0, 1, 0, 0], [0, 0, 1, 0, 0, 1, 0, 1], [1, 1, 0, 1, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 1, 1], [1, 0, 1, 1, 1, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ccbe9542de6f6e9245fa9a0f", "facts": [[1, 1, 0, 1, 0, 1, 0, 0], [0, 0, 1, 0, 0, 1, 0, 1], [1, 1, 0, 1, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 1, 1], [1, 0, 1, 1, 1, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "f3c00674f0ad7b6cde50ea33", "facts": [[1, 0, 1, 0, 0], [0, 0, 0, 1, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 1, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "b6be89313fe164fd3fd9c4be", "facts": [[1, 1, 1, 0, 0], [0, 0, 0, 1, 1], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 1, 0, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "0fcfe50f5b0168fc29ebfb9d", "facts": [[1, 0, 0, 1, 1, 1, 0, 1], [0, 1, 1, 1, 1, 0, 1, 1], [1, 1, 1, 0, 1, 1, 0, 1], [1, 1, 0, 1, 1, 0, 1, 1], [1, 0, 1, 1, 0, 0, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "77fdda1b998bcabd33fbddf4", "facts": [[1, 1, 0, 1, 1, 1, 0, 1], [0, 1, 1, 1, 1, 0, 1, 1], [1, 1, 1, 0, 1, 1, 0, 1], [1, 1, 0, 1, 1, 0, 1, 1], [1, 0, 1, 1, 0, 0, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "240a36613234c9f4a81d449a", "facts": [[1, 1, 1, 1, 1], [1, 1, 1, 0, 0], [1, 1, 1, 1, 1], [1, 1, 1, 0, 1], [1, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "67b77ebbaa6a83af19cb9476", "facts": [[1, 1, 1, 1, 1], [1, 1, 1, 1, 0], [1, 1, 1, 1, 1], [1, 1, 1, 0, 1], [1, 1, 0, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "631008ff677687c926a3d77b", "facts": [[0, 0, 1, 0, 1], [0, 0, 0, 0, 0], [1, 0, 0, 1, 0], [0, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "bc6c83ba09cadbfab1439df5", "facts": [[1, 0, 1, 0, 1], [0, 0, 0, 0, 0], [1, 0, 0, 1, 0], [0, 0, 1, 1, 1]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "104c314dddef0c85a0025441", "facts": [[0, 0, 0, 1, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [1, 1, 1, 0, 0, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "615fb67002b35f28ee4c9d05", "facts": [[1, 0, 0, 1, 0, 0, 1, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0], [1, 1, 1, 0, 0, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": false}
+{"id": "f8cb8e8d0aec480f21fff4df", "facts": [[1, 0, 0, 1, 0], [1, 1, 0, 1, 0], [0, 1, 0, 0, 1], [0, 1, 0, 1, 0], [0, 1, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f2ece48789b0e55509332985", "facts": [[1, 1, 0, 1, 0], [1, 1, 0, 1, 0], [0, 1, 0, 0, 1], [0, 1, 0, 1, 0], [0, 1, 0, 1, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "f87345ca31c5ed4841fc147e", "facts": [[3, 6, 3], [4, 8, 6], [6, 2, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "fe115eef859384f58862932a", "facts": [[4, 6, 3], [4, 8, 6], [6, 2, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "972fc9bd7ba247afc54b6cd8", "facts": [[7, 6, 4, 8], [3, 7, 2, 3], [4, 1, 5, 3], [5, 4, 4, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "bae31e2bb67e08ec52bcd3b4", "facts": [[8, 6, 4, 8], [3, 7, 2, 3], [4, 1, 5, 3], [5, 4, 4, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a45719fb45ecf51f5ae1fe2b", "facts": [[2, 2, 8, 8], [1, 5, 4, 5], [5, 5, 4, 7], [8, 4, 1, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "e6046f7e6192cf5304da5824", "facts": [[3, 2, 8, 8], [1, 5, 4, 5], [5, 5, 4, 7], [8, 4, 1, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "eb0898b31e5e70d656517892", "facts": [[2, 5, 4], [8, 4, 5], [8, 6, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "350863da6f9ff2274b451a1f", "facts": [[3, 5, 4], [8, 4, 5], [8, 6, 7]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "fa8ce857c0c68fadfe968558", "facts": [[1, 7, 4, 4], [6, 1, 5, 1], [5, 3, 8, 4], [3, 1, 6, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "da65d13f0a859e5df54cedc9", "facts": [[2, 7, 4, 4], [6, 1, 5, 1], [5, 3, 8, 4], [3, 1, 6, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "5f3dc9ca45eac2b648f3cb7d", "facts": [[7, 8, 5, 8, 4], [1, 1, 1, 6, 1], [4, 6, 6, 4, 5], [6, 5, 4, 4, 5], [5, 6, 6, 5, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "b0f8e0bf438081811013025b", "facts": [[8, 8, 5, 8, 4], [1, 1, 1, 6, 1], [4, 6, 6, 4, 5], [6, 5, 4, 4, 5], [5, 6, 6, 5, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "fc092de29a0824e77f9e1fa3", "facts": [[5, 1, 2], [1, 1, 1], [3, 5, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "1a7951abf0cb934f71e8db09", "facts": [[6, 1, 2], [1, 1, 1], [3, 5, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "c16c816b9d444f15f18e06d4", "facts": [[1, 8, 3, 8, 2], [1, 6, 6, 4, 4], [8, 5, 1, 4, 7], [5, 3, 1, 3, 2], [3, 8, 2, 3, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "56de08c4096ca31ddd9a4f53", "facts": [[2, 8, 3, 8, 2], [1, 6, 6, 4, 4], [8, 5, 1, 4, 7], [5, 3, 1, 3, 2], [3, 8, 2, 3, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "8811d6a001208ac1b81ff889", "facts": [[4, 1, 1], [1, 2, 1], [5, 6, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a2416ee0c86e08b6508c2c71", "facts": [[5, 1, 1], [1, 2, 1], [5, 6, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "116d301ab5c6df77bf03834b", "facts": [[5, 1, 7], [3, 7, 2], [3, 2, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "6227a7d379360a28fbbff8b3", "facts": [[6, 1, 7], [3, 7, 2], [3, 2, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "53d5d48ed755596866818f13", "facts": [[8, 6, 3], [3, 7, 8], [1, 6, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "932eb931de6b8f55678814e3", "facts": [[9, 6, 3], [3, 7, 8], [1, 6, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "15f40e47f97e0cc869a04808", "facts": [[5, 7, 6, 7, 7], [8, 6, 7, 1, 1], [1, 5, 8, 3, 5], [8, 6, 8, 3, 7], [7, 7, 8, 1, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "d04a698f1d6ee98e80f4a820", "facts": [[6, 7, 6, 7, 7], [8, 6, 7, 1, 1], [1, 5, 8, 3, 5], [8, 6, 8, 3, 7], [7, 7, 8, 1, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "cfa903ac68e3fe1e1b275041", "facts": [[7, 8, 8], [3, 5, 8], [8, 4, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "33f03f1c6af8a6180de46a84", "facts": [[8, 8, 8], [3, 5, 8], [8, 4, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "30543ac44721b2b1e5387693", "facts": [[8, 4, 7, 2], [2, 8, 3, 4], [3, 7, 6, 1], [3, 8, 3, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "1715b3f4228db5c82831c485", "facts": [[9, 4, 7, 2], [2, 8, 3, 4], [3, 7, 6, 1], [3, 8, 3, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "cc67012e92f777cff8e479e2", "facts": [[2, 1, 7, 2, 8], [7, 8, 2, 5, 1], [2, 5, 6, 3, 4], [5, 3, 6, 8, 3], [6, 2, 8, 1, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a23d262848a29ae47e2fb369", "facts": [[3, 1, 7, 2, 8], [7, 8, 2, 5, 1], [2, 5, 6, 3, 4], [5, 3, 6, 8, 3], [6, 2, 8, 1, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "274a15e3e7d4df5ffc784841", "facts": [[6, 5, 8, 4], [7, 7, 6, 7], [6, 3, 3, 1], [4, 3, 5, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "2225f52859941e018d414405", "facts": [[7, 5, 8, 4], [7, 7, 6, 7], [6, 3, 3, 1], [4, 3, 5, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "dfeec79fc6585cc5b9def416", "facts": [[5, 4, 8], [3, 1, 8], [5, 6, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "61680eb327739b43008c6ed9", "facts": [[6, 4, 8], [3, 1, 8], [5, 6, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "2945ba2acd1278783d66b107", "facts": [[6, 4, 1], [5, 4, 1], [7, 2, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "3b5e0c83c4030c10272ba1d6", "facts": [[7, 4, 1], [5, 4, 1], [7, 2, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "8a52386e7845624f75f058ea", "facts": [[5, 1, 7, 5], [5, 1, 8, 4], [3, 3, 5, 5], [4, 5, 7, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "1ff41cc239d15073a6dd1434", "facts": [[6, 1, 7, 5], [5, 1, 8, 4], [3, 3, 5, 5], [4, 5, 7, 7]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "e8f06601fec1d91b0f67965a", "facts": [[5, 5, 6, 6, 4], [1, 4, 1, 3, 8], [7, 7, 8, 1, 1], [4, 1, 6, 6, 8], [8, 2, 5, 5, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ceaba6d4b97de1b18e8be8f9", "facts": [[6, 5, 6, 6, 4], [1, 4, 1, 3, 8], [7, 7, 8, 1, 1], [4, 1, 6, 6, 8], [8, 2, 5, 5, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "9c65f4852556a994d9c38924", "facts": [[2, 2, 8], [5, 1, 3], [8, 8, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "eb243b558980ba4a0eca9623", "facts": [[3, 2, 8], [5, 1, 3], [8, 8, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "0e3e0351741b41a4923ba309", "facts": [[3, 6, 3, 4], [4, 8, 5, 3], [1, 8, 3, 1], [1, 3, 7, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "230f84093127c40e97280f62", "facts": [[4, 6, 3, 4], [4, 8, 5, 3], [1, 8, 3, 1], [1, 3, 7, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "bae23ae7c06c775687508c9a", "facts": [[6, 3, 2], [5, 2, 3], [2, 8, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "f36a1d64b148a4a4205d7d76", "facts": [[7, 3, 2], [5, 2, 3], [2, 8, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "4166e4584bae7d19adee0218", "facts": [[4, 2, 3, 1, 4], [6, 6, 3, 1, 3], [5, 3, 4, 8, 2], [5, 6, 2, 1, 7], [8, 8, 4, 2, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "4df5a8614c44efe2ca703617", "facts": [[5, 2, 3, 1, 4], [6, 6, 3, 1, 3], [5, 3, 4, 8, 2], [5, 6, 2, 1, 7], [8, 8, 4, 2, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "08dfd12687deb07db6b67b5f", "facts": [[5, 8, 6], [5, 3, 7], [4, 5, 8]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "881e2dd7f15272ad6dc19fd8", "facts": [[6, 8, 6], [5, 3, 7], [4, 5, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ddc0bffb5fae45cd64725fea", "facts": [[1, 1, 6, 1, 8], [5, 7, 8, 3, 7], [5, 6, 7, 5, 8], [5, 1, 4, 7, 8], [8, 2, 5, 3, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "842a4a4d8071603a182482df", "facts": [[2, 1, 6, 1, 8], [5, 7, 8, 3, 7], [5, 6, 7, 5, 8], [5, 1, 4, 7, 8], [8, 2, 5, 3, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "c0eebb8e2a9aba3399e3ca51", "facts": [[8, 1, 5], [2, 3, 3], [8, 6, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "575ba7a4f005c17aab1d0bb9", "facts": [[9, 1, 5], [2, 3, 3], [8, 6, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "6d4ab4615fa171e885687ee4", "facts": [[8, 5, 8], [6, 1, 3], [6, 2, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ec9d5bbab4523e90c47b4989", "facts": [[9, 5, 8], [6, 1, 3], [6, 2, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a8f67c278496c52bd9ad5b25", "facts": [[1, 2, 8, 3, 6], [7, 2, 4, 2, 6], [5, 5, 6, 2, 2], [4, 4, 1, 2, 7], [7, 6, 6, 7, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "07f9062bc4d8bc905a46b274", "facts": [[2, 2, 8, 3, 6], [7, 2, 4, 2, 6], [5, 5, 6, 2, 2], [4, 4, 1, 2, 7], [7, 6, 6, 7, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "7e32aa60e6a7ec887e38e454", "facts": [[4, 3, 2], [1, 1, 8], [8, 6, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ed9e9a23dffee83cc9490568", "facts": [[5, 3, 2], [1, 1, 8], [8, 6, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a0a09385cd3bffd87a72c8ed", "facts": [[1, 4, 1, 4, 1], [4, 3, 6, 5, 5], [3, 6, 6, 5, 1], [4, 6, 7, 1, 1], [4, 4, 6, 7, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "e6f0ea34e156d24fad775944", "facts": [[2, 4, 1, 4, 1], [4, 3, 6, 5, 5], [3, 6, 6, 5, 1], [4, 6, 7, 1, 1], [4, 4, 6, 7, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "17c7d4159fadeb68b5e94a26", "facts": [[7, 5, 5, 6, 8], [7, 4, 5, 3, 4], [4, 7, 7, 3, 6], [6, 3, 8, 5, 7], [1, 5, 1, 8, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "7daaa9d8f1ce3f420527015d", "facts": [[8, 5, 5, 6, 8], [7, 4, 5, 3, 4], [4, 7, 7, 3, 6], [6, 3, 8, 5, 7], [1, 5, 1, 8, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "898525fe5e067f69640e9004", "facts": [[3, 2, 1, 2], [7, 2, 6, 8], [7, 8, 7, 8], [3, 2, 6, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "4579a9888d05302b8d2f3c4a", "facts": [[4, 2, 1, 2], [7, 2, 6, 8], [7, 8, 7, 8], [3, 2, 6, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "53ee84af14b27baa67c766a8", "facts": [[2, 7, 8, 7], [4, 7, 5, 6], [4, 4, 6, 2], [6, 3, 1, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "bf006d89381e474d1f8a5716", "facts": [[3, 7, 8, 7], [4, 7, 5, 6], [4, 4, 6, 2], [6, 3, 1, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "b7961474d0b8486de7a21723", "facts": [[6, 2, 1, 1], [5, 3, 6, 2], [7, 5, 8, 5], [8, 7, 2, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ead5b750d46ebb82606e352e", "facts": [[7, 2, 1, 1], [5, 3, 6, 2], [7, 5, 8, 5], [8, 7, 2, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "22621e9a29482bdc0e4a84ee", "facts": [[2, 2, 6], [5, 3, 6], [6, 8, 6]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": false}
+{"id": "c0a5ca93a86c4f6357e97380", "facts": [[3, 2, 6], [5, 3, 6], [6, 8, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "a4d47fd42bb9ef249a7ac787", "facts": [[7, 4, 2, 2], [7, 6, 7, 8], [6, 4, 1, 8], [7, 2, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "66f55c36b41fde1fab1f5768", "facts": [[8, 4, 2, 2], [7, 6, 7, 8], [6, 4, 1, 8], [7, 2, 1, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "f041b9c87b14173a844542f1", "facts": [[4, 6, 2, 6, 4], [8, 2, 1, 3, 5], [4, 4, 5, 7, 3], [1, 8, 4, 4, 7], [5, 3, 4, 1, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "0d026b43c10a0196a86f81a2", "facts": [[5, 6, 2, 6, 4], [8, 2, 1, 3, 5], [4, 4, 5, 7, 3], [1, 8, 4, 4, 7], [5, 3, 4, 1, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "79fbdcb797254f050f490e58", "facts": [[4, 8, 1], [8, 3, 3], [3, 6, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "3b0f63e1e5fe6f351c674cf6", "facts": [[5, 8, 1], [8, 3, 3], [3, 6, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "3ebe2b99cff4e3df7fa2136a", "facts": [[6, 5, 5, 7, 3], [6, 5, 8, 5, 2], [2, 8, 1, 1, 5], [4, 5, 1, 1, 3], [7, 7, 3, 1, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "ca9a149f14e462fe15109528", "facts": [[7, 5, 5, 7, 3], [6, 5, 8, 5, 2], [2, 8, 1, 1, 5], [4, 5, 1, 1, 3], [7, 7, 3, 1, 8]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "507b572e7c6b0f2cae3c1d97", "facts": [[3, 3, 2], [8, 2, 4], [5, 5, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "f0eb955b26c3a6d61b1f7cb6", "facts": [[4, 3, 2], [8, 2, 4], [5, 5, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "af19ec845cd0de591da29884", "facts": [[5, 4, 2], [8, 7, 8], [3, 2, 6]], "teacher_facts_ok": false, "answer_ok": true, "program_ok": false}
+{"id": "3d30fda5d15a81ae2ecc6ee7", "facts": [[6, 4, 2], [8, 7, 8], [3, 2, 6]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "b5bd68bfa733bc426748a56e", "facts": [[5, 4, 4, 8], [6, 3, 6, 2], [7, 8, 1, 8], [7, 7, 5, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "c163b12b52b1bed3ba65f81a", "facts": [[6, 4, 4, 8], [6, 3, 6, 2], [7, 8, 1, 8], [7, 7, 5, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "25b4cc3957e02ef4b4aa4a80", "facts": [[4, 7, 4], [1, 5, 1], [8, 8, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "dc03ce807861d10505ee4248", "facts": [[5, 7, 4], [1, 5, 1], [8, 8, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": false}
+{"id": "8f936a22feea832b464f9e45", "facts": [[4, 4, 2], [4, 3, 3], [2, 0, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "7d8052a16f0d3d7cee27589a", "facts": [[4, 4, 2], [4, 3, 4], [2, 0, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1b1c5c93e2d965862fe7833c", "facts": [[0, 4, 1, 0], [3, 1, 3, 1], [1, 4, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "4467191cbf87830aaacbaeaa", "facts": [[0, 4, 1, 0], [3, 1, 3, 1], [1, 5, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "976a695ad6f6a88f7a1515ff", "facts": [[4, 3, 2], [3, 3, 4], [0, 1, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "bc93c2956a8bd936cd2df1cf", "facts": [[4, 3, 2], [3, 3, 4], [0, 1, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "a61735873632e275d4070157", "facts": [[1, 3, 3], [0, 3, 0], [3, 3, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "3cb6793df5d2e741aa871e6a", "facts": [[1, 3, 3], [0, 3, 0], [3, 3, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1f7115b2aa08c755ffb6b65b", "facts": [[2, 2, 4], [0, 3, 3], [0, 4, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "6ec4d7cffb48af6195efcc5a", "facts": [[2, 2, 4], [1, 3, 3], [0, 4, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f56e817c6d3a056f1ddf74d2", "facts": [[2, 3, 3], [3, 0, 0], [0, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "7976b895be8c7c76812e9596", "facts": [[3, 3, 3], [3, 0, 0], [0, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "69aac1291037e2dd3d0c9fa6", "facts": [[1, 3, 3], [4, 4, 3], [0, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "c2968bdb5b7d6bdb4cc6269e", "facts": [[1, 3, 3], [4, 4, 4], [0, 2, 4]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "a76e62efd1d29b753e009a72", "facts": [[4, 1, 1, 3], [2, 4, 3, 3], [0, 3, 3, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "2459f6caf49c9964f2cb31a2", "facts": [[5, 1, 1, 3], [2, 4, 3, 3], [0, 3, 3, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9e660b35481663627e946b24", "facts": [[2, 1, 3], [4, 0, 3], [1, 3, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "2c09e0741f031677163fb3ef", "facts": [[3, 1, 3], [4, 0, 3], [1, 3, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "536e42e0827bc567c334fa81", "facts": [[0, 1, 1, 4], [4, 4, 3, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "04ad2029d4a769d758141075", "facts": [[0, 1, 2, 4], [4, 4, 3, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1f7b446eb49f21a884e5ac8e", "facts": [[1, 0, 1], [2, 0, 2], [3, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "6414c7343dbe0571db980784", "facts": [[1, 0, 1], [2, 0, 2], [3, 2, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f73424685735e50e4c97831a", "facts": [[2, 4, 1], [3, 4, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f6de4cb1d162929adb61d094", "facts": [[2, 4, 2], [3, 4, 3]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "8728ef8eade3074a2eb7798d", "facts": [[0, 0, 4], [2, 2, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "15742c3fc336075420b7a69b", "facts": [[0, 0, 5], [2, 2, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "09315031810f47f1d6f0f010", "facts": [[3, 0, 1], [3, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "d3601360fdf04abeac11c2d1", "facts": [[3, 0, 2], [3, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ee4a5a3cb45e93aeb0fe53a7", "facts": [[2, 4, 4], [3, 2, 3], [1, 2, 4]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "1c47de3d4c008e4997bea605", "facts": [[2, 5, 4], [3, 2, 3], [1, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "d9b7c64de005dce58a052516", "facts": [[3, 2, 0, 1], [4, 1, 1, 3], [2, 3, 0, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "33c97a9074322d29f63e0334", "facts": [[3, 2, 0, 1], [4, 2, 1, 3], [2, 3, 0, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "008cab17b8c863f9ac3f96d9", "facts": [[1, 3, 4], [1, 3, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "a8e2cc1337b28da704e5b408", "facts": [[1, 3, 4], [1, 3, 1]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "a9c5f431b1ea5ade73a32c00", "facts": [[4, 3, 1, 4], [3, 4, 2, 2], [3, 3, 2, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "909ab910d0b90574fc1e8c3e", "facts": [[4, 3, 1, 4], [3, 4, 2, 2], [3, 3, 2, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "4c00d2f15dc8303c49c1e0fe", "facts": [[0, 3, 0], [1, 2, 0], [2, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ea2c1c6f766679042d400bc9", "facts": [[0, 3, 1], [1, 2, 0], [2, 0, 1]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "2c12835e3d3b6de7ef162ced", "facts": [[0, 0, 4, 4], [0, 2, 0, 4]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "62dc1495c601c32ce9c58f4a", "facts": [[0, 0, 4, 5], [0, 2, 0, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1ede57084036f397d8f7de1a", "facts": [[1, 3, 1], [4, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1b73858c86cc163b30fdd27c", "facts": [[2, 3, 1], [4, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": false}
+{"id": "2a6b09fb6b75b39a500a4ab3", "facts": [[2, 4, 4], [2, 3, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "079500b63c4a90a9bfe001c0", "facts": [[2, 4, 4], [2, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ca4c66d33cbfda42d3ca980a", "facts": [[0, 4, 0], [1, 4, 4]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "494cfa112476e4cc8007c6d4", "facts": [[0, 4, 0], [1, 4, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "8abc24b8300a9eec158a93b0", "facts": [[0, 4, 3, 0], [3, 2, 3, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "b3a7759af02ed8d6bb3485ab", "facts": [[0, 5, 3, 0], [3, 2, 3, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "4b9a4fd7620986ea6f02cba5", "facts": [[3, 0, 0, 0], [3, 2, 3, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "886ec0dce3e26126ea083174", "facts": [[3, 0, 0, 0], [3, 2, 4, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "80aa7a03ebb3ad40e44434f7", "facts": [[1, 3, 4, 3], [3, 2, 0, 2], [4, 1, 1, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "cdcaacfc57878f8dd79103c7", "facts": [[1, 3, 4, 3], [3, 2, 1, 2], [4, 1, 1, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "620e467afa30e9362636205f", "facts": [[4, 1, 4], [1, 1, 1]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "2b10b7cd8e131a24b9295fa7", "facts": [[4, 1, 4], [1, 1, 2]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "38acb443e20266bae28077c3", "facts": [[1, 0, 4, 1], [4, 3, 4, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "30714857b9eb5c86d7df923c", "facts": [[1, 1, 4, 1], [4, 3, 4, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "3f20874cc50d7d6d829aa0ab", "facts": [[2, 1, 0, 2], [1, 2, 2, 4], [3, 0, 1, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9d3da470a9793022b0505380", "facts": [[2, 1, 0, 2], [1, 3, 2, 4], [3, 0, 1, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "017bf30aa1e368ea735af80e", "facts": [[2, 1, 2], [2, 3, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9b81894caf05301a35ad681b", "facts": [[2, 1, 2], [2, 4, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "1a8b37e46629ff41300429ae", "facts": [[4, 3, 4], [3, 4, 1], [1, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "c30e14d31d41d0cfd043ddf0", "facts": [[4, 3, 4], [3, 4, 2], [1, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "54d993988402636a1f40c80b", "facts": [[2, 2, 4], [4, 2, 3], [1, 2, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9dd0da0d9d378bc9e9c11a62", "facts": [[3, 2, 4], [4, 2, 3], [1, 2, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "a3b3010729eb024e97b58fac", "facts": [[3, 0, 3], [1, 0, 3], [4, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "0c99f55d876e59b15033dbbd", "facts": [[3, 0, 3], [1, 0, 4], [4, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "e8303ed665ce6fd561436aa7", "facts": [[0, 3, 4, 2], [0, 4, 0, 4]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "eb7801f24d1f6a4a21043cf1", "facts": [[0, 3, 4, 2], [1, 4, 0, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "d3d56b3eb727b533034bc004", "facts": [[4, 4, 2], [2, 4, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "171f8dbe46f1f2bc894736f3", "facts": [[4, 4, 2], [2, 5, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "492a72e2d4588c198a2ab182", "facts": [[2, 4, 4, 0], [0, 0, 0, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9ffe7ed1028a028cadcafe4a", "facts": [[2, 4, 5, 0], [0, 0, 0, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "9d32fadbfd6612e6d9b8fc7f", "facts": [[2, 4, 0], [3, 0, 1], [3, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "0b51a1502cc2ca12640551a4", "facts": [[2, 4, 1], [3, 0, 1], [3, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "804ed0a4438e029a2bc118b7", "facts": [[0, 0, 0], [4, 2, 1], [0, 2, 1]], "teacher_facts_ok": false, "answer_ok": false, "program_ok": true}
+{"id": "380d6700a2885ac1fd3e5e57", "facts": [[1, 0, 0], [4, 2, 1], [0, 2, 1]], "teacher_facts_ok": false, "answer_ok": true, "program_ok": true}
+{"id": "a118565299b310b89e49122a", "facts": [[0, 1, 3], [3, 3, 2], [3, 0, 0]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "e28f37cded40880942f00076", "facts": [[1, 1, 3], [3, 3, 2], [3, 0, 0]], "teacher_facts_ok": true, "answer_ok": true, "program_ok": true}
+{"id": "b79e590af832cc3be857919d", "facts": [[1, 4, 2, 1], [4, 4, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "8a01643dfd9d41a6952c9362", "facts": [[1, 4, 2, 1], [5, 4, 4, 2]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "de7fc0fb3e6944ca0e9a6286", "facts": [[2, 2, 4], [1, 3, 3], [2, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "e05e79b290151705951dfdc9", "facts": [[2, 3, 4], [1, 3, 3], [2, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f0379d18a14ad9335c14b731", "facts": [[0, 0, 1, 0], [4, 2, 2, 4]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "38f9fe6a50be9497eb8d608c", "facts": [[0, 0, 1, 0], [4, 2, 2, 5]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "ef8bfcad316a703011c7e40d", "facts": [[3, 4, 0], [2, 4, 3], [4, 4, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "1563f92e3321d97b989120f9", "facts": [[3, 4, 1], [2, 4, 3], [4, 4, 3]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "f01693a047290134c856af3f", "facts": [[1, 4, 3, 3], [4, 1, 0, 4], [2, 2, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}
+{"id": "62f8079f5e15de47f6dcd8fc", "facts": [[1, 4, 4, 3], [4, 1, 0, 4], [2, 2, 0, 1]], "teacher_facts_ok": true, "answer_ok": false, "program_ok": true}

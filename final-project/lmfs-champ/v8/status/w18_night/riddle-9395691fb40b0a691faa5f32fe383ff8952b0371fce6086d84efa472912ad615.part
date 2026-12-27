@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边有个人一直追着球跑，却从来不让球离开地面，他手里拿的是什么？\n只输出最简答案。","target":"扫帚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上有人一边跑步一边不停地按一个东西，他按的是什么？\n只输出最简答案。","target":"秒表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道上只有一个人在跑，却有两个影子跟着他转圈，为什么？\n只输出最简答案。","target":"路灯下","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场看台上有人哭了，不是因为比赛输赢，那是因为什么？\n只输出最简答案。","target":"洋葱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边有人拿着喇叭不喊加油，却一直让别人听回声，他在做什么？\n只输出最简答案。","target":"广播找东西","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上有人每次跳远都先量自己的脚，他为什么？\n只输出最简答案。","target":"防踩线","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场跑道旁摆着一排镜子，跑者经过时都不看，为什么？\n只输出最简答案。","target":"那是窗户","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上有人把毛巾挂在栏杆上晾了很久，却没人来拿，为什么？\n只输出最简答案。","target":"那是旗子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上有人一直用脚踢一个东西却从不踢球，他踢的是什么？\n只输出最简答案。","target":"石子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边有人把水洒了一地却不擦，大家反而夸他，为什么？\n只输出最简答案。","target":"降温","meta":{"family":"synthetic"}}

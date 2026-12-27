@@ -1,0 +1,55 @@
+{
+  "teacher": "Qwen4-35B-A3B KF4",
+  "engine": "QEngine 1.7.4",
+  "pins": {
+    "/app/build/libqflash_q35.so": "619cde9123454fc695869d1c65f61a183b1718e8ce934477ecda110bc30bffda",
+    "/app/server/vision.py": "200dee34e5710d537ed2a3180f98fa6e301ccfad6f532faddc5f7c69528634cc",
+    "/app/server/engine.py": "13862c13e9e64600573c8b3ab12a1892506713a62422e7a0fbb0fe841e568fd4",
+    "/app/server/steering.py": "5263e5ad94844da4461ed40db22b0f760005b6fbeea21030dd00090b8b1f8116",
+    "/teacher/config.json": "f837ec8ac1a5b5d09e485027c6a5f4f075d547d62e87360f5b9e717a6cbf6711",
+    "/teacher/tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+  },
+  "source": "e8303536ab707fac9ac9972e5af653c970db099c8170be78d2059fa0ccbc4a17",
+  "inputs": "fd332b0cec1914ceb16a5455556f59a724a5f1bb5ee2825d75c70c3ca117d668",
+  "language": {
+    "payload_sha256": "fd332b0cec1914ceb16a5455556f59a724a5f1bb5ee2825d75c70c3ca117d668",
+    "source": "e8303536ab707fac9ac9972e5af653c970db099c8170be78d2059fa0ccbc4a17",
+    "sha256": "67874634e706b5f507a4c0bce18bb0794e18a6d53d092263603b68452d354590",
+    "shape": [
+      2,
+      88410
+    ],
+    "dtype": "float16",
+    "sd": 0.33740234375,
+    "network": "Qwen4-35B-A3B-KF4",
+    "blocks": [
+      20,
+      36
+    ],
+    "input_channels": 2048,
+    "scope": "mean over teacher-forced target without EOS",
+    "residual_stream_sha256": "9d8b595b6b327f4d007b8d7723bef9b47bff053f6aafc83986b11ed217449322"
+  },
+  "visual": {
+    "payload_sha256": "fd332b0cec1914ceb16a5455556f59a724a5f1bb5ee2825d75c70c3ca117d668",
+    "source": "e8303536ab707fac9ac9972e5af653c970db099c8170be78d2059fa0ccbc4a17",
+    "sha256": "d5eb996de41fea8de48e2841b2013adf506c173cb03283ae2cf7e58f704a7d9b",
+    "shape": [
+      347,
+      2,
+      120
+    ],
+    "dtype": "float16",
+    "sd": 0.732421875,
+    "tower": "Qwen4-ViT",
+    "blocks": [
+      13,
+      27
+    ],
+    "patch_grid": 4,
+    "input_channels": 1152,
+    "residual_stream_sha256": "4bd5b080bdd00b4ec9594c656ac70a0c5f512c48b443ba2f9d4bf13813e2eb30",
+    "unchanged_forward": true
+  },
+  "npz_sha256": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd"
+}

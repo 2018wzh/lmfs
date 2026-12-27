@@ -1,0 +1,342 @@
+{
+  "scope": "冻结 Dev 28 事后覆盖与目标组合。仅用于规划，无线上择优、无模型调用。",
+  "pins": {
+    "observations.json": "3dc3ae535adc621a8212187c967f6b863dc93cb35d111bef65b4f2d0a4c88708",
+    "signals.json": "527fb84e444f612a548b9ab774b601ea631b3181bbae929dc10cc314f927e179",
+    "counterfactual.json": "b4181d35e5f8bb98a95752a65a0fa70833bb867e9c9e248dfbcbb563a2d2b10b"
+  },
+  "subjects": {
+    "poem": {
+      "past": 52,
+      "union": 52,
+      "any_spare": 0,
+      "both_spare": 0,
+      "no_hit": 4,
+      "past_only": 1,
+      "hits": [
+        51,
+        51
+      ],
+      "extra": [
+        0,
+        0
+      ]
+    },
+    "math": {
+      "past": 43,
+      "union": 48,
+      "any_spare": 10,
+      "both_spare": 6,
+      "spare": 9,
+      "no_hit": 8,
+      "past_only": 5,
+      "hits": [
+        33,
+        34
+      ],
+      "extra": [
+        8,
+        8
+      ]
+    },
+    "arc": {
+      "past": 28,
+      "union": 31,
+      "any_spare": 4,
+      "both_spare": 3,
+      "no_hit": 25,
+      "spare": 3,
+      "hits": [
+        28,
+        27
+      ],
+      "extra": [
+        3,
+        4
+      ]
+    },
+    "cast": {
+      "past": 33,
+      "union": 35,
+      "any_spare": 4,
+      "both_spare": 4,
+      "no_hit": 21,
+      "spare": 4,
+      "past_only": 1,
+      "hits": [
+        30,
+        30
+      ],
+      "extra": [
+        4,
+        4
+      ]
+    },
+    "code": {
+      "past": 51,
+      "union": 51,
+      "any_spare": 0,
+      "both_spare": 0,
+      "no_hit": 5,
+      "past_only": 1,
+      "hits": [
+        48,
+        50
+      ],
+      "extra": [
+        0,
+        0
+      ]
+    },
+    "picture": {
+      "past": 37,
+      "union": 39,
+      "any_spare": 3,
+      "both_spare": 3,
+      "spare": 3,
+      "no_hit": 17,
+      "unresolved_review": 17,
+      "past_only": 2,
+      "hits": [
+        34,
+        34
+      ],
+      "extra": [
+        3,
+        3
+      ]
+    },
+    "riddle": {
+      "past": 29,
+      "union": 30,
+      "any_spare": 1,
+      "both_spare": 1,
+      "no_hit": 26,
+      "unresolved_review": 26,
+      "spare": 1,
+      "past_only": 1,
+      "hits": [
+        28,
+        28
+      ],
+      "extra": [
+        1,
+        1
+      ]
+    }
+  },
+  "totals": {
+    "any_spare": 22,
+    "both_spare": 17,
+    "spare": 20,
+    "past_only": 11,
+    "no_hit": 106,
+    "unresolved_review": 43
+  },
+  "spare_raw": [
+    210,
+    220
+  ],
+  "needed_share_to_110": 0.72093,
+  "native": {
+    "attempts": 180,
+    "closed": 44,
+    "math_wins": 7,
+    "math_losses": 1,
+    "math_stable_lost": 1,
+    "picture_wins": 4,
+    "picture_losses": 5,
+    "picture_stable_lost": 3
+  },
+  "stable": {
+    "mb": 244,
+    "v7": 251
+  },
+  "columns": {
+    "V7 实得均值": {
+      "raw": 2925.0,
+      "score": 104.464286,
+      "subjects": {
+        "poem": 51.0,
+        "math": 33.5,
+        "arc": 27.5,
+        "cast": 30.0,
+        "code": 49.0,
+        "picture": 34.0,
+        "riddle": 28.0
+      }
+    },
+    "同轮已知候选均值": {
+      "raw": 3140.0,
+      "score": 112.142857,
+      "subjects": {
+        "poem": 51.0,
+        "math": 41.5,
+        "arc": 31.0,
+        "cast": 34.0,
+        "code": 49.0,
+        "picture": 37.0,
+        "riddle": 29.0
+      }
+    },
+    "189 轮终答并集": {
+      "raw": 3150.0,
+      "score": 112.5,
+      "subjects": {
+        "poem": 52.0,
+        "math": 43.0,
+        "arc": 28.0,
+        "cast": 33.0,
+        "code": 51.0,
+        "picture": 37.0,
+        "riddle": 29.0
+      }
+    },
+    "加入本版候选的并集": {
+      "raw": 3290.0,
+      "score": 117.5,
+      "subjects": {
+        "poem": 52.0,
+        "math": 48.0,
+        "arc": 31.0,
+        "cast": 35.0,
+        "code": 51.0,
+        "picture": 39.0,
+        "riddle": 30.0
+      }
+    },
+    "110 参考": {
+      "raw": 3080.0,
+      "score": 110.0,
+      "subjects": {
+        "poem": 52.0,
+        "math": 38.0,
+        "arc": 30.0,
+        "cast": 33.0,
+        "code": 49.0,
+        "picture": 36.0,
+        "riddle": 29.0
+      },
+      "outside_union": {
+        "poem": 0,
+        "math": 0,
+        "arc": 0,
+        "cast": 0,
+        "code": 0,
+        "picture": 0,
+        "riddle": 0
+      },
+      "min_outside_count": 0,
+      "min_outside_raw": 0,
+      "raw_gain_needed": 155.0
+    },
+    "115 原案": {
+      "raw": 3220.0,
+      "score": 115.0,
+      "subjects": {
+        "poem": 54.0,
+        "math": 38.0,
+        "arc": 32.0,
+        "cast": 37.0,
+        "code": 51.0,
+        "picture": 37.0,
+        "riddle": 29.0
+      },
+      "outside_union": {
+        "poem": 2,
+        "math": 0,
+        "arc": 1,
+        "cast": 2,
+        "code": 0,
+        "picture": 0,
+        "riddle": 0
+      },
+      "min_outside_count": 5,
+      "min_outside_raw": 60,
+      "raw_gain_needed": 295.0
+    },
+    "115 数学优先": {
+      "raw": 3220.0,
+      "score": 115.0,
+      "subjects": {
+        "poem": 52.0,
+        "math": 40.0,
+        "arc": 32.0,
+        "cast": 37.0,
+        "code": 51.0,
+        "picture": 37.0,
+        "riddle": 29.0
+      },
+      "outside_union": {
+        "poem": 0,
+        "math": 0,
+        "arc": 1,
+        "cast": 2,
+        "code": 0,
+        "picture": 0,
+        "riddle": 0
+      },
+      "min_outside_count": 3,
+      "min_outside_raw": 40,
+      "raw_gain_needed": 295.0
+    },
+    "120 组合": {
+      "raw": 3360.0,
+      "score": 120.0,
+      "subjects": {
+        "poem": 55.0,
+        "math": 40.0,
+        "arc": 35.0,
+        "cast": 39.0,
+        "code": 51.0,
+        "picture": 40.0,
+        "riddle": 31.0
+      },
+      "outside_union": {
+        "poem": 3,
+        "math": 0,
+        "arc": 4,
+        "cast": 4,
+        "code": 0,
+        "picture": 1,
+        "riddle": 1
+      },
+      "min_outside_count": 13,
+      "min_outside_raw": 150,
+      "raw_gain_needed": 435.0
+    },
+    "125 组合": {
+      "raw": 3500.0,
+      "score": 125.0,
+      "subjects": {
+        "poem": 55.0,
+        "math": 41.0,
+        "arc": 38.0,
+        "cast": 43.0,
+        "code": 51.0,
+        "picture": 42.0,
+        "riddle": 33.0
+      },
+      "outside_union": {
+        "poem": 3,
+        "math": 0,
+        "arc": 7,
+        "cast": 8,
+        "code": 0,
+        "picture": 3,
+        "riddle": 3
+      },
+      "min_outside_count": 24,
+      "min_outside_raw": 280,
+      "raw_gain_needed": 575.0
+    }
+  },
+  "training": {
+    "sft_per_card": [
+      10210880,
+      10615680
+    ],
+    "online_actions": 1607680,
+    "diagnostic_items": 144
+  }
+}

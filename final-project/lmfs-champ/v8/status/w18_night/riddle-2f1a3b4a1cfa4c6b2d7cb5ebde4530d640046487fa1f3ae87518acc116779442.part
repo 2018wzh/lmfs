@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场母鸡每天准时下蛋，农夫却总说它慢了一步，为什么？\n只输出最简答案。","target":"它下的是昨天的蛋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里的稻草人整天挥手，为什么没有一只鸟理它？\n只输出最简答案。","target":"鸟把它当成了同类","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫给奶牛听了三个小时音乐，牛奶却一点没多，为什么？\n只输出最简答案。","target":"挤奶的不是奶牛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场晒谷场上只有一只麻雀，农夫却说要赶走一群，为什么？\n只输出最简答案。","target":"那是麻雀的影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里最忙的井，为什么从来不打水？\n只输出最简答案。","target":"它忙着冒水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的狗守了一夜，鸡却照样丢了，为什么？\n只输出最简答案。","target":"丢的是鸡蛋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫把种子撒满整块地，第二天却找不到一粒，为什么？\n只输出最简答案。","target":"被土盖住了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里唯一不用喂的动物是什么？\n只输出最简答案。","target":"蜗牛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的大门明明关着，风却能随便进出，为什么？\n只输出最简答案。","target":"风从门缝进","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫种了一排葱，天天浇水，葱却越种越少，为什么？\n只输出最简答案。","target":"被拔去吃了","meta":{"family":"synthetic"}}

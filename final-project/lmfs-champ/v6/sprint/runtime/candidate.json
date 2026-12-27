@@ -1,0 +1,26 @@
+{
+  "name": "candidate_v6_p305t_trace2",
+  "model": "Qwen3.5-4B-Base",
+  "status": "Isolated harness QA. Score inherited from parent Dev run only.",
+  "origin": "p305t",
+  "policy": "policy08",
+  "settings": {
+    "V6_ARC_RULES": "2",
+    "V6_BALANCED_CAST": "1",
+    "V6_CODE_TESTS": "1",
+    "V6_MATH_SINGLE": "guard",
+    "V6_MATH_VIEWS": "1",
+    "V6_POEM_EARLY": "0",
+    "V6_POEM_REVERSE": "1",
+    "V6_POEM_WIDTH": "3",
+    "V6_VERSE_MODE": "title"
+  },
+  "score": 101.25,
+  "weights_sha256": "5a345e74bd48757a00ee4744506b5aa747b448ab3fca1f9ff129fc0830eb1ab3",
+  "snapshot": "local_bank_sha256",
+  "prompts_sha256": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+  "temperature": 2.394996992501495,
+  "parent_manifest": "7fcc0544101811d18a45633bab324b0c81acf65f5e5d6a59174fba5c7ad8bafe",
+  "trace_schema": 1,
+  "object_clock": "shared_turns_separate_from_seconds"
+}

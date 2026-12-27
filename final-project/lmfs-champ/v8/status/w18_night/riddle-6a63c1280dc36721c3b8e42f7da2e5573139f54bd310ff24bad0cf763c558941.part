@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆圆一片家中挂，照人照物不说话，白天休息夜里忙，一按开关它就亮\n只输出最简答案。","target":"灯泡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四脚方方站厅中，一家人围坐吃饭香，早上擦得亮堂堂，晚上饭菜摆中央\n只输出最简答案。","target":"餐桌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n肚里能装百家味，盖子一掀热气飞，家家户户离不了，炒菜熬汤全靠它\n只输出最简答案。","target":"锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一条长虫墙上爬，不吃不喝不发愁，手指一按它就亮，夜里陪人到天明\n只输出最简答案。","target":"灯绳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小一间四方房，里面住着冷冰冰，鱼肉菜果放进去，几天不坏味道香\n只输出最简答案。","target":"冰箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有门不开有窗不亮，身上挂着换洗衣，一家老小用它洗，转来转去水花飞\n只输出最简答案。","target":"洗衣机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n薄薄一片墙上挂，照出人来照出花，你笑它也对你笑，你走它也留在家\n只输出最简答案。","target":"镜子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n人人进门先亲它，出门回头还看它，不吃饭来不说话，一屋冷暖由它管\n只输出最简答案。","target":"空调","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方一张木头脸，四条腿儿站窗前，白天上面摆书本，晚上趴着写作业\n只输出最简答案。","target":"书桌","meta":{"family":"synthetic"}}

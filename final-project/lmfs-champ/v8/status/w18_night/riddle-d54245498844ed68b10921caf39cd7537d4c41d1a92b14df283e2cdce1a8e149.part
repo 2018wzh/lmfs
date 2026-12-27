@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野小路旁，一头牛不喝水只低头，猜一字。\n只输出最简答案。","target":"扭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n稻子熟了割下来，堆在田边像座山，猜一字。\n只输出最简答案。","target":"谷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田里浇水不用桶，一根管子通到根，猜一物。\n只输出最简答案。","target":"渠","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田边树上挂灯笼，白天不亮晚上明，猜一物。\n只输出最简答案。","target":"萤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n犁地不用牛拉，铁牛突突往前走，猜一物。\n只输出最简答案。","target":"拖拉机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田里长草拔不尽，春风吹来又发芽，猜一字。\n只输出最简答案。","target":"苗","meta":{"family":"synthetic"}}

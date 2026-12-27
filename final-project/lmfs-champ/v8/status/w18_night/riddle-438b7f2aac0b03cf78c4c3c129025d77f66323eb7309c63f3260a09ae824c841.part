@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山前有木，木旁有山，打一字\n只输出最简答案。","target":"杉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有一人，人靠一木，打一字\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间有石，石上有山，打一字\n只输出最简答案。","target":"岩","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有火，火上一横，打一字\n只输出最简答案。","target":"灭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中有田，田边有水，打一字\n只输出最简答案。","target":"油","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有鹿，鹿在木下，打一字\n只输出最简答案。","target":"麓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上有云，云在山边，打一字\n只输出最简答案。","target":"仙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山下有日，日出一线，打一字\n只输出最简答案。","target":"旦","meta":{"family":"synthetic"}}

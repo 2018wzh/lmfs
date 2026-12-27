@@ -1,0 +1,12 @@
+{
+  "name": "candidate_v5_A3",
+  "status": "internal candidate, not promoted",
+  "base": "Qwen3.5-4B-Base",
+  "parent": "S2",
+  "weights_sha256": "00137dda7a4a5583609b544f8980f95344c3c15f612d9c98aa820f9736b2b1fb",
+  "scale": 0.8,
+  "data_fingerprint": "d1de359ecc760b36e0e4f1f279f02375a75a6776e43873dde815c98f8a54b06f",
+  "snapshot": "local_bank_sha256",
+  "points": 81.96428571428571,
+  "T": 2.394996992501495
+}

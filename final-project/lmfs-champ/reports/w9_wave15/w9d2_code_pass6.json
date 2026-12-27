@@ -1,0 +1,941 @@
+{
+  "task": "W9-D2_code_pass6",
+  "split": "dev",
+  "total": 56,
+  "paths": [
+    {
+      "tag": "C0",
+      "temperature": 0.0
+    },
+    {
+      "tag": "C1",
+      "temperature": 0.35
+    },
+    {
+      "tag": "C2",
+      "temperature": 0.65
+    },
+    {
+      "tag": "C3",
+      "temperature": 0.85
+    },
+    {
+      "tag": "C4",
+      "temperature": 0.95
+    },
+    {
+      "tag": "C5",
+      "temperature": 0.75
+    }
+  ],
+  "greedy_acc": 0.714286,
+  "greedy_correct": 40,
+  "oracle_pass_at_6": 50,
+  "oracle_pass_at_6_acc": 0.892857,
+  "unique_raw_source_avg": 4.0179,
+  "unique_ast_avg": 3.7679,
+  "unique_behavior_avg": 0.9821,
+  "stop_loss_verdict": "REOPEN_CODET",
+  "peak_gpu4_mib": 24916,
+  "elapsed_s": 28.94,
+  "per_card": [
+    {
+      "id": "bank-01-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-01-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-03-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 1,
+      "unique_ast": 1,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-03-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 2,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-06-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-06-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-08-11",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-08-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-11-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-11-12",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-12-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-12-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-18-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-18-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-19-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 2,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-19-12",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-20-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-20-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-22-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-22-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-23-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-23-12",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-24-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 4,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-24-12",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 4,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-25-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-25-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-26-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-26-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-27-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 1,
+      "unique_ast": 1,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-27-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-30-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 4,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-30-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-31-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 1,
+      "unique_ast": 1,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-31-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 1,
+      "unique_ast": 1,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-32-11",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 4,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-32-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-35-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 2,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-35-12",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-37-11",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 0,
+      "unique_behavior": 0
+    },
+    {
+      "id": "bank-37-12",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 2,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-38-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-38-12",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-40-11",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-40-12",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-42-11",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-42-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-43-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "unique_raw_source": 3,
+      "unique_ast": 3,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-43-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 1,
+      "unique_ast": 1,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-45-11",
+      "greedy_ok": false,
+      "pass6_ok": false,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-45-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-46-11",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-46-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-47-11",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "unique_raw_source": 4,
+      "unique_ast": 4,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-47-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 2,
+      "unique_ast": 2,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-49-11",
+      "greedy_ok": false,
+      "pass6_ok": true,
+      "per_path_ok": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "unique_raw_source": 6,
+      "unique_ast": 6,
+      "unique_behavior": 1
+    },
+    {
+      "id": "bank-49-12",
+      "greedy_ok": true,
+      "pass6_ok": true,
+      "per_path_ok": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "unique_raw_source": 5,
+      "unique_ast": 5,
+      "unique_behavior": 1
+    }
+  ],
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

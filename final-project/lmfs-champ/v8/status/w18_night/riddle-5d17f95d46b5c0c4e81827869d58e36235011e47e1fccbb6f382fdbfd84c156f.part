@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上踢足球，一脚射门得分，打一食物（谐音）\n只输出最简答案。","target":"鸡蛋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上打篮球，双手投篮进筐，打一电器（谐音）\n只输出最简答案。","target":"吹风机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上打乒乓，球拍挥舞不停，打一调味品（谐音）\n只输出最简答案。","target":"胡椒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上跳高架，助跑起跳过杆，打一交通工具（谐音）\n只输出最简答案。","target":"高铁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上掷铅球，奋力一推落地，打一水果（谐音）\n只输出最简答案。","target":"苹果","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上跑长跑，绕圈气喘吁吁，打一厨具（谐音）\n只输出最简答案。","target":"锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上练举重，杠铃举过头顶，打一服饰（谐音）\n只输出最简答案。","target":"围巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上打排球，一传二垫三扣，打一蔬菜（谐音）\n只输出最简答案。","target":"白菜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上练游泳，跳入水中划臂，打一乐器（谐音）\n只输出最简答案。","target":"钢琴","meta":{"family":"synthetic"}}

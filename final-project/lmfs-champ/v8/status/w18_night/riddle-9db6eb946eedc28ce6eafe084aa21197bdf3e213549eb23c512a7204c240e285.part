@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，一辆车停在路边没熄火，司机却坐在驾驶座上呼呼大睡，路人也不觉得奇怪，为什么？\n只输出最简答案。","target":"那是驾校的模拟驾驶器","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，张大爷每天傍晚都推着空轮椅出门，回家时轮椅上也空着，他在干什么？\n只输出最简答案。","target":"遛轮椅当锻炼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，一只狗追着一辆自行车跑了三条街，最后自行车停了，狗也不追了，为什么？\n只输出最简答案。","target":"到红灯路口了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，李奶奶在门前晒了十斤豆子，中午一场雨来，她只收了九斤，剩下一斤去哪了？\n只输出最简答案。","target":"被雨打湿泡了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，小王买了杯热豆浆走在路上，走着走着手里的杯子越来越轻，他却没喝一口，为什么？\n只输出最简答案。","target":"豆浆漏了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，路灯白天也亮着，维修工人看了却说灯没坏，为什么？\n只输出最简答案。","target":"白天做通电测试","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，小陈骑车经过一个水坑，溅起的水花打湿了旁边的招牌，可招牌一点事没有，为什么？\n只输出最简答案。","target":"招牌是塑料的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，卖糖葫芦的摊主说今天一串都没卖出去，但收摊时竹签上全空了，为什么？\n只输出最简答案。","target":"糖葫芦化了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，一个人从早到晚站在同一个地方不动，路人却都说他在“走”，为什么？\n只输出最简答案。","target":"他是交通协管员在值守","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号168的街道上，一只猫蹲在垃圾桶旁看了半天，最后扭头走了，一口没吃，为什么？\n只输出最简答案。","target":"垃圾桶是空的","meta":{"family":"synthetic"}}

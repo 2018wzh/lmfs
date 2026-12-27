@@ -1,0 +1,976 @@
+{
+  "scope": "Preselected 96 synthetic held-aside cases, same early outputs. Isolated replays with no live deadline or fact arbitration. Early group means content eligible, not guaranteed timely. No training.",
+  "sha": "c4ba00f53de79f1d51c42a704d59cb5e404b17d30990f031163916e2cc932643",
+  "groups": {
+    "all": {
+      "n": 96,
+      "modes": {
+        "direct": {
+          "hit": 12,
+          "valid": 96,
+          "pairs_both": 2,
+          "mean_tokens": 3.4,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 39
+        },
+        "dynamic_full": {
+          "hit": 52,
+          "valid": 96,
+          "pairs_both": 24,
+          "mean_tokens": 362.88,
+          "trunc": 129,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 51,
+          "valid": 96,
+          "pairs_both": 24,
+          "mean_tokens": 381.38,
+          "trunc": 134,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 76,
+          "valid": 80,
+          "pairs_both": 37,
+          "mean_tokens": 85.26,
+          "trunc": 8,
+          "gain": 28,
+          "lost": 3,
+          "exact": 74
+        },
+        "facts1": {
+          "hit": 75,
+          "valid": 77,
+          "pairs_both": 37,
+          "mean_tokens": 85.01,
+          "trunc": 8,
+          "gain": 27,
+          "lost": 3,
+          "exact": 24
+        },
+        "fixed_full": {
+          "hit": 52,
+          "valid": 96,
+          "pairs_both": 24,
+          "mean_tokens": 367.29,
+          "trunc": 112,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 51,
+          "valid": 96,
+          "pairs_both": 24,
+          "mean_tokens": 385.77,
+          "trunc": 120,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 51,
+          "valid": 96,
+          "pairs_both": 24,
+          "mean_tokens": 186.56,
+          "trunc": 59,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 49,
+          "valid": 67,
+          "pairs_both": 24,
+          "mean_tokens": 83.73,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 50,
+          "valid": 60,
+          "pairs_both": 24,
+          "mean_tokens": 99.44,
+          "trunc": 35,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "early": {
+      "n": 2,
+      "modes": {
+        "direct": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 3,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_full": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 127,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 127,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 9,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 2
+        },
+        "facts1": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 9,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 2
+        },
+        "fixed_full": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 127,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 127,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 65,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 31,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program1": {
+          "hit": 2,
+          "valid": 2,
+          "pairs_both": 0,
+          "mean_tokens": 31,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        }
+      }
+    },
+    "tables": {
+      "n": 72,
+      "modes": {
+        "direct": {
+          "hit": 3,
+          "valid": 72,
+          "pairs_both": 0,
+          "mean_tokens": 3.46,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 24
+        },
+        "dynamic_full": {
+          "hit": 28,
+          "valid": 72,
+          "pairs_both": 12,
+          "mean_tokens": 447.6,
+          "trunc": 129,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 27,
+          "valid": 72,
+          "pairs_both": 12,
+          "mean_tokens": 471.1,
+          "trunc": 134,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 52,
+          "valid": 56,
+          "pairs_both": 25,
+          "mean_tokens": 110.68,
+          "trunc": 8,
+          "gain": 28,
+          "lost": 3,
+          "exact": 50
+        },
+        "facts1": {
+          "hit": 51,
+          "valid": 53,
+          "pairs_both": 25,
+          "mean_tokens": 110.35,
+          "trunc": 8,
+          "gain": 27,
+          "lost": 3,
+          "exact": 0
+        },
+        "fixed_full": {
+          "hit": 28,
+          "valid": 72,
+          "pairs_both": 12,
+          "mean_tokens": 453.49,
+          "trunc": 112,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 27,
+          "valid": 72,
+          "pairs_both": 12,
+          "mean_tokens": 476.96,
+          "trunc": 120,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 27,
+          "valid": 72,
+          "pairs_both": 12,
+          "mean_tokens": 229.85,
+          "trunc": 59,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 25,
+          "valid": 43,
+          "pairs_both": 12,
+          "mean_tokens": 102.97,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 26,
+          "valid": 36,
+          "pairs_both": 12,
+          "mean_tokens": 123.42,
+          "trunc": 35,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "deep": {
+      "n": 94,
+      "modes": {
+        "direct": {
+          "hit": 10,
+          "valid": 94,
+          "pairs_both": 2,
+          "mean_tokens": 3.4,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 39
+        },
+        "dynamic_full": {
+          "hit": 50,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 367.89,
+          "trunc": 129,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 386.79,
+          "trunc": 134,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 74,
+          "valid": 78,
+          "pairs_both": 35,
+          "mean_tokens": 86.88,
+          "trunc": 8,
+          "gain": 28,
+          "lost": 3,
+          "exact": 72
+        },
+        "facts1": {
+          "hit": 73,
+          "valid": 75,
+          "pairs_both": 35,
+          "mean_tokens": 86.63,
+          "trunc": 8,
+          "gain": 27,
+          "lost": 3,
+          "exact": 22
+        },
+        "fixed_full": {
+          "hit": 50,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 372.4,
+          "trunc": 112,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 391.28,
+          "trunc": 120,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 189.15,
+          "trunc": 59,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 47,
+          "valid": 65,
+          "pairs_both": 22,
+          "mean_tokens": 84.85,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 48,
+          "valid": 58,
+          "pairs_both": 22,
+          "mean_tokens": 100.89,
+          "trunc": 35,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "view_eligible": {
+      "n": 94,
+      "modes": {
+        "direct": {
+          "hit": 10,
+          "valid": 94,
+          "pairs_both": 2,
+          "mean_tokens": 3.4,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 39
+        },
+        "dynamic_full": {
+          "hit": 50,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 367.89,
+          "trunc": 129,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 386.79,
+          "trunc": 134,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 74,
+          "valid": 78,
+          "pairs_both": 35,
+          "mean_tokens": 86.88,
+          "trunc": 8,
+          "gain": 28,
+          "lost": 3,
+          "exact": 72
+        },
+        "facts1": {
+          "hit": 73,
+          "valid": 75,
+          "pairs_both": 35,
+          "mean_tokens": 86.63,
+          "trunc": 8,
+          "gain": 27,
+          "lost": 3,
+          "exact": 22
+        },
+        "fixed_full": {
+          "hit": 50,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 372.4,
+          "trunc": 112,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 391.28,
+          "trunc": 120,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 49,
+          "valid": 94,
+          "pairs_both": 22,
+          "mean_tokens": 189.15,
+          "trunc": 59,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 47,
+          "valid": 65,
+          "pairs_both": 22,
+          "mean_tokens": 84.85,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 48,
+          "valid": 58,
+          "pairs_both": 22,
+          "mean_tokens": 100.89,
+          "trunc": 35,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "budget_changed": {
+      "n": 70,
+      "modes": {
+        "direct": {
+          "hit": 6,
+          "valid": 70,
+          "pairs_both": 0,
+          "mean_tokens": 3.37,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 19
+        },
+        "dynamic_full": {
+          "hit": 26,
+          "valid": 70,
+          "pairs_both": 5,
+          "mean_tokens": 398.14,
+          "trunc": 129,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 25,
+          "valid": 70,
+          "pairs_both": 5,
+          "mean_tokens": 422.63,
+          "trunc": 134,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 50,
+          "valid": 54,
+          "pairs_both": 18,
+          "mean_tokens": 99.63,
+          "trunc": 8,
+          "gain": 28,
+          "lost": 3,
+          "exact": 48
+        },
+        "facts1": {
+          "hit": 49,
+          "valid": 51,
+          "pairs_both": 18,
+          "mean_tokens": 99.29,
+          "trunc": 8,
+          "gain": 27,
+          "lost": 3,
+          "exact": 12
+        },
+        "fixed_full": {
+          "hit": 26,
+          "valid": 70,
+          "pairs_both": 5,
+          "mean_tokens": 404.2,
+          "trunc": 112,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 25,
+          "valid": 70,
+          "pairs_both": 5,
+          "mean_tokens": 428.66,
+          "trunc": 120,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 25,
+          "valid": 70,
+          "pairs_both": 5,
+          "mean_tokens": 205.14,
+          "trunc": 59,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 23,
+          "valid": 41,
+          "pairs_both": 5,
+          "mean_tokens": 90.04,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 24,
+          "valid": 34,
+          "pairs_both": 5,
+          "mean_tokens": 111.73,
+          "trunc": 35,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "angular": {
+      "n": 24,
+      "modes": {
+        "direct": {
+          "hit": 9,
+          "valid": 24,
+          "pairs_both": 2,
+          "mean_tokens": 3.21,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 15
+        },
+        "dynamic_full": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 108.71,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 112.21,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 9,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 24
+        },
+        "facts1": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 9,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 24
+        },
+        "fixed_full": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 108.71,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 112.21,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 56.71,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 26,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program1": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 27.5,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        }
+      }
+    },
+    "percent": {
+      "n": 24,
+      "modes": {
+        "direct": {
+          "hit": 3,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 3.54,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_full": {
+          "hit": 4,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 259.42,
+          "trunc": 20,
+          "gain": 1,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 3,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 335.17,
+          "trunc": 28,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 4,
+          "valid": 8,
+          "pairs_both": 1,
+          "mean_tokens": 137,
+          "trunc": 8,
+          "gain": 4,
+          "lost": 3,
+          "exact": 2
+        },
+        "facts1": {
+          "hit": 3,
+          "valid": 5,
+          "pairs_both": 1,
+          "mean_tokens": 136,
+          "trunc": 8,
+          "gain": 3,
+          "lost": 3,
+          "exact": 0
+        },
+        "fixed_full": {
+          "hit": 4,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 278.29,
+          "trunc": 18,
+          "gain": 1,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 3,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 349.17,
+          "trunc": 30,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 3,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 143.54,
+          "trunc": 11,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 1,
+          "valid": 19,
+          "pairs_both": 0,
+          "mean_tokens": 38.46,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 2
+        },
+        "program1": {
+          "hit": 2,
+          "valid": 12,
+          "pairs_both": 0,
+          "mean_tokens": 101.54,
+          "trunc": 11,
+          "gain": 2,
+          "lost": 3
+        }
+      }
+    },
+    "stack": {
+      "n": 24,
+      "modes": {
+        "direct": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 3.75,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 24
+        },
+        "dynamic_full": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 413.25,
+          "trunc": 16,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 414.79,
+          "trunc": 16,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 87.38,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 24
+        },
+        "facts1": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 87.38,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0,
+          "exact": 0
+        },
+        "fixed_full": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 441.17,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 442.75,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 222.92,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 110.46,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "program1": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 108.71,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        }
+      }
+    },
+    "route": {
+      "n": 24,
+      "modes": {
+        "direct": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 3.08,
+          "trunc": 0,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_full": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 670.12,
+          "trunc": 93,
+          "gain": 0,
+          "lost": 0
+        },
+        "dynamic_zoom": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 663.33,
+          "trunc": 90,
+          "gain": 0,
+          "lost": 0
+        },
+        "facts0": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 107.67,
+          "trunc": 0,
+          "gain": 24,
+          "lost": 0,
+          "exact": 24
+        },
+        "facts1": {
+          "hit": 24,
+          "valid": 24,
+          "pairs_both": 12,
+          "mean_tokens": 107.67,
+          "trunc": 0,
+          "gain": 24,
+          "lost": 0,
+          "exact": 0
+        },
+        "fixed_full": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 641,
+          "trunc": 94,
+          "gain": 0,
+          "lost": 0
+        },
+        "fixed_zoom": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 638.96,
+          "trunc": 90,
+          "gain": 0,
+          "lost": 0
+        },
+        "prefix": {
+          "hit": 0,
+          "valid": 24,
+          "pairs_both": 0,
+          "mean_tokens": 323.08,
+          "trunc": 48,
+          "gain": 0,
+          "lost": 0
+        },
+        "program0": {
+          "hit": 0,
+          "valid": 0,
+          "pairs_both": 0,
+          "mean_tokens": 160,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 0
+        },
+        "program1": {
+          "hit": 0,
+          "valid": 0,
+          "pairs_both": 0,
+          "mean_tokens": 160,
+          "trunc": 24,
+          "gain": 0,
+          "lost": 0
+        }
+      }
+    }
+  }
+}

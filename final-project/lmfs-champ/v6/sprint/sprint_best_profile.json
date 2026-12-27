@@ -1,0 +1,184 @@
+{
+  "files": 6,
+  "events": {
+    "connected": 6,
+    "snapshot": 1002,
+    "sent": 375,
+    "context": 375,
+    "model_begin": 538,
+    "model_end": 538,
+    "candidate": 320,
+    "arc_budget": 12,
+    "arc_rules": 12,
+    "verification": 231,
+    "buzz_rule": 96,
+    "protocol_notice": 48,
+    "purged": 232,
+    "help_rule": 108,
+    "decision": 169,
+    "picture_check": 34,
+    "excluded": 16,
+    "superseded": 136,
+    "poem_recall": 9,
+    "check": 90,
+    "math_branch": 48,
+    "math_facts": 12,
+    "math_selection": 12,
+    "pick_rule": 7,
+    "cast_refresh": 10,
+    "closed": 6,
+    "sealed": 6
+  },
+  "kinds": {
+    "arc": {
+      "sent_received": 12,
+      "calls": 12,
+      "ok": 12,
+      "output_tokens": 423,
+      "completed_text": 12,
+      "candidate_recorded": 24,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6
+    },
+    "picture": {
+      "sent_received": 12,
+      "calls": 46,
+      "ok": 46,
+      "output_tokens": 137,
+      "completed_text": 34,
+      "candidate_recorded": 28,
+      "verify_ranked": 14,
+      "sent_buzz": 12,
+      "decisions": 9,
+      "sent_answer": 9,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 1,
+      "sent_help": 2
+    },
+    "poem": {
+      "sent_received": 12,
+      "calls": 54,
+      "ok": 54,
+      "output_tokens": 2138,
+      "completed_text": 54,
+      "candidate_recorded": 18,
+      "verify_no_candidate": 9,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 0,
+      "verify_ranked": 6
+    },
+    "riddle": {
+      "sent_received": 12,
+      "calls": 26,
+      "ok": 26,
+      "output_tokens": 66,
+      "completed_text": 26,
+      "candidate_recorded": 26,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 8,
+      "sent_answer": 8,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 0
+    },
+    "math": {
+      "sent_received": 12,
+      "calls": 63,
+      "ok": 63,
+      "output_tokens": 2160,
+      "completed_text": 60,
+      "candidate_recorded": 27,
+      "checks": 36,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "verify_no_candidate": 3,
+      "decisions": 7,
+      "sent_answer": 7,
+      "has_same_generation_fast": 7,
+      "changed_from_fast": 0,
+      "sent_help": 2
+    },
+    "code": {
+      "sent_received": 12,
+      "calls": 120,
+      "ok": 120,
+      "output_tokens": 5319,
+      "completed_text": 120,
+      "candidate_recorded": 24,
+      "checks": 54,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6,
+      "submitted_after_over_ten_calls": 0,
+      "submitted_after_exactly_nineteen_calls": 0,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 0
+    },
+    "cast": {
+      "sent_received": 12,
+      "calls": 69,
+      "ok": 69,
+      "candidate_recorded": 41,
+      "verify_ranked": 19,
+      "sent_buzz": 12,
+      "sent_pick": 7,
+      "sent_help": 3,
+      "decisions": 7,
+      "sent_answer": 7
+    },
+    "object": {
+      "sent_received": 12,
+      "calls": 148,
+      "ok": 148,
+      "output_tokens": 1117,
+      "completed_text": 148,
+      "candidate_recorded": 132,
+      "verify_no_candidate": 132,
+      "sent_buzz": 12,
+      "decisions": 120,
+      "sent_ask": 108,
+      "in_final_two": 12,
+      "guesses_in_final_two": 12,
+      "turn_counts_consistent": 120,
+      "sent_answer": 12
+    }
+  },
+  "submitted_sources": {
+    "arc": {
+      "arc_cpu_solver": 6
+    },
+    "picture": {
+      "picture_alt_review": 7,
+      "picture_reguess": 1,
+      "picture_verify_recheck": 1
+    },
+    "poem": {
+      "poem_fast": 3,
+      "verse_title": 3
+    },
+    "math": {
+      "math_choice_fast": 3,
+      "math_multi_calc:fast_plus_multi_calc_agree": 4
+    },
+    "code": {
+      "code_fast": 6
+    },
+    "cast": {
+      "cast_verify_excluded_rerank": 7
+    },
+    "object": {
+      "object_ask_adaptive_ef": 108,
+      "object_answer_adaptive_ef": 12
+    },
+    "riddle": {
+      "riddle_verify_rerank": 6,
+      "riddle_fast": 2
+    }
+  }
+}

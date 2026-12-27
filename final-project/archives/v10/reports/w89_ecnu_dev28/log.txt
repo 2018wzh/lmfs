@@ -1,0 +1,68 @@
+Counter({('arc', True): 56, ('picture', True): 56, ('poem', False): 56, ('riddle', False): 56, ('math', True): 56, ('code', False): 56, ('cast', True): 56})
+[('ecnu-max', {'input': 0.016, 'output': 0.64, 'cacheRead': 0.016, 'cacheWrite': 0}, ['text', 'image']), ('ecnu-plus', {'input': 0.04, 'output': 2.3, 'cacheRead': 0.0198, 'cacheWrite': 0}, ['text', 'image'])]
+ecnu-max 1 bank-01-05 poem 41 {'prompt_tokens': 65, 'total_tokens': 99, 'completion_tokens': 34, 'prompt_tokens_details': {'cached_tokens': 0}, 'reasoning_tokens': 0, 'completion_tokens_details': {'reasoning_tokens': 0}}
+ecnu-max 2 bank-01-03 picture 4 {'prompt_tokens': 216, 'total_tokens': 221, 'completion_tokens': 5, 'prompt_tokens_details': {'cached_tokens': 0, 'image_tokens': 192}, 'reasoning_tokens': 0, 'completion_tokens_details': {'reasoning_tokens': 0}}
+ecnu-max bank-01-06 429
+ecnu-max bank-01-06 429
+ecnu-max 20 bank-03-08 riddle 2 
+ecnu-max bank-01-06 429
+ecnu-max 40 bank-06-13 cast 3 
+ecnu-max 60 bank-11-07 riddle 4 
+ecnu-max bank-01-06 429
+ecnu-max 80 bank-12-11 code 100 
+ecnu-max 100 bank-19-04 picture 4 
+ecnu-plus 1 bank-01-05 poem 63 {'prompt_tokens': 86, 'total_tokens': 140, 'completion_tokens': 54, 'prompt_tokens_details': {'cached_tokens': 0}, 'reasoning_tokens': 0, 'completion_tokens_details': {'reasoning_tokens': 0}}
+ecnu-plus 2 bank-01-03 picture 4 {'prompt_tokens': 309, 'total_tokens': 313, 'completion_tokens': 4, 'prompt_tokens_details': {'cached_tokens': 0, 'image_tokens': 264}, 'reasoning_tokens': 0, 'completion_tokens_details': {'reasoning_tokens': 0}}
+ecnu-plus bank-01-08 429
+ecnu-max bank-01-06 429
+ecnu-plus bank-01-14 429
+ecnu-max 120 bank-20-08 riddle 2 
+ecnu-plus bank-01-14 429
+ecnu-plus 20 bank-03-05 poem 51 
+ecnu-plus bank-01-14 429
+ecnu-plus 40 bank-06-11 code 83 
+ecnu-max 140 bank-23-03 picture 4 
+ecnu-plus 60 bank-11-02 arc 100 
+ecnu-plus bank-01-14 429
+ecnu-max 160 bank-24-09 math 2 
+ecnu-plus 80 bank-12-12 code 189 
+ecnu-max 180 bank-25-14 cast 2 
+ecnu-plus 100 bank-19-05 poem 55 
+ecnu-max 200 bank-27-07 riddle 4 
+ecnu-plus bank-20-03 429
+ecnu-max bank-01-06 429
+ecnu-plus bank-20-03 429
+ecnu-max 220 bank-30-12 code 65 
+ecnu-plus bank-20-03 429
+ecnu-plus 120 bank-20-09 math 1 
+ecnu-plus bank-20-03 429
+ecnu-max 240 bank-32-04 picture 4 
+ecnu-plus 140 bank-23-02 arc 33 
+ecnu-max 260 bank-35-09 math 2 
+ecnu-plus 160 bank-24-06 poem 88 
+ecnu-plus bank-20-03 429
+ecnu-plus 180 bank-26-01 arc 36 
+ecnu-max 280 bank-38-03 picture 4 
+ecnu-plus 200 bank-27-06 poem 83 
+ecnu-max 300 bank-40-05 poem 41 
+ecnu-max 320 bank-42-14 cast 2 
+ecnu-plus 220 bank-30-11 code 700 
+ecnu-max 340 bank-45-05 poem 81 
+ecnu-plus 240 bank-32-07 riddle 2 
+ecnu-max bank-01-06 429
+ecnu-plus bank-20-03 429
+ecnu-max 360 bank-46-12 code 179 
+ecnu-plus 260 bank-35-11 code 61 
+ecnu-max 380 bank-49-04 picture 4 
+ecnu-plus 280 bank-38-04 picture 2 
+ecnu-plus 300 bank-40-10 math 1 
+ecnu-plus 320 bank-43-01 arc 33 
+ecnu-plus 340 bank-45-09 math 2 
+ecnu-plus 360 bank-46-14 cast 4 
+ecnu-max 391
+ecnu-plus 380 bank-49-05 poem 92 
+ecnu-plus bank-49-11 SSLError
+ecnu-plus bank-49-12 SSLError
+ecnu-plus bank-49-11 0
+ecnu-plus bank-49-12 0
+ecnu-plus 392

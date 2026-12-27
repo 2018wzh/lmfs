@@ -1,0 +1,507 @@
+{"origin_id": "v5_math_f3848a1b321391834ce7", "candidate": 0, "target": "a = 65\nb = 71\nresult = 180 - a - b"}
+{"origin_id": "v5_math_f3848a1b321391834ce7", "candidate": 1, "target": "import math\na, b = 65, 71\nx = 180 - a - b\nassert abs(sum([a, b, x]) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_3388ee7541c916c184ca", "candidate": 0, "target": "a = 42\nb = 35\nresult = 180 - a - b"}
+{"origin_id": "v5_math_3388ee7541c916c184ca", "candidate": 1, "target": "angles = [42, 35]\nx = 180 - sum(angles)\nassert sum(angles) + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_c7658c0e9047b1a965f0", "candidate": 0, "target": "a = 76\nb = 41\nresult = a + b"}
+{"origin_id": "v5_math_c7658c0e9047b1a965f0", "candidate": 1, "target": "import math\na = 41\nb = 76\nx = a + b\nassert abs(x - (180 - (180 - a - b))) < 1e-9\nresult = a + b"}
+{"origin_id": "v5_math_38998fb7c1ee2009673c", "candidate": 0, "target": "a = 56\nb = 71\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_38998fb7c1ee2009673c", "candidate": 1, "target": "a = 56\nb = 71\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_48c2cb9402a690f92bd6", "candidate": 0, "target": "a = 51\nb = 35\nresult = 180 - a - b"}
+{"origin_id": "v5_math_48c2cb9402a690f92bd6", "candidate": 1, "target": "a, b = 51, 35\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_34e371fa5d4a60f10c15", "candidate": 0, "target": "base = 65\nresult = 180 - 2 * base"}
+{"origin_id": "v5_math_34e371fa5d4a60f10c15", "candidate": 1, "target": "a = 65\nb = a\nc = 180 - a - b\nx = c\ncheck = a + b + x\nassert check == 180\nresult = x"}
+{"origin_id": "v5_math_2250d013b950e4f55b83", "candidate": 0, "target": "top = 104\nresult = (180 - top) / 2"}
+{"origin_id": "v5_math_2250d013b950e4f55b83", "candidate": 1, "target": "top = 104\nx = (180 - top) / 2\nassert 2 * x + top == 180\nresult = x"}
+{"origin_id": "v5_math_cd139fe531a8505373fa", "candidate": 0, "target": "top_angle = 42\nresult = (180 - top_angle) / 2"}
+{"origin_id": "v5_math_cd139fe531a8505373fa", "candidate": 1, "target": "top = 42\nx = (180 - top) / 2\nassert 2 * x + top == 180\nresult = x"}
+{"origin_id": "v5_math_58b829b3e39bc531ae69", "candidate": 0, "target": "a = 66\nb = 49\nresult = 180 - a - b"}
+{"origin_id": "v5_math_58b829b3e39bc531ae69", "candidate": 1, "target": "import math\na, b = 66, 49\nx = 180 - a - b\nassert abs(sum([a, b, x]) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_82b4b314a4e1b3abfc71", "candidate": 0, "target": "a = 40\nb = 42\nresult = 180 - a - b"}
+{"origin_id": "v5_math_82b4b314a4e1b3abfc71", "candidate": 1, "target": "a = 40\nb = 42\nx = 180 - a - b\nassert a + b + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_6702df38afa56ea2f3a1", "candidate": 0, "target": "a = 67\nb = 41\nresult = 180 - a - b"}
+{"origin_id": "v5_math_6702df38afa56ea2f3a1", "candidate": 1, "target": "a, b = 67, 41\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_f898449777d6276079e4", "candidate": 0, "target": "a = 44\nb = 71\nresult = 180 - a - b"}
+{"origin_id": "v5_math_f898449777d6276079e4", "candidate": 1, "target": "a = 44\nb = 71\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_7b5a2103435923eba41f", "candidate": 0, "target": "from math import isclose\nvertex_angle = 84\nresult = (180 - vertex_angle) / 2\nassert isclose(result, 48)\nprint(round(result))"}
+{"origin_id": "v5_math_7b5a2103435923eba41f", "candidate": 1, "target": "top = 84\nx = (180 - top) / 2\nassert 2 * x + top == 180\nresult = x"}
+{"origin_id": "v5_math_8f5210b198ad11cff4cd", "candidate": 0, "target": "a = 54\nb = 74\nx = 180 - a - b\nresult = x"}
+{"origin_id": "v5_math_8f5210b198ad11cff4cd", "candidate": 1, "target": "a = 54\nb = 74\nx = 180 - a - b\nassert a + b + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_a71d2235a16fa73d4c2a", "candidate": 0, "target": "a = 70\nb = 65\nresult = 180 - a - b"}
+{"origin_id": "v5_math_a71d2235a16fa73d4c2a", "candidate": 1, "target": "angles = [70, 65]\nx = 180 - sum(angles)\nassert sum(angles + [x]) == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_ea1c84fc57d0b6388e1f", "candidate": 0, "target": "a = 46\nb = 71\nresult = a + b"}
+{"origin_id": "v5_math_ea1c84fc57d0b6388e1f", "candidate": 1, "target": "a = 46\nb = 71\nx = a + b\nassert 46 + 71 + 63 == 180\nassert x + 63 == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_4a557e453efa8324f3b3", "candidate": 0, "target": "a = 67\nb = 55\nresult = a + b"}
+{"origin_id": "v5_math_4a557e453efa8324f3b3", "candidate": 1, "target": "a = 55\nb = 67\nx = a + b\nassert 55 + 67 == 122\nresult = x"}
+{"origin_id": "v5_math_343e687cb70ca7aede95", "candidate": 0, "target": "a = 46\nb = 67\nresult = 180 - a - b"}
+{"origin_id": "v5_math_343e687cb70ca7aede95", "candidate": 1, "target": "angles = [46, 67]\nx = 180 - sum(angles)\nassert sum(angles + [x]) == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_b54c722fcd6a6fe099b3", "candidate": 0, "target": "import math\na = 54\nresult = 180 - 2*a"}
+{"origin_id": "v5_math_b54c722fcd6a6fe099b3", "candidate": 1, "target": "base = 54\nx = 180 - 2 * base\nassert (x + base + base) == 180\nresult = x"}
+{"origin_id": "v5_math_aad1a5a9ddc40dc41d1e", "candidate": 0, "target": "a = 52\nb = 65\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_aad1a5a9ddc40dc41d1e", "candidate": 1, "target": "a = 52\nb = 65\nx = a + b\nassert x == 117\nresult = x"}
+{"origin_id": "v5_math_f08366be58f7ba12ad7a", "candidate": 0, "target": "a = 70\nb = 64\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_f08366be58f7ba12ad7a", "candidate": 1, "target": "a, b = 70, 64\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_08746073730c134d91fd", "candidate": 0, "target": "base_angle = 40\nresult = 180 - 2 * base_angle\nprint(result)"}
+{"origin_id": "v5_math_5f22574aefe9ea8888a6", "candidate": 0, "target": "a = 57\nb = 52\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_5f22574aefe9ea8888a6", "candidate": 1, "target": "a, b = 57, 52\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_6055d3bf84e8a9ce3b52", "candidate": 0, "target": "a = 37\nb = 62\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_6055d3bf84e8a9ce3b52", "candidate": 1, "target": "a = 37\nb = 62\nx = 180 - a - b\nassert a + b + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_d2218d4fce0f8733df72", "candidate": 0, "target": "a = 49\nb = 56\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_d2218d4fce0f8733df72", "candidate": 1, "target": "a = 49\nb = 56\nx = a + b\nassert 180 - (180 - a - b) == a + b\nresult = x"}
+{"origin_id": "v5_math_b02dac6f5a0a9b389b92", "candidate": 0, "target": "angle1 = 38\nangle2 = 55\nresult = 180 - angle1 - angle2"}
+{"origin_id": "v5_math_b02dac6f5a0a9b389b92", "candidate": 1, "target": "a = 38\nb = 55\nx = 180 - a - b\nassert a + b + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_6680178d35c6e8a6d5b2", "candidate": 0, "target": "a = 60\nb = 68\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_6680178d35c6e8a6d5b2", "candidate": 1, "target": "import math\na, b = 60, 68\nx = a + b\nassert abs(x - (180 - (180 - a - b))) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_03895217a9fc837cbfca", "candidate": 0, "target": "a = 42\nb = 59\nresult = a + b"}
+{"origin_id": "v5_math_03895217a9fc837cbfca", "candidate": 1, "target": "import math\na = 59\nb = 42\nx = a + b\nassert abs(x - (180 - (180 - a - b))) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_87535580c00a35eb71b1", "candidate": 0, "target": "import math\na = 53\nb = 70\nx = a + b\nresult = x"}
+{"origin_id": "v5_math_87535580c00a35eb71b1", "candidate": 1, "target": "a = 53\nb = 70\nx = a + b\nassert 53 + 70 == 123\nresult = x"}
+{"origin_id": "v5_math_8038cba0e0cabe9f4335", "candidate": 0, "target": "a = 60\nb = 55\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_8038cba0e0cabe9f4335", "candidate": 1, "target": "import math\na, b = 60, 55\nx = a + b\nassert abs(x - (180 - (180 - a - b))) < 1e-9\nresult = a + b"}
+{"origin_id": "v5_math_5c52674671002ba461a6", "candidate": 0, "target": "a = 60\nb = 62\nresult = 180 - a - b"}
+{"origin_id": "v5_math_5c52674671002ba461a6", "candidate": 1, "target": "angles = [60, 62]\nx = 180 - sum(angles)\nassert sum(angles + [x]) == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_c9e466603f9ca03503a6", "candidate": 0, "target": "angle1 = 43\nangle2 = 42\nresult = angle1 + angle2"}
+{"origin_id": "v5_math_c9e466603f9ca03503a6", "candidate": 1, "target": "a = 42\nb = 43\nx = a + b\nassert 42 + 43 == 85\nresult = x"}
+{"origin_id": "v5_math_0c284481d90e91a302ae", "candidate": 0, "target": "a = 65\nb = 54\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_0c284481d90e91a302ae", "candidate": 1, "target": "a = 65\nb = 54\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_5e6c96fb72ac005ad6f4", "candidate": 0, "target": "top_angle = 78\nresult = (180 - top_angle) / 2"}
+{"origin_id": "v5_math_5e6c96fb72ac005ad6f4", "candidate": 1, "target": "top = 78\nbase = (180 - top) / 2\nassert abs(2 * base + top - 180) < 1e-9\nresult = base\nprint(result)"}
+{"origin_id": "v5_math_cf24984d0a572c1d74a1", "candidate": 0, "target": "a = 53\nb = 54\nresult = 180 - a - b"}
+{"origin_id": "v5_math_cf24984d0a572c1d74a1", "candidate": 1, "target": "import math\na, b = 53, 54\nx = 180 - a - b\nassert abs(sum([a, b, x]) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_56a2e8934cd82f191479", "candidate": 0, "target": "a = 50\nb = 58\nresult = a + b"}
+{"origin_id": "v5_math_56a2e8934cd82f191479", "candidate": 1, "target": "a = 50\nb = 58\nx = a + b\nassert 50 + 58 == 108\nresult = x"}
+{"origin_id": "v5_math_8eaa4ea55a7f0568ab5e", "candidate": 0, "target": "a = 71\nb = 47\nresult = a + b"}
+{"origin_id": "v5_math_8eaa4ea55a7f0568ab5e", "candidate": 1, "target": "import math\na, b = 47, 71\nx = a + b\nc = 180 - a - b\nassert x == 180 - c\nresult = x"}
+{"origin_id": "v5_math_dec79fbd19d28f45c877", "candidate": 0, "target": "a = 66\nb = 46\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_dec79fbd19d28f45c877", "candidate": 1, "target": "import math\na, b = 66, 46\nx = 180 - a - b\nassert abs(sum([a, b, x]) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_2b7ca74dd87d231dfb51", "candidate": 0, "target": "a = 69\nb = 49\nresult = a + b"}
+{"origin_id": "v5_math_2b7ca74dd87d231dfb51", "candidate": 1, "target": "a = 49\nb = 69\nx = a + b\nassert 49 + 69 == 118\nresult = x"}
+{"origin_id": "v5_math_3b90e9bbcd16b2e6cdbb", "candidate": 0, "target": "a = 63\nb = 47\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_3b90e9bbcd16b2e6cdbb", "candidate": 1, "target": "import re\nimg = \"https://i.imgur.com/5zvX9Fg.png\"\nvals = [63, 47]\nx = 180 - sum(vals)\nassert 63 + 47 + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_9eb60d2f32dc08454f1d", "candidate": 0, "target": "angle1 = 48\nangle2 = 51\nresult = angle1 + angle2"}
+{"origin_id": "v5_math_9eb60d2f32dc08454f1d", "candidate": 1, "target": "a = 48\nb = 51\nx = a + b\nassert 48 + 51 == 99\nresult = x"}
+{"origin_id": "v5_math_77f48fdf244a804bdc20", "candidate": 0, "target": "a = 50\nb = 65\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_77f48fdf244a804bdc20", "candidate": 1, "target": "a = 50\nb = 65\nx = a + b\nassert 50 + 65 == 115\nresult = x"}
+{"origin_id": "v5_math_304986bb9a16630b082d", "candidate": 0, "target": "top = 58\nresult = (180 - top) / 2"}
+{"origin_id": "v5_math_304986bb9a16630b082d", "candidate": 1, "target": "top = 58\nrem = 180 - top\nx = rem / 2\nassert 2 * x + top == 180\nresult = x"}
+{"origin_id": "v5_math_353026ac64923e16200d", "candidate": 0, "target": "a = 35\nb = 73\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_353026ac64923e16200d", "candidate": 1, "target": "import math\na = 35\nb = 73\nx = a + b\ns = 180 - (a + b + (180 - x))\nassert abs(s) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_0519fd52d8fc623598ee", "candidate": 0, "target": "a = 62\nb = 54\nresult = a + b"}
+{"origin_id": "v5_math_0519fd52d8fc623598ee", "candidate": 1, "target": "import math\na, b = 54, 62\nx = a + b\nassert abs(x - (180 - (180 - a - b))) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_a9703e8551c321cd6c5f", "candidate": 0, "target": "a = 57\nb = 34\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_a9703e8551c321cd6c5f", "candidate": 1, "target": "a, b = 57, 34\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_8d8b5e43637dcc75ad38", "candidate": 0, "target": "top = 48\nresult = (180 - top) / 2"}
+{"origin_id": "v5_math_8d8b5e43637dcc75ad38", "candidate": 1, "target": "top = 48\nrem = 180 - top\nx = rem / 2\nassert abs((x + x + top) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_738b8ef3cb8fca1eaac5", "candidate": 0, "target": "a = 62\nb = 63\nresult = 180 - a - b"}
+{"origin_id": "v5_math_738b8ef3cb8fca1eaac5", "candidate": 1, "target": "a = 62\nb = 63\nx = 180 - a - b\nassert a + b + x == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_2ea6d05d75f981d7f176", "candidate": 0, "target": "top = 86\nresult = (180 - top) / 2"}
+{"origin_id": "v5_math_2ea6d05d75f981d7f176", "candidate": 1, "target": "top = 86\nx = (180 - top) / 2\nassert abs(2*x + top - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_42d90a2c38cc57be06cc", "candidate": 0, "target": "a = 42\nb = 58\nresult = 180 - a - b"}
+{"origin_id": "v5_math_42d90a2c38cc57be06cc", "candidate": 1, "target": "a, b = 42, 58\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_6c1d3e1c31da03b6c7b5", "candidate": 0, "target": "a = 42\nb = 63\nresult = 180 - a - b"}
+{"origin_id": "v5_math_6c1d3e1c31da03b6c7b5", "candidate": 1, "target": "a, b = 42, 63\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_3b1c082775796fd441de", "candidate": 0, "target": "a = 46\nb = 70\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_3b1c082775796fd441de", "candidate": 1, "target": "a = 46\nb = 70\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_ccfce93671e94e3820e3", "candidate": 0, "target": "a = 37\nb = 38\nresult = 180 - a - b"}
+{"origin_id": "v5_math_ccfce93671e94e3820e3", "candidate": 1, "target": "a, b = 37, 38\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_0b04ede95b9b097a07a8", "candidate": 0, "target": "a = 45\nb = 49\nresult = 180 - a - b"}
+{"origin_id": "v5_math_0b04ede95b9b097a07a8", "candidate": 1, "target": "a, b = 45, 49\nx = 180 - a - b\nassert a + b + x == 180\nresult = x"}
+{"origin_id": "v5_math_8f71b2291c79e99315a9", "candidate": 0, "target": "top = 54\nresult = (180 - top) / 2"}
+{"origin_id": "v5_math_8f71b2291c79e99315a9", "candidate": 1, "target": "top = 54\nx = (180 - top) / 2\nassert 2 * x + top == 180\nresult = x"}
+{"origin_id": "v5_math_c45b3f2e8b0ae0603036", "candidate": 0, "target": "a = 80\nb = 45\nresult = a + b\nprint(result)"}
+{"origin_id": "v5_math_c45b3f2e8b0ae0603036", "candidate": 1, "target": "import math\na, b = 45, 80\nc = 180 - a - b\nx = 180 - c\nassert abs(x - (a + b)) < 1e-9\nresult = a + b"}
+{"origin_id": "v5_math_937ec42c212a2dc51b6b", "candidate": 0, "target": "a = 53\nb = 70\nresult = 180 - a - b\nprint(result)"}
+{"origin_id": "v5_math_937ec42c212a2dc51b6b", "candidate": 1, "target": "angles = [53, 70]\nx = 180 - sum(angles)\nassert sum(angles) + x == 180\nresult = x"}
+{"origin_id": "v5_math_a899f75f8440b475b5ea", "candidate": 0, "target": "top_angle = 44\nresult = (180 - top_angle) / 2"}
+{"origin_id": "v5_math_a899f75f8440b475b5ea", "candidate": 1, "target": "import math\ntop = 44\nx = (180 - top) / 2\nassert abs(2*x + top - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_9a76a86ba09e0a6aac35", "candidate": 1, "target": "given = 141\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_4562bcea3e739a206b4b", "candidate": 0, "target": "total = 90\nknown = 30\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_4562bcea3e739a206b4b", "candidate": 1, "target": "total = 90\nknown = 30\nx = total - known\nassert x + known == total\nresult = x"}
+{"origin_id": "v5_math_5fdeb687fa5fcabb0e8b", "candidate": 0, "target": "x = 180 - 42\nresult = x"}
+{"origin_id": "v5_math_5fdeb687fa5fcabb0e8b", "candidate": 1, "target": "given = 42\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_1991b982766a500fcc85", "candidate": 0, "target": "angle_top = 73\nresult = angle_top\nprint(result)"}
+{"origin_id": "v5_math_1991b982766a500fcc85", "candidate": 1, "target": "import math\na = 73.0\nx = a\ncheck = abs(x - a) < 1e-9\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_1b60b5210536f968f138", "candidate": 0, "target": "angle1 = 60\nresult = 180 - angle1"}
+{"origin_id": "v5_math_1b60b5210536f968f138", "candidate": 1, "target": "import math\na = 60\nx = 180 - a\nassert abs(x - 120) < 1e-9\nresult = 180 - 60"}
+{"origin_id": "v5_math_836863c746a5510d302b", "candidate": 0, "target": "import math\nangle1 = 110\nangle2 = 180 - angle1\nresult = angle2"}
+{"origin_id": "v5_math_836863c746a5510d302b", "candidate": 1, "target": "import math\na = 110\nx = 180 - a\nassert abs(x - 70) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_abfaf87597120335efe1", "candidate": 0, "target": "x = 180 - 80\nresult = x"}
+{"origin_id": "v5_math_abfaf87597120335efe1", "candidate": 1, "target": "given = 80\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_e4a1bf7c243463645c51", "candidate": 0, "target": "x = 180 - 78\nprint(x)"}
+{"origin_id": "v5_math_e4a1bf7c243463645c51", "candidate": 1, "target": "given = 78\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_3c72c0d45eaf33e0a9d9", "candidate": 0, "target": "x = 90 - 57\nresult = x"}
+{"origin_id": "v5_math_3c72c0d45eaf33e0a9d9", "candidate": 1, "target": "x = 90 - 57\nassert 90 - x == 57\nresult = x"}
+{"origin_id": "v5_math_95671d9ed3d0651cea26", "candidate": 0, "target": "import math\nangle = 115\nresult = angle\nprint(result)"}
+{"origin_id": "v5_math_8faf2213f05e854bc3aa", "candidate": 0, "target": "x = 180 - 90\nresult = x"}
+{"origin_id": "v5_math_8faf2213f05e854bc3aa", "candidate": 1, "target": "x = 180 - 90\nassert x + 90 == 180\nresult = x"}
+{"origin_id": "v5_math_46c4898d18aae39459d6", "candidate": 0, "target": "import math\nangle1 = 67\nresult = 180 - angle1"}
+{"origin_id": "v5_math_46c4898d18aae39459d6", "candidate": 1, "target": "given = 67\nx = 180 - given\nassert abs((given + x) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_8bc68f028afaacb8ff97", "candidate": 0, "target": "total_angle = 90\nknown_angle = 28\nresult = total_angle - known_angle\nprint(result)"}
+{"origin_id": "v5_math_8bc68f028afaacb8ff97", "candidate": 1, "target": "total = 90\nknown = 28\nx = total - known\nassert abs(x + known - total) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_4e3bfd0550e5a599fce7", "candidate": 0, "target": "total = 90\nknown = 68\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_4e3bfd0550e5a599fce7", "candidate": 1, "target": "total = 90\nknown = 68\nx = total - known\nassert abs((x + known) - 90) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_79e200316e3ac58496dc", "candidate": 0, "target": "angle_top = 84\nresult = angle_top\nprint(result)"}
+{"origin_id": "v5_math_79e200316e3ac58496dc", "candidate": 1, "target": "import math\na = 84\nx = a\nassert abs(x - a) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_2c7272d50f696f51c4ae", "candidate": 0, "target": "total = 90\nknown = 38\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_2c7272d50f696f51c4ae", "candidate": 1, "target": "total = 90\nknown = 38\nx = total - known\nassert x + known == total\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_bb737567b7dacfc0dd44", "candidate": 0, "target": "total = 90\nknown = 56\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_bb737567b7dacfc0dd44", "candidate": 1, "target": "total = 90\nknown = 56\nx = total - known\nassert x + known == 90\nresult = x"}
+{"origin_id": "v5_math_928474150110ef9fb673", "candidate": 0, "target": "x = 180 - 65\nresult = x"}
+{"origin_id": "v5_math_928474150110ef9fb673", "candidate": 1, "target": "given = 65\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_66d23752c4d79efda26a", "candidate": 0, "target": "total = 90\nknown = 65\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_66d23752c4d79efda26a", "candidate": 1, "target": "total = 90\nknown = 65\nx = total - known\nassert x + known == 90\nresult = x"}
+{"origin_id": "v5_math_89c58fe9838ff0d835ee", "candidate": 0, "target": "angle1 = 69\nresult = 180 - angle1"}
+{"origin_id": "v5_math_f8b7386592eafc7c538f", "candidate": 0, "target": "x = 180 - 121\nresult = x"}
+{"origin_id": "v5_math_f8b7386592eafc7c538f", "candidate": 1, "target": "given = 121\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_3289b9ae3bc779a24c74", "candidate": 0, "target": "x = 180 - 139\nresult = x"}
+{"origin_id": "v5_math_3289b9ae3bc779a24c74", "candidate": 1, "target": "given = 139\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_0ce94a56536a0cd26b71", "candidate": 0, "target": "total = 90\nknown = 43\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_0ce94a56536a0cd26b71", "candidate": 1, "target": "x = 90 - 43\ncheck = x + 43 == 90\nassert check\nresult = x"}
+{"origin_id": "v5_math_840afb32de3d7ad75ebe", "candidate": 0, "target": "x = 180 - 107\nresult = x"}
+{"origin_id": "v5_math_840afb32de3d7ad75ebe", "candidate": 1, "target": "given = 107\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_c2a889713aa62162ed38", "candidate": 0, "target": "angle_given = 67\nresult = angle_given\nprint(result)"}
+{"origin_id": "v5_math_c2a889713aa62162ed38", "candidate": 1, "target": "import math\ngiven = 67\nx = given\ncheck = abs(x - given) < 1e-9\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_3f6a3686e37f2c0adc4a", "candidate": 0, "target": "angle1 = 50.0\nresult = angle1\nprint(result)"}
+{"origin_id": "v5_math_3f6a3686e37f2c0adc4a", "candidate": 1, "target": "import math\ngiven = 50.0\nx = given\ncheck = abs(x - given) < 1e-9\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_ae2e2d3270ec4aee70d2", "candidate": 0, "target": "import math\nangle1 = 112\nresult = angle1\nprint(result)"}
+{"origin_id": "v5_math_eb1d953c969c4452e1f1", "candidate": 0, "target": "total = 90\nknown = 45\nresult = total - known"}
+{"origin_id": "v5_math_eb1d953c969c4452e1f1", "candidate": 1, "target": "total = 90\nknown = 45\nx = total - known\nassert x + known == total\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_67e4e9f3209ff8a7c1fc", "candidate": 0, "target": "x = 180 - 111\nresult = x"}
+{"origin_id": "v5_math_67e4e9f3209ff8a7c1fc", "candidate": 1, "target": "given = 111\nx = 180 - given\nassert abs(x + given - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_53fc44db572247eaef3b", "candidate": 0, "target": "x = 180 - 81\nresult = x"}
+{"origin_id": "v5_math_53fc44db572247eaef3b", "candidate": 1, "target": "given = 81\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_1e4fa935ed3e79316f1c", "candidate": 0, "target": "x = 180 - 72\nresult = x"}
+{"origin_id": "v5_math_1e4fa935ed3e79316f1c", "candidate": 1, "target": "given = 72\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_b8e2ec58390263e42c70", "candidate": 0, "target": "angle_given = 119\nx = angle_given\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_b8e2ec58390263e42c70", "candidate": 1, "target": "import math\nangle1 = 119\nx = angle1\ncheck = abs(x - angle1) < 1e-9\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_cdb9a9368ba3b16431a9", "candidate": 0, "target": "import math\nangle1 = 131\nresult = 180 - angle1\nprint(result)"}
+{"origin_id": "v5_math_cdb9a9368ba3b16431a9", "candidate": 1, "target": "import math\n# Given angle\ngiven = 131\n# Same-side interior angles are supplementary\nx = 180 - given\n# Verification: sum of same-side interior angles = 180\ncheck = given + x == 180\nassert check\nresult = 180 - 131"}
+{"origin_id": "v5_math_4b688a394e85b31fb6b8", "candidate": 0, "target": "x = 180 - 136\nresult = x"}
+{"origin_id": "v5_math_4b688a394e85b31fb6b8", "candidate": 1, "target": "given = 136\nx = 180 - given\nassert abs(x + given - 180) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_575c196887144f055fdf", "candidate": 0, "target": "angle1 = 58\nresult = 180 - angle1\nprint(result)"}
+{"origin_id": "v5_math_575c196887144f055fdf", "candidate": 1, "target": "given = 58\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_c79d719095ecc6c9aa29", "candidate": 0, "target": "x = 180 - 104\nprint(x)"}
+{"origin_id": "v5_math_c79d719095ecc6c9aa29", "candidate": 1, "target": "given = 104\ntotal = 180\nx = total - given\nassert x + given == total\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_81092b36c888f81a2d85", "candidate": 0, "target": "x = 180 - 143\nresult = x"}
+{"origin_id": "v5_math_81092b36c888f81a2d85", "candidate": 1, "target": "given = 143\nx = 180 - given\nassert x + given == 180\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_8834ea7fc2f1ce11b48b", "candidate": 0, "target": "total = 90\nknown = 66\nresult = total - known\nprint(result)"}
+{"origin_id": "v5_math_8834ea7fc2f1ce11b48b", "candidate": 1, "target": "total = 90\nknown = 66\nx = total - known\nassert abs((x + known) - 90) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_4143bdf854096c16fcca", "candidate": 0, "target": "angle1 = 77\nresult = 180 - angle1"}
+{"origin_id": "v5_math_76598e44c7a523f74106", "candidate": 0, "target": "x = 180 - 118\nresult = x"}
+{"origin_id": "v5_math_76598e44c7a523f74106", "candidate": 1, "target": "given = 118\nx = 180 - given\nassert x + given == 180\nresult = x"}
+{"origin_id": "v5_math_d45b8b6e983b38985aa2", "candidate": 0, "target": "x = 180 - 46\nresult = x"}
+{"origin_id": "v5_math_d45b8b6e983b38985aa2", "candidate": 1, "target": "given = 46\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_c5fdd718df7b7aec1442", "candidate": 0, "target": "total = 90\nknown = 27\nresult = total - known"}
+{"origin_id": "v5_math_c5fdd718df7b7aec1442", "candidate": 1, "target": "x = 90 - 27\nassert abs(x - 63) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_a6df086bed9e0e20a102", "candidate": 0, "target": "x = 90 - 44\nresult = x"}
+{"origin_id": "v5_math_a6df086bed9e0e20a102", "candidate": 1, "target": "total = 90\nknown = 44\nx = total - known\nassert x + known == 90\nresult = x"}
+{"origin_id": "v5_math_1958c495af73bea3df7b", "candidate": 0, "target": "angle = 123\nresult = angle\nprint(result)"}
+{"origin_id": "v5_math_a1e9e4354a985043a94a", "candidate": 0, "target": "total = 90\npart = 20\nresult = total - part\nprint(result)"}
+{"origin_id": "v5_math_a1e9e4354a985043a94a", "candidate": 1, "target": "x = 90 - 20\ncheck = x + 20\nassert check == 90\nresult = x"}
+{"origin_id": "v5_math_97e11cff2fe3f9cfc568", "candidate": 0, "target": "import math\ngiven = 128.0\nresult = 180.0 - given\nprint(round(result))"}
+{"origin_id": "v5_math_97e11cff2fe3f9cfc568", "candidate": 1, "target": "import math\na = 128\nx = 180 - a\nassert abs(x - 52) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_37446a059cc1a96fa1e6", "candidate": 0, "target": "import math\nangle1 = 62.0\nresult = 180.0 - angle1\nprint(round(result))"}
+{"origin_id": "v5_math_37446a059cc1a96fa1e6", "candidate": 1, "target": "import math\na = 62\nx = 180 - a\nassert abs(x - (180 - a)) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_270e7607334cef0afc8c", "candidate": 0, "target": "import math\ngiven = 130.0\nresult = 180.0 - given\nprint(round(result))"}
+{"origin_id": "v5_math_270e7607334cef0afc8c", "candidate": 1, "target": "import math\na = 130\nx = 180 - a\nassert math.isclose(x, 50)\nresult = 180 - 130"}
+{"origin_id": "v5_math_bccd0d63d8adc0081600", "candidate": 0, "target": "x = 180 - 73\nresult = x"}
+{"origin_id": "v5_math_bccd0d63d8adc0081600", "candidate": 1, "target": "given = 73\nx = 180 - given\nassert abs((x + given) - 180) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_0950cedc6decab8a7234", "candidate": 0, "target": "import math\nangle1 = 123\nangle2 = 180 - angle1\nresult = angle2"}
+{"origin_id": "v5_math_4d587f6c3827f93e3069", "candidate": 0, "target": "angle1 = 84\nangle2 = 180 - angle1\nresult = angle2"}
+{"origin_id": "v5_math_4d587f6c3827f93e3069", "candidate": 1, "target": "angle1 = 84\n# Alternate interior angles are equal, so the angle above x on the transversal is 84.\n# Same-side interior angles sum to 180.\nangle2 = 180 - angle1\n# Verify: 84 + 96 = 180\nassert angle1 + angle2 == 180\nresult = angle2"}
+{"origin_id": "v5_math_946b496e7d48bc2ba22e", "candidate": 0, "target": "x = 90 - 25\nresult = x"}
+{"origin_id": "v5_math_946b496e7d48bc2ba22e", "candidate": 1, "target": "total = 90\nknown = 25\nx = total - known\nassert abs(x - 65) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_2842184add71ea29879f", "candidate": 0, "target": "import math\nangle = 55\nresult = 2 * angle\nprint(result)"}
+{"origin_id": "v5_math_6380791dccdca3719062", "candidate": 0, "target": "import math\nangle = 72\nresult = 2 * angle\nprint(result)"}
+{"origin_id": "v5_math_6380791dccdca3719062", "candidate": 1, "target": "import math\nangle = 72\nx = 2 * angle\n# verify: tangent-chord angle = half intercepted arc\narc = 2 * math.degrees(math.atan2(1, 1))  # sanity\nassert abs(x - 144) < 1e-9\nresult = 2 * 72"}
+{"origin_id": "v5_math_60657d0d18e3d375d267", "candidate": 0, "target": "inscribed = 52\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_60657d0d18e3d375d267", "candidate": 1, "target": "inscribed = 52\ncentral = 2 * inscribed\nassert abs(central - 104) < 1e-9\nresult = central\nprint(result)"}
+{"origin_id": "v5_math_37d9c92e692c787cf945", "candidate": 0, "target": "import math\nangle = 62\nresult = 2 * angle\nprint(result)"}
+{"origin_id": "v5_math_37d9c92e692c787cf945", "candidate": 1, "target": "import math\ntangent_chord = 62\ninscribed = tangent_chord\ncentral = 2 * inscribed\na = math.radians(90 - tangent_chord)\nb = math.radians(90 - tangent_chord + central)\ncheck = math.degrees(math.atan2(math.sin(b)-math.sin(a), math.cos(b)-math.cos(a)))\nresult = round(central)\nprint(result)"}
+{"origin_id": "v5_math_355ceb2c9d941bf55fea", "candidate": 0, "target": "inscribed = 44\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_355ceb2c9d941bf55fea", "candidate": 1, "target": "inscribed = 44\nx = 2 * inscribed\nassert abs(x - 88) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_7b9c2c98f7fc0072d43f", "candidate": 0, "target": "central_angle = 102\nresult = central_angle / 2"}
+{"origin_id": "v5_math_9d2c9284f5af55f0097f", "candidate": 0, "target": "import math\nangle = 53\nresult = 2 * angle\nprint(result)"}
+{"origin_id": "v5_math_11c8ce249274656b1add", "candidate": 0, "target": "import math\ntangent_chord = 63\ninscribed = tangent_chord\ncentral = 2 * inscribed\nresult = central"}
+{"origin_id": "v5_math_37f4f9247f4925e60b0f", "candidate": 0, "target": "inscribed = 33\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_37f4f9247f4925e60b0f", "candidate": 1, "target": "inscribed = 33\ncentral = 2 * inscribed\nassert abs(central - 66) < 1e-9\nresult = central\nprint(result)"}
+{"origin_id": "v5_math_4304ef691d7ad3736946", "candidate": 0, "target": "central_angle = 74\nresult = central_angle / 2"}
+{"origin_id": "v5_math_9f055e1a2571a67ca9c5", "candidate": 0, "target": "import math\nangle = 43\nresult = 2 * angle\nprint(result)"}
+{"origin_id": "v5_math_9f055e1a2571a67ca9c5", "candidate": 1, "target": "import math\nt = 43\nr = 1\nT = (0, 0)\nO = (0, r)\nP = (math.cos(math.radians(2*t - 90)), r + math.sin(math.radians(2*t - 90)))\nx = math.degrees(math.atan2(P[0], P[1] - r))\nresult = 2 * t\nprint(result)"}
+{"origin_id": "v5_math_a2f6efb7e7e401ed170d", "candidate": 0, "target": "inscribed = 34\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_a2f6efb7e7e401ed170d", "candidate": 1, "target": "inscribed = 34\ncentral = 2 * inscribed\nassert abs(central - 68) < 1e-9\nresult = central\nprint(result)"}
+{"origin_id": "v5_math_8db38c7571ff3ea2d818", "candidate": 0, "target": "central_angle = 60\nresult = central_angle / 2"}
+{"origin_id": "v5_math_8db38c7571ff3ea2d818", "candidate": 1, "target": "central_angle = 60\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_e911a06942867b34975a", "candidate": 0, "target": "import math\ntangent_radius = 90\nchord_tangent = 33\nbase_angle = tangent_radius - chord_tangent\nx = 180 - 2 * base_angle\nresult = x"}
+{"origin_id": "v5_math_76d02aa0ed605d799d62", "candidate": 0, "target": "inscribed = 28\nresult = 2 * inscribed"}
+{"origin_id": "v5_math_76d02aa0ed605d799d62", "candidate": 1, "target": "inscribed = 28\nx = 2 * inscribed\nassert abs(x - 2 * 28) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_24b370944e11acdeb63b", "candidate": 0, "target": "inscribed = 40\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_24b370944e11acdeb63b", "candidate": 1, "target": "inscribed = 40\nx = 2 * inscribed\ncheck = abs((x / 2) - inscribed) < 1e-9\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_0ea6519f8ea362ddeb03", "candidate": 0, "target": "inscribed = 30\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_0ea6519f8ea362ddeb03", "candidate": 1, "target": "inscribed = 30\nx = 2 * inscribed\nassert abs(x - 60) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_8caa8f64c7a1f4dca401", "candidate": 0, "target": "central_angle = 98\nresult = central_angle / 2"}
+{"origin_id": "v5_math_8caa8f64c7a1f4dca401", "candidate": 1, "target": "central = 98\nx = central / 2\nassert abs(2 * x - central) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_46dc31917c287c8bcd89", "candidate": 0, "target": "inscribed = 60\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_46dc31917c287c8bcd89", "candidate": 1, "target": "inscribed = 60\nx = 2 * inscribed\nassert abs((x/2) - inscribed) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_42e499564c3a47525314", "candidate": 0, "target": "inscribed = 53\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_42e499564c3a47525314", "candidate": 1, "target": "inscribed = 53\nx = 2 * inscribed\nassert abs(x - 106) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_9822d413bad75fb1c2b3", "candidate": 0, "target": "inscribed = 46\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_9822d413bad75fb1c2b3", "candidate": 1, "target": "inscribed = 46\nx = 2 * inscribed\ncheck = x / 2 == inscribed\nresult = x if check else None\nprint(result)"}
+{"origin_id": "v5_math_c2e35e49837652bd3bce", "candidate": 0, "target": "inscribed = 26\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_c2e35e49837652bd3bce", "candidate": 1, "target": "inscribed = 26\nx = 2 * inscribed\nassert 26 * 2 == 52\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_182893c9609643ee31bf", "candidate": 0, "target": "import math\ncentral_angle = 118\nresult = central_angle / 2"}
+{"origin_id": "v5_math_182893c9609643ee31bf", "candidate": 1, "target": "central = 118\ninscribed = central / 2\ncheck = abs(inscribed * 2 - central) < 1e-9\nresult = inscribed if check else None\nprint(result)"}
+{"origin_id": "v5_math_6c54680a7ab7d91e9c3e", "candidate": 0, "target": "inscribed = 61\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_6c54680a7ab7d91e9c3e", "candidate": 1, "target": "inscribed = 61\nx = 2 * inscribed\nassert abs(x - 122) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_9d0635a5a37401109bb5", "candidate": 0, "target": "central_angle = 90\nresult = central_angle / 2"}
+{"origin_id": "v5_math_9d0635a5a37401109bb5", "candidate": 1, "target": "central_angle = 90\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_47e149d242231b31391b", "candidate": 0, "target": "central_angle = 94\nresult = central_angle / 2"}
+{"origin_id": "v5_math_1dbfa8ed313fc230f39e", "candidate": 0, "target": "central_angle = 58\nresult = central_angle / 2"}
+{"origin_id": "v5_math_1dbfa8ed313fc230f39e", "candidate": 1, "target": "central_angle = 58\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_bc0ab792bdfd0b835db9", "candidate": 0, "target": "inscribed = 57\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_bc0ab792bdfd0b835db9", "candidate": 1, "target": "inscribed = 57\nx = 2 * inscribed\nassert abs(x - 114) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_91b74d190420ae12cbdd", "candidate": 0, "target": "central_angle = 124\nresult = central_angle / 2"}
+{"origin_id": "v5_math_91b74d190420ae12cbdd", "candidate": 1, "target": "import math\ncentral = 124\narc = central\nx = arc / 2\n# verify via inscribed angle theorem: 2*x == arc\nassert abs(2*x - arc) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_3176cfe6affa110e05dc", "candidate": 0, "target": "import math\ntangent_chord = 64\ninscribed = tangent_chord\ncentral = 2 * inscribed\nresult = central"}
+{"origin_id": "v5_math_07e59a80676fdd702767", "candidate": 0, "target": "inscribed = 62\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_07e59a80676fdd702767", "candidate": 1, "target": "inscribed = 62\nx = 2 * inscribed\nassert abs(2 * 62 - 124) < 1e-9\nprint(x)\nresult = 2 * 62"}
+{"origin_id": "v5_math_e49dfaecd038070bbc90", "candidate": 0, "target": "inscribed = 55\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_e49dfaecd038070bbc90", "candidate": 1, "target": "inscribed = 55\ncentral = 2 * inscribed\nassert abs(central - 110) < 1e-9\nresult = central"}
+{"origin_id": "v5_math_c4e1525e2b2684e31cda", "candidate": 0, "target": "inscribed = 63\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_a3c92b13ed0ca6f8deb6", "candidate": 0, "target": "inscribed = 58\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_a3c92b13ed0ca6f8deb6", "candidate": 1, "target": "inscribed = 58\nx = 2 * inscribed\nassert abs(x - 116) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_3f7e44f9d3db50157bfd", "candidate": 0, "target": "inscribed = 36\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_3f7e44f9d3db50157bfd", "candidate": 1, "target": "inscribed = 36\nx = 2 * inscribed\ncheck = x / 2\nassert check == inscribed\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_6cf1c02f9010f96ec811", "candidate": 0, "target": "central_angle = 86\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_ee0dc1500ee80d9ecccc", "candidate": 0, "target": "inscribed = 38\nresult = 2 * inscribed\nprint(result)"}
+{"origin_id": "v5_math_ee0dc1500ee80d9ecccc", "candidate": 1, "target": "inscribed = 38\nx = 2 * inscribed\ncheck = abs((x / 2) - inscribed) < 1e-9\nassert check\nresult = x"}
+{"origin_id": "v5_math_78608a3b176ab6c46fe2", "candidate": 0, "target": "inscribed = 59\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_78608a3b176ab6c46fe2", "candidate": 1, "target": "inscribed = 59\nx = 2 * inscribed\nassert abs(2 * inscribed - x) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_471a29649f8d034b88fa", "candidate": 0, "target": "central_angle = 54\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_471a29649f8d034b88fa", "candidate": 1, "target": "from math import isclose\ncentral = 54\nx = central / 2\nassert isclose(2 * x, central)\nresult = x"}
+{"origin_id": "v5_math_1ea025816b532ffa0fd4", "candidate": 0, "target": "inscribed = 29\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_1ea025816b532ffa0fd4", "candidate": 1, "target": "inscribed = 29\nx = 2 * inscribed\nassert abs(x - 58) < 1e-9\nresult = x\nprint(result)"}
+{"origin_id": "v5_math_91677bc257c2e65cecea", "candidate": 0, "target": "central_angle = 96\ninscribed_angle = central_angle / 2\nresult = inscribed_angle"}
+{"origin_id": "v5_math_91677bc257c2e65cecea", "candidate": 1, "target": "import math\nc = 96\narc = c\nx = arc / 2\ncheck = math.degrees(math.atan2(1,0)*0) + x\nassert abs(check - x) < 1e-9\nresult = x"}
+{"origin_id": "v5_math_0fab6c0e474aa928087f", "candidate": 0, "target": "inscribed = 32\nx = 2 * inscribed\nresult = x"}
+{"origin_id": "v5_math_0fab6c0e474aa928087f", "candidate": 1, "target": "inscribed = 32\ncentral = 2 * inscribed\nassert abs(central - 64) < 1e-9\nresult = central"}
+{"origin_id": "v5_math_395936062c79a6912534", "candidate": 1, "target": "# Grid coordinates (col, row) of boundary vertices\npts = [(1,0),(4,0),(4,3),(2,3),(2,2),(1,2)]\nperim = 0\nfor i in range(len(pts)):\n    x1,y1 = pts[i]\n    x2,y2 = pts[(i+1)%len(pts)]\n    perim += abs(x2-x1) + abs(y2-y1)\nresult = perim\nprint(result)"}
+{"origin_id": "v5_math_ac089cb5555110af377e", "candidate": 0, "target": "# Count unit squares in the blue figure\n# Top row: 1 square (column 3, row 2)\n# Middle row: 4 squares (columns 3-6, row 3)\n# Bottom row: 4 squares (columns 2-5, row 4)\n# Total: 1 + 4 + 4 = 9\nresult = 1 + 4 + 4"}
+{"origin_id": "v5_math_ac089cb5555110af377e", "candidate": 1, "target": "# Grid coordinates: each cell is 1x1\n# Row 2 (from top): col 3 -> 1 cell\n# Row 3: cols 3,4,5,6 -> 4 cells\n# Row 4: cols 2,3,4,5 -> 4 cells\n# Total area = 1 + 4 + 4\narea = 1 + 4 + 4\n# Verify: count cells directly\ncells = [(2,3),(3,3),(3,4),(3,5),(3,6),(4,2),(4,3),(4,4),(4,5)]\nassert len(cells) == area\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_a655bccaa945d909e4ea", "candidate": 1, "target": "# Grid coordinates (col, row) of blue shape cells\ncells = [(2,1),(3,1),(2,2),(3,2),(4,2),(5,2),(2,3),(3,3),(4,3),\n         (2,4),(3,4),(2,5)]\ncs = set(cells)\nperim = 0\nfor c, r in cells:\n    for dc, dr in [(1,0),(-1,0),(0,1),(0,-1)]:\n        if (c+dc, r+dr) not in cs:\n            perim += 1\nresult = perim\nprint(result)"}
+{"origin_id": "v5_math_049b3b005f3d9f502924", "candidate": 0, "target": "# Count filled cells row by row from the diagram\n# Row 1 (top): 1 cell\n# Row 2: 2 cells\n# Row 3: 3 cells\n# Row 4: 2 cells\n# Total = 1 + 2 + 3 + 2\nresult = 1 + 2 + 3 + 2"}
+{"origin_id": "v5_math_46623e0306e3a8abd3b9", "candidate": 0, "target": "# Count unit squares in the blue figure\n# Bottom rectangle: 3 wide x 3 tall = 9\n# Top protrusion: 1 wide x 1 tall = 1\n# Total area = 9 + 1\nresult = 3 * 3 + 1 * 1\nprint(result)"}
+{"origin_id": "v5_math_46623e0306e3a8abd3b9", "candidate": 1, "target": "# Count filled squares from image:\n# Top row (y=1): 1 square (col 4)\n# Middle rows (y=2,3,4): 3 squares each (cols 3,4,5)\n# Total = 1 + 3*3 = 10\ntop = 1\nbody = 3 * 3\nresult = top + body\nprint(result)"}
+{"origin_id": "v5_math_d0515ebf19f6ae8acdc3", "candidate": 0, "target": "# Count filled cells in the blue figure\n# Top block: 3 columns x 4 rows = 12 cells\n# Minus hole: 1 cell\n# Bottom protrusion: 1 cell\n# Total = 12 - 1 + 1 = 12\nresult = 3 * 4 - 1 + 1\nprint(result)"}
+{"origin_id": "v5_math_3f6a4f6ad97b41ddb50d", "candidate": 0, "target": "cells = [(0,0),(1,0),(2,0),(3,0),(2,1),(2,2),(3,2),(4,2),(1,3),(2,3),(3,3),(1,4)]\nresult = len(cells)"}
+{"origin_id": "v5_math_3f6a4f6ad97b41ddb50d", "candidate": 1, "target": "# Grid coordinates of blue figure cells (row, col) from image\ncells = [\n    (0,0),(0,1),(0,2),(0,3),\n    (1,2),\n    (2,2),(2,3),(2,4),\n    (3,1),(3,2),(3,3),\n    (4,1)\n]\narea = len(cells)\n# Independent check: count by rows\nrow_counts = {0:4, 1:1, 2:3, 3:3, 4:1}\ncheck = sum(row_counts.values())\nassert area == check\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_88de79feb2101debde92", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [(0,1),(0,2),(0,3),(0,4),(1,2),(1,3),(1,4),\n         (2,1),(2,2),(2,3),(2,4),(3,2),(3,3),(3,4),(2,5)]\ncs = set(cells)\nperim = 0\nfor c, r in cells:\n    for dc, dr in [(1,0),(-1,0),(0,1),(0,-1)]:\n        if (c+dc, r+dr) not in cs:\n            perim += 1\nresult = perim"}
+{"origin_id": "v5_math_736a8daf5eb3524ae9c4", "candidate": 1, "target": "cells = [(1,0),(0,1),(1,1),(2,1),(3,1),(1,2)]\ns = set(cells)\np = 0\nfor r,c in cells:\n    for dr,dc in [(-1,0),(1,0),(0,-1),(0,1)]:\n        if (r+dr,c+dc) not in s: p += 1\nchk = 4*len(cells) - 2*sum(1 for r,c in cells for dr,dc in [(0,1),(1,0)] if (r+dr,c+dc) in s)\nassert p == chk\nresult = p"}
+{"origin_id": "v5_math_47c8cd19611a06706afc", "candidate": 0, "target": "# Count filled cells row by row from the grid\n# Row 1 (top): 2 cells\n# Row 2: 2 cells\n# Row 3: 3 cells\n# Row 4: 1 cell\n# Row 5-6: 0 cells\nresult = 2 + 2 + 3 + 1"}
+{"origin_id": "v5_math_47c8cd19611a06706afc", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [(2,0),(3,0),(1,1),(2,1),(1,2),(2,2),(3,2),(1,3)]\narea = len(cells)\n# Verify by counting row-by-row\nrows = {0:2, 1:2, 2:3, 3:1}\ncheck = sum(rows.values())\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_ae73b184a6342411c1de", "candidate": 0, "target": "# Count filled cells row by row from top\n# Row 1: 1 cell (column 5)\n# Row 2: 3 cells (columns 3,4,5)\n# Row 3: 4 cells (columns 3,4,5,6)\n# Row 4: 4 cells (columns 2,3,4,5)\nresult = 1 + 3 + 4 + 4"}
+{"origin_id": "v5_math_ae73b184a6342411c1de", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [\n    (4, 0),\n    (2, 1), (3, 1), (4, 1),\n    (2, 2), (3, 2), (4, 2), (5, 2),\n    (1, 3), (2, 3), (3, 3), (4, 3)\n]\narea = len(cells)\n# Verify: count per row\nrow_counts = {}\nfor c, r in cells:\n    row_counts[r] = row_counts.get(r, 0) + 1\nassert sum(row_counts.values()) == area\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_46708b6a77f758391de2", "candidate": 1, "target": "# Grid coordinates of blue shape vertices (x, y), y down\npts = [(0,1),(4,1),(4,3),(3,3),(3,4),(2,4),(2,3),(0,3)]\nn = len(pts)\nper = 0\nfor i in range(n):\n    x1, y1 = pts[i]\n    x2, y2 = pts[(i+1) % n]\n    per += abs(x2-x1) + abs(y2-y1)\nresult = per\nprint(result)"}
+{"origin_id": "v5_math_caa87f17f3660ccb6544", "candidate": 1, "target": "cells = [(1,1),(2,1),(1,2),(2,2),(3,2),(2,3)]\nperimeter = 0\nfor r, c in cells:\n    for dr, dc in [(-1,0),(1,0),(0,-1),(0,1)]:\n        if (r+dr, c+dc) not in cells:\n            perimeter += 1\nresult = perimeter\nprint(result)"}
+{"origin_id": "v5_math_1d4058cc45188845b7bc", "candidate": 1, "target": "# Count full squares in the blue figure\n# Row 1 (top): 4 squares\n# Row 2 (middle): 4 squares\n# Row 3 (bottom): 3 squares (one missing at bottom-right)\n# Total = 4 + 4 + 3 = 11\n\n# Verify by coordinate calculation\n# The figure spans columns 3-6 (4 wide) and rows 3-5 (3 tall)\n# Full rectangle would be 4*3 = 12\n# Minus the missing square at bottom-right corner\narea = 4 * 3 - 1\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_1825b29ae211af2818e7", "candidate": 0, "target": "# Count filled cells row by row from the grid\n# Row 1 (top): 4 cells\n# Row 2: 4 cells\n# Row 3: 2 cells (columns 3-4)\n# Row 4: 1 cell (column 3)\n# Total: 4 + 4 + 2 + 1\nresult = 4 + 4 + 2 + 1"}
+{"origin_id": "v5_math_1825b29ae211af2818e7", "candidate": 1, "target": "# Grid coordinates of blue polygon vertices (x, y), y-down\npts = [(1,1),(5,1),(5,4),(4,4),(4,5),(3,5),(3,3),(1,3)]\n# Shoelace formula\ns = sum(pts[i][0]*pts[(i+1)%len(pts)][1] - pts[(i+1)%len(pts)][0]*pts[i][1] for i in range(len(pts)))\narea = abs(s) / 2\n# Verify: count unit squares row by row\n# Row1: 4, Row2: 4, Row3: 2, Row4: 1 => 11\nassert area == 11\nresult = area"}
+{"origin_id": "v5_math_c797a6423a1ec31d7b8d", "candidate": 0, "target": "result = 1 + 2 + 3 + 2 + 1"}
+{"origin_id": "v5_math_2b15bea31b38bf690f62", "candidate": 0, "target": "# Count filled cells row by row from the grid\n# Row 1 (top): 2 cells\n# Row 2: 3 cells\n# Row 3: 2 cells\n# Row 4: 1 cell\n# Row 5: 0 cells\nresult = 2 + 3 + 2 + 1"}
+{"origin_id": "v5_math_2b15bea31b38bf690f62", "candidate": 1, "target": "# Count filled cells row by row from the grid\n# Row 1 (top of figure): 2 cells\n# Row 2: 3 cells\n# Row 3: 2 cells\n# Row 4: 1 cell\n# Total area\nresult = 2 + 3 + 2 + 1\nprint(result)"}
+{"origin_id": "v5_math_1184df9939c111fc22d2", "candidate": 0, "target": "# Count blue squares row by row\n# Row 1 (top): 1 + 2 = 3 squares\n# Row 2: 1 + 3 + 2 = 6 squares  \n# Row 3: 3 squares\n# Total: 3 + 6 + 3 = 12\nresult = 3 + 6 + 3"}
+{"origin_id": "v5_math_9bfca000beb6715ba176", "candidate": 0, "target": "# Count filled cells row by row (top to bottom)\n# Row 1: 3 cells, Row 2: 3 cells, Row 3: 2 cells,\n# Row 4: 3 cells, Row 5: 1 cell, Row 6: 1 cell\nresult = 3 + 3 + 2 + 3 + 1 + 1"}
+{"origin_id": "v5_math_9bfca000beb6715ba176", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [(1,0),(2,0),(3,0),(1,1),(2,1),(3,1),(1,2),(2,2),(1,3),(2,3),(3,3),(2,4),(2,5)]\narea = len(cells)\n# Verify by counting per row\nrow_counts = {}\nfor c, r in cells:\n    row_counts[r] = row_counts.get(r, 0) + 1\nassert sum(row_counts.values()) == area\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_e7fb7b627946eb552606", "candidate": 0, "target": "# Count filled blue cells from the grid diagram\n# Row 1: 2 cells, Row 2: 3 cells, Row 3: 2 cells (hole in middle), Row 4: 2 cells\n# Total = 2 + 3 + 2 + 2 = 9\nresult = 2 + 3 + 2 + 2"}
+{"origin_id": "v5_math_e7fb7b627946eb552606", "candidate": 1, "target": "# Grid coordinates (row, col) of filled blue cells\nfilled = [(1,0),(1,1),(2,0),(2,1),(2,2),(3,0),(3,2),(4,0),(4,1)]\n# Hole at (3,1) is white\narea = len(filled)\n# Verify: bounding box 4x3=12, minus hole(1) and empty corners(2)\ncheck = 4*3 - 1 - 2\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_6e81503db5224222c414", "candidate": 0, "target": "# Count filled cells from grid coordinates\ncells = [(4,1),(3,2),(4,2),(3,3),(4,3),(4,4),(5,4)]\nresult = len(cells)"}
+{"origin_id": "v5_math_6e81503db5224222c414", "candidate": 1, "target": "cells = [(1,4),(2,3),(2,4),(3,3),(3,4),(4,4),(4,5)]\narea = len(cells)\ncheck = sum(1 for r in range(5) for c in range(6) if (r,c) in cells)\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_b99ed8a91ab1173a0a41", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [(1,1),(4,1),(5,1),(1,2),(2,2),(3,2),(4,2),(5,2),(3,3),(4,3),(3,4),(4,4)]\ncs = set(cells)\nperim = 0\nfor c, r in cells:\n    for dc, dr in [(1,0),(-1,0),(0,1),(0,-1)]:\n        if (c+dc, r+dr) not in cs:\n            perim += 1\nresult = perim\nprint(result)"}
+{"origin_id": "v5_math_0b7c35cf6b69032974f4", "candidate": 0, "target": "# Count filled cells row by row (top to bottom)\n# Row 1: 4 cells, Row 2: 4 cells, Row 3: 2 cells\n# Row 4: 1 cell, Row 5: 2 cells, Row 6: 0 cells\nresult = 4 + 4 + 2 + 1 + 2"}
+{"origin_id": "v5_math_3fc23b1323af636adea9", "candidate": 0, "target": "# Grid coordinates of blue figure cells (row, col) from top-left\ncells = [(0, 3), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)]\n# Each cell has area 1 (unit square side length 1)\nresult = len(cells) * 1"}
+{"origin_id": "v5_math_3fc23b1323af636adea9", "candidate": 1, "target": "cells = [(0,2),(1,1),(1,2),(1,3),(2,2),(2,3),(3,3)]\narea = len(cells)\ncheck = sum(1 for r in range(4) for c in range(4) if (r,c) in cells)\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_ecb76609884ad547d8f7", "candidate": 0, "target": "def solve():\n    # Count full squares in the blue figure\n    # Row 1 (top): 4 squares\n    # Row 2: 3 squares (one missing on the right)\n    # Row 3: 4 squares\n    # Row 4 (bottom): 2 squares (shifted right)\n    # Total = 4 + 3 + 4 + 2 = 13\n    result = 4 + 3 + 4 + 2\n    print(result)\n\nsolve()"}
+{"origin_id": "v5_math_ecb76609884ad547d8f7", "candidate": 1, "target": "# Grid coordinates (col, row) of filled cells\ncells = [\n    (2,0),(3,0),(4,0),(5,0),\n    (2,1),(3,1),(4,1),\n    (2,2),(3,2),(4,2),(5,2),\n    (4,3),(5,3)\n]\narea = len(cells)\n# Independent check: row-by-row count\nrow_counts = {0:4, 1:3, 2:4, 3:2}\ncheck = sum(row_counts.values())\nassert area == check\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_f900afebf792a17bbbdd", "candidate": 1, "target": "# Grid coordinates of blue shape vertices (x, y), y-down\npts = [(0,0),(2,0),(2,1),(3,1),(3,3),(2,3),(2,4),(0,4)]\nperim = sum(\n    abs(pts[i][0]-pts[(i+1)%len(pts)][0]) +\n    abs(pts[i][1]-pts[(i+1)%len(pts)][1])\n    for i in range(len(pts))\n)\n# Verify: horizontal edges = 2+1+1+1+2+1=8, vertical = 1+1+2+1+4=9\nresult = perim"}
+{"origin_id": "v5_math_b60035c8517037bd0be0", "candidate": 0, "target": "# Count blue squares row by row from top to bottom\n# Row 1: 3 squares\n# Row 2: 3 squares\n# Row 3: 3 squares\n# Row 4: 1 square (leftmost only)\n# Row 5: 2 squares (leftmost two)\nresult = 3 + 3 + 3 + 1 + 2"}
+{"origin_id": "v5_math_b60035c8517037bd0be0", "candidate": 1, "target": "rows = [3, 3, 3, 1, 2]\narea = sum(rows)\ncheck = 3*3 + 1 + 2\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_2833d8ed69f4e54b7e5f", "candidate": 1, "target": "# Grid coordinates: blue shape covers cells\n# Row 3 (from top): cols 2,3,4 -> 3 cells\n# Row 4: cols 1,2,3 -> 3 cells\n# Row 5: cols 1,2,3 -> 3 cells\n# Total = 3 + 3 + 3\narea = 3 + 3 + 3\n# Verify: count unit squares directly\ncells = [(3,2),(3,3),(3,4),(4,1),(4,2),(4,3),(5,1),(5,2),(5,3)]\nresult = len(cells)\nprint(result)"}
+{"origin_id": "v5_math_7019f2c7d8723202cc37", "candidate": 0, "target": "large = 18 * 15\nsmall = 5 * 12\nresult = large - small"}
+{"origin_id": "v5_math_7019f2c7d8723202cc37", "candidate": 1, "target": "large_w, large_h = 18, 15\nsmall_w, small_h = 5, 12\ntotal = large_w * large_h\ncut = small_w * small_h\nans = total - cut\nassert ans == 18*15 - 5*12\nresult = ans"}
+{"origin_id": "v5_math_c056e225dec4b3548f21", "candidate": 0, "target": "large = 20 * 12\nsmall = 6 * 7\nresult = large - small"}
+{"origin_id": "v5_math_c056e225dec4b3548f21", "candidate": 1, "target": "outer_w = 20\nouter_h = 12\ninner_w = 6\ninner_h = 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 20 * 12 - 6 * 7\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_abc951a4361d519fd84c", "candidate": 0, "target": "w1 = 10\nh1 = 17\nw2 = 3\nh2 = 3\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_abc951a4361d519fd84c", "candidate": 1, "target": "large_w, large_h = 10, 17\nsmall_w, small_h = 3, 3\nlarge_area = large_w * large_h\nsmall_area = small_w * small_h\nresult = large_area - small_area\nassert result == 170 - 9 == 161\nprint(result)"}
+{"origin_id": "v5_math_b20ccc6e843433ddf258", "candidate": 0, "target": "w1, h1 = 21, 10\nw2, h2 = 13, 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_b20ccc6e843433ddf258", "candidate": 1, "target": "outer_w, outer_h = 21, 10\ninner_w, inner_h = 13, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\nassert remaining == 210 - 65\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_d6c5a10311d17ceeed20", "candidate": 0, "target": "large_w = 13\nlarge_h = 9\nsmall_w = 7\nsmall_h = 5\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_d6c5a10311d17ceeed20", "candidate": 1, "target": "outer_w, outer_h = 13, 9\ninner_w, inner_h = 7, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 13*9 - 7*5\nprint(result)"}
+{"origin_id": "v5_math_bb62cd9dea6333a880ad", "candidate": 0, "target": "large_w = 20\nlarge_h = 16\nsmall_w = 3\nsmall_h = 6\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_bb62cd9dea6333a880ad", "candidate": 1, "target": "w, h = 20, 16\niw, ih = 3, 6\na = w * h\nb = iw * ih\nans = a - b\nassert ans == 302\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_d11f2daa48d9199198c8", "candidate": 0, "target": "large_w = 19\nlarge_h = 8\nsmall_w = 3\nsmall_h = 3\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_d11f2daa48d9199198c8", "candidate": 1, "target": "w, h = 19, 8\ns = 3\narea = w * h - s * s\nassert area == 152 - 9 == 143\nresult = area"}
+{"origin_id": "v5_math_2d443b97538aaf2f5c1c", "candidate": 0, "target": "large_w = 22\nlarge_h = 10\nsmall_w = 15\nsmall_h = 7\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_2d443b97538aaf2f5c1c", "candidate": 1, "target": "outer_w, outer_h = 22, 10\ninner_w, inner_h = 15, 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 220 - 105\nprint(result)"}
+{"origin_id": "v5_math_645070a5aecb701a8584", "candidate": 0, "target": "large_area = 16 * 9\nsmall_area = 10 * 6\nresult = large_area - small_area"}
+{"origin_id": "v5_math_645070a5aecb701a8584", "candidate": 1, "target": "outer_w, outer_h = 16, 9\ninner_w, inner_h = 10, 6\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 144 - 60\nprint(result)"}
+{"origin_id": "v5_math_17e618722c09aab14971", "candidate": 0, "target": "large = 17 * 12\nsmall = 7 * 9\nresult = large - small"}
+{"origin_id": "v5_math_17e618722c09aab14971", "candidate": 1, "target": "outer_w, outer_h = 17, 12\ninner_w, inner_h = 7, 9\ntotal = outer_w * outer_h\ncut = inner_w * inner_h\nresult = total - cut\nassert result == 141\nprint(result)"}
+{"origin_id": "v5_math_bc29da5da18dc2d2f521", "candidate": 0, "target": "large = 19 * 17\nsmall = 5 * 12\nresult = large - small"}
+{"origin_id": "v5_math_bc29da5da18dc2d2f521", "candidate": 1, "target": "outer_w, outer_h = 19, 17\ninner_w, inner_h = 5, 12\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (19 * 17) - (5 * 12)\nassert remaining == check\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_f4aae0cd1e020ce04dd2", "candidate": 0, "target": "large_area = 21 * 15\nsmall_area = 11 * 6\nresult = large_area - small_area"}
+{"origin_id": "v5_math_f4aae0cd1e020ce04dd2", "candidate": 1, "target": "outer_w = 21\nouter_h = 15\ninner_w = 11\ninner_h = 6\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 21 * 15 - 11 * 6\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_a5b076bc8780e5aeef72", "candidate": 0, "target": "large = 20 * 11\nsmall = 5 * 6\nresult = large - small"}
+{"origin_id": "v5_math_a5b076bc8780e5aeef72", "candidate": 1, "target": "outer_w = 20\nouter_h = 11\ninner_w = 5\ninner_h = 6\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 20 * 11 - 5 * 6\nassert remaining == check\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_64c03512bc4afd40d6d5", "candidate": 0, "target": "w1 = 13\nh1 = 10\nw2 = 5\nh2 = 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_d1255163bcc284bd872e", "candidate": 0, "target": "large = 18 * 17\nsmall = 6 * 11\nresult = large - small"}
+{"origin_id": "v5_math_d1255163bcc284bd872e", "candidate": 1, "target": "outer_w = 18\nouter_h = 17\ninner_w = 6\ninner_h = 11\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 18 * 17 - 6 * 11\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_57f137fa933078e83d27", "candidate": 0, "target": "large_w = 11\nlarge_h = 10\nsmall_w = 7\nsmall_h = 6\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_57f137fa933078e83d27", "candidate": 1, "target": "outer_w, outer_h = 11, 10\ninner_w, inner_h = 7, 6\narea = outer_w * outer_h - inner_w * inner_h\nassert area == 110 - 42\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_e142a84402dff9e02633", "candidate": 0, "target": "large_w = 21\nlarge_h = 10\nsmall_w = 9\nsmall_h = 4\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_e142a84402dff9e02633", "candidate": 1, "target": "large_w, large_h = 21, 10\nsmall_w, small_h = 9, 4\narea_large = large_w * large_h\narea_small = small_w * small_h\nremaining = area_large - area_small\ncheck = 210 - 36\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_61755a13333d7548a051", "candidate": 0, "target": "large_w = 12\nlarge_h = 13\nsmall_w = 7\nsmall_h = 4\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_61755a13333d7548a051", "candidate": 1, "target": "outer_w, outer_h = 12, 13\ninner_w, inner_h = 7, 4\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 156 - 28\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_f510969d71a59542cc11", "candidate": 0, "target": "large_w = 17\nlarge_h = 10\nsmall_w = 8\nsmall_h = 7\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_f510969d71a59542cc11", "candidate": 1, "target": "outer_w = 17\nouter_h = 10\ninner_w = 8\ninner_h = 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 170 - 56\nprint(result)"}
+{"origin_id": "v5_math_589c8d693a837e28445b", "candidate": 0, "target": "large = 15 * 9\nsmall = 4 * 6\nresult = large - small"}
+{"origin_id": "v5_math_589c8d693a837e28445b", "candidate": 1, "target": "w1, h1 = 15, 9\nw2, h2 = 4, 6\nA1 = w1 * h1\nA2 = w2 * h2\nans = A1 - A2\nassert ans == 135 - 24\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_136d7dc6c05f2edb435c", "candidate": 0, "target": "large_area = 15 * 9\nsmall_area = 9 * 3\nresult = large_area - small_area"}
+{"origin_id": "v5_math_136d7dc6c05f2edb435c", "candidate": 1, "target": "L, W = 15, 9\nl, w = 9, 3\nA = L * W\na = l * w\nans = A - a\nassert ans == 108\nresult = ans"}
+{"origin_id": "v5_math_29837f1eeccece0cb235", "candidate": 0, "target": "w1 = 13\nh1 = 11\nw2 = 5\nh2 = 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_29837f1eeccece0cb235", "candidate": 1, "target": "w1, h1 = 13, 11\nw2, h2 = 5, 5\na1 = w1 * h1\na2 = w2 * h2\nans = a1 - a2\nassert ans == 143 - 25\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_89bdc5aa02ca64783c3c", "candidate": 0, "target": "large_area = 15 * 10\nsmall_area = 12 * 3\nresult = large_area - small_area"}
+{"origin_id": "v5_math_89bdc5aa02ca64783c3c", "candidate": 1, "target": "L, W = 15, 10\nl, w = 12, 3\nA = L * W\na = l * w\nans = A - a\nassert ans == 150 - 36\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_862b8c6ce460efdd333c", "candidate": 0, "target": "large_w = 14\nlarge_h = 12\nsmall_w = 7\nsmall_h = 8\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_862b8c6ce460efdd333c", "candidate": 1, "target": "outer_w, outer_h = 14, 12\ninner_w, inner_h = 7, 8\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 14*12 - 7*8\nprint(result)"}
+{"origin_id": "v5_math_9d23022936f80d96ab77", "candidate": 0, "target": "w1, h1 = 20, 9\nw2, h2 = 9, 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_9d23022936f80d96ab77", "candidate": 1, "target": "outer_w, outer_h = 20, 9\ninner_w, inner_h = 9, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (20 * 9) - (9 * 5)\nassert remaining == check\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_577c8b38486cb534e738", "candidate": 0, "target": "large = 11 * 17\nsmall = 7 * 5\nresult = large - small"}
+{"origin_id": "v5_math_b74783c1230307822cd9", "candidate": 0, "target": "large = 18 * 16\nsmall = 6 * 3\nresult = large - small"}
+{"origin_id": "v5_math_b74783c1230307822cd9", "candidate": 1, "target": "a, b = 18, 16\nc, d = 6, 3\nA = a * b\nB = c * d\nans = A - B\nchk = 18*16 - 6*3\nassert ans == chk\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_402d040019070aa1d12e", "candidate": 0, "target": "large_w, large_h = 10, 8\nsmall_w, small_h = 6, 5\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_402d040019070aa1d12e", "candidate": 1, "target": "outer_w, outer_h = 10, 8\ninner_w, inner_h = 6, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\nassert remaining == 50\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_f625034be5bb23ccdc83", "candidate": 0, "target": "large_area = 13 * 9\nsmall_area = 7 * 3\nresult = large_area - small_area"}
+{"origin_id": "v5_math_f625034be5bb23ccdc83", "candidate": 1, "target": "outer_w, outer_h = 13, 9\ninner_w, inner_h = 7, 3\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (13 * 9) - (7 * 3)\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_848aa81ac3bbcd7623a2", "candidate": 0, "target": "w1, h1 = 21, 14\nw2, h2 = 13, 4\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_848aa81ac3bbcd7623a2", "candidate": 1, "target": "outer_w = 21\nouter_h = 14\ninner_w = 13\ninner_h = 4\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 21 * 14 - 13 * 4\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_72adb7349d72a9aebf12", "candidate": 0, "target": "large = 13 * 18\nsmall = 9 * 7\nresult = large - small"}
+{"origin_id": "v5_math_72adb7349d72a9aebf12", "candidate": 1, "target": "w1, h1 = 13, 18\nw2, h2 = 9, 7\na1 = w1 * h1\na2 = w2 * h2\nans = a1 - a2\nassert ans == 13*18 - 9*7 == 234 - 63\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_4bc4af6ef7c3dd463a87", "candidate": 0, "target": "w1, h1 = 17, 16\nw2, h2 = 7, 9\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_4bc4af6ef7c3dd463a87", "candidate": 1, "target": "outer_w, outer_h = 17, 16\ninner_w, inner_h = 7, 9\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 272 - 63\nprint(result)"}
+{"origin_id": "v5_math_62fb6f55daf7baca77b1", "candidate": 0, "target": "w1, h1 = 11, 17\nw2, h2 = 4, 4\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_62fb6f55daf7baca77b1", "candidate": 1, "target": "outer_w = 11\nouter_h = 17\ninner_w = 4\ninner_h = 4\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = 11 * 17 - 4 * 4\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_6f4c7cc05c7f3cb33414", "candidate": 0, "target": "large_area = 12 * 18\nsmall_area = 4 * 8\nresult = large_area - small_area"}
+{"origin_id": "v5_math_6f4c7cc05c7f3cb33414", "candidate": 1, "target": "outer_w, outer_h = 12, 18\ninner_w, inner_h = 4, 8\narea = outer_w * outer_h - inner_w * inner_h\nassert area == 12 * 18 - 4 * 8\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_78e06d9306beb7da6d26", "candidate": 0, "target": "large_w, large_h = 22, 12\nsmall_w, small_h = 11, 6\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_78e06d9306beb7da6d26", "candidate": 1, "target": "outer_w = 22\nouter_h = 12\ninner_w = 11\ninner_h = 6\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (22 * 12) - (11 * 6)\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_24c852282b9563abd81b", "candidate": 0, "target": "large_w = 12\nlarge_h = 16\nsmall_w = 6\nsmall_h = 13\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_24c852282b9563abd81b", "candidate": 1, "target": "outer_w, outer_h = 12, 16\ninner_w, inner_h = 6, 13\narea = outer_w * outer_h - inner_w * inner_h\nassert area == 192 - 78\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_707d4cfe326295304516", "candidate": 0, "target": "large_area = 13 * 8\nsmall_area = 8 * 3\nresult = large_area - small_area"}
+{"origin_id": "v5_math_707d4cfe326295304516", "candidate": 1, "target": "outer_w, outer_h = 13, 8\ninner_w, inner_h = 8, 3\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 13*8 - 8*3 == 80\nprint(result)"}
+{"origin_id": "v5_math_e980e4cf9b21029e90bb", "candidate": 0, "target": "outer_w = 18\nouter_h = 12\ninner_w = 11\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h"}
+{"origin_id": "v5_math_e980e4cf9b21029e90bb", "candidate": 1, "target": "outer_w = 18\nouter_h = 12\ninner_w = 11\ninner_h = 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (18 * 12) - (11 * 7)\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_6bdfec0c1e9059e40d01", "candidate": 0, "target": "outer_w = 18\nouter_h = 9\ninner_w = 13\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h"}
+{"origin_id": "v5_math_6bdfec0c1e9059e40d01", "candidate": 1, "target": "outer_w, outer_h = 18, 9\ninner_w, inner_h = 13, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (18*9) - (13*5)\nassert remaining == check\nresult = remaining\nprint(result)"}
+{"origin_id": "v5_math_6390e6511e1553606c96", "candidate": 0, "target": "large_w = 11\nlarge_h = 14\nsmall_w = 5\nsmall_h = 9\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_6390e6511e1553606c96", "candidate": 1, "target": "outer_w, outer_h = 11, 14\ninner_w, inner_h = 5, 9\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 154 - 45\nprint(result)"}
+{"origin_id": "v5_math_2fabea9ba672cf6a55d4", "candidate": 0, "target": "large = 13 * 8\nsmall = 6 * 5\nresult = large - small"}
+{"origin_id": "v5_math_2fabea9ba672cf6a55d4", "candidate": 1, "target": "outer_w, outer_h = 13, 8\ninner_w, inner_h = 6, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 104 - 30\nprint(result)"}
+{"origin_id": "v5_math_a1ba7e035de3023043e9", "candidate": 0, "target": "w1, h1 = 16, 10\nw2, h2 = 4, 7\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_a1ba7e035de3023043e9", "candidate": 1, "target": "outer_w, outer_h = 16, 10\ninner_w, inner_h = 4, 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 160 - 28 == 132\nprint(result)"}
+{"origin_id": "v5_math_141950bd5416ef5e5d18", "candidate": 0, "target": "large = 13 * 11\nsmall = 7 * 3\nresult = large - small\nprint(result)"}
+{"origin_id": "v5_math_141950bd5416ef5e5d18", "candidate": 1, "target": "outer_w, outer_h = 13, 11\ninner_w, inner_h = 7, 3\narea = outer_w * outer_h - inner_w * inner_h\nassert area == 143 - 21\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_66bc574a1cacb485be08", "candidate": 0, "target": "large = 16 * 14\nsmall = 7 * 4\nresult = large - small\nprint(result)"}
+{"origin_id": "v5_math_66bc574a1cacb485be08", "candidate": 1, "target": "L, W = 16, 14\nl, w = 7, 4\narea = L * W - l * w\nassert area == 224 - 28\nprint(area)\nresult = area"}
+{"origin_id": "v5_math_d9d89e59104e41242596", "candidate": 0, "target": "large_w, large_h = 22, 13\nsmall_w, small_h = 17, 7\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_d9d89e59104e41242596", "candidate": 1, "target": "outer_w, outer_h = 22, 13\ninner_w, inner_h = 17, 7\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 286 - 119\nprint(result)"}
+{"origin_id": "v5_math_257614d941e2a55b3799", "candidate": 0, "target": "large_w, large_h = 10, 15\nsmall_w, small_h = 6, 9\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_257614d941e2a55b3799", "candidate": 1, "target": "outer_w, outer_h = 10, 15\ninner_w, inner_h = 6, 9\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 150 - 54\nprint(result)"}
+{"origin_id": "v5_math_72aa62c87a6ecca6613c", "candidate": 0, "target": "w1, h1 = 18, 16\nw2, h2 = 9, 9\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_72aa62c87a6ecca6613c", "candidate": 1, "target": "outer_w, outer_h = 18, 16\ninner_w, inner_h = 9, 9\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 18 * 16 - 9 * 9\nprint(result)"}
+{"origin_id": "v5_math_214e6103d351d2d66d19", "candidate": 0, "target": "w, h = 21, 14\niw, ih = 3, 4\nresult = w * h - iw * ih"}
+{"origin_id": "v5_math_214e6103d351d2d66d19", "candidate": 1, "target": "L, W = 21, 14\nl, w = 3, 4\nA = L * W\na = l * w\nans = A - a\nassert ans == 294 - 12 == 282\nresult = ans"}
+{"origin_id": "v5_math_75f82a8c0ecfc63cc883", "candidate": 0, "target": "large = 20 * 17\nsmall = 10 * 3\nresult = large - small"}
+{"origin_id": "v5_math_75f82a8c0ecfc63cc883", "candidate": 1, "target": "L, W = 20, 17\nl, w = 10, 3\nA = L * W\na = l * w\nans = A - a\nassert ans == 340 - 30\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_2c5b9640f595489e28c3", "candidate": 0, "target": "w1, h1 = 15, 13\nw2, h2 = 12, 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_2c5b9640f595489e28c3", "candidate": 1, "target": "outer_w, outer_h = 15, 13\ninner_w, inner_h = 12, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 195 - 60\nprint(result)"}
+{"origin_id": "v5_math_bd4a37f56067e39a4f69", "candidate": 0, "target": "w1 = 13\nh1 = 16\nw2 = 3\nh2 = 4\nresult = w1 * h1 - w2 * h2\nprint(result)"}
+{"origin_id": "v5_math_bd4a37f56067e39a4f69", "candidate": 1, "target": "w1, h1 = 13, 16\nw2, h2 = 3, 4\na1 = w1 * h1\na2 = w2 * h2\nans = a1 - a2\nassert ans == 13 * 16 - 3 * 4\nresult = ans"}
+{"origin_id": "v5_math_eb9946adf1339d353bf0", "candidate": 0, "target": "large = 18 * 15\nsmall = 4 * 5\nresult = large - small"}
+{"origin_id": "v5_math_eb9946adf1339d353bf0", "candidate": 1, "target": "large_w, large_h = 18, 15\nsmall_w, small_h = 4, 5\nlarge_area = large_w * large_h\nsmall_area = small_w * small_h\nresult = large_area - small_area\nassert result == 18 * 15 - 4 * 5\nprint(result)"}
+{"origin_id": "v5_math_fa36f6652276b3ab3f86", "candidate": 0, "target": "w1, h1 = 17, 16\nw2, h2 = 9, 9\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_fa36f6652276b3ab3f86", "candidate": 1, "target": "outer_w, outer_h = 17, 16\ninner_w, inner_h = 9, 9\ntotal = outer_w * outer_h\ninner = inner_w * inner_h\nresult = total - inner\nassert result == 272 - 81 == 191\nprint(result)"}
+{"origin_id": "v5_math_2e9e971c98d8746be767", "candidate": 0, "target": "w, h = 14, 13\niw, ih = 4, 4\nresult = w * h - iw * ih"}
+{"origin_id": "v5_math_2e9e971c98d8746be767", "candidate": 1, "target": "w1, h1 = 14, 13\nw2, h2 = 4, 4\na1 = w1 * h1\na2 = w2 * h2\nans = a1 - a2\nassert ans == 14 * 13 - 4 * 4\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_a9b2bb962a20dd79c08b", "candidate": 0, "target": "large = 15 * 13\nsmall = 8 * 4\nresult = large - small"}
+{"origin_id": "v5_math_a9b2bb962a20dd79c08b", "candidate": 1, "target": "L, W = 15, 13\nl, w = 8, 4\narea = L * W - l * w\nassert area == 195 - 32\nresult = area\nprint(result)"}
+{"origin_id": "v5_math_c7c954d04fb888f34087", "candidate": 0, "target": "large_area = 22 * 8\nsmall_area = 18 * 3\nresult = large_area - small_area"}
+{"origin_id": "v5_math_c7c954d04fb888f34087", "candidate": 1, "target": "L, W = 22, 8\nl, w = 18, 3\nA = L * W\na = l * w\nans = A - a\nassert ans == 22*8 - 18*3\nprint(ans)\nresult = 22*8 - 18*3"}
+{"origin_id": "v5_math_a850f9f24d21f2080475", "candidate": 0, "target": "w1, h1 = 17, 18\nw2, h2 = 6, 6\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_a850f9f24d21f2080475", "candidate": 1, "target": "w1, h1 = 17, 18\nw2, h2 = 6, 6\na1 = w1 * h1\na2 = w2 * h2\nans = a1 - a2\nassert ans == 17 * 18 - 6 * 6\nresult = ans\nprint(result)"}
+{"origin_id": "v5_math_3984e53701fd9dc17dc5", "candidate": 0, "target": "large_w, large_h = 11, 17\nsmall_w, small_h = 4, 13\nresult = large_w * large_h - small_w * small_h"}
+{"origin_id": "v5_math_3984e53701fd9dc17dc5", "candidate": 1, "target": "outer_w, outer_h = 11, 17\ninner_w, inner_h = 4, 13\ntotal = outer_w * outer_h\ninner = inner_w * inner_h\nresult = total - inner\nassert result == 187 - 52\nprint(result)"}
+{"origin_id": "v5_math_14f091c85ba1c51bd6d4", "candidate": 0, "target": "w1, h1 = 22, 9\nw2, h2 = 18, 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_14f091c85ba1c51bd6d4", "candidate": 1, "target": "outer_w, outer_h = 22, 9\ninner_w, inner_h = 18, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nremaining = outer_area - inner_area\ncheck = (22 * 9) - (18 * 5)\nassert remaining == check\nresult = remaining"}
+{"origin_id": "v5_math_b00a9a4a32a9cafa2311", "candidate": 0, "target": "w1, h1 = 15, 16\nw2, h2 = 10, 5\nresult = w1 * h1 - w2 * h2"}
+{"origin_id": "v5_math_b00a9a4a32a9cafa2311", "candidate": 1, "target": "outer_w, outer_h = 15, 16\ninner_w, inner_h = 10, 5\nouter_area = outer_w * outer_h\ninner_area = inner_w * inner_h\nresult = outer_area - inner_area\nassert result == 190\nprint(result)"}
+{"origin_id": "v5_math_4a4a5460b6698472dc4b", "candidate": 0, "target": "R = 14\nr = 8\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_4a4a5460b6698472dc4b", "candidate": 1, "target": "import math\nr = 8\nR = 14\narea = math.pi * (R**2 - r**2)\nresult = area / math.pi\ncheck = R**2 - r**2\nassert abs(result - check) < 1e-9\nprint(result)"}
+{"origin_id": "v5_math_3c704dccffa214eafb48", "candidate": 0, "target": "r = 7\nR = 9\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_3c704dccffa214eafb48", "candidate": 1, "target": "r = 7\nR = 9\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (R - r) * (R + r)\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_cc6e65081887d9bc61f7", "candidate": 0, "target": "import math\nr = 2\nR = 9\narea = math.pi * (R**2 - r**2)\nresult = area / math.pi\nprint(round(result))"}
+{"origin_id": "v5_math_cc6e65081887d9bc61f7", "candidate": 1, "target": "r = 2\nR = 9\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (R - r) * (R + r)\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_fe3085d329c3a58ff5ea", "candidate": 0, "target": "r = 11\nR = 14\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_3987b77b3abd35a8b507", "candidate": 0, "target": "R = 13\nr = 7\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_3d0fe78fa9de1019a1bd", "candidate": 0, "target": "r = 3\nR = 9\nresult = (R**2 - r**2) / 1\nprint(result)"}
+{"origin_id": "v5_math_efc2a262ce70f8a82447", "candidate": 0, "target": "R = 13\nr = 4\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_efc2a262ce70f8a82447", "candidate": 1, "target": "r = 4\nR = 13\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = 13**2 - 4**2\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_f748b305f61bc247e5d9", "candidate": 0, "target": "r = 9\nR = 11\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_f748b305f61bc247e5d9", "candidate": 1, "target": "r = 9\nR = 11\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (11**2 - 9**2)\nresult = ans"}
+{"origin_id": "v5_math_4049d57a217a4b8262f0", "candidate": 0, "target": "r = 2\nR = 8\nresult = (R**2 - r**2) / 3.141592653589793 * 3.141592653589793"}
+{"origin_id": "v5_math_1075de186c59534042df", "candidate": 0, "target": "R = 8\nr = 3\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_8d5fe6ec1af5ced426a4", "candidate": 0, "target": "R = 7\nr = 2\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_8d5fe6ec1af5ced426a4", "candidate": 1, "target": "r = 2\nR = 7\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (R - r) * (R + r)\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_daab1872d4780e526b17", "candidate": 0, "target": "R = 8\nr = 5\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_4325d441592c7e4347d6", "candidate": 0, "target": "R = 13\nr = 3\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_4325d441592c7e4347d6", "candidate": 1, "target": "import math\nr = 3\nR = 13\narea = math.pi * (R**2 - r**2)\nresult = area / math.pi\ncheck = 13**2 - 3**2\nassert result == check\nprint(result)"}
+{"origin_id": "v5_math_a70bf20c2a3ac8e29b79", "candidate": 0, "target": "R = 6\nr = 3\nresult = (R**2 - r**2)\nprint(result)"}
+{"origin_id": "v5_math_a70bf20c2a3ac8e29b79", "candidate": 1, "target": "r = 3\nR = 6\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = R**2 - r**2\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_ea4ad538e8ba0f4785ab", "candidate": 0, "target": "R = 7\nr = 3\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_ea4ad538e8ba0f4785ab", "candidate": 1, "target": "import math\nr = 3\nR = 7\narea = math.pi * (R**2 - r**2)\nresult = area / math.pi\ncheck = R**2 - r**2\nassert abs(result - check) < 1e-9\nprint(result)"}
+{"origin_id": "v5_math_cf85e6d28f519c2b7d3b", "candidate": 0, "target": "R = 10\nr = 5\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_cf85e6d28f519c2b7d3b", "candidate": 1, "target": "r = 5\nR = 10\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = 100 - 25\nresult = ans"}
+{"origin_id": "v5_math_297f28e18fbbc0e9c848", "candidate": 0, "target": "r = 12\nR = 15\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_297f28e18fbbc0e9c848", "candidate": 1, "target": "r = 12\nR = 15\narea = R**2 - r**2\ncheck = (R - r) * (R + r)\nassert area == check\nresult = area"}
+{"origin_id": "v5_math_5bfe9b2efc7d7b7361d8", "candidate": 0, "target": "R = 5\nr = 2\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_475e13d3861022f1e0d0", "candidate": 0, "target": "R = 13\nr = 8\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_475e13d3861022f1e0d0", "candidate": 1, "target": "r = 8\nR = 13\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (13 - 8) * (13 + 8)\nassert abs(ans - check) < 1e-9\nresult = 169 - 64"}
+{"origin_id": "v5_math_6fbcef1ba444342e30ac", "candidate": 0, "target": "R = 12\nr = 9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_35bd3479b055a0238d83", "candidate": 0, "target": "R = 10\nr = 7\nresult = (R**2 - r**2)\nprint(result)"}
+{"origin_id": "v5_math_35bd3479b055a0238d83", "candidate": 1, "target": "r = 7\nR = 10\narea = (R**2 - r**2) * 3.14159\nans = area / 3.14159\ncheck = (10**2) - (7**2)\nresult = ans if abs(ans - check) < 1e-6 else None\nprint(result)"}
+{"origin_id": "v5_math_aa814ed5c92e83b048ca", "candidate": 0, "target": "r = 6\nR = 9\nresult = (R**2 - r**2) / 3.141592653589793 * 3.141592653589793"}
+{"origin_id": "v5_math_aa814ed5c92e83b048ca", "candidate": 1, "target": "r = 6\nR = 9\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (9 - 6) * (9 + 6)\nassert ans == check\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_c9bb515d9a19e89f0a3c", "candidate": 0, "target": "r = 7\nR = 14\nresult = (R**2 - r**2) / 1\nprint(result)"}
+{"origin_id": "v5_math_2149809042508514370c", "candidate": 0, "target": "r = 7\nR = 15\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_2149809042508514370c", "candidate": 1, "target": "r = 7\nR = 15\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (R - r) * (R + r)\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_d0dc49173c14eb9c7f3e", "candidate": 0, "target": "R = 12\nr = 5\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_d473eaac7e6be3d0eea6", "candidate": 0, "target": "r = 10\nR = 14\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_d473eaac7e6be3d0eea6", "candidate": 1, "target": "r = 10\nR = 14\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (14**2 - 10**2)\nresult = ans"}
+{"origin_id": "v5_math_1a988237ca5cd61ffce2", "candidate": 0, "target": "R = 10\nr = 3\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_1a988237ca5cd61ffce2", "candidate": 1, "target": "R = 10\nr = 3\narea = (R**2 - r**2) * 3.14159\nresult = area / 3.14159\nprint(round(result))"}
+{"origin_id": "v5_math_a466283026a483e1f411", "candidate": 0, "target": "R = 5\nr = 3\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_a466283026a483e1f411", "candidate": 1, "target": "r = 3\nR = 5\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = R**2 - r**2\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_611e4f3480bf6029467b", "candidate": 0, "target": "r = 6\nR = 14\nresult = (R**2 - r**2) / 3.141592653589793 * 3.141592653589793"}
+{"origin_id": "v5_math_611e4f3480bf6029467b", "candidate": 1, "target": "r = 6\nR = 14\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (14 - 6) * (14 + 6)\nassert abs(ans - check) < 1e-9\nresult = round(ans)"}
+{"origin_id": "v5_math_8f78f979ebd56e113cc6", "candidate": 0, "target": "r = 5\nR = 15\nresult = (R**2 - r**2)\nprint(result)"}
+{"origin_id": "v5_math_8f78f979ebd56e113cc6", "candidate": 1, "target": "r = 5\nR = 15\narea = (R**2 - r**2) * 3.14159\nans = area / 3.14159\ncheck = 225 - 25\nresult = ans"}
+{"origin_id": "v5_math_7ff13beaf6faf0166954", "candidate": 0, "target": "r = 6\nR = 13\nresult = (R**2 - r**2) / 1\nprint(result)"}
+{"origin_id": "v5_math_7ff13beaf6faf0166954", "candidate": 1, "target": "r = 6\nR = 13\nans = (R**2 - r**2)\nassert ans == 169 - 36\nprint(ans)\nresult = ans"}
+{"origin_id": "v5_math_eb66b1b0820df1882abc", "candidate": 0, "target": "R = 6\nr = 2\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_738ba7831f256dfe1e74", "candidate": 0, "target": "R = 14\nr = 9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_738ba7831f256dfe1e74", "candidate": 1, "target": "r = 9\nR = 14\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (14 - 9) * (14 + 9)\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_da3ca95fe7b188e2933d", "candidate": 0, "target": "R = 15\nr = 6\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_da3ca95fe7b188e2933d", "candidate": 1, "target": "r = 6\nR = 15\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = 15**2 - 6**2\nresult = ans + check - check"}
+{"origin_id": "v5_math_0446e6ce80447b032d54", "candidate": 0, "target": "R = 12\nr = 4\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_0446e6ce80447b032d54", "candidate": 1, "target": "r = 4\nR = 12\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = 12**2 - 4**2\nassert abs(ans - check) < 1e-9\nresult = R**2 - r**2"}
+{"origin_id": "v5_math_0b6977f67fc7a834fa25", "candidate": 0, "target": "import math\nr = 5\nR = 9\nresult = (R**2 - r**2)"}
+{"origin_id": "v5_math_0b6977f67fc7a834fa25", "candidate": 1, "target": "r = 5\nR = 9\narea = (R**2 - r**2) * 3.141592653589793\nans = area / 3.141592653589793\ncheck = (9 - 5) * (9 + 5)\nassert ans == check\nresult = ans"}
+{"origin_id": "v5_math_38bc37153cdccc5604d2", "candidate": 0, "target": "r = 10\nR = 12\nresult = (R**2 - r**2)\nprint(result)"}

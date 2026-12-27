@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n夏日操场边，一人戴帽挥杆，小白球应声入洞。打一运动场设施\n只输出最简答案。","target":"高尔夫球洞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道上你追我赶，一圈又一圈，谁先踩线谁称王。打一运动项目\n只输出最简答案。","target":"赛跑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两根立柱一张网，你来我往球不落，隔网相对不言语。打一运动项目\n只输出最简答案。","target":"排球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上高悬一盏灯，白天不亮夜里明。打一物\n只输出最简答案。","target":"照明灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n看台上一片欢呼声，手中旗帜左右摇，助威全靠它。打一物\n只输出最简答案。","target":"啦啦队旗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场上画着白线框，两队各站一边，球入网中得分。打一运动项目\n只输出最简答案。","target":"足球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n水花四溅的方池里，人人戴帽入水游，不分胜负不罢休。打一运动场地\n只输出最简答案。","target":"游泳池","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边小亭子，受伤擦汗都靠它，白衣天使在此坐。打一设施\n只输出最简答案。","target":"医务站","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n起跑线上蹲身姿，一声枪响如箭离，短距冲刺争第一。打一运动项目\n只输出最简答案。","target":"短跑","meta":{"family":"synthetic"}}

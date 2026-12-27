@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野小河边，头戴竹笠帽，风吹它不动，只等鸟儿来。打一田间事物。\n只输出最简答案。","target":"稻草人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n金黄小颗粒，粒粒藏秋天，麻雀见了喜，农人收不完。打一农作物。\n只输出最简答案。","target":"稻谷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n弯腰水中立，头重脚轻身，秋来有黄金，农民把它割。打一农作物。\n只输出最简答案。","target":"稻","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长长黑汉子，成双又成对，日行千里路，田间土里藏。打一田间鞋物。\n只输出最简答案。","target":"布鞋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田埂小路长，头上戴斗笠，从不开口说，只把暑气遮。打一农人用具。\n只输出最简答案。","target":"草帽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身披绿衣裳，肚里籽儿多，一刀切开看，红瓤甜又香。打一水果。\n只输出最简答案。","target":"西瓜","meta":{"family":"synthetic"}}

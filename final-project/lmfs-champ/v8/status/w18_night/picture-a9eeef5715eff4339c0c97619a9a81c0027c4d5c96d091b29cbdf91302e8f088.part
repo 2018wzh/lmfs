@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"古井","meta":{"family":"teacher","caption":"一张显示到站时间与各终点发车时间的班次信息图。"},"image":"images/6eb706ca1e0af2857027b6d2faf0c766fba8e8d791de007dea97d28c3dc54dda.png"}

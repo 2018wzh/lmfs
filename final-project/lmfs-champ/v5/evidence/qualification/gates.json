@@ -1,0 +1,90 @@
+{
+  "cards": 48,
+  "illegal": 0,
+  "timeouts": 0,
+  "no_buzz": 1,
+  "paid": 0,
+  "health": true,
+  "cast_submitted": 6,
+  "proxy_cast_correct": 6,
+  "model": "b4_run/e2/merged",
+  "no_buzz_kinds": [
+    "poem"
+  ],
+  "actual_helps": [
+    {
+      "A": 1,
+      "B": 0
+    },
+    {
+      "A": 1,
+      "B": 2
+    },
+    {
+      "A": 2,
+      "B": 0
+    }
+  ],
+  "stale": 46,
+  "other_errors": 0,
+  "tracebacks": 0,
+  "metrics": {
+    "W9-E3": {
+      "fast": 15,
+      "A_k1": 23,
+      "B_k1_raw": 25,
+      "B_k1_fused": 25,
+      "B_help": 41,
+      "C_k4_no_help": 25,
+      "C_k4_raw": 26,
+      "C_k4_fused": 26,
+      "C_help": 30
+    },
+    "W9-G2": {
+      "fast_correct": 8,
+      "final_correct": 17,
+      "cpu_solved": 9,
+      "prog_solved": 0,
+      "d4_rescues": 1,
+      "timeouts": 40,
+      "answer_ready_p50_ms": 464.11,
+      "verify_finished_p95_ms": 4001.64
+    },
+    "W9-D3": {
+      "A": 45,
+      "B": 45,
+      "C": 45,
+      "oracle_pass_at_6": 49,
+      "rescues": 0,
+      "regressions": 0,
+      "gate_pass": true
+    }
+  },
+  "code_gate": true,
+  "role_counts": {
+    "original_2tile": 30,
+    "control1_option_shuffle": 28,
+    "control2_all_blank": 6,
+    "control3_swapped_wrong_image": 8
+  },
+  "role_pass": true,
+  "refit": false,
+  "smoke_checks": 27,
+  "ports_closed": {
+    "18084": true,
+    "18101": true,
+    "18102": true,
+    "18573": true,
+    "18574": true,
+    "18575": true,
+    "18576": true
+  },
+  "post_gpu": [
+    "0, 19 MiB, 0 %",
+    "1, 17 MiB, 0 %"
+  ],
+  "shutdown_warnings": {
+    "live/run-20261224-021907/vllm.log": 1,
+    "b4_run/e2/object_run/vllm20.log": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "angular": {
+    "n": 84,
+    "exact_facts": 46,
+    "direct": 1,
+    "script": 80,
+    "either": 80,
+    "direct_empty": 83,
+    "script_empty": 0,
+    "paired_direct": 0,
+    "paired_script": 38,
+    "paired_facts": 15
+  },
+  "percent": {
+    "n": 48,
+    "exact_facts": 37,
+    "direct": 8,
+    "script": 16,
+    "either": 17,
+    "direct_empty": 16,
+    "script_empty": 0,
+    "paired_direct": 2,
+    "paired_script": 8,
+    "paired_facts": 17
+  },
+  "route": {
+    "n": 88,
+    "exact_facts": 84,
+    "direct": 1,
+    "script": 0,
+    "either": 1,
+    "direct_empty": 73,
+    "script_empty": 34,
+    "paired_direct": 0,
+    "paired_script": 0,
+    "paired_facts": 40
+  },
+  "stack": {
+    "n": 88,
+    "exact_facts": 86,
+    "direct": 22,
+    "script": 87,
+    "either": 88,
+    "direct_empty": 43,
+    "script_empty": 0,
+    "paired_direct": 5,
+    "paired_script": 43,
+    "paired_facts": 43
+  }
+}

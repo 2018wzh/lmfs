@@ -1,0 +1,158 @@
+{
+  "recipe": "R12_V3_incremental_mix",
+  "seed": 20261222,
+  "allow_partial": false,
+  "total_rows": 12776,
+  "v3_new_total": 5152,
+  "v3_new_target_total": 5152,
+  "v25_replay_total": 8000,
+  "v25_replay_target_total": 8000,
+  "exact_dedup_dropped": 376,
+  "exact_dedup_detail": {
+    "v3_pool": 0,
+    "replay_pool": 0,
+    "cross_merged": 376
+  },
+  "new_question_coverage": {
+    "v3_new_unique_prompts": 4525,
+    "replay_unique_prompts": 7422,
+    "total_unique_prompts": 11420,
+    "v3_new_only_prompts": 3998
+  },
+  "v3_new_bucket_counts": {
+    "object_ask": 1600,
+    "object_guess": 1400,
+    "code_rft": 652,
+    "code_test": 400,
+    "math_calc": 500,
+    "poem": 400,
+    "arc": 200
+  },
+  "v3_new_quotas": {
+    "object_ask": {
+      "target": 1600,
+      "available": 1600,
+      "selected": 1600,
+      "shortfall": 0
+    },
+    "object_guess": {
+      "target": 1400,
+      "available": 1400,
+      "selected": 1400,
+      "shortfall": 0
+    },
+    "code_rft": {
+      "target": 652,
+      "available": 652,
+      "selected": 652,
+      "shortfall": 0
+    },
+    "code_test": {
+      "target": 400,
+      "available": 400,
+      "selected": 400,
+      "shortfall": 0
+    },
+    "math_calc": {
+      "target": 500,
+      "available": 500,
+      "selected": 500,
+      "shortfall": 0
+    },
+    "poem": {
+      "target": 400,
+      "available": 400,
+      "selected": 400,
+      "shortfall": 0
+    },
+    "arc": {
+      "target": 200,
+      "available": 200,
+      "selected": 200,
+      "shortfall": 0
+    }
+  },
+  "v25_replay_quotas": {
+    "poem": {
+      "target": 1500,
+      "available": 2100,
+      "selected": 1500,
+      "shortfall": 0
+    },
+    "cast": {
+      "target": 1500,
+      "available": 4000,
+      "selected": 1500,
+      "shortfall": 0
+    },
+    "math": {
+      "target": 1200,
+      "available": 3100,
+      "selected": 1200,
+      "shortfall": 0
+    },
+    "code": {
+      "target": 1100,
+      "available": 3100,
+      "selected": 1100,
+      "shortfall": 0
+    },
+    "arc": {
+      "target": 900,
+      "available": 2785,
+      "selected": 900,
+      "shortfall": 0
+    },
+    "picture": {
+      "target": 750,
+      "available": 1650,
+      "selected": 750,
+      "shortfall": 0
+    },
+    "riddle": {
+      "target": 750,
+      "available": 2050,
+      "selected": 750,
+      "shortfall": 0
+    },
+    "object": {
+      "target": 300,
+      "available": 1200,
+      "selected": 300,
+      "shortfall": 0
+    }
+  },
+  "reference_index_sizes": {
+    "bank_prompts": 753,
+    "bank_code_sigs": 104,
+    "bank_arc_grids": 762,
+    "bank_image_sha256": 0,
+    "object_train_targets": 336,
+    "unseen_12_primary": 12,
+    "unseen_12_all": 17,
+    "unseen_48_primary": 48,
+    "unseen_48_all": 70
+  },
+  "copied_image_namespaces": {
+    "v2": 1730,
+    "v1": 2220
+  },
+  "unique_images": 3646,
+  "leakage_audit": {
+    "passed": true,
+    "total_hits": 0,
+    "hit_counts": {
+      "bank_prompt": 0,
+      "bank_code_sig": 0,
+      "bank_arc_grid": 0,
+      "bank_image_sha256": 0,
+      "object_unseen_12": 0,
+      "object_unseen_48": 0,
+      "object_train_overlap_new": 0,
+      "object_missing_target_name_new": 0,
+      "object_ask_target_leak_new": 0
+    }
+  },
+  "output_jsonl": "/data/lmfs2026/wzhgjz/final_project/datasets/w9_v3/v3_train.jsonl",
+  "dataset_sha256": "80332bfca679ba69e9c674a14f62a4d8b1683e9e90078d619c382beac7f8fcac"
+}

@@ -1,0 +1,72 @@
+{
+  "job": "W7-E",
+  "status": "passed",
+  "mode": "local_cpu_only",
+  "isolation": {
+    "remote_gpus_touched": false,
+    "eval_dev_touched": false,
+    "test_eval_dev_w7c_guards_touched": false
+  },
+  "patches": [
+    {
+      "id": "patch_1_pk_server",
+      "files": [
+        "harness/pk_server.py",
+        "tests/test_official_pk_integration.py"
+      ],
+      "changes": [
+        "may_help() checks int((state.get('used') or {}).get(team, 0)) < 2 before allowing help (prevents -5 paid help after 2 free helps).",
+        "MatchSessionHandler tracks _last_visual_sig = (tuple(sorted(tiles)), sha256(image)) for cast/picture cards; when changed, cancels in-flight tasks, clears stale candidates, and triggers fresh Fast score on new image."
+      ],
+      "tests_added": [
+        "test_may_help_respects_two_free_help_quota",
+        "test_cast_visual_change_invalidates_stale_candidate_and_rescores"
+      ]
+    },
+    {
+      "id": "patch_2_train_lora_lr",
+      "files": [
+        "train/train_lora.py",
+        "tests/test_train_lora.py"
+      ],
+      "changes": [
+        "Added --lr float CLI flag (default 1e-4, validated positive & finite).",
+        "Wired lr into target_groups() and inject() for language LoRA param group (leaving exp_b ViT 2e-5 and projector 5e-5 unchanged) and recorded in injection['groups'].",
+        "Extracted training_config_hash() including lr so --resume-from detects LR mismatches."
+      ],
+      "tests_added": [
+        "test_lr_override_and_config_hash"
+      ]
+    },
+    {
+      "id": "patch_3_object20_policies",
+      "files": [
+        "experiments/object20/policies.py",
+        "tests/test_object20.py"
+      ],
+      "changes": [
+        "Passed normalized excluded previously asked questions from public history in system prompt alongside excluded wrong guesses.",
+        "Added Belief.fallback_used (default False), FALLBACK_CANDIDATES, FALLBACK_QUESTIONS, and fallback_belief().",
+        "On late-turn candidate exhaustion after retry, BeliefEngine.infer() returns a deterministic fresh fallback candidate not in wrong with fallback_used=True instead of raising ValueError."
+      ],
+      "tests_added": [
+        "test_excluded_asked_questions_and_exhaustion_fallback"
+      ]
+    }
+  ],
+  "sha256": {
+    "harness/pk_server.py": "53c430e1eaba1537378dd0a9081114837c4435c259cecc43a2c561a739e84b12",
+    "tests/test_official_pk_integration.py": "81a729b7f7d045e6e24d5fecd581c1e7d0a3de1ece36ec799179fa312808dfc3",
+    "train/train_lora.py": "54260cedd9aa9a36fe72f65f5870a22b362fa3ee191c912fe8f9a669c33f59f6",
+    "tests/test_train_lora.py": "7bec11f66736e47fb24a16dbdf37c9963fa1170bf16cf81995cda7d0c9e3f80a",
+    "experiments/object20/policies.py": "dcbce66ba6c6435e33d6d079e597cc4889b415b42499998f028c8e9317cef40a",
+    "tests/test_object20.py": "55450a79314055c686b7dc454061c033cc0539fe36866e622cee2b1b2a9e9dd1"
+  },
+  "verification": {
+    "command": "python -m pytest -q D:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_official_pk_integration.py D:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_train_lora.py D:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_object20.py",
+    "passed": 24,
+    "failed": 0,
+    "duration_s": 39.77,
+    "exit_code": 0
+  }
+}

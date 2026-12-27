@@ -1,0 +1,87 @@
+--- harness/pk_server.py
++++ harness/pk_server.py
+@@ -90,14 +90,23 @@
+     events = state.get("events") or []
+     team = state.get("team")
+     wrong: list[str] = []
+-    for ev in events[seen_count:]:
+-        if not isinstance(ev, dict):
++    submitted = {}
++    for idx, ev in enumerate(events):
++        if not isinstance(ev, dict) or ev.get("team") == team:
+             continue
+-        if ev.get("action") == "answer" and ev.get("team") != team:
+-            if ev.get("correct") is False or ev.get("result") in ("wrong", "incorrect", False):
+-                val = ev.get("value") or ev.get("answer")
+-                if isinstance(val, str) and val.strip():
+-                    wrong.append(val.strip())
++        key = (ev.get("number"), ev.get("turn"), ev.get("team"))
++        if ev.get("action") == "answer":
++            val = ev.get("value") or ev.get("answer")
++            if isinstance(val, str) and val.strip():
++                submitted[key] = val.strip()
++        separate = ev.get("action") == "wrong" and state.get("kind") == "cast"
++        if separate or (
++            ev.get("action") == "answer" and
++            (ev.get("correct") is False or ev.get("result") in ("wrong", "incorrect", False))
++        ):
++            val = submitted.pop(key, None)
++            if idx >= seen_count and val:
++                wrong.append(val)
+     return wrong, len(events)
+ 
+ 
+@@ -257,6 +266,10 @@
+             if self.wait:
+                 return
+             buzz = await session.on_event("buzz_open", state)
++            if not buzz and state.get("kind") == "cast":
++                # There is just one buzz snapshot. Yield briefly, then commit.
++                await asyncio.sleep(min(0.8, session.safe_remaining_ms() / 2000))
++                buzz = session.safe_remaining_ms() > 0
+             if buzz:
+                 await self._send(ws, rev, "buzz", None)
+             return
+@@ -280,6 +293,24 @@
+                 tile = CastSolver.choose_tile(state)
+             await self._send(ws, rev, "pick", tile)
+             return
++
++        if kind == "cast":
++            # Recompute from the new tiles before deciding whether to use help.
++            session.opponent_active = False
++            if session.best_candidate() is None:
++                try:
++                    cand = await asyncio.wait_for(
++                        session.solver.fast(session),
++                        timeout=min(3.0, session.safe_remaining_ms() / 1000),
++                    )
++                    session.record_candidate(cand)
++                    if session.best_candidate() is None:
++                        session.exclude_answers([])
++                except asyncio.TimeoutError:
++                    await session.cancel_all()
++            state["remaining"] = max(0, session.remaining_ms() / 1000)
++            best = session.best_candidate()
++            print("cast_refresh", state.get("tiles"), best.confidence if best else None, flush=True)
+ 
+         if self.help_if_free and may_help(state):
+             if self.smart_help and kind in ("math", "cast", "poem", "picture") and session.best_candidate() is None:
+@@ -308,6 +339,7 @@
+             async for raw_msg in ws:
+                 s = json.loads(raw_msg)
+                 if "error" in s:
++                    print("protocol_error", s["error"], flush=True)
+                     continue
+                 if self.latest and s["rev"] <= self.latest["rev"]:
+                     continue
+@@ -400,7 +432,8 @@
+         backend = VLLMBackend(args.model, port=port)
+ 
+     def check(conn: Any, request: Any) -> Any:
+-        if getattr(args, "judge_ip", None) and conn.remote_address[0] != args.judge_ip:
++        local_probe = request.path == "/health" and conn.remote_address[0] == "127.0.0.1"
++        if not local_probe and getattr(args, "judge_ip", None) and conn.remote_address[0] != args.judge_ip:
+             return conn.respond(HTTPStatus.FORBIDDEN, "judge IP only")
+         if request.path == "/health":
+             reply = conn.respond(

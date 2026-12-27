@@ -1,0 +1,745 @@
+{
+  "model": "qwen4-35b-a3b (Q4, qengine-vision:1.7.4, --vision 1)",
+  "split": "dev",
+  "calib_requests": 0,
+  "locked_holdout_requests": 0,
+  "vision_probe_total_requests": 224,
+  "vision_probe_concurrency": 1,
+  "text_probe_total_requests": 224,
+  "text_probe_concurrency": 4,
+  "points_max": 160,
+  "scoreboard_160": {
+    "Qwen3.5-4B-Base": 48.75,
+    "W9-V3_s080": 84.4643,
+    "W9-V3_s080_stacked_zero_help": 87.6786,
+    "Qwen4-35B-A3B_Strict": 95.7142,
+    "Qwen4-35B-A3B_Clean": 117.8572
+  },
+  "by_kind_7": {
+    "arc": {
+      "count": 56,
+      "strict_correct": 22,
+      "strict_acc": 0.3929,
+      "clean_correct": 28,
+      "clean_acc": 0.5,
+      "strict_review": 0,
+      "clean_review": 0,
+      "strict_points": 7.8571,
+      "clean_points": 10.0,
+      "points_max": 20,
+      "p50_ms": 10601.28,
+      "p95_ms": 14921.84,
+      "avg_completion_tokens": 1891.5,
+      "avg_reasoning_tokens": 1713.2,
+      "length_truncated": 4,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 3,
+      "sample_failures": [
+        {
+          "id": "bank-06-02",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 2757,
+          "preview": "[[6,8,8,1,2],[6,2,8,1,1],[9,7,6,1,7],[7,3,3,3,6]]"
+        },
+        {
+          "id": "bank-11-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 2769,
+          "preview": "[[3,3,0,6,1,4],[0,3,0,6,6,4],[2,0,6,1,0,0],[2,2,1,1,3,3]]"
+        },
+        {
+          "id": "bank-12-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 251,
+          "preview": "[[0,0,9,0,0,0],[9,9,9,9,9,9],[0,0,9,0,0,0],[0,0,9,0,0,0],[0,"
+        },
+        {
+          "id": "bank-18-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 792,
+          "preview": "[[9,0,9],[0,9,0],[9,0,9]]"
+        },
+        {
+          "id": "bank-20-02",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 3003,
+          "preview": "[[0,6,6,6,6,0,0,0,0,0],[0,6,0,0,6,0,0,0,0,0],[0,6,0,0,0,0,0,"
+        }
+      ]
+    },
+    "poem": {
+      "count": 56,
+      "strict_correct": 37,
+      "strict_acc": 0.6607,
+      "clean_correct": 37,
+      "clean_acc": 0.6607,
+      "strict_review": 0,
+      "clean_review": 0,
+      "strict_points": 13.2143,
+      "clean_points": 13.2143,
+      "points_max": 20,
+      "p50_ms": 1687.89,
+      "p95_ms": 3803.47,
+      "avg_completion_tokens": 391.25,
+      "avg_reasoning_tokens": 320.36,
+      "length_truncated": 1,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-06-06",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 416,
+          "preview": "卷耳\n\n采采卷耳，不盈顷筐。嗟我怀人，寘彼周行。\n\n陟彼崔嵬，我马虺隤。我姑酌彼金罍，维以不永怀。\n\n陟彼高冈，我马玄黄"
+        },
+        {
+          "id": "bank-08-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 310,
+          "preview": "月出皓兮。佼人懰兮。舒懮受兮。劳心慅兮。\n月出照兮。佼人燎兮。舒夭绍兮。劳心惨兮。"
+        },
+        {
+          "id": "bank-20-06",
+          "clean_reason": "mismatch",
+          "finish_reason": "length",
+          "tokens": 1024,
+          "preview": "**《陈风·衡门》**\n\n衡门之下，可以栖迟。泌之洋洋，可以乐饥。\n岂其食鱼，必河之鲂？岂其取妻，必齐之姜？\n岂其食鱼，"
+        },
+        {
+          "id": "bank-22-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 330,
+          "preview": "葛之覃兮，施于中谷，维叶莫莫。是刈是濩，为絺为绤，服之无斁。\n言告师氏，言告言归。薄污我私，薄澣我衣。害澣害否？归宁父母"
+        },
+        {
+          "id": "bank-23-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 590,
+          "preview": "候人\n\n彼候人兮，何戈与祋。彼其之子，三百赤芾。\n\n维鹈在梁，不濡其翼。彼其之子，不称其服。\n\n维鹈在梁，不濡其咮。彼其"
+        }
+      ]
+    },
+    "riddle": {
+      "count": 56,
+      "strict_correct": 30,
+      "strict_acc": 0.5357,
+      "clean_correct": 30,
+      "clean_acc": 0.5357,
+      "strict_review": 26,
+      "clean_review": 26,
+      "strict_points": 10.7143,
+      "clean_points": 10.7143,
+      "points_max": 20,
+      "p50_ms": 1047.65,
+      "p95_ms": 5046.34,
+      "avg_completion_tokens": 265.12,
+      "avg_reasoning_tokens": 253.95,
+      "length_truncated": 0,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-06-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 254,
+          "preview": "5个角"
+        },
+        {
+          "id": "bank-11-08",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 468,
+          "preview": "4个字**（划掉“人”“从”“众”各一个，再加一个“众”：1+2+3+3=9人）"
+        },
+        {
+          "id": "bank-12-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 43,
+          "preview": "公鸡不下蛋——哪边都不滚"
+        },
+        {
+          "id": "bank-12-08",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 60,
+          "preview": "车（象棋里的“车”）"
+        },
+        {
+          "id": "bank-18-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 951,
+          "preview": "大阪**）"
+        }
+      ]
+    },
+    "code": {
+      "count": 56,
+      "strict_correct": 13,
+      "strict_acc": 0.2321,
+      "clean_correct": 49,
+      "clean_acc": 0.875,
+      "strict_review": 0,
+      "clean_review": 4,
+      "strict_points": 6.9643,
+      "clean_points": 26.25,
+      "points_max": 30,
+      "p50_ms": 1125.64,
+      "p95_ms": 10454.62,
+      "avg_completion_tokens": 399.61,
+      "avg_reasoning_tokens": 282.88,
+      "length_truncated": 2,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-19-12",
+          "clean_reason": "0/3",
+          "finish_reason": "length",
+          "tokens": 2048,
+          "preview": "from collections import deque\n\n\ndef swap_count(s):\n    \"\"\"\n "
+        },
+        {
+          "id": "bank-20-11",
+          "clean_reason": "0/3",
+          "finish_reason": "stop",
+          "tokens": 197,
+          "preview": "def decimal_to_binary(n):\n    \"\"\"Convert a nonnegative integ"
+        },
+        {
+          "id": "bank-20-12",
+          "clean_reason": "0/3",
+          "finish_reason": "length",
+          "tokens": 2048,
+          "preview": "def count_With_Odd_SetBits(n):\n    \"\"\"\n    Count integers in"
+        },
+        {
+          "id": "bank-27-11",
+          "clean_reason": "restricted_operation",
+          "finish_reason": "stop",
+          "tokens": 199,
+          "preview": "import sys\n\n\ndef max_Abs_Diff(arr, n):\n    if arr is None:\n "
+        },
+        {
+          "id": "bank-30-11",
+          "clean_reason": "restricted_operation",
+          "finish_reason": "stop",
+          "tokens": 574,
+          "preview": "import sys\n\n\ndef get_Inv_Count(arr, n):\n    \"\"\"Count pairs i"
+        }
+      ]
+    },
+    "math": {
+      "count": 56,
+      "strict_correct": 52,
+      "strict_acc": 0.9286,
+      "clean_correct": 53,
+      "clean_acc": 0.9464,
+      "strict_review": 0,
+      "clean_review": 0,
+      "strict_points": 18.5714,
+      "clean_points": 18.9286,
+      "points_max": 20,
+      "p50_ms": 1183.13,
+      "p95_ms": 11783.09,
+      "avg_ms": 3228.94,
+      "avg_prompt_tokens": 364.3,
+      "avg_completion_tokens": 450.66,
+      "avg_reasoning_tokens": 445.77,
+      "length_truncated": 0,
+      "errors": 0,
+      "empty_content": 0,
+      "sample_failures": [
+        {
+          "id": "bank-23-09",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "54",
+          "strict_ans": "54",
+          "ref": "直接作答：35",
+          "finish_reason": "stop",
+          "tokens": 1795
+        },
+        {
+          "id": "bank-27-10",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "44.4",
+          "strict_ans": "44.4",
+          "ref": "直接作答：41.1",
+          "finish_reason": "stop",
+          "tokens": 357
+        },
+        {
+          "id": "bank-40-09",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "20.5",
+          "strict_ans": "20.5",
+          "ref": "直接作答：19",
+          "finish_reason": "stop",
+          "tokens": 1797
+        }
+      ]
+    },
+    "picture": {
+      "count": 56,
+      "strict_correct": 52,
+      "strict_acc": 0.9286,
+      "clean_correct": 53,
+      "clean_acc": 0.9464,
+      "strict_review": 4,
+      "clean_review": 3,
+      "strict_points": 18.5714,
+      "clean_points": 18.9286,
+      "points_max": 20,
+      "p50_ms": 1136.1,
+      "p95_ms": 10307.17,
+      "avg_ms": 3030.29,
+      "avg_prompt_tokens": 305.04,
+      "avg_completion_tokens": 263.7,
+      "avg_reasoning_tokens": 255.12,
+      "length_truncated": 1,
+      "errors": 0,
+      "empty_content": 0,
+      "sample_failures": [
+        {
+          "id": "bank-06-03",
+          "clean_grade": "review",
+          "clean_reason": "semantic_check",
+          "clean_ans": "猴子捞月",
+          "strict_ans": "猴子捞月",
+          "ref": "水中捞月",
+          "finish_reason": "stop",
+          "tokens": 260
+        },
+        {
+          "id": "bank-08-03",
+          "clean_grade": "review",
+          "clean_reason": "semantic_check",
+          "clean_ans": "掩耳偷铃",
+          "strict_ans": "掩耳偷铃",
+          "ref": "掩耳盗铃",
+          "finish_reason": "stop",
+          "tokens": 901
+        },
+        {
+          "id": "bank-12-04",
+          "clean_grade": "review",
+          "clean_reason": "semantic_check",
+          "clean_ans": "羊肠小道? No",
+          "strict_ans": "羊肠小道? No.\n\nLet me think about the rotation: the left character looks like \"羊\" ro",
+          "ref": "东倒西歪",
+          "finish_reason": "length",
+          "tokens": 1024
+        }
+      ]
+    },
+    "cast": {
+      "count": 56,
+      "strict_correct": 37,
+      "strict_acc": 0.6607,
+      "clean_correct": 37,
+      "clean_acc": 0.6607,
+      "strict_review": 1,
+      "clean_review": 0,
+      "strict_points": 19.8214,
+      "clean_points": 19.8214,
+      "points_max": 30,
+      "p50_ms": 1728.61,
+      "p95_ms": 16717.95,
+      "avg_ms": 3701.15,
+      "avg_prompt_tokens": 288.93,
+      "avg_completion_tokens": 369.8,
+      "avg_reasoning_tokens": 364.93,
+      "length_truncated": 0,
+      "errors": 0,
+      "empty_content": 0,
+      "sample_failures": [
+        {
+          "id": "bank-01-14",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "灰太狼",
+          "strict_ans": "灰太狼",
+          "ref": "蒙奇·D·路飞",
+          "finish_reason": "stop",
+          "tokens": 900
+        },
+        {
+          "id": "bank-06-13",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "白雪公主",
+          "strict_ans": "白雪公主",
+          "ref": "史努比",
+          "finish_reason": "stop",
+          "tokens": 182
+        },
+        {
+          "id": "bank-11-14",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "时透无一郎",
+          "strict_ans": "时透无一郎",
+          "ref": "胡蝶忍",
+          "finish_reason": "stop",
+          "tokens": 901
+        },
+        {
+          "id": "bank-19-13",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "胖丁",
+          "strict_ans": "胖丁",
+          "ref": "呆呆兽",
+          "finish_reason": "stop",
+          "tokens": 612
+        },
+        {
+          "id": "bank-20-13",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "飞霄",
+          "strict_ans": "飞霄",
+          "ref": "停云",
+          "finish_reason": "stop",
+          "tokens": 331
+        },
+        {
+          "id": "bank-23-13",
+          "clean_grade": "wrong",
+          "clean_reason": "mismatch",
+          "clean_ans": "胖丁",
+          "strict_ans": "胖丁",
+          "ref": "超梦",
+          "finish_reason": "stop",
+          "tokens": 540
+        }
+      ]
+    }
+  },
+  "cast_full_control": {
+    "count": 56,
+    "strict_correct": 50,
+    "strict_acc": 0.8929,
+    "clean_correct": 50,
+    "clean_acc": 0.8929,
+    "strict_review": 0,
+    "clean_review": 0,
+    "strict_points": 26.7857,
+    "clean_points": 26.7857,
+    "points_max": 30,
+    "p50_ms": 967.16,
+    "p95_ms": 11583.98,
+    "avg_ms": 2695.75,
+    "avg_prompt_tokens": 288.93,
+    "avg_completion_tokens": 189.43,
+    "avg_reasoning_tokens": 184.84,
+    "length_truncated": 0,
+    "errors": 0,
+    "empty_content": 0,
+    "sample_failures": [
+      {
+        "id": "bank-11-14#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "童磨",
+        "strict_ans": "童磨",
+        "ref": "胡蝶忍",
+        "finish_reason": "stop",
+        "tokens": 735
+      },
+      {
+        "id": "bank-20-13#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "飞霄",
+        "strict_ans": "飞霄",
+        "ref": "停云",
+        "finish_reason": "stop",
+        "tokens": 330
+      },
+      {
+        "id": "bank-27-14#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "佐伊",
+        "strict_ans": "佐伊",
+        "ref": "索拉卡",
+        "finish_reason": "stop",
+        "tokens": 849
+      },
+      {
+        "id": "bank-32-14#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "飞霄",
+        "strict_ans": "飞霄",
+        "ref": "真理医生",
+        "finish_reason": "stop",
+        "tokens": 614
+      },
+      {
+        "id": "bank-43-13#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "卡芙卡",
+        "strict_ans": "卡芙卡",
+        "ref": "黑天鹅",
+        "finish_reason": "stop",
+        "tokens": 226
+      },
+      {
+        "id": "bank-47-14#full",
+        "clean_grade": "wrong",
+        "clean_reason": "mismatch",
+        "clean_ans": "皮卡丘",
+        "strict_ans": "皮卡丘",
+        "ref": "雷丘",
+        "finish_reason": "stop",
+        "tokens": 325
+      }
+    ]
+  },
+  "delta_vs_v3_s080": {
+    "arc": {
+      "weight": 20,
+      "qwen4_35b_strict": 22,
+      "qwen4_35b_clean": 28,
+      "v3_s080": 14,
+      "v3_s080_stacked": 17,
+      "delta_cards_vs_v3": 14,
+      "delta_pts_vs_v3": 5.0,
+      "delta_cards_vs_stacked": 11,
+      "delta_pts_vs_stacked": 3.9286
+    },
+    "poem": {
+      "weight": 20,
+      "qwen4_35b_strict": 37,
+      "qwen4_35b_clean": 37,
+      "v3_s080": 44,
+      "v3_s080_stacked": 44,
+      "delta_cards_vs_v3": -7,
+      "delta_pts_vs_v3": -2.5,
+      "delta_cards_vs_stacked": -7,
+      "delta_pts_vs_stacked": -2.5
+    },
+    "riddle": {
+      "weight": 20,
+      "qwen4_35b_strict": 30,
+      "qwen4_35b_clean": 30,
+      "v3_s080": 26,
+      "v3_s080_stacked": 26,
+      "delta_cards_vs_v3": 4,
+      "delta_pts_vs_v3": 1.4286,
+      "delta_cards_vs_stacked": 4,
+      "delta_pts_vs_stacked": 1.4286
+    },
+    "code": {
+      "weight": 30,
+      "qwen4_35b_strict": 13,
+      "qwen4_35b_clean": 49,
+      "v3_s080": 45,
+      "v3_s080_stacked": 49,
+      "delta_cards_vs_v3": 4,
+      "delta_pts_vs_v3": 2.1429,
+      "delta_cards_vs_stacked": 0,
+      "delta_pts_vs_stacked": 0.0
+    },
+    "math": {
+      "weight": 20,
+      "qwen4_35b_strict": 52,
+      "qwen4_35b_clean": 53,
+      "v3_s080": 28,
+      "v3_s080_stacked": 28,
+      "delta_cards_vs_v3": 25,
+      "delta_pts_vs_v3": 8.9286,
+      "delta_cards_vs_stacked": 25,
+      "delta_pts_vs_stacked": 8.9286
+    },
+    "picture": {
+      "weight": 20,
+      "qwen4_35b_strict": 52,
+      "qwen4_35b_clean": 53,
+      "v3_s080": 24,
+      "v3_s080_stacked": 24,
+      "delta_cards_vs_v3": 29,
+      "delta_pts_vs_v3": 10.3571,
+      "delta_cards_vs_stacked": 29,
+      "delta_pts_vs_stacked": 10.3571
+    },
+    "cast": {
+      "weight": 30,
+      "qwen4_35b_strict": 37,
+      "qwen4_35b_clean": 37,
+      "v3_s080": 22,
+      "v3_s080_stacked": 22,
+      "delta_cards_vs_v3": 15,
+      "delta_pts_vs_v3": 8.0357,
+      "delta_cards_vs_stacked": 15,
+      "delta_pts_vs_stacked": 8.0357
+    }
+  },
+  "overlap_vs_v3_s080_text": {
+    "arc_vs_v3_s080_fast": {
+      "n": 56,
+      "v3_correct": 7,
+      "qwen4_35b_correct": 28,
+      "both_right": 5,
+      "v3_wrong_35b_right": 23,
+      "v3_right_35b_wrong": 2,
+      "both_wrong": 26,
+      "rescue_ids": [
+        "bank-01-01",
+        "bank-01-02",
+        "bank-03-01",
+        "bank-03-02",
+        "bank-08-01",
+        "bank-08-02",
+        "bank-11-02",
+        "bank-18-02",
+        "bank-19-01",
+        "bank-20-01",
+        "bank-23-02",
+        "bank-24-02",
+        "bank-25-01",
+        "bank-26-01",
+        "bank-30-02",
+        "bank-35-01",
+        "bank-37-01",
+        "bank-37-02",
+        "bank-38-02",
+        "bank-40-01",
+        "bank-43-02",
+        "bank-45-01",
+        "bank-47-01"
+      ],
+      "regression_ids": [
+        "bank-12-01",
+        "bank-32-01"
+      ]
+    },
+    "arc_vs_v3_s080_shared4s": {
+      "n": 56,
+      "v3_correct": 17,
+      "qwen4_35b_correct": 28,
+      "both_right": 14,
+      "v3_wrong_35b_right": 14,
+      "v3_right_35b_wrong": 3,
+      "both_wrong": 25,
+      "rescue_ids": [
+        "bank-03-02",
+        "bank-11-02",
+        "bank-18-02",
+        "bank-19-01",
+        "bank-20-01",
+        "bank-23-02",
+        "bank-24-02",
+        "bank-25-01",
+        "bank-35-01",
+        "bank-38-02",
+        "bank-40-01",
+        "bank-43-02",
+        "bank-45-01",
+        "bank-47-01"
+      ],
+      "regression_ids": [
+        "bank-12-01",
+        "bank-30-01",
+        "bank-32-01"
+      ]
+    },
+    "code_vs_v3_s080_greedy_c0": {
+      "n": 56,
+      "v3_correct": 46,
+      "qwen4_35b_correct": 49,
+      "both_right": 41,
+      "v3_wrong_35b_right": 8,
+      "v3_right_35b_wrong": 5,
+      "both_wrong": 2,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-23-12",
+        "bank-26-11",
+        "bank-32-12",
+        "bank-35-12",
+        "bank-40-12",
+        "bank-45-11",
+        "bank-46-11"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-46-12"
+      ]
+    },
+    "code_vs_v3_s080_codet_k6": {
+      "n": 56,
+      "v3_correct": 49,
+      "qwen4_35b_correct": 49,
+      "both_right": 44,
+      "v3_wrong_35b_right": 5,
+      "v3_right_35b_wrong": 5,
+      "both_wrong": 2,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-32-12",
+        "bank-35-12",
+        "bank-40-12",
+        "bank-45-11"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-46-12"
+      ]
+    },
+    "code_vs_v3_s080_oracle_pass6": {
+      "n": 56,
+      "v3_correct": 53,
+      "qwen4_35b_correct": 49,
+      "both_right": 47,
+      "v3_wrong_35b_right": 2,
+      "v3_right_35b_wrong": 6,
+      "both_wrong": 1,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-35-12"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-42-11",
+        "bank-46-12"
+      ]
+    },
+    "poem_riddle_note": "No local per-card JSONL for W9-V3 s080 poem/riddle (only eval_v3_s080_summary.json totals: poem=44/56, riddle=26/56)."
+  },
+  "overlap_vs_v3_s080_vision_note": {
+    "math": "No local per-card JSONL in reports/w9_v3_eval/ (only eval_v3_s080_summary.json total: 28/56).",
+    "picture": "No local per-card JSONL in reports/w9_v3_eval/ (only eval_v3_s080_summary.json total: 24/56, review=32).",
+    "cast": "No local per-card JSONL in reports/w9_v3_eval/ (only eval_v3_s080_summary.json total: 22/56; cast_full control: 33/56)."
+  }
+}

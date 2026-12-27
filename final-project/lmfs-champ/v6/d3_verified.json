@@ -1,0 +1,134 @@
+{
+  "preflight": {
+    "work": "/sata/public/zhw/lmfs-v6/d3_verified/probe",
+    "weights": "5a345e74bd48757a00ee4744506b5aa747b448ab3fca1f9ff129fc0830eb1ab3",
+    "sha256": "dc0a7653cab95d610c28ed731c2286dcfd5ff4ad329d8cb8863d438f86d75d75",
+    "unchanged_runtime": "e62618ac72791441f96ac50b3bdc9238dbf456e475fc959f1f99575fb6e6a34e",
+    "changed_scope": "probe copy, matrix adapter only",
+    "test": [
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        true
+      ]
+    ],
+    "runs": 2
+  },
+  "trials": [
+    {
+      "task": "W9-D3_high_t_codet_dev56",
+      "split": "dev",
+      "total": 56,
+      "high_temp_k6": true,
+      "budget_s": 6.0,
+      "public_tests_available_cards": 0,
+      "oracle_pass_at_6": 50,
+      "oracle_pass_at_6_acc": 0.892857,
+      "arms": {
+        "A_greedy_c0": {
+          "correct": 42,
+          "acc": 0.75,
+          "p50_ms": 953.55,
+          "p95_ms": 2609.98
+        },
+        "B_high_t_codet_k6": {
+          "correct": 46,
+          "acc": 0.821429,
+          "rescues": 4,
+          "regressions": 0,
+          "net_gain": 4,
+          "replaced_c0_count": 4,
+          "p50_ms": 8.54,
+          "p95_ms": 22.48
+        },
+        "C_high_t_codet_k6_repair": {
+          "correct": 46,
+          "acc": 0.821429,
+          "rescues": 4,
+          "regressions": 0,
+          "net_gain": 4,
+          "replaced_c0_count": 4,
+          "repaired_count": 0,
+          "p50_ms": 1316.05,
+          "p95_ms": 3081.65
+        }
+      },
+      "rescues": 4,
+      "regressions": 0,
+      "net_gain": 4,
+      "replaced_c0_count": 4,
+      "repaired_count": 0,
+      "tests_kept_avg": 8.8214,
+      "bronze_tests_kept_avg": 8.8214,
+      "p50_ms": 1316.05,
+      "p95_ms": 3081.65,
+      "timeouts": 0,
+      "errors": 0,
+      "gate_pass": true,
+      "gate_rule": "final >= 44/56 and regressions <= 1",
+      "peak_gpu0_mib": 35890,
+      "elapsed_s": 86.45,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    },
+    {
+      "task": "W9-D3_high_t_codet_dev56",
+      "split": "dev",
+      "total": 56,
+      "high_temp_k6": true,
+      "budget_s": 6.0,
+      "public_tests_available_cards": 0,
+      "oracle_pass_at_6": 51,
+      "oracle_pass_at_6_acc": 0.910714,
+      "arms": {
+        "A_greedy_c0": {
+          "correct": 43,
+          "acc": 0.767857,
+          "p50_ms": 928.76,
+          "p95_ms": 2609.69
+        },
+        "B_high_t_codet_k6": {
+          "correct": 46,
+          "acc": 0.821429,
+          "rescues": 4,
+          "regressions": 1,
+          "net_gain": 3,
+          "replaced_c0_count": 7,
+          "p50_ms": 7.33,
+          "p95_ms": 16.63
+        },
+        "C_high_t_codet_k6_repair": {
+          "correct": 46,
+          "acc": 0.821429,
+          "rescues": 4,
+          "regressions": 1,
+          "net_gain": 3,
+          "replaced_c0_count": 7,
+          "repaired_count": 0,
+          "p50_ms": 1257.48,
+          "p95_ms": 4160.08
+        }
+      },
+      "rescues": 4,
+      "regressions": 1,
+      "net_gain": 3,
+      "replaced_c0_count": 7,
+      "repaired_count": 0,
+      "tests_kept_avg": 8.75,
+      "bronze_tests_kept_avg": 8.75,
+      "p50_ms": 1257.48,
+      "p95_ms": 4160.08,
+      "timeouts": 0,
+      "errors": 0,
+      "gate_pass": true,
+      "gate_rule": "final >= 44/56 and regressions <= 1",
+      "peak_gpu0_mib": 35890,
+      "elapsed_s": 93.55,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    }
+  ]
+}

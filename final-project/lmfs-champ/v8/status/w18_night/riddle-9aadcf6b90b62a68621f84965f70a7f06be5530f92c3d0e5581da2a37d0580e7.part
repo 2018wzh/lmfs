@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上起跑线旁，有人戴着手套却没戴它，裁判说不是不戴，是比赛时不戴——猜一物\n只输出最简答案。","target":"不戴帽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道弯道上有人喊“加速”，旁边的人却说他喊的是“家速”——猜一运动场设施\n只输出最简答案。","target":"计时器","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n接力赛交接棒时，他说“接棒”，队友听成“结帮”——猜一组织\n只输出最简答案。","target":"接力队","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n看台上有人喊“加油”，旁边的人听成“家油”——猜一物\n只输出最简答案。","target":"加油站","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铅球比赛前他说“太沉”，听成“太陈”——猜一物\n只输出最简答案。","target":"秤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n赛跑终点他说“冲线”，听成“虫线”——猜一物\n只输出最简答案。","target":"毛线","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n篮球架下他说“投篮”，听成“偷篮”——猜一物\n只输出最简答案。","target":"篮子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动会广播说“检录”，听成“简录”——猜一物\n只输出最简答案。","target":"记录本","meta":{"family":"synthetic"}}

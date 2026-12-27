@@ -1,0 +1,115 @@
+{
+  "tag": "dev_reference_only",
+  "compliance": {
+    "zero_rag_runtime": true,
+    "calib_used": 0,
+    "locked_holdout_used": 0
+  },
+  "champion_model": "runs/w6_v1_r128/merged_epoch2_s060",
+  "dev_28_score_ref": {
+    "note": "Dev 28 reference peak (V1 Ep2 s=0.60)",
+    "total_score_160": 76.25
+  },
+  "w7f_math_conflict_policy": {
+    "precision_loss_guard": "reject_precision_loss",
+    "genuine_valid_calc_conflict": "accept_verified_calc"
+  },
+  "w7f_live_rehearsal": {
+    "banks": [
+      "01",
+      "03",
+      "06"
+    ],
+    "matches_completed": 3,
+    "total_cards_completed": 48,
+    "total_paid_helps": 0,
+    "total_illegal_actions": 0,
+    "total_timeouts": 0,
+    "total_crashes": 0,
+    "total_visual_refresh_events": 12,
+    "total_opponent_buzz_cancels": 476,
+    "all_health_transitions_ok": true,
+    "vllm_startup_s": 39.19,
+    "gpu4_mib_after_cleanup": 2,
+    "per_match_summary": [
+      {
+        "match": 1,
+        "bank": "01",
+        "cards_completed": 16,
+        "final_score": {
+          "A": 40,
+          "B": 10
+        },
+        "used_help": {
+          "A": 2,
+          "B": 2
+        },
+        "paid_helps": 0,
+        "illegal_actions": 0,
+        "timeouts": 0,
+        "crashes": 0,
+        "visual_refresh_events": 6,
+        "opponent_buzz_cancels": 162,
+        "latency_ms": {
+          "count": 56,
+          "p50": 4966.2,
+          "p95": 5491.3,
+          "max": 10244.1
+        },
+        "elapsed_s": 107.19
+      },
+      {
+        "match": 2,
+        "bank": "03",
+        "cards_completed": 16,
+        "final_score": {
+          "A": 35,
+          "B": 15
+        },
+        "used_help": {
+          "A": 2,
+          "B": 2
+        },
+        "paid_helps": 0,
+        "illegal_actions": 0,
+        "timeouts": 0,
+        "crashes": 0,
+        "visual_refresh_events": 6,
+        "opponent_buzz_cancels": 162,
+        "latency_ms": {
+          "count": 56,
+          "p50": 4971.1,
+          "p95": 5348.9,
+          "max": 9978.2
+        },
+        "elapsed_s": 107.13
+      },
+      {
+        "match": 3,
+        "bank": "06",
+        "cards_completed": 16,
+        "final_score": {
+          "A": -15,
+          "B": -20
+        },
+        "used_help": {
+          "A": 2,
+          "B": 2
+        },
+        "paid_helps": 0,
+        "illegal_actions": 0,
+        "timeouts": 0,
+        "crashes": 0,
+        "visual_refresh_events": 0,
+        "opponent_buzz_cancels": 152,
+        "latency_ms": {
+          "count": 56,
+          "p50": 4966.5,
+          "p95": 7357.7,
+          "max": 9760.1
+        },
+        "elapsed_s": 149.09
+      }
+    ]
+  }
+}

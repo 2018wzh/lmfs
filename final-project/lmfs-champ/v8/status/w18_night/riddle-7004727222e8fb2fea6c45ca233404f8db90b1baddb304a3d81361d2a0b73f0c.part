@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n横看是十七，竖看是十一，街头路边常见它，行人车辆都听它。\n只输出最简答案。","target":"信号灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有嘴不说话，有腿不走路，站在街边守，专把垃圾收。\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身穿铁衣裳，肚里藏光亮，夜里街边站，照人回家乡。\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n头上戴圆帽，身上穿花衣，站在街边上，为人指东西。\n只输出最简答案。","target":"路牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n木头身子铁嘴巴，站在街边不说话，有人来问路，指东又指西。\n只输出最简答案。","target":"公交站牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有门不能进，有窗不能开，街边一排排，里面卖东西。\n只输出最简答案。","target":"商店","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n玻璃身子铁框边，白天黑夜站街边，里面映出人来往，一擦就亮像水帘。\n只输出最简答案。","target":"橱窗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两个圆眼朝天望，红灯一亮它就忙，站在路口管车马，行人听它不慌张。\n只输出最简答案。","target":"红绿灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一条长凳街边摆，行人坐下歇歇脚，不长不短刚好坐，日晒雨淋它不跑。\n只输出最简答案。","target":"长椅","meta":{"family":"synthetic"}}

@@ -1,0 +1,7 @@
+2026-12-25T01:05:44+08:00
+3c81c32bc46d2a093cc55a25ae107efce189551cb42a4697fc01d3479c13c021 true qengine-vision:1.7.4
+qwen4-35b-a3b ['text', 'image']
+text True stop 3
+image True stop 2
+service verified
+2026-12-25T01:05:44+08:00

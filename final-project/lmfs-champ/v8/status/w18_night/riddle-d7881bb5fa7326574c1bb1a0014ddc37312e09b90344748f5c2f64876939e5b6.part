@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园长椅上坐着一位老人，他面前有一张纸，纸上写着“3”，他把纸转了一圈后，看到的是几？\n只输出最简答案。","target":"E","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园湖面上漂着一片树叶，树叶上停着一只蚂蚁，蚂蚁不下水，怎样才能到湖对岸？\n只输出最简答案。","target":"等风来","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里有一棵大树，树上有十只鸟，猎人开枪打中了一只，树上还剩几只鸟？\n只输出最简答案。","target":"0只","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里的跷跷板，左边坐着一个大人，右边坐着一个小孩，跷跷板却保持平衡，为什么？\n只输出最简答案。","target":"大人离支点近","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园草地上有一个圆形的花坛，花坛边沿种了8棵树，每两棵树之间距离相等，问花坛有几条边？\n只输出最简答案。","target":"1条","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里有一盏路灯，白天不亮晚上亮，可有人白天也看到它亮着，为什么？\n只输出最简答案。","target":"灯坏了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里的小卖部卖汽水，3个空瓶可以换1瓶汽水，小明买了10瓶，最多能喝到几瓶？\n只输出最简答案。","target":"14瓶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里有个人在跑步，他跑了三圈却只流了一滴汗，为什么？\n只输出最简答案。","target":"天冷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里的喷泉一直在喷水，可池子里的水永远不会满，为什么？\n只输出最简答案。","target":"有排水口","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号236：公园里有一张石桌，桌上放着一个苹果，苹果没有掉下来，为什么？\n只输出最简答案。","target":"苹果是画的","meta":{"family":"synthetic"}}

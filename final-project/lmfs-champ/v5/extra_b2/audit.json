@@ -1,0 +1,388 @@
+{
+  "source_sha256": "aa09d42bcff647430f95cdbcbab8146ede6d2cb08adb568fe0e1373ef71a6cbe",
+  "status": "review_only",
+  "arc": [
+    {
+      "id": "lm5b2_arc_01",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 54,
+      "family": "mask_overlay",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_02",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 52,
+      "family": "mask_overlay",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_03",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 81,
+      "family": "mask_overlay",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_04",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 60,
+      "family": "mask_overlay",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_05",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 121,
+      "family": "mask_overlay",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_06",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 41,
+      "family": "mask_overlay",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_07",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 164,
+      "family": "component_recolor",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_08",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 130,
+      "family": "component_recolor",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_09",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 191,
+      "family": "component_recolor",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_10",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 73,
+      "family": "component_recolor",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_11",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 163,
+      "family": "component_recolor",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_12",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 160,
+      "family": "component_recolor",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_13",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 49,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_14",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 49,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_15",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 54,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_16",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 49,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 4,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_17",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 56,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 2,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    },
+    {
+      "id": "lm5b2_arc_18",
+      "public": 5,
+      "extra": 3,
+      "test": 1,
+      "tokens": 64,
+      "family": "conditional_color_mapping",
+      "first_counterexample": 3,
+      "cpu_by_budget_ms": {
+        "50": "abstain",
+        "5000": "abstain"
+      },
+      "wrong_rule_also_solves_test": false
+    }
+  ],
+  "math": [
+    {
+      "image": "images/lm5b2_math_01.png",
+      "old": 164,
+      "short": 134,
+      "answer": 120,
+      "cells": 63
+    },
+    {
+      "image": "images/lm5b2_math_01_variant.png",
+      "old": 164,
+      "short": 134,
+      "answer": 126,
+      "cells": 63
+    },
+    {
+      "image": "images/lm5b2_math_02.png",
+      "old": 217,
+      "short": 112,
+      "answer": 144,
+      "cells": 54
+    },
+    {
+      "image": "images/lm5b2_math_02_variant.png",
+      "old": 217,
+      "short": 115,
+      "answer": 152,
+      "cells": 54
+    },
+    {
+      "image": "images/lm5b2_math_03.png",
+      "old": 150,
+      "short": 119,
+      "answer": 136,
+      "cells": 36
+    },
+    {
+      "image": "images/lm5b2_math_03_variant.png",
+      "old": 150,
+      "short": 119,
+      "answer": 128,
+      "cells": 36
+    },
+    {
+      "image": "images/lm5b2_math_04.png",
+      "old": 158,
+      "short": 117,
+      "answer": 380,
+      "cells": 36
+    },
+    {
+      "image": "images/lm5b2_math_04_variant.png",
+      "old": 158,
+      "short": 117,
+      "answer": 370,
+      "cells": 36
+    },
+    {
+      "image": "images/lm5b2_math_05.png",
+      "old": 182,
+      "short": 136,
+      "answer": 57,
+      "cells": 42
+    },
+    {
+      "image": "images/lm5b2_math_05_variant.png",
+      "old": 182,
+      "short": 136,
+      "answer": 69,
+      "cells": 42
+    },
+    {
+      "image": "images/lm5b2_math_06.png",
+      "old": 204,
+      "short": 156,
+      "answer": 140,
+      "cells": 54
+    },
+    {
+      "image": "images/lm5b2_math_06_variant.png",
+      "old": 204,
+      "short": 156,
+      "answer": 132,
+      "cells": 54
+    }
+  ],
+  "picture": [
+    {
+      "id": "lm5b2_picture_01",
+      "group": "lm5b2_pair_01",
+      "previous_answer_splits": []
+    },
+    {
+      "id": "lm5b2_picture_02",
+      "group": "lm5b2_pair_01",
+      "previous_answer_splits": []
+    },
+    {
+      "id": "lm5b2_picture_03",
+      "group": "lm5b2_pair_02",
+      "previous_answer_splits": []
+    },
+    {
+      "id": "lm5b2_picture_04",
+      "group": "lm5b2_pair_02",
+      "previous_answer_splits": [
+        "train"
+      ]
+    },
+    {
+      "id": "lm5b2_picture_05",
+      "group": "lm5b2_pair_03",
+      "previous_answer_splits": []
+    },
+    {
+      "id": "lm5b2_picture_06",
+      "group": "lm5b2_pair_03",
+      "previous_answer_splits": []
+    }
+  ],
+  "flags": [],
+  "images": 18,
+  "source_groups": 27,
+  "screened": {
+    "[PROGRAM]": 18,
+    "[GRID]": 18,
+    "[PICTURE]": 6,
+    "[MATH]": 12,
+    "[CALC]": 12
+  }
+}

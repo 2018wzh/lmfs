@@ -1,0 +1,9 @@
+[
+  {
+    "id": "bank-24-14",
+    "kind": "cast",
+    "before": "correct",
+    "after": "wrong",
+    "same_mask": true
+  }
+]

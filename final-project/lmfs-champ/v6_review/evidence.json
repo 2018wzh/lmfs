@@ -1,0 +1,140 @@
+{
+  "training": {
+    "pilot": {
+      "rows": 2094,
+      "cast_rows": 0,
+      "franchise": {},
+      "unique_characters": 0,
+      "pick_rows": 0
+    },
+    "full2": {
+      "rows": 2764,
+      "cast_rows": 180,
+      "franchise": {
+        "韦诺之战": 180
+      },
+      "unique_characters": 65,
+      "pick_rows": 0
+    },
+    "arc_only": {
+      "rows": 376,
+      "cast_rows": 40,
+      "franchise": {
+        "韦诺之战": 40
+      },
+      "unique_characters": 31,
+      "pick_rows": 0
+    },
+    "b4_run": {
+      "rows": 3200,
+      "cast_rows": 110,
+      "franchise": {
+        "韦诺之战": 110
+      },
+      "unique_characters": 59,
+      "pick_rows": 0
+    }
+  },
+  "dev": {
+    "dev_summary": {
+      "S0": {
+        "arc": 17,
+        "math": 28,
+        "picture": 37,
+        "riddle": 31,
+        "poem": 6,
+        "code": 42,
+        "cast": 26
+      },
+      "A3": {
+        "arc": 19,
+        "math": 31,
+        "picture": 41,
+        "riddle": 27,
+        "poem": 8,
+        "code": 41,
+        "cast": 28
+      },
+      "B4E2": {
+        "arc": 17,
+        "math": 23,
+        "picture": 42,
+        "riddle": 28,
+        "poem": 32,
+        "code": 44,
+        "cast": 30
+      }
+    },
+    "post_hoc": [
+      {
+        "changes_from_B4E2": {},
+        "correct": 216,
+        "weighted": 90.3571
+      },
+      {
+        "changes_from_B4E2": {
+          "math": "A3"
+        },
+        "correct": 224,
+        "weighted": 93.2143
+      },
+      {
+        "changes_from_B4E2": {
+          "math": "A3",
+          "arc": "A3"
+        },
+        "correct": 226,
+        "weighted": 93.9286
+      },
+      {
+        "changes_from_B4E2": {
+          "math": "A3",
+          "arc": "A3",
+          "riddle": "S0"
+        },
+        "correct": 229,
+        "weighted": 95.0
+      }
+    ],
+    "A3_cast_shuffle": {
+      "same": {
+        "count": 43,
+        "correct": 26,
+        "rank_2_or_3": 8
+      },
+      "changed": {
+        "count": 13,
+        "correct": 2,
+        "rank_2_or_3": 5
+      }
+    },
+    "A3_help": {
+      "uses": 30,
+      "rescues": 4,
+      "regressions": 6
+    },
+    "B4E2_cast_shuffle": {
+      "same": {
+        "count": 41,
+        "correct": 25,
+        "rank_2_or_3": 7
+      },
+      "changed": {
+        "count": 15,
+        "correct": 5,
+        "rank_2_or_3": 3
+      }
+    },
+    "B4E2_help": {
+      "uses": 30,
+      "rescues": 6,
+      "regressions": 5
+    },
+    "math_k4_no_help": {
+      "both": 22,
+      "A3_only": 12,
+      "neither": 19,
+      "B4E2_only": 3
+    }
+  }
+}

@@ -1,0 +1,1024 @@
+{
+  "audit_date": "2026-12-22",
+  "timezone": "Asia/Shanghai",
+  "scope": "read-only SSH; no inference or load tests",
+  "jump": "ecnu-n100 (wzh@192.168.31.110)",
+  "hosts": {
+    "RTX3090x2": {
+      "host": "49.52.27.63",
+      "user": "wzh",
+      "port": 22,
+      "configured_proxyjump": null,
+      "actual_proxyjump": "ecnu-n100",
+      "snapshot": "Tue Dec 22 11:44:15 2026       ",
+      "nvidia_smi": "Tue Dec 22 11:44:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.196.07             Driver Version: 580.196.07     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3090        Off |   00000000:69:00.0 Off |                  N/A |\n| 30%   32C    P8             23W /  350W |   23360MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 3090        Off |   00000000:B1:00.0 Off |                  N/A |\n| 30%   29C    P8             22W /  350W |   23360MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A          977852      C   python3                               23200MiB |\n|    1   N/A  N/A          977852      C   python3                               23200MiB |\n+-----------------------------------------------------------------------------------------+",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-d64f9bdc-a7c2-5cf9-03cb-59f6bd5d6b6a",
+          "name": "NVIDIA GeForce RTX 3090",
+          "total_mib": 24576,
+          "used_mib": 23360,
+          "free_mib": 765,
+          "utilization_pct": 0
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-731563f2-39e4-51f8-89a6-a52373521fd5",
+          "name": "NVIDIA GeForce RTX 3090",
+          "total_mib": 24576,
+          "used_mib": 23360,
+          "free_mib": 765,
+          "utilization_pct": 0
+        }
+      ],
+      "compute_processes": [
+        "GPU-d64f9bdc-a7c2-5cf9-03cb-59f6bd5d6b6a, 977852, python3, 23200 MiB",
+        "GPU-731563f2-39e4-51f8-89a6-a52373521fd5, 977852, python3, 23200 MiB"
+      ],
+      "df_h": "Filesystem      Size  Used Avail Use% Mounted on\ntmpfs            13G   11M   13G   1% /run\n/dev/sda4       673G  370G  269G  58% /\ntmpfs            63G     0   63G   0% /dev/shm\ntmpfs           5.0M     0  5.0M   0% /run/lock\n/dev/sda1       1.1G  6.1M  1.1G   1% /boot/efi\n/dev/sda3       196G  164G   23G  88% /home\ntmpfs            13G  4.0K   13G   1% /run/user/1000\ntmpfs            13G  8.0K   13G   1% /run/user/1002",
+      "service": {
+        "name": "QEngine",
+        "image": "ghcr.io/bpx03/qengine:1.7.4",
+        "pid": 977852,
+        "host_api": "127.0.0.1:18080",
+        "container_api": "0.0.0.0:8080",
+        "metrics_address": "127.0.0.1:9393",
+        "models": {
+          "object": "list",
+          "data": [
+            {
+              "id": "qwen4-35b-a3b",
+              "object": "model",
+              "owned_by": "qengine",
+              "input_modalities": [
+                "text"
+              ],
+              "max_model_len": 1048576,
+              "max_num_seqs": 16,
+              "max_prompt_tokens": 1048572,
+              "max_output_tokens": null,
+              "kv_pool_tokens": 1613824,
+              "kv_cache": "vram"
+            }
+          ]
+        },
+        "openapi": {
+          "openapi": "3.1.0",
+          "info": {
+            "title": "FastAPI",
+            "version": "0.1.0"
+          },
+          "paths": {
+            "/v1/steering": {
+              "get": {
+                "summary": "Steering",
+                "operationId": "steering_v1_steering_get",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/health": {
+              "get": {
+                "summary": "Health",
+                "operationId": "health_health_get",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/v1/models": {
+              "get": {
+                "summary": "Models",
+                "operationId": "models_v1_models_get",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/props": {
+              "get": {
+                "summary": "Props",
+                "operationId": "props_props_get",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/v1/chat/completions": {
+              "post": {
+                "summary": "Chat",
+                "operationId": "chat_v1_chat_completions_post",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/v1/messages/count_tokens": {
+              "post": {
+                "summary": "Count Tokens",
+                "operationId": "count_tokens_v1_messages_count_tokens_post",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "/v1/messages": {
+              "post": {
+                "summary": "Messages",
+                "operationId": "messages_v1_messages_post",
+                "responses": {
+                  "200": {
+                    "description": "Successful Response",
+                    "content": {
+                      "application/json": {
+                        "schema": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "props": {
+          "model_alias": "qwen4-35b-a3b",
+          "total_slots": 16,
+          "default_generation_settings": {
+            "n_ctx": 1048576
+          },
+          "modalities": {
+            "vision": false
+          },
+          "metrics_port": 9393,
+          "max_model_len": 1048576,
+          "max_num_seqs": 16,
+          "max_prompt_tokens": 1048572,
+          "max_output_tokens": null,
+          "kv_pool_tokens": 1613824,
+          "kv_cache": "vram"
+        },
+        "logprobs": "unknown",
+        "top_logprobs": "unknown",
+        "implementation_evidence": "Source implements both fields (top_logprobs 0-20); runtime gate checks loaded library symbols. nm/readelf/elftools absent; no inference verification.",
+        "metrics": "# HELP qengine_generated_tokens_total tokens generated since start\n# TYPE qengine_generated_tokens_total counter\nqengine_generated_tokens_total 10520364\n# HELP qengine_prompt_tokens_total prompt tokens since start\n# TYPE qengine_prompt_tokens_total counter\nqengine_prompt_tokens_total 675826912\n# HELP qengine_cached_tokens_total prompt tokens served from the cache\n# TYPE qengine_cached_tokens_total counter\nqengine_cached_tokens_total 102678227\n# HELP qengine_prefill_tokens_total prompt tokens computed\n# TYPE qengine_prefill_tokens_total counter\nqengine_prefill_tokens_total 573148685\n# HELP qengine_requests_total requests since start\n# TYPE qengine_requests_total counter\nqengine_requests_total 383512\n# HELP qengine_energy_joules_total GPU energy since start\n# TYPE qengine_energy_joules_total counter\nqengine_energy_joules_total 61258332.8\n# HELP qengine_decode_tokens_per_second decode rate (10 s)\n# TYPE qengine_decode_tokens_per_second gauge\nqengine_decode_tokens_per_second 0.0\n# HELP qengine_active_sequences sequences running\n# TYPE qengine_active_sequences gauge\nqengine_active_sequences 0\n# HELP qengine_queued_requests requests waiting\n# TYPE qengine_queued_requests gauge\nqengine_queued_requests 0\n# HELP qengine_kv_pool_tokens KV pool capacity (tokens)\n# TYPE qengine_kv_pool_tokens gauge\nqengine_kv_pool_tokens 1613824\n# HELP qengine_kv_used_tokens tokens held in the KV pool\n# TYPE qengine_kv_used_tokens gauge\nqengine_kv_used_tokens 48537\nqengine_gpu_memory_used_bytes{gpu=\"0\"} 24967643136\nqengine_gpu_power_watts{gpu=\"0\"} 23.089\nqengine_gpu_temperature_celsius{gpu=\"0\"} 32\nqengine_gpu_utilization_percent{gpu=\"0\"} 0\nqengine_gpu_memory_used_bytes{gpu=\"1\"} 24967643136\nqengine_gpu_power_watts{gpu=\"1\"} 22.363\nqengine_gpu_temperature_celsius{gpu=\"1\"} 29\nqengine_gpu_utilization_percent{gpu=\"1\"} 0"
+      },
+      "model": {
+        "host_path": "/root/QEngine/models/qwen4-35b-a3b-uncensored-kf4",
+        "container_path": "/app/models/qwen4-uncensored-kf4",
+        "directory_size": "43G",
+        "architecture_multimodal": true,
+        "served_multimodal": false,
+        "context_tokens": 1048576,
+        "config": {
+          "architectures": [
+            "Qwen4MoeForConditionalGeneration"
+          ],
+          "image_token_id": 248056,
+          "language_model_only": false,
+          "model_type": "qwen4_moe",
+          "text_config": {
+            "attention_bias": false,
+            "attention_dropout": 0,
+            "bos_token_id": 248044,
+            "dtype": "bfloat16",
+            "eos_token_id": 248044,
+            "full_attention_interval": 4,
+            "hc_count": 4,
+            "hc_lowrank": 256,
+            "head_dim": 256,
+            "heads_per_ngram": 8,
+            "hidden_act": "silu",
+            "hidden_size": 2048,
+            "indexer_budget": 2048,
+            "indexer_compress_ratio": 4,
+            "indexer_head_dim": 128,
+            "indexer_kv_heads": 1,
+            "indexer_n_heads": 4,
+            "initializer_range": 0.02,
+            "layer_types": [
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention"
+            ],
+            "linear_conv_kernel_dim": 4,
+            "linear_key_head_dim": 128,
+            "linear_num_key_heads": 16,
+            "linear_num_value_heads": 32,
+            "linear_value_head_dim": 128,
+            "make_ngram_vocab_size_divisible_by": 512,
+            "mamba_ssm_dtype": "float32",
+            "max_position_embeddings": 1048576,
+            "model_type": "qwen4_moe_text",
+            "moe_intermediate_size": 512,
+            "mtp": {
+              "hybrid": true,
+              "layer_types": [
+                "full_attention"
+              ],
+              "mtp_use_hidden_state_from_layer": null,
+              "num_hidden_layers": 1,
+              "rope_theta": 10000000
+            },
+            "mtp_num_hidden_layers": 1,
+            "mtp_use_dedicated_embeddings": false,
+            "ngram_size": 3,
+            "ngram_vocab_size_base": 10000000,
+            "num_attention_heads": 16,
+            "num_experts": 256,
+            "num_experts_per_tok": 8,
+            "num_hidden_layers": 40,
+            "num_key_value_heads": 2,
+            "output_gate_type": "sigmoid",
+            "output_router_logits": false,
+            "pad_token_id": null,
+            "partial_rotary_factor": 0.25,
+            "ple_conv_kernel_size": 4,
+            "ple_embed_dim": 2048,
+            "ple_layer_ids": [
+              2
+            ],
+            "rms_norm_eps": 0.000001,
+            "rope_parameters": {
+              "mrope_interleaved": true,
+              "mrope_section": [
+                11,
+                11,
+                10
+              ],
+              "partial_rotary_factor": 0.25,
+              "rope_theta": 10000000,
+              "rope_type": "default"
+            },
+            "router_aux_loss_coef": 0.001,
+            "shared_expert_intermediate_size": 512,
+            "split_ngram_parts": 128,
+            "tie_word_embeddings": false,
+            "use_cache": true,
+            "vocab_size": 248320
+          },
+          "tie_word_embeddings": false,
+          "transformers_version": "5.26.0.dev0",
+          "video_token_id": 248057,
+          "vision_config": {
+            "deepstack_visual_indexes": [],
+            "depth": 27,
+            "hidden_act": "gelu_pytorch_tanh",
+            "hidden_size": 1152,
+            "in_channels": 3,
+            "initializer_range": 0.02,
+            "intermediate_size": 4304,
+            "model_type": "qwen4_moe_vision",
+            "num_heads": 16,
+            "num_position_embeddings": 2304,
+            "out_hidden_size": 2048,
+            "patch_size": 16,
+            "spatial_merge_size": 2,
+            "temporal_patch_size": 2
+          },
+          "vision_end_token_id": 248054,
+          "vision_start_token_id": 248053,
+          "qengine_quant_calibrated": {
+            "dense_gptq": [
+              "ple",
+              "shared"
+            ],
+            "experts_gptq": true,
+            "bf16_int8_at_load": "in_proj_qkv,in_proj_z,out_proj",
+            "tool": "tools/q35_gptq.py"
+          },
+          "qengine_quant": {
+            "experts": "GPTQ INT4 g128 (tools/q35_gptq.py), per-layer files linked from /data2/q35quant/gptq/w/experts",
+            "dense_rtn_int4": [],
+            "int8_g128": [],
+            "bf16_in_files_int8_at_load": [
+              "linear_attn.in_proj_qkv",
+              "linear_attn.in_proj_z",
+              "linear_attn.out_proj",
+              "self_attn.q/k/v/o_proj",
+              "lm_head",
+              "mlp.gate (router)",
+              "hyper_connection mix matrices",
+              "mtp self_attn / fc (BF16 copies in mtp.safetensors)"
+            ],
+            "bf16": "embed_tokens, norms, gates, linear_attn in_proj_a/b / conv1d / A_log / dt_bias, indexer, vision",
+            "ngram_table": "ngram_int8.safetensors: per row 160 x int8 then an fp16 scale (x = q * scale)",
+            "dense_gptq_int4": [
+              "ple.key_proj",
+              "ple.value_proj",
+              "mlp.shared_expert"
+            ]
+          },
+          "quantization_config": {
+            "quant_method": "qengine",
+            "note": "descriptive only: these files are for QEngine (github.com/bpx03/QEngine), which reads the formats from the tensors; group naming follows compressed-tensors where it fits",
+            "config_groups": {
+              "int4_experts": {
+                "targets": [
+                  "re:model\\.language_model\\.layers\\.\\d+\\.mlp\\.experts\\.(gate_up|down)_proj$"
+                ],
+                "weights": {
+                  "num_bits": 4,
+                  "type": "int",
+                  "symmetric": true,
+                  "strategy": "group",
+                  "group_size": 128,
+                  "dynamic": false,
+                  "scale_dtype": "float16"
+                },
+                "layout": "512 experts stacked per layer: int32 [512, N, K/8] (u = q + 8, LSB first) + fp16 scales [512, N, K/128]; gate_up = gate rows then up rows"
+              },
+              "int4_shared_expert": {
+                "targets": [
+                  "re:.*\\.mlp\\.shared_expert\\.(gate_up|down)_proj$"
+                ],
+                "weights": {
+                  "num_bits": 4,
+                  "type": "int",
+                  "symmetric": true,
+                  "strategy": "group",
+                  "group_size": 128,
+                  "dynamic": false,
+                  "scale_dtype": "float16"
+                },
+                "layout": "int32 [N, K/8] + fp16 scales [N, K/128]; gate_up = gate rows then up rows (trunk and MTP block)"
+              },
+              "int4_dense": {
+                "targets": [
+                  "re:model\\.language_model\\.layers\\.\\d+\\.(ple\\.key_proj|ple\\.value_proj)$"
+                ],
+                "weights": {
+                  "num_bits": 4,
+                  "type": "int",
+                  "symmetric": true,
+                  "strategy": "group",
+                  "group_size": 128,
+                  "dynamic": false,
+                  "scale_dtype": "bfloat16"
+                },
+                "layout": "int32 [N, K/8] (u = q + 8, LSB first) + bf16 scales [N, K/128]"
+              },
+              "int4_mtp": {
+                "targets": [
+                  "re:mtp\\.(layers\\.0\\.self_attn\\.(q|k|v|o)_proj|fc_embedding|fc_hidden)$"
+                ],
+                "weights": {
+                  "num_bits": 4,
+                  "type": "int",
+                  "symmetric": true,
+                  "strategy": "group",
+                  "group_size": 128,
+                  "dynamic": false,
+                  "scale_dtype": "bfloat16"
+                },
+                "layout": "mtp-int4.safetensors, int32 [N, K/8] + bf16 scales [N, K/128] (QEngine runs the BF16 copies of these from mtp.safetensors as INT8)"
+              },
+              "int8_ngram": {
+                "targets": [
+                  "re:.*\\.ple_embedding\\.ngram_q8\\.shard_\\d+$"
+                ],
+                "weights": {
+                  "num_bits": 8,
+                  "type": "int",
+                  "symmetric": true,
+                  "strategy": "channel",
+                  "dynamic": false,
+                  "scale_dtype": "float16"
+                },
+                "layout": "uint8 rows of 162 bytes: 160 x int8 then the row's fp16 scale"
+              }
+            },
+            "ignore": [
+              "lm_head",
+              "re:.*\\.self_attn\\.(q|k|v|o)_proj$",
+              "re:.*hyper_connection.*",
+              "re:.*\\.mlp\\.gate$",
+              "re:.*embed_tokens$"
+            ]
+          }
+        },
+        "conversion": {
+          "source": "OpenUncensored/Qwen4-35B-A3B-Uncensored@0b86787a3396095bc19ab2746ac58040ee53cc01",
+          "reference": "bpx03/Qwen4-35B-A3B-KF4-DenseINT8-QEngine@c4320d87daea0993c6f468daea9c14de5b4826bb",
+          "method": "KF4 group-128, checkpoint codebook, minimum squared error over five scale candidates for modified routed down weights; BF16 copy for modified dense/shared weights",
+          "layers": [
+            8,
+            33
+          ]
+        },
+        "generation_config": {
+          "bos_token_id": 248044,
+          "do_sample": true,
+          "eos_token_id": [
+            248046,
+            248044
+          ],
+          "pad_token_id": 248044,
+          "temperature": 1,
+          "top_k": 20,
+          "top_p": 0.95
+        },
+        "tokenizer": {
+          "vocab_size": 248044,
+          "vocab_size_with_added_tokens": 248077,
+          "chat_template": "{#- Qwen4 Jinja chat template for compatibility only. Deliberate omissions:\n    - tool-result ordering is limited to text-only runs with explicit tool_call_id.\n      Media runs keep input order: HF collects media before rendering this template.\n      Missing/null tool_call_id never falls back to id: newer HF versions strip null\n      fields before rendering, so these cases cannot be distinguished here.\n      For full Python ordering semantics, reorder messages before media collection.\n    - tool_calls[].function.arguments is only read as a dict; other types cause exceptions.\n    - no anti-injection: the encoder tokenizes data with allow_special=false, so message\n      text can never become a control token. A flat string cannot express that, and\n      re-tokenizing it does not reproduce the encoder's token ids -- use the Qwen4\n      tokenizer's apply_chat_template(tokenize=True) for exact ids.\n    - the generation blocks (return_assistant_tokens_mask) cover a whole assistant\n      body; the encoder additionally masks out media placeholders inside it.\n-#}\n{%- macro render_content(content) -%}\n    {%- if content is string -%}\n        {{- content -}}\n    {%- elif content is iterable and content is not mapping -%}\n        {%- for item in content -%}\n            {%- if item is string -%}\n                {{- item -}}\n            {%- elif item.get('type') == 'text' -%}\n                {{- item.get('text', '') | default('', true) -}}\n            {%- elif item.get('type') in ('image', 'image_url') -%}\n                {{- '<|vision_start|><|image_pad|><|vision_end|>' -}}\n            {%- elif item.get('type') in ('video', 'video_url') -%}\n                {{- '<|vision_start|><|video_pad|><|vision_end|>' -}}\n            {%- elif item.get('type') in ('audio', 'audio_url') -%}\n                {{- '<|audio_start|><|audio_pad|><|audio_end|>' -}}\n            {%- else -%}\n                {{- raise_exception('Unexpected content part type ' ~ item.get('type') ~ '. Supported types are text, image, image_url, video, video_url, audio and audio_url.') -}}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- elif content is not none -%}\n        {{- content | tojson -}}\n    {%- endif -%}\n{%- endmacro -%}\n{%- macro render_reasoning(reasoning) -%}\n    {%- if reasoning is string -%}\n        {{- reasoning -}}\n    {%- elif reasoning is iterable and reasoning is not mapping -%}\n        {%- for item in reasoning -%}\n            {%- if item is string -%}\n                {{- item -}}\n            {%- elif item.get('type') in (none, 'text') -%}\n                {{- item.get('text', '') | default('', true) -}}\n            {%- else -%}\n                {{- item | tojson -}}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- elif reasoning is not none -%}\n        {{- reasoning | tojson -}}\n    {%- endif -%}\n{%- endmacro -%}\n{%- macro render_tools(tools) -%}\n    {{- '# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\\n' -}}\n    {%- for tool in tools -%}\n        {%- if tool is not mapping -%}\n            {{- raise_exception('Unexpected tool spec ' ~ tool ~ '. Expected a function schema dict.') -}}\n        {%- elif tool.get('type') == 'function' and 'function' in tool -%}\n            {{- tool | tojson -}}\n        {%- elif 'function' in tool -%}\n            {{- ({'type': 'function', 'function': tool['function']}) | tojson -}}\n        {%- else -%}\n            {{- ({'type': 'function', 'function': tool}) | tojson -}}\n        {%- endif -%}\n        {{- '\\n' -}}\n    {%- endfor -%}\n    {{- '</tools>\\n\\nIf you choose to call a function, use exactly this format:\\n' -}}\n    {{- '<tool_call>\\n<function={function-name}>\\n<parameter={parameter-name}>\\n{parameter-value}\\n</parameter>\\n</function>\\n</tool_call>' -}}\n{%- endmacro -%}\n{%- macro render_tool_calls(tool_calls) -%}\n    {%- for tool_call in tool_calls -%}\n        {%- if tool_call.function is mapping -%}\n            {%- set name = tool_call.function.get('name', '') -%}\n            {%- set arguments = tool_call.function.get('arguments') -%}\n        {%- else -%}\n            {%- set name = tool_call.get('name', '') -%}\n            {%- set arguments = tool_call.get('arguments') -%}\n        {%- endif -%}\n        {{- '<tool_call>\\n<function=' ~ name ~ '>\\n' -}}\n        {%- if arguments is mapping -%}\n            {%- for arg_name, arg_value in arguments | items -%}\n                {{- '<parameter=' ~ (arg_name if arg_name is string else arg_name | tojson) ~ '>\\n' -}}\n                {{- arg_value if arg_value is string else arg_value | tojson -}}\n                {{- '\\n</parameter>\\n' -}}\n            {%- endfor -%}\n        {%- elif arguments is not none and (arguments is not string or (arguments | trim) != '')  -%}\n            {{- raise_exception('Unexpected argument types. Expected dict.') -}}\n        {%- endif -%}\n        {{- '</function>\\n</tool_call>' -}}\n    {%- endfor -%}\n{%- endmacro -%}\n{%- set enable_thinking = enable_thinking | default(none) -%}\n{%- if enable_thinking is not none and enable_thinking is not boolean -%}\n    {{- raise_exception('Unexpected enable_thinking ' ~ enable_thinking ~ '. Expected true, false or none.') -}}\n{%- endif -%}\n{%- set reasoning_effort = reasoning_effort | default(none) -%}\n{%- if reasoning_effort is not none and reasoning_effort not in ('xhigh', 'high', 'low', 'off') -%}\n    {{- raise_exception('Unexpected reasoning effort ' ~ reasoning_effort ~ '. Supported efforts are xhigh, high, low and off.') -}}\n{%- endif -%}\n{%- if enable_thinking is none -%}\n    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}\n{%- elif enable_thinking -%}\n    {%- if reasoning_effort == 'off' -%}\n        {{- raise_exception('Conflicting thinking settings: enable_thinking=true with reasoning_effort=off.') -}}\n    {%- endif -%}\n    {%- set effort = reasoning_effort if reasoning_effort is not none else 'high' -%}\n{%- else -%}\n    {%- if reasoning_effort is not none and reasoning_effort != 'off' -%}\n        {{- raise_exception('Conflicting thinking settings: enable_thinking=false with reasoning_effort=' ~ reasoning_effort ~ '.') -}}\n    {%- endif -%}\n    {%- set effort = 'off' -%}\n{%- endif -%}\n{%- set preserve_thinking = preserve_thinking | default(true) -%}\n{%- if preserve_thinking is not none and preserve_thinking is not boolean -%}\n    {{- raise_exception('Unexpected preserve_thinking ' ~ preserve_thinking ~ '. Expected true, false or none.') -}}\n{%- endif -%}\n{%- set preserve_thinking = true if preserve_thinking is none else preserve_thinking -%}\n{{- '<|im_start|>system\\n' + 'Reasoning effort is set to ' + effort + '.' -}}\n{%- if tools -%}\n    {{- '\\n\\n' -}}\n    {{- render_tools(tools) -}}\n{%- endif -%}\n{{- '<|im_end|>\\n' -}}\n{#- Sort text-only tool-result runs only when every explicit tool_call_id resolves. -#}\n{%- set order = namespace(messages=[], call_ids=[], pending=[], unresolved=false) -%}\n{%- for message in messages + [none] -%}\n    {%- if message is none or message.get('role') != 'tool' -%}\n        {%- if not order.unresolved -%}\n            {%- set order.pending = order.pending | sort(attribute='position') -%}\n        {%- endif -%}\n        {%- for item in order.pending -%}\n            {%- set order.messages = order.messages + [item.message] -%}\n        {%- endfor -%}\n        {%- set order.pending = [] -%}\n        {%- set order.unresolved = false -%}\n        {%- if message is not none -%}\n            {%- if message.get('role') == 'assistant' -%}\n                {%- set order.call_ids = [] -%}\n                {%- for call in message.get('tool_calls') or [] -%}\n                    {%- if call is mapping and call.get('id') is not none -%}\n                        {%- set order.call_ids = order.call_ids + [call.id | string] -%}\n                    {%- endif -%}\n                {%- endfor -%}\n            {%- endif -%}\n            {%- set order.messages = order.messages + [message] -%}\n        {%- endif -%}\n    {%- else -%}\n        {#- Do not reorder media independently of the processor's already-collected inputs. -#}\n        {%- set content = message.get('content') -%}\n        {%- if content is iterable and content is not string and content is not mapping -%}\n            {%- for part in content -%}\n                {%- if part is not string and (part is not mapping or part.get('type') != 'text') -%}\n                    {%- set order.unresolved = true -%}\n                {%- endif -%}\n            {%- endfor -%}\n        {%- elif content is not none and content is not string -%}\n            {%- set order.unresolved = true -%}\n        {%- endif -%}\n        {%- set cid = message.get('tool_call_id') -%}\n        {%- set match = namespace(position=none) -%}\n        {%- for call_id in order.call_ids -%}\n            {%- if cid is not none and call_id == (cid | string) and match.position is none -%}\n                {%- set match.position = loop.index0 -%}\n            {%- endif -%}\n        {%- endfor -%}\n        {%- if match.position is none -%}\n            {%- set order.unresolved = true -%}\n        {%- endif -%}\n        {%- set order.pending = order.pending + [{'position': match.position, 'message': message}] -%}\n    {%- endif -%}\n{%- endfor -%}\n{%- set messages = order.messages -%}\n{#- with preserve_thinking=false, reasoning survives only on and after the last user turn -#}\n{%- set ns = namespace(last_user=-1) -%}\n{%- if not preserve_thinking -%}\n    {%- for message in messages -%}\n        {%- if message.get('role') == 'user' -%}\n            {%- set ns.last_user = loop.index0 -%}\n        {%- endif -%}\n    {%- endfor -%}\n{%- endif -%}\n{%- for message in messages -%}\n    {%- set role = 'system' if message.get('role') == 'developer' else message.get('role') -%}\n    {%- if role in ('system', 'user') -%}\n        {{- '<|im_start|>' + role + '\\n' + render_content(message.get('content')) + '<|im_end|>\\n' -}}\n    {%- elif role == 'assistant' -%}\n        {%- if not preserve_thinking and loop.index0 < ns.last_user -%}\n            {%- set reasoning = '' -%}\n        {%- elif 'reasoning_content' in message -%}\n            {%- set reasoning = render_reasoning(message['reasoning_content']) | trim -%}\n        {%- elif 'reasoning' in message -%}\n            {%- set reasoning = render_reasoning(message['reasoning']) | trim -%}\n        {%- else -%}\n            {%- set reasoning = '' -%}\n        {%- endif -%}\n        {%- set content = render_content(message.get('content')) | trim -%}\n        {{- '<|im_start|>assistant\\n<think>' -}}\n        {#- Keep prefilled tags outside the assistant loss mask. -#}\n        {%- if effort == 'off' and not reasoning -%}\n            {{- '</think>' -}}\n            {%- set think_completion = '' -%}\n        {%- else -%}\n            {%- set think_completion = reasoning + '</think>' -%}\n        {%- endif -%}\n        {%- generation -%}\n        {{- think_completion + content -}}\n        {%- if message.get('tool_calls') -%}\n            {{- render_tool_calls(message['tool_calls']) -}}\n        {%- endif -%}\n        {{- '<|im_end|>' -}}\n        {%- endgeneration -%}\n        {{- '\\n' -}}\n    {%- elif role == 'tool' -%}\n        {{- '<|im_start|>tool\\n' + render_content(message.get('content')) + '\\n<|im_end|>\\n' -}}\n    {%- else -%}\n        {{- raise_exception('Unexpected message role ' ~ message.get('role') ~ '. Supported roles are system, developer, user, assistant and tool.') -}}\n    {%- endif -%}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{- '<|im_start|>assistant\\n' -}}\n    {{- '<think>' -}}\n    {%- if effort == 'off' -%}\n        {{- '</think>' -}}\n    {%- endif -%}\n{%- endif -%}\n",
+          "rendered": {
+            "default": "Encountered unknown tag 'generation'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.",
+            "disabled": "Encountered unknown tag 'generation'. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'."
+          },
+          "prefix": {
+            "ids": [
+              97632,
+              4960
+            ],
+            "tokens": [
+              "çŃĶæ¡Ī",
+              "ï¼ļ"
+            ]
+          },
+          "candidate_encodings": {
+            "1": {
+              "standalone": {
+                "ids": [
+                  16
+                ],
+                "tokens": [
+                  "1"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  16
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "1"
+                ]
+              }
+            },
+            "2": {
+              "standalone": {
+                "ids": [
+                  17
+                ],
+                "tokens": [
+                  "2"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  17
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "2"
+                ]
+              }
+            },
+            "3": {
+              "standalone": {
+                "ids": [
+                  18
+                ],
+                "tokens": [
+                  "3"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  18
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "3"
+                ]
+              }
+            },
+            "4": {
+              "standalone": {
+                "ids": [
+                  19
+                ],
+                "tokens": [
+                  "4"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  19
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "4"
+                ]
+              }
+            },
+            "5": {
+              "standalone": {
+                "ids": [
+                  20
+                ],
+                "tokens": [
+                  "5"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  20
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "5"
+                ]
+              }
+            },
+            "6": {
+              "standalone": {
+                "ids": [
+                  21
+                ],
+                "tokens": [
+                  "6"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  21
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "6"
+                ]
+              }
+            },
+            "7": {
+              "standalone": {
+                "ids": [
+                  22
+                ],
+                "tokens": [
+                  "7"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  22
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "7"
+                ]
+              }
+            },
+            "8": {
+              "standalone": {
+                "ids": [
+                  23
+                ],
+                "tokens": [
+                  "8"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  23
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "8"
+                ]
+              }
+            },
+            "9": {
+              "standalone": {
+                "ids": [
+                  24
+                ],
+                "tokens": [
+                  "9"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  24
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "9"
+                ]
+              }
+            },
+            "A": {
+              "standalone": {
+                "ids": [
+                  32
+                ],
+                "tokens": [
+                  "A"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  32
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "A"
+                ]
+              }
+            },
+            "B": {
+              "standalone": {
+                "ids": [
+                  33
+                ],
+                "tokens": [
+                  "B"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  33
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "B"
+                ]
+              }
+            },
+            "C": {
+              "standalone": {
+                "ids": [
+                  34
+                ],
+                "tokens": [
+                  "C"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  34
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "C"
+                ]
+              }
+            },
+            "D": {
+              "standalone": {
+                "ids": [
+                  35
+                ],
+                "tokens": [
+                  "D"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  35
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "D"
+                ]
+              }
+            },
+            "E": {
+              "standalone": {
+                "ids": [
+                  36
+                ],
+                "tokens": [
+                  "E"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  36
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "E"
+                ]
+              }
+            },
+            "F": {
+              "standalone": {
+                "ids": [
+                  37
+                ],
+                "tokens": [
+                  "F"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  37
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "F"
+                ]
+              }
+            },
+            "G": {
+              "standalone": {
+                "ids": [
+                  38
+                ],
+                "tokens": [
+                  "G"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  38
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "G"
+                ]
+              }
+            },
+            "H": {
+              "standalone": {
+                "ids": [
+                  39
+                ],
+                "tokens": [
+                  "H"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  39
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "H"
+                ]
+              }
+            },
+            "I": {
+              "standalone": {
+                "ids": [
+                  40
+                ],
+                "tokens": [
+                  "I"
+                ]
+              },
+              "with_prefix": {
+                "ids": [
+                  97632,
+                  4960,
+                  40
+                ],
+                "tokens": [
+                  "çŃĶæ¡Ī",
+                  "ï¼ļ",
+                  "I"
+                ]
+              }
+            }
+          },
+          "default_thinking": true,
+          "default_effort": "high",
+          "method": "CPU tokenizers.Tokenizer.from_file, add_special_tokens=False; CUDA_VISIBLE_DEVICES empty",
+          "thinking_evidence": "Template defaults high, server --think default=1, no --think or --reasoning-effort process override. Generic Jinja render lacks generation extension."
+        }
+      },
+      "evidence": {
+        "initial": {
+          "success": false,
+          "stdout": "Tue Dec 22 11:44:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.196.07             Driver Version: 580.196.07     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3090        Off |   00000000:69:00.0 Off |                  N/A |\n| 30%   32C    P8             23W /  350W |   23360MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 3090        Off |   00000000:B1:00.0 Off |                  N/A |\n| 30%   29C    P8             22W /  350W |   23360MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A          977852      C   python3                               23200MiB |\n|    1   N/A  N/A          977852      C   python3                               23200MiB |\n+-----------------------------------------------------------------------------------------+\nindex, uuid, name, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-d64f9bdc-a7c2-5cf9-03cb-59f6bd5d6b6a, NVIDIA GeForce RTX 3090, 24576 MiB, 23360 MiB, 765 MiB, 0 %\n1, GPU-731563f2-39e4-51f8-89a6-a52373521fd5, NVIDIA GeForce RTX 3090, 24576 MiB, 23360 MiB, 765 MiB, 0 %\ngpu_uuid, pid, process_name, used_gpu_memory [MiB]\nGPU-d64f9bdc-a7c2-5cf9-03cb-59f6bd5d6b6a, 977852, python3, 23200 MiB\nGPU-731563f2-39e4-51f8-89a6-a52373521fd5, 977852, python3, 23200 MiB\nFilesystem      Size  Used Avail Use% Mounted on\ntmpfs            13G   11M   13G   1% /run\n/dev/sda4       673G  370G  269G  58% /\ntmpfs            63G     0   63G   0% /dev/shm\ntmpfs           5.0M     0  5.0M   0% /run/lock\n/dev/sda1       1.1G  6.1M  1.1G   1% /boot/efi\n/dev/sda3       196G  164G   23G  88% /home\ntmpfs            13G  4.0K   13G   1% /run/user/1000\ntmpfs            13G  8.0K   13G   1% /run/user/1002\n\n=== services ===\n  52986 qengine+ 14-12:13:05 qengine-auth-pr\n 962406 wzh       3-15:33:36 python3\n 976767 root      3-13:26:40 dockerd\n 977852 root      3-13:26:29 python3\n 977971 root      3-13:26:29 docker-proxy\n 977977 root      3-13:26:29 docker-proxy\n 978348 root      3-13:26:28 python3\n2324281 root        18:28:02 docker-init\n2557050 wzh         14:40:30 python3\n3125295 root      3-21:41:50 docker-start\nState  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                              \nLISTEN 0      512        127.0.0.1:43019      0.0.0.0:*    users:((\"omp\",pid=411649,fd=101))   \nLISTEN 0      4096       127.0.0.1:44273      0.0.0.0:*                                        \nLISTEN 0      10         127.0.0.1:41299      0.0.0.0:*    users:((\"chrome\",pid=3077993,fd=79))\nLISTEN 0      4096       127.0.0.1:35013      0.0.0.0:*                                        \nLISTEN 0      4096     49.52.27.63:2380       0.0.0.0:*                                        \nLISTEN 0      4096     49.52.27.63:2379       0.0.0.0:*                                        \nLISTEN 0      10         127.0.0.1:36011      0.0.0.0:*    users:((\"chrome\",pid=3010520,fd=80))\nLISTEN 0      10         127.0.0.1:39157      0.0.0.0:*    users:((\"chrome\",pid=215652,fd=71)) \nLISTEN 0      4096     49.52.27.63:7946       0.0.0.0:*                                        \nLISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*                                        \nLISTEN 0      10         127.0.0.1:37065      0.0.0.0:*    users:((\"chrome\",pid=215137,fd=74)) \nLISTEN 0      4096     49.52.27.63:4240       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:9964       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:29652      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:29653      0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:443        0.0.0.0:*                                        \nLISTEN 0      128          0.0.0.0:22         0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:80         0.0.0.0:*                                        \nLISTEN 0      4096         0.0.0.0:111        0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:19809      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18080      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:18110      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:17472      0.0.0.0:*                                        \nLISTEN 0      3            0.0.0.0:2623       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:10248      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:10257      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:10259      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9098       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9878       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9879       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9890       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:9393       0.0.0.0:*                                        \nLISTEN 0      3          127.0.0.1:2601       0.0.0.0:*                                        \nLISTEN 0      3          127.0.0.1:2605       0.0.0.0:*                                        \nLISTEN 0      3          127.0.0.1:2616       0.0.0.0:*                                        \nLISTEN 0      3          127.0.0.1:2617       0.0.0.0:*                                        \nLISTEN 0      5            0.0.0.0:17890      0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:2379       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:2381       0.0.0.0:*                                        \nLISTEN 0      4096       127.0.0.1:7572       0.0.0.0:*                                        \nLISTEN 0      5          127.0.0.1:5006       0.0.0.0:*    users:((\"python3\",pid=962406,fd=3)) \nLISTEN 0      4096               *:9100             *:*                                        \nLISTEN 0      4096               *:9141             *:*                                        \nLISTEN 0      4096               *:9140             *:*                                        \nLISTEN 0      4096               *:9120             *:*                                        \nLISTEN 0      4096               *:10250            *:*                                        \nLISTEN 0      4096               *:1053             *:*                                        \nLISTEN 0      128             [::]:22            [::]:*                                        \nLISTEN 0      4096            [::]:111           [::]:*                                        \nLISTEN 0      3               [::]:2623          [::]:*                                        \nLISTEN 0      4096               *:4244             *:*                                        \nLISTEN 0      4096               *:8080             *:*                                        \nLISTEN 0      4096               *:7890             *:*                                        \nLISTEN 0      4096               *:6443             *:*                                        \nLISTEN 0      4096               *:30569            *:*                                        \nLISTEN 0      4096               *:32011            *:*                                        \nLISTEN 0      4096               *:31143            *:*                                        \nLISTEN 0      4096               *:31276            *:*                                        \n\n=== containers ===\nbuildx_buildkit_lw-v3-dev-17953960255472201230 6b59b7df63a8 \nqengine ghcr.io/bpx03/qengine:1.7.4 127.0.0.1:9393->9393/tcp, 127.0.0.1:18080->8080/tcp\n\n=== disks ===\ndrwxrwxr-x 4 wzh wzh 4096 Dec 20 02:07 /home/wzh/.cache/huggingface/hub\ndrwxrwxr-x 2 wzh wzh 4096 Oct 31 17:53 /home/wzh/models\n",
+          "stderr": "Warning: Permanently added '49.52.27.63' (ED25519) to the list of known hosts.\n",
+          "exit_code": 255
+        },
+        "service": {
+          "success": true,
+          "stdout": "[{\"Type\":\"bind\",\"Source\":\"/root/QEngine/models/qwen4-35b-a3b-uncensored-kf4\",\"Destination\":\"/app/models/qwen4-uncensored-kf4\",\"Mode\":\"ro\",\"RW\":false,\"Propagation\":\"rprivate\"},{\"Type\":\"volume\",\"Name\":\"qengine-cache\",\"Source\":\"/var/lib/docker/volumes/qengine-cache/_data\",\"Destination\":\"/root/.cache/qengine\",\"Driver\":\"local\",\"Mode\":\"z\",\"RW\":true,\"Propagation\":\"\"}] {\"8080/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"18080\"}],\"9393/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"9393\"}]}\nPID                 PPID                ELAPSED             COMMAND\n977852              977828              3-13:26:48          python3\n978348              977852              3-13:26:47          python3\n/app\n['opt', 'dev', 'srv', 'lib', 'root', 'var', 'etc', 'run', 'proc', 'home', 'mnt', 'bin', 'usr', 'lib64', 'media', 'tmp', 'sys', 'boot', 'sbin', 'app', '.dockerenv', 'NGC-DL-CONTAINER-LICENSE']\n['models', 'server', 'vectors', 'build_srv', 'build_gptoss', 'build_dsv4', 'build', 'tools', 'data', 'VERSION', 'LICENSE']\n=== 18080 /v1/models ===\n{\"object\":\"list\",\"data\":[{\"id\":\"qwen4-35b-a3b\",\"object\":\"model\",\"owned_by\":\"qengine\",\"input_modalities\":[\"text\"],\"max_model_len\":1048576,\"max_num_seqs\":16,\"max_prompt_tokens\":1048572,\"max_output_tokens\":null,\"kv_pool_tokens\":1613824,\"kv_cache\":\"vram\"}]}\n=== 18080 /openapi.json ===\n{\"openapi\":\"3.1.0\",\"info\":{\"title\":\"FastAPI\",\"version\":\"0.1.0\"},\"paths\":{\"/v1/steering\":{\"get\":{\"summary\":\"Steering\",\"operationId\":\"steering_v1_steering_get\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/health\":{\"get\":{\"summary\":\"Health\",\"operationId\":\"health_health_get\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/v1/models\":{\"get\":{\"summary\":\"Models\",\"operationId\":\"models_v1_models_get\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/props\":{\"get\":{\"summary\":\"Props\",\"operationId\":\"props_props_get\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/v1/chat/completions\":{\"post\":{\"summary\":\"Chat\",\"operationId\":\"chat_v1_chat_completions_post\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/v1/messages/count_tokens\":{\"post\":{\"summary\":\"Count Tokens\",\"operationId\":\"count_tokens_v1_messages_count_tokens_post\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}},\"/v1/messages\":{\"post\":{\"summary\":\"Messages\",\"operationId\":\"messages_v1_messages_post\",\"responses\":{\"200\":{\"description\":\"Successful Response\",\"content\":{\"application/json\":{\"schema\":{}}}}}}}}}\n=== 18080 /metrics ===\n{\"detail\":\"Not Found\"}\n=== 9393 /v1/models ===\nnot found\n=== 9393 /openapi.json ===\nnot found\n=== 9393 /metrics ===\n# HELP qengine_generated_tokens_total tokens generated since start\n# TYPE qengine_generated_tokens_total counter\nqengine_generated_tokens_total 10520364\n# HELP qengine_prompt_tokens_total prompt tokens since start\n# TYPE qengine_prompt_tokens_total counter\nqengine_prompt_tokens_total 675826912\n# HELP qengine_cached_tokens_total prompt tokens served from the cache\n# TYPE qengine_cached_tokens_total counter\nqengine_cached_tokens_total 102678227\n# HELP qengine_prefill_tokens_total prompt tokens computed\n# TYPE qengine_prefill_tokens_total counter\nqengine_prefill_tokens_total 573148685\n# HELP qengine_requests_total requests since start\n# TYPE qengine_requests_total counter\nqengine_requests_total 383512\n# HELP qengine_energy_joules_total GPU energy since start\n# TYPE qengine_energy_joules_total counter\nqengine_energy_joules_total 61258332.8\n# HELP qengine_decode_tokens_per_second decode rate (10 s)\n# TYPE qengine_decode_tokens_per_second gauge\nqengine_decode_tokens_per_second 0.0\n# HELP qengine_active_sequences sequences running\n# TYPE qengine_active_sequences gauge\nqengine_active_sequences 0\n# HELP qengine_queued_requests requests waiting\n# TYPE qengine_queued_requests gauge\nqengine_queued_requests 0\n# HELP qengine_kv_pool_tokens KV pool capacity (tokens)\n# TYPE qengine_kv_pool_tokens gauge\nqengine_kv_pool_tokens 1613824\n# HELP qengine_kv_used_tokens tokens held in the KV pool\n# TYPE qengine_kv_used_tokens gauge\nqengine_kv_used_tokens 48537\nqengine_gpu_memory_used_bytes{gpu=\"0\"} 24967643136\nqengine_gpu_power_watts{gpu=\"0\"} 23.089\nqengine_gpu_temperature_celsius{gpu=\"0\"} 32\nqengine_gpu_utilization_percent{gpu=\"0\"} 0\nqengine_gpu_memory_used_bytes{gpu=\"1\"} 24967643136\nqengine_gpu_power_watts{gpu=\"1\"} 22.363\nqengine_gpu_temperature_celsius{gpu=\"1\"} 29\nqengine_gpu_utilization_percent{gpu=\"1\"} 0\n\n[stats] prompt eval time =     745.57 ms /  4238 tokens (    0.18 ms per token,  5684.27 tokens per second)\n[stats]        eval time =    1466.93 ms /   108 tokens (   13.58 ms per token,    73.62 tokens per second)\n[chat] slot 4 prompt 736 (cached 0, prefill 5408 tok/s) | gen 132 @ 61.5 tok/s | stop\n[stats] SpecDecoding metrics: Mean acceptance length: 1.96, Accepted throughput: 29.81 tokens/s, Drafted throughput: 46.57 tokens/s, Accepted: 64 tokens, Drafted: 100 tokens, Avg Draft acceptance rate: 64.0% (MTP 64/100, lookup 0/0, 67 steps)\n[stats] prompt eval time =     136.10 ms /   736 tokens (    0.18 ms per token,  5407.67 tokens per second)\n[stats]        eval time =    2147.16 ms /   132 tokens (   16.27 ms per token,    61.48 tokens per second)\n[qflash] archive: lost conversation 382957 (4210 tokens, idle 101.5 s, prio 0, 303.1 MB freed, 48.55 GB used): archive full\n[qflash] slot 15 released: conversation 383139, 4404 tokens, idle 5.1 s -> archive (a new conversation needed the slot)\n[chat] slot 3 prompt 4460 (cached 0, prefill 4806 tok/s) | gen 107 @ 76.8 tok/s | stop\n[stats] SpecDecoding metrics: Mean acceptance length: 2.08, Accepted throughput: 39.47 tokens/s, Drafted throughput: 73.19 tokens/s, Accepted: 55 tokens, Drafted: 102 tokens, Avg Draft acceptance rate: 53.9% (MTP 55/102, lookup 0/0, 51 steps)\n[stats] prompt eval time =     928.10 ms /  4460 tokens (    0.21 ms per token,  4805.54 tokens per second)\n[stats]        eval time =    1393.62 ms /   107 tokens (   13.02 ms per token,    76.78 tokens per second)\n[chat] slot 6 prompt 4444 (cached 0, prefill 6310 tok/s) | gen 108 @ 133.9 tok/s | stop\n[stats] SpecDecoding metrics: Mean acceptance length: 2.18, Accepted throughput: 71.90 tokens/s, Drafted throughput: 121.49 tokens/s, Accepted: 58 tokens, Drafted: 98 tokens, Avg Draft acceptance rate: 59.2% (MTP 58/98, lookup 0/0, 49 steps)\n[stats] prompt eval time =     704.31 ms /  4444 tokens (    0.16 ms per token,  6309.73 tokens per second)\n[stats]        eval time =     806.67 ms /   108 tokens (    7.47 ms per token,   133.88 tokens per second)\n[chat] slot 15 prompt 3563 (cached 0, prefill 10498 tok/s) | gen 104 @ 248.7 tok/s | stop\n[stats] SpecDecoding metrics: Mean acceptance length: 2.15, Accepted throughput: 131.50 tokens/s, Drafted throughput: 243.88 tokens/s, Accepted: 55 tokens, Drafted: 102 tokens, Avg Draft acceptance rate: 53.9% (MTP 55/94, lookup 0/8, 48 steps)\n[stats] prompt eval time =     339.38 ms /  3563 tokens (    0.10 ms per token, 10498.50 tokens per second)\n[stats]        eval time =     418.24 ms /   104 tokens (    4.02 ms per token,   248.66 tokens per second)\n/home/wzh/.cache/huggingface/hub/models--bert-base-chinese/snapshots/8f23c25b06e129b6c986331a13d8d025a92cf0ea/tokenizer.json\n",
+          "stderr": "Warning: Permanently added '49.52.27.63' (ED25519) to the list of known hosts.\n",
+          "exit_code": 0
+        },
+        "model_files": {
+          "success": true,
+          "stdout": "total 43G\ndrwxr-xr-x 2 root root 4.0K Dec  7 15:14 .\ndrwxr-xr-x 3 root root 4.0K Dec  7 15:31 ..\n-rw-r--r-- 2 root root    0 Dec  7 14:32 .verified-bpx03\n-rw-r--r-- 2 root root 2.8G Dec  7 12:16 base.safetensors\n-rw-r--r-- 2 root root  12K Dec  7 11:58 chat_template.jinja\n-rw-r--r-- 2 root root 7.6K Dec  7 11:57 config.json\n-rw-r--r-- 1 root root  411 Dec  7 15:14 conversion.json\n-rw-r--r-- 2 root root  40K Dec  7 11:58 expert_prior.bin\n-rw-r--r-- 2 root root 397M Dec  7 12:02 experts-00.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:00 experts-01.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:01 experts-02.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:02 experts-03.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:03 experts-04.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:04 experts-05.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:04 experts-06.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:05 experts-07.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:48 experts-08.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:49 experts-09.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:50 experts-10.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:51 experts-11.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:52 experts-12.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:53 experts-13.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:54 experts-14.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:55 experts-15.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:56 experts-16.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:57 experts-17.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:58 experts-18.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 14:59 experts-19.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:00 experts-20.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:01 experts-21.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:02 experts-22.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:03 experts-23.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:05 experts-24.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:06 experts-25.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:07 experts-26.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:08 experts-27.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:09 experts-28.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:10 experts-29.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:11 experts-30.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:12 experts-31.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:13 experts-32.safetensors\n-rw-r--r-- 1 root root 397M Dec  7 15:14 experts-33.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:29 experts-34.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:33 experts-35.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:31 experts-36.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:31 experts-37.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:34 experts-38.safetensors\n-rw-r--r-- 2 root root 397M Dec  7 12:35 experts-39.safetensors\n-rw-r--r-- 2 root root  201 Dec  7 12:31 generation_config.json\n-rw-r--r-- 2 root root  88M Dec  7 12:32 layer-00.safetensors\n-rw-r--r-- 2 root root 128M Dec  7 12:33 layer-01.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:34 layer-02.safetensors\n-rw-r--r-- 2 root root  78M Dec  7 12:34 layer-03.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:34 layer-04.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:35 layer-05.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:35 layer-06.safetensors\n-rw-r--r-- 2 root root  78M Dec  7 12:35 layer-07.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:47 layer-08.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:48 layer-09.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:49 layer-10.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 14:50 layer-11.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:51 layer-12.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:52 layer-13.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:53 layer-14.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 14:54 layer-15.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:55 layer-16.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:56 layer-17.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:57 layer-18.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 14:58 layer-19.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 14:59 layer-20.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:00 layer-21.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:01 layer-22.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 15:02 layer-23.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:03 layer-24.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:05 layer-25.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:06 layer-26.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 15:07 layer-27.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:08 layer-28.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:09 layer-29.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:10 layer-30.safetensors\n-rw-r--r-- 1 root root  78M Dec  7 15:11 layer-31.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:12 layer-32.safetensors\n-rw-r--r-- 1 root root  88M Dec  7 15:13 layer-33.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:43 layer-34.safetensors\n-rw-r--r-- 2 root root  78M Dec  7 12:42 layer-35.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:43 layer-36.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:43 layer-37.safetensors\n-rw-r--r-- 2 root root  88M Dec  7 12:44 layer-38.safetensors\n-rw-r--r-- 2 root root  78M Dec  7 12:44 layer-39.safetensors\n-rw-r--r-- 2 root root 176K Dec  7 12:43 model.safetensors.index.json\n-rw-r--r-- 2 root root 443M Dec  7 12:50 mtp-int4.safetensors\n-rw-r--r-- 2 root root 1.6G Dec  7 13:01 mtp.safetensors\n-rw-r--r-- 3 root root  20G Dec  7 14:26 ngram_int8.safetensors\n-rw-r--r-- 2 root root  476 Dec  7 12:44 preprocessor_config.json\n-rw-r--r-- 2 root root  132 Dec  7 12:44 processor_config.json\n-rw-r--r-- 2 root root 970K Dec  7 12:44 token_rank.bin\n-rw-r--r-- 2 root root  13M Dec  7 12:44 tokenizer.json\n-rw-r--r-- 2 root root 7.2K Dec  7 12:44 tokenizer_config.json\ntotal 968K\ndrwxr-xr-x 1 root root 4.0K Dec  7 15:31 .\ndrwxr-xr-x 1 root root 4.0K Dec  7 15:31 ..\ndrwxr-xr-x 2 root root 4.0K Dec  7 15:32 __pycache__\n-rw-r--r-- 1 root root  18K Dec  7 01:51 agents.py\n-rw-r--r-- 1 root root 335K Dec  7 01:51 app.py\n-rw-r--r-- 1 root root  17K Dec  7 01:51 assets.py\n-rw-r--r-- 1 root root 8.3K Dec  7 01:51 content_markers.py\n-rw-r--r-- 1 root root  26K Dec  7 01:51 dashboard.html\n-rw-r--r-- 1 root root 8.1K Dec  7 01:51 dflash_fetch.py\n-rw-r--r-- 1 root root  39K Dec  7 01:51 dsv4_app.py\n-rw-r--r-- 1 root root  13K Dec  7 01:51 dsv4_chat.py\n-rw-r--r-- 1 root root  56K Dec  7 01:51 dsv4_engine.py\n-rw-r--r-- 1 root root 5.5K Dec  7 01:51 dsv4_gguf.py\n-rw-r--r-- 1 root root  18K Dec  7 01:51 dsv4_stats.py\n-rw-r--r-- 1 root root  43K Dec  7 01:51 engine.py\n-rw-r--r-- 1 root root 3.9K Dec  7 01:51 engine_stats.py\n-rw-r--r-- 1 root root  12K Dec  7 01:51 grammar.py\n-rw-r--r-- 1 root root  29K Dec  7 01:51 harmony.py\n-rw-r--r-- 1 root root  14K Dec  7 01:51 inkling.py\n-rw-r--r-- 1 root root 6.7K Dec  7 01:51 logtee.py\n-rw-r--r-- 1 root root  16K Dec  7 01:51 loop_guard.py\n-rw-r--r-- 1 root root  17K Dec  7 01:51 lsa_map.py\n-rw-r--r-- 1 root root  18K Dec  7 01:51 metrics.py\n-rw-r--r-- 1 root root  39K Dec  7 01:51 model_profile.py\n-rw-r--r-- 1 root root  16K Dec  7 01:51 qe_capi.h\n-rw-r--r-- 1 root root 2.9K Dec  7 01:51 qe_env.py\n-rwxr-xr-x 1 root root  21K Dec  7 01:51 qetop.py\n-rw-r--r-- 1 root root  31K Dec  7 01:51 replica.py\n-rwxr-xr-x 1 root root 4.4K Dec  7 01:51 run.sh\n-rw-r--r-- 1 root root 7.7K Dec  7 01:51 steering.py\ndrwxr-xr-x 2 root root 4.0K Dec  7 01:51 templates\n-rw-r--r-- 1 root root  34K Dec  7 01:51 think_budget.py\n-rw-r--r-- 1 root root  16K Dec  7 01:51 tool_choice.py\n-rw-r--r-- 1 root root  22K Dec  7 01:51 vision.py\n/app/models/qwen4-uncensored-kf4/model.safetensors.index.json\n/app/models/qwen4-uncensored-kf4/preprocessor_config.json\n/app/models/qwen4-uncensored-kf4/generation_config.json\n/app/models/qwen4-uncensored-kf4/tokenizer.json\n/app/models/qwen4-uncensored-kf4/processor_config.json\n/app/models/qwen4-uncensored-kf4/conversion.json\n/app/models/qwen4-uncensored-kf4/config.json\n/app/models/qwen4-uncensored-kf4/tokenizer_config.json\n/app/server/engine.py:153:    \"logprobs\": (\"qe_logits_capture\", \"qe_logits_read\", \"qe_mask_buffer\", \"qe_spec_io\", \"qe_constrain\", \"qe_constrained\",\n/app/server/engine.py:800:        \"\"\"OpenAI logprobs: the slot decodes constrained with every token allowed (one token per step unless drafts are\n/app/server/engine.py:805:        \"\"\"[q4-logprobs-batch] the captured logprobs slot steps unconstrained in the batched launch (qe_logits_batched; its\n/app/server/engine.py:812:        \"\"\"Row `row` of a batched logprobs slot's last step: (ids, vals, lse) with the merged top candidates (descending)\n/app/server/dsv4_engine.py:373:                     \"grammar\": c.has_logits, \"logprobs\": False, \"vision\": False,\n/app/server/dsv4_engine.py:1026:    enable_thinking (only False turns it off, as the jinja templates test `is false`), reasoning_effort (low / medium /\n/app/server/dsv4_engine.py:1043:            if e in (\"none\", \"off\", \"\"):   # (thinking off is enable_thinking false; the effort line then goes)\n/app/server/dsv4_engine.py:1051:        thinking = kw.get(\"enable_thinking\", True) is not False\n/app/server/dsv4_engine.py:1063:        thinking = kw.get(\"enable_thinking\", True) is not False\n/app/server/think_budget.py:3:The template opens the reply with `<think>\\\\n` (enable_thinking); the model closes it with `\\\\n</think>\\\\n\\\\n` and\n/app/server/think_budget.py:21:default; 0: no thinking at all, i.e. enable_thinking=false):\n/app/server/think_budget.py:33:turns it into enable_thinking=false before rendering (app.template_kwargs), and a thinking-off request has no server\n/app/server/think_budget.py:34:budget (a request's own budget still wins, as with enable_thinking=false).\n/app/server/think_budget.py:53:# tool_choice constraint or logprobs on the reply (those keep the constrained path)\n/app/server/think_budget.py:111:        # off: template efforts that mean thinking off (sent as enable_thinking=false without an effort); refuses: the\n/app/server/think_budget.py:119:            kw.pop(\"reasoning_effort\", None)      # it with enable_thinking=true, the server default)\n/app/server/think_budget.py:120:            kw[\"enable_thinking\"] = False\n/app/server/think_budget.py:160:# the same) and off to enable_thinking=false before rendering\n/app/server/think_budget.py:305:    kwargs; a budget of 0 turns thinking off for the request (kw enable_thinking=false).\"\"\"\n/app/server/think_budget.py:325:            kw[\"enable_thinking\"] = False\n/app/server/think_budget.py:328:    if kw.get(\"enable_thinking\") is False:  # thinking off (request, --think 0): no server budget (review L3)\n/app/server/think_budget.py:459:                    # logprobs: stays constrained for its logits, every token allowed again ([q4-logprobs-batch]: a reply\n/app/server/dsv4_app.py:329:        thinking = kw.get(\"enable_thinking\", True)\n/app/server/model_profile.py:488:            \"logprobs\": engine.has(\"logprobs\"), \"vision\": bool(vision), \"steering\": \"qe_set_steering\" in fns,\n/app/server/model_profile.py:583:    return ((isinstance(ck, dict) and (ck.get(\"enable_thinking\") is False or none(ck.get(\"reasoning_effort\"))))\n/app/server/model_profile.py:585:            or (body.get(\"enable_thinking\") is False\n/app/server/model_profile.py:586:                and (ck if isinstance(ck, dict) else {}).get(\"enable_thinking\") is None)\n/app/server/model_profile.py:597:    (\"logprobs\", Knob(cap=\"logprobs\"), lambda b: b.get(\"logprobs\") is True, \"HTTP 400 (no logits read-back)\"),\n/app/server/inkling.py:66:    think = kw.pop(\"enable_thinking\", True)\n/app/server/harmony.py:575:    Used by ThinkControl (think_budget.py) for the budget count and by the logprobs filter (final body tokens only).\"\"\"\n/app/server/tool_choice.py:20:run ahead, with its drafts), its text the same as through the mask. A `none` reply with logprobs, or on an engine\n/app/server/app.py:360:    \"\"\"Reply text that carries the logprobs entries (attribute lp) of its tokens to the HTTP side.\"\"\"\n/app/server/app.py:370:    \"\"\"OpenAI logprobs entry of token t: raw logits of the target model through log-softmax over the whole vocabulary,\n/app/server/app.py:376:        print(f\"WARNING logprobs: {int(bad.sum())} non-finite logits at token {t}\", flush=True)\n/app/server/app.py:389:    return dict(one(t), top_logprobs=tops)\n/app/server/app.py:393:    \"\"\"[q4-logprobs-batch] logprob_entry from a batched step's device reduction of the same raw logits: the merged top\n/app/server/app.py:407:        print(f\"WARNING logprobs: token {t} not among the step's top candidates: logprob -9999\", flush=True)\n/app/server/app.py:409:    e[\"top_logprobs\"] = [one(int(ids[i]), vals[i]) for i in range(min(top, len(ids)))] if top > 0 else []\n/app/server/app.py:414:    \"\"\"(logprobs, top_logprobs) of a chat request: None without logprobs, else the alternatives per token; a string:\n/app/server/app.py:416:    lp, top = body.get(\"logprobs\"), body.get(\"top_logprobs\")\n/app/server/app.py:418:        return \"logprobs must be a boolean\"\n/app/server/app.py:421:            return f\"top_logprobs must be an integer between 0 and 20, got {top!r}\"\n/app/server/app.py:423:            return \"top_logprobs requires logprobs to be true\"\n/app/server/app.py:517:    \"\"\"The reply starts in reasoning: what the template really rendered (`enable_thinking` null or 0 still opens <think>,\n/app/server/app.py:522:    return kw.get(\"enable_thinking\", True)\n/app/server/app.py:1488:            lambda e: self.tmpl.render([dict(m) for m in probe], None, enable_thinking=True, reasoning_effort=e),\n/app/server/app.py:1668:        turn may be generated with reasoning on (kw[\"enable_thinking\"] is then set True: the caller's parser follows\n/app/server/app.py:1706:                # GLM template: reasoning_effort in (low, high), anything else -> max; no enable_thinking variable: the\n/app/server/app.py:1712:                think = kw.pop(\"enable_thinking\", True)\n/app/server/app.py:1718:                    kw[\"enable_thinking\"] = kw_in[\"enable_thinking\"] = True  # review r17 L8: the caller sees it too\n/app/server/app.py:1721:                    kw[\"enable_thinking\"] = think\n/app/server/app.py:1725:                # effort (the template refuses enable_thinking=false with one); medium -> high, minimal -> low\n/app/server/app.py:1728:                if kw.get(\"enable_thinking\") is False:\n/app/server/app.py:1736:                if kw.pop(\"enable_thinking\", True) is False and kw.get(\"reasoning_effort\") is None:\n/app/server/app.py:1745:                # DeepSeek-V4.1 (dsv4_chat): enable_thinking ends the prompt with <think> or </think>; the loop guard's\n/app/server/app.py:1748:                if guard and guard_think and getattr(self.args, \"loop_guard_think\", 0) > 0 and kw.get(\"enable_thinking\") is False \\\n/app/server/app.py:1753:                    kw[\"enable_thinking\"] = True\n/app/server/app.py:1757:                if guard and guard_think and getattr(self.args, \"loop_guard_think\", 0) > 0 and kw.get(\"enable_thinking\") is False \\\n/app/server/app.py:1763:                    kw[\"enable_thinking\"] = True\n/app/server/app.py:2221:    def step_logprobs(self, j, active, tr):\n/app/server/app.py:2222:        \"\"\"One step of a logprobs reply, alone (single-sequence path): the engine keeps its raw logits per slot until its\n/app/server/app.py:2245:        \"\"\"A logprobs reply's step, one token at a time: token i reads row i of the step.\"\"\"\n/app/server/app.py:2628:            # no step queued ahead of a prefill chunk, nor next to a logprobs reply's own steps (it would be undone each time);\n/app/server/app.py:2774:                # logprobs replies on the constrained path step alone, the others as usual ([q4-logprobs-batch]: those the\n/app/server/app.py:2781:                            got += self.step_logprobs(j, active, tr)\n/app/server/app.py:2884:# (debug) [q4-logprobs-batch] batched entries vs the full rows: FLASH_LP_CHECK=1 turns on both the engine's full-row copy and\n/app/server/app.py:2915:    lp = None  # OpenAI logprobs: top_logprobs of each token, None: off (no engine or token work at all)\n/app/server/app.py:2916:    lp_row = 0  # logprobs: the row of the token being fed\n/app/server/app.py:2929:        self.lp = p.get(\"logprobs\")\n/app/server/app.py:2930:        self.lp_more = False  # step_logprobs: more tokens of the same step follow the one being fed\n/app/server/app.py:2932:        self.lpb = False  # [q4-logprobs-batch] its logprobs come from batched steps (Job.lpb_switch)\n/app/server/app.py:3025:                # tool_choice none (with logprobs, or no engine ban) / required / named (server/tool_choice.py): a fresh\n/app/server/app.py:3056:        \"\"\"The entry of a reply token that goes to choices[].logprobs.content, else None: OpenAI has no field for reasoning\n/app/server/app.py:3089:        \"\"\"The logprobs entry of emitted token t from row lp_row of the slot's last step: a batched step's device\n/app/server/app.py:3090:        reduction ([q4-logprobs-batch]) or the constrained step's full row.\"\"\"\n/app/server/app.py:3095:                print(f\"WARNING logprobs: no batched row {self.lp_row} for token {t}: no entry\", flush=True)\n/app/server/app.py:3104:                                [abs(a[\"logprob\"] - b[\"logprob\"]) for a, b in zip(ent[\"top_logprobs\"], ref[\"top_logprobs\"])])\n/app/server/app.py:3105:                        same = [a[\"token\"] for a in ent[\"top_logprobs\"]] == [b[\"token\"] for b in ref[\"top_logprobs\"]]\n/app/server/app.py:3114:                print(f\"WARNING logprobs: no row {self.lp_row} for token {t}: no entry\", flush=True)\n/app/server/app.py:3119:        \"\"\"[q4-logprobs-batch] a logprobs reply (no grammar, no forced tokens in flight) leaves the constrained single\n{'transformers': False, 'tokenizers': True, 'jinja2': True}\n",
+          "stderr": "Warning: Permanently added '49.52.27.63' (ED25519) to the list of known hosts.\n",
+          "exit_code": 0
+        },
+        "logprobs_source": "\n{\"model_alias\":\"qwen4-35b-a3b\",\"total_slots\":16,\"default_generation_settings\":{\"n_ctx\":1048576},\"modalities\":{\"vision\":false},\"metrics_port\":9393,\"max_model_len\":1048576,\"max_num_seqs\":16,\"max_prompt_tokens\":1048572,\"max_output_tokens\":null,\"kv_pool_tokens\":1613824,\"kv_cache\":\"vram\"}\ndef logprob_params(body):\n    \"\"\"(logprobs, top_logprobs) of a chat request: None without logprobs, else the alternatives per token; a string:\n    what is wrong with the fields.\"\"\"\n    lp, top = body.get(\"logprobs\"), body.get(\"top_logprobs\")\n    if lp is not None and not isinstance(lp, bool):\n        return \"logprobs must be a boolean\"\n    if top is not None:\n        if isinstance(top, bool) or not isinstance(top, int) or not 0 <= top <= 20:\n            return f\"top_logprobs must be an integer between 0 and 20, got {top!r}\"\n        if top and not lp:\n            return \"top_logprobs requires logprobs to be true\"\n    return (top or 0) if lp else None\n\n\nclass Detok:\n    \"\"\"Incremental detokenization that never emits half of a multi-byte character. marks: {token id:\n    text} for the reply parser's tags (server/content_markers.py): those tokens come out with their `<`\n    replaced by OUT_MARK (same length), so a tag written as plain text is never taken for the token\n3056:        \"\"\"The entry of a reply token that goes to choices[].logprobs.content, else None: OpenAI has no field for reasoning\n4506:        if isinstance(logprobs, str) or (logprobs is not None and not gen.engine.has(\"logprobs\")):\n4507:            msg = logprobs if isinstance(logprobs, str) else \"logprobs: this engine library has no logits read-back\"\n4587:                lp_buf = []  # logprobs entries that wait for a content chunk (the parser may hold text back)\n4595:                            d[\"choices\"][0][\"logprobs\"] = {\"content\": list(lp_buf)}\n4684:        if logprobs is not None and msg[\"content\"]:  # as streamed: the entries join to exactly this text\n4693:            choice[\"logprobs\"] = {\"content\": parts[\"logprobs\"]}\n",
+        "engine": {
+          "success": true,
+          "stdout": "/app/build/libqflash_q35.so\n    \"chunked\": (\"qe_start_begin\", \"qe_prefill_more\", \"qe_start_finish\", \"qe_prefill_more_slot\",\n                \"qe_start_finish_slot\", \"qe_num_prefills\", \"qe_prefill_pos\"),\n    \"batch\": (\"qe_step_batch\", \"qe_resume\", \"qe_set_concurrent\"),\n    \"cache\": (\"qe_probe_cached\", \"qe_set_prio\", \"qe_num_pinned\", \"qe_last_copied\", \"qe_last_from_archive\"),\n    \"archive\": (\"qe_archive_more\", \"qe_persist\", \"qe_num_archives\", \"qe_num_disk_archives\"),\n    \"monitor\": (\"qe_slot_info\", \"qe_archive_info\", \"qe_pool_counters\"),\n    \"stops\": (\"qe_watch_stops\", \"qe_set_no_ahead\", \"qe_drafts\", \"qe_trim\"),\n    \"grammar\": (\"qe_mask_buffer\", \"qe_spec_io\", \"qe_constrain\", \"qe_constrained\", \"qe_vocab\"),\n    \"logprobs\": (\"qe_logits_capture\", \"qe_logits_read\", \"qe_mask_buffer\", \"qe_spec_io\", \"qe_constrain\", \"qe_constrained\",\n                 \"qe_vocab\"),\n    \"vision\": (\"qe_start_mm\", \"qe_start_begin\"),\n}\nSINGLE = (\"qe_par_info\", \"qe_host_mem_info\", \"qe_graph_info\", \"qe_set_exit_hook\", \"qe_vocab\", \"qe_num_slots\", \"qe_pool_tokens\", \"qe_kv_in_ram\", \"qe_can_admit\", \"qe_pause_for\", \"qe_set_limit\", \"qe_warmup\",\n          \"qe_reset\", \"qe_set_lookahead\", \"qe_ban_tokens\", \"qe_force\", \"qe_cut_after\",\n          \"qe_logits_batched\", \"qe_logits_top\")\n\n/app/server/app.py:4463:    async def health():\n/app/server/engine.py:253:    def has(self, feature):\n1426:        self.think_ids = ThinkIds(self.tok, self.profile.defaults.get(\"think_close\", \"\\n\\n\")\n1741:                # high / xhigh / max or a number in [0, 0.99]); thinking off = none (0); no effort = its default 0.9\n2100:            d = self.think.setdefault(\"budget_from\", {})\n4063:def template_kwargs(body, default_think, default_effort=None, anthropic=False, off=()):\n4069:    enable_thinking (a real bool only; issue #31), else --think.\n4082:    over the server default (--think 0, --reasoning-effort none) unless the request turns it off itself, at the effort\n4088:    if kw.get(\"enable_thinking\") is None:  # [kb-server] a null counts as not sent (server-small N2: it kept the default off)\n4130:    elif en is True:  # on even under --think 0 / --reasoning-effort none (then at the template's own default effort)\n4132:    kw.setdefault(\"enable_thinking\", default_think)\n5194:    ap.add_argument(\"--think\", type=int, default=1, help=\"default enable_thinking\")\n5204:    ap.add_argument(\"--thinking-budget\", default=env_str(\"QE_THINKING_BUDGET\"),\n5325:    ap.add_argument(\"--loop-guard-think\", type=int, default=env_int(\"QE_LOOP_GUARD_THINK\", 2048),\n5388:        ap.error(f\"--thinking-budget / QE_THINKING_BUDGET: {ex}\")\n{\"status\":\"ok\"}\n['--model']\n",
+          "stderr": "Warning: Permanently added '49.52.27.63' (ED25519) to the list of known hosts.\n",
+          "exit_code": 0
+        },
+        "symbol_attempt": {
+          "success": true,
+          "stdout": "            self.refused = {}\n        n = L.qe_num_slots(self.h) if \"qe_num_slots\" in self.fns else 1\n        if n > 1 and not (self.caps[\"chunked\"] and self.caps[\"batch\"]):\n            raise RuntimeError(f\"{self.lib_path}: {n} slots need the chunked-prefill and batch functions\")\n        # KV pool: every slot can grow up to max_t (regions are assigned on demand)\n        self.slots = [self.max_t] * n\n\n    # ------------------------------------------------------------------ capabilities\n    def has(self, feature):\n        \"\"\"Feature group (GROUPS) or single function name available.\"\"\"\n        return self.caps.get(feature, feature in self.fns)\n\n    @contextlib.contextmanager\n    def driver_gate(self):\n        \"\"\"The vision encoder's kernel launches between engine jobs (qe_drv_gate; Flash-Next, 27B): with --vision CUDA module\n        loading is LAZY, and a kernel's first launch (a new image shape) can synchronize the card's context while the\n{\"--host\": \"0.0.0.0\", \"--port\": \"8080\", \"--model\": \"/app/models/qwen4-uncensored-kf4\"}\n",
+          "stderr": "Warning: Permanently added '49.52.27.63' (ED25519) to the list of known hosts.\nsh: 1: nm: not found\n",
+          "exit_code": 0
+        }
+      }
+    },
+    "L40": {
+      "host": "172.23.148.80",
+      "user": "zhw",
+      "port": 22,
+      "actual_proxyjump": "ecnu-n100",
+      "snapshot": "Tue Dec 22 11:44:15 2026       ",
+      "nvidia_smi": "Tue Dec 22 11:44:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA L40                     Off |   00000000:3D:00.0 Off |                    0 |\n| N/A   74C    P0            301W /  300W |   12506MiB /  46068MiB |     93%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA L40                     Off |   00000000:AB:00.0 Off |                  Off |\n| N/A   74C    P0            306W /  300W |   11129MiB /  49140MiB |     95%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A         1168394      G   /usr/lib/xorg/Xorg                        4MiB |\n|    0   N/A  N/A         2871043      C   .venv/bin/python                      12482MiB |\n|    1   N/A  N/A         1146271      C   .venv/bin/python                      11106MiB |\n|    1   N/A  N/A         1168394      G   /usr/lib/xorg/Xorg                        4MiB |\n+-----------------------------------------------------------------------------------------+",
+      "gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-7680f438-f96d-00f7-766d-b0787597d204",
+          "name": "NVIDIA L40",
+          "total_mib": 46068,
+          "used_mib": 12506,
+          "free_mib": 32952,
+          "utilization_pct": 92
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-7ea835ed-bf5d-b1d1-ec4d-04d44effb0a2",
+          "name": "NVIDIA L40",
+          "total_mib": 49140,
+          "used_mib": 11129,
+          "free_mib": 37384,
+          "utilization_pct": 95
+        }
+      ],
+      "compute_processes": [
+        "GPU-7680f438-f96d-00f7-766d-b0787597d204, 2871043, .venv/bin/python, 12482 MiB",
+        "GPU-7ea835ed-bf5d-b1d1-ec4d-04d44effb0a2, 1146271, .venv/bin/python, 11106 MiB"
+      ],
+      "df_h": "Filesystem      Size  Used Avail Use% Mounted on\ntmpfs            26G   22M   26G   1% /run\n/dev/sda2       1.8T  1.6T   89G  95% /\ntmpfs           126G  3.0M  126G   1% /dev/shm\ntmpfs           5.0M     0  5.0M   0% /run/lock\nefivarfs        268K  112K  152K  43% /sys/firmware/efi/efivars\n/dev/sda1       511M  6.1M  505M   2% /boot/efi\n/dev/sdb        7.3T  6.2T  761G  90% /sata\ntmpfs            26G   64K   26G   1% /run/user/1002\ntmpfs            26G   64K   26G   1% /run/user/1001\ntmpfs            26G  120K   26G   1% /run/user/1006\ntmpfs            26G   15M   26G   1% /run/user/1013\ntmpfs            26G   20M   26G   1% /run/user/1014\ntmpfs            26G  364K   26G   1% /run/user/1016\ntmpfs            26G   64K   26G   1% /run/user/1005\ntmpfs            26G   68K   26G   1% /run/user/1007\ntmpfs            26G   64K   26G   1% /run/user/1015\ntmpfs            26G   84K   26G   1% /run/user/128\ntmpfs            26G   68K   26G   1% /run/user/1003\ntmpfs            26G   64K   26G   1% /run/user/1017\ntmpfs            26G   68K   26G   1% /run/user/1018",
+      "assignment4": {
+        "status": "running_on_both_gpus",
+        "directory": "/sata/public/zhw/lmfs-a4-v4",
+        "gpu_jobs": [
+          {
+            "gpu": 0,
+            "pid": 2871043,
+            "elapsed": "1-04:15:25",
+            "log": "fulldrop.log"
+          },
+          {
+            "gpu": 1,
+            "pid": 1146271,
+            "elapsed": "21:54",
+            "log": "train-pair100.log"
+          }
+        ],
+        "log_tails": "=== fulldrop.log ===\n2026-12-22 11:44:02.288055589 +0800 75557\n1852 1931 19913 354893 100951.22 351 1431\n1853 0570 18622 333657 101002.53 351 1431\n1854 1180 18974 350330 101055.77 351 1431\n1855 1513 19431 366246 101109.49 351 1431\n1856 1186 19214 349470 101162.2 351 1431\n1857 1723 18651 349882 101214.78 351 1431\n1858 1492 18999 355934 101266.89 351 1431\n1859 1499 19158 360591 101319.72 351 1431\n1860 1901 18842 350720 101372.39 351 1431\n1861 1626 18943 351005 101424.32 351 1431\n1862 0961 20293 354489 101479.77 351 1431\n1863 1081 18847 349449 101533.63 351 1431\n1864 1264 19779 360069 101587.74 351 1431\n1865 1207 18871 347649 101639.59 351 1431\n1866 0583 18572 339598 101690.71 351 1431\n=== train-pair100.log ===\n2026-12-22 11:42:30.108875970 +0800 588\npairs 50946 3514\n\nLoading weights:   0%|          | 0/134 [00:00<?, ?it/s]\nLoading weights: 100%|██████████| 134/134 [00:00<00:00, 23165.31it/s]\n[transformers] \u001b[1mModernBertModel LOAD REPORT\u001b[0m from: model\nKey               | Status     |  | \n------------------+------------+--+-\nhead.dense.weight | UNEXPECTED |  | \nhead.norm.weight  | UNEXPECTED |  | \ndecoder.bias      | UNEXPECTED |  | \n\nNotes:\n- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n0 True 0.2322452270805426\n0 False 0.23972110997618465\n=== pack39.log ===\n2026-12-22 11:44:34.206094413 +0800 41052\n1931 5524 4952 559964\n0570 5278 4747 531372\n1180 5466 4923 552108\n1513 5406 4893 585746\n1186 5359 4856 559816\n1723 5417 4874 559759\n1492 5376 4862 567098\n1499 5418 4916 565164\n1901 5386 4855 556296\n1626 5439 4900 580522\n0961 5554 5013 558688\n1081 5317 4808 550003\n1264 5538 5004 576540\n1207 5393 4885 567515\n0583 5239 4771 554414\n=== earlypack.log ===\n2026-12-21 04:47:10.866495511 +0800 3168\n1125 5431 4767 354926\n1660 5354 4704 362036\n1879 5236 4593 347095\n1139 5407 4751 388636\n1894 5487 4821 365404\n1926 5417 4758 355606\n1412 5473 4827 371859\n0582 5502 4752 387300\n0602 5529 4838 365116\n1313 5488 4776 379503\n0054 5575 4848 382004\n1458 5296 4595 341279\n1027 5573 4847 405739\n1958 5542 4832 363546\n0241 5547 4815 387574\n=== stage10.log ===\n2026-12-21 23:33:49.504751675 +0800 0\n=== stage11.log ===\n2026-12-22 05:58:39.679141335 +0800 0\n=== stage12.log ===\n2026-12-22 05:58:40.333137591 +0800 0\n"
+      },
+      "evidence": {
+        "initial": {
+          "success": true,
+          "stdout": "Tue Dec 22 11:44:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA L40                     Off |   00000000:3D:00.0 Off |                    0 |\n| N/A   74C    P0            301W /  300W |   12506MiB /  46068MiB |     93%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA L40                     Off |   00000000:AB:00.0 Off |                  Off |\n| N/A   74C    P0            306W /  300W |   11129MiB /  49140MiB |     95%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A         1168394      G   /usr/lib/xorg/Xorg                        4MiB |\n|    0   N/A  N/A         2871043      C   .venv/bin/python                      12482MiB |\n|    1   N/A  N/A         1146271      C   .venv/bin/python                      11106MiB |\n|    1   N/A  N/A         1168394      G   /usr/lib/xorg/Xorg                        4MiB |\n+-----------------------------------------------------------------------------------------+\nindex, uuid, name, memory.total [MiB], memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-7680f438-f96d-00f7-766d-b0787597d204, NVIDIA L40, 46068 MiB, 12506 MiB, 32952 MiB, 92 %\n1, GPU-7ea835ed-bf5d-b1d1-ec4d-04d44effb0a2, NVIDIA L40, 49140 MiB, 11129 MiB, 37384 MiB, 95 %\ngpu_uuid, pid, process_name, used_gpu_memory [MiB]\nGPU-7680f438-f96d-00f7-766d-b0787597d204, 2871043, .venv/bin/python, 12482 MiB\nGPU-7ea835ed-bf5d-b1d1-ec4d-04d44effb0a2, 1146271, .venv/bin/python, 11106 MiB\nFilesystem      Size  Used Avail Use% Mounted on\ntmpfs            26G   22M   26G   1% /run\n/dev/sda2       1.8T  1.6T   89G  95% /\ntmpfs           126G  3.0M  126G   1% /dev/shm\ntmpfs           5.0M     0  5.0M   0% /run/lock\nefivarfs        268K  112K  152K  43% /sys/firmware/efi/efivars\n/dev/sda1       511M  6.1M  505M   2% /boot/efi\n/dev/sdb        7.3T  6.2T  761G  90% /sata\ntmpfs            26G   64K   26G   1% /run/user/1002\ntmpfs            26G   64K   26G   1% /run/user/1001\ntmpfs            26G  120K   26G   1% /run/user/1006\ntmpfs            26G   15M   26G   1% /run/user/1013\ntmpfs            26G   20M   26G   1% /run/user/1014\ntmpfs            26G  364K   26G   1% /run/user/1016\ntmpfs            26G   64K   26G   1% /run/user/1005\ntmpfs            26G   68K   26G   1% /run/user/1007\ntmpfs            26G   64K   26G   1% /run/user/1015\ntmpfs            26G   84K   26G   1% /run/user/128\ntmpfs            26G   68K   26G   1% /run/user/1003\ntmpfs            26G   64K   26G   1% /run/user/1017\ntmpfs            26G   68K   26G   1% /run/user/1018\n\n=== A4 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n 596633       1 zhw      78-10:21:43 Ss   systemd\n 596634  596633 zhw      78-10:21:43 S    (sd-pam)\n 596643  596633 zhw      78-10:21:43 Ssl  pipewire\n 596644  596633 zhw      78-10:21:43 Ssl  pipewire-media-\n 596693  596633 zhw      78-10:21:43 Ss   dbus-daemon\n 596723  596633 zhw      78-10:21:42 Ssl  gvfsd\n 596728  596633 zhw      78-10:21:42 Sl   gvfsd-fuse\n 596764  596633 zhw      78-10:21:41 Ssl  xdg-document-po\n 596767  596633 zhw      78-10:21:41 Ssl  xdg-permission-\n 674896       1 zhw      29-18:30:16 Ss   python\n1146271 3573211 zhw            21:35 RNl  python\n1257189  596633 zhw      63-15:52:21 Ss   snapd-desktop-i\n1265904 2912100 zhw            01:35 SN   sleep\n1266001 3573314 zhw            01:34 SN   sleep\n1274287 1257189 zhw      63-15:22:53 Sl   snapd-desktop-i\n1274358 1274242 zhw            00:00 S    sshd\n1274359 1274358 zhw            00:00 Ss   zsh\n1274367 1274359 zhw            00:00 R    ps\n1274369 1274359 zhw            00:00 S    grep\n1456674 1628687 zhw      11-02:53:37 Zs   codex <defunct>\n1628687       1 zhw      32-20:10:35 Ssl  codex\n2492660  596633 zhw      15-16:36:42 SLl  gnome-keyring-d\n2560889       1 zhw      15-12:26:39 Ss   tmux: server\n2561151 2560889 zhw      15-12:26:38 Ss   zsh\n2608361 2561151 zhw      15-09:37:44 Sl+  omp\n2608531 2608361 zhw      15-09:37:43 Ssl  omp daemon\n2672654 1628687 zhw       4-04:13:53 Ssl  codex\n2786854       1 zhw       1-09:00:23 Sl   python\n2786906 2786854 zhw       1-09:00:23 S    python\n2786907 2786854 zhw       1-09:00:23 S    python\n2786908 2786854 zhw       1-09:00:23 S    python\n2786909 2786854 zhw       1-09:00:23 S    python\n2786910 2786854 zhw       1-09:00:23 S    python\n2786911 2786854 zhw       1-09:00:23 S    python\n2868416       1 zhw       1-04:23:52 S    bash\n2871043 2868416 zhw       1-04:15:06 Rl   python\n2871046 2871043 zhw       1-04:15:04 Sl   python\n2871047 2871043 zhw       1-04:15:04 Sl   python\n2871048 2871043 zhw       1-04:15:04 Sl   python\n2871049 2871043 zhw       1-04:15:04 Sl   python\n2877885       1 zhw       1-03:52:56 SNl  python\n2877888 2877885 zhw       1-03:52:56 SN   python\n2877889 2877885 zhw       1-03:52:56 SN   python\n2877890 2877885 zhw       1-03:52:56 SN   python\n2877891 2877885 zhw       1-03:52:56 SN   python\n2877892 2877885 zhw       1-03:52:56 SN   python\n2877893 2877885 zhw       1-03:52:56 SN   python\n2912100       1 zhw         07:47:37 SN   bash\n3137135  596633 zhw      57-12:01:12 Ssl  at-spi-bus-laun\n3557953  596633 zhw      25-00:22:20 Ssl  mihomo\n3573211       1 zhw         05:45:36 SN   bash\n3573314       1 zhw         05:45:36 SN   bash\n3681408 2608361 zhw      14-10:48:29 Ssl  omp\n4079300       1 zhw      13-21:29:13 S    Xvfb\n4090026 1628687 zhw      20-00:32:18 Zs   codex <defunct>\n\n=== A4 logs ===\n-rw------- 1 zhw zhw 58406 12月 21 19:51 extra.log\n-rw------- 1 zhw zhw 73664 12月 21 07:11 drop.log\n-rw-rw-r-- 1 zhw zhw  3168 12月 21 04:47 earlypack.log\n-rw-rw-r-- 1 zhw zhw  5841 12月 21 04:46 earlydrop.log\n-rw-rw-r-- 1 zhw zhw  4333 12月 21 03:18 earlyrate.log\n-rw-rw-r-- 1 zhw zhw   660 12月 21 02:42 check6000.log\n-rw-rw-r-- 1 zhw zhw     0 12月 21 01:49 config.json.log\n",
+          "stderr": "Warning: Permanently added '172.23.148.80' (ED25519) to the list of known hosts.\n",
+          "exit_code": 0
+        },
+        "process_log_paths": {
+          "success": true,
+          "stdout": "=== PID 2871043 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n2871043 2868416 zhw       1-04:15:25 Rl   python\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/fulldrop.log\n/sata/public/zhw/lmfs-a4-v4/fulldrop.log\n=== PID 1146271 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n1146271 3573211 zhw            21:54 RNl  python\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/train-pair100.log\n/sata/public/zhw/lmfs-a4-v4/train-pair100.log\n=== PID 2786854 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n2786854       1 zhw       1-09:00:42 Sl   python\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/earlypack.log\n/sata/public/zhw/lmfs-a4-v4/earlypack.log\n=== PID 2877885 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n2877885       1 zhw       1-03:53:15 SNl  python\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/pack39.log\n/sata/public/zhw/lmfs-a4-v4/pack39.log\n=== PID 2912100 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n2912100       1 zhw         07:47:56 SN   bash\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/stage10.log\n/sata/public/zhw/lmfs-a4-v4/stage10.log\n=== PID 3573211 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n3573211       1 zhw         05:45:55 SN   bash\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/stage11.log\n/sata/public/zhw/lmfs-a4-v4/stage11.log\n=== PID 3573314 ===\n    PID    PPID USER         ELAPSED STAT COMMAND\n3573314       1 zhw         05:45:55 SN   bash\n/sata/public/zhw/lmfs-a4-v4\n/sata/public/zhw/lmfs-a4-v4/stage12.log\n/sata/public/zhw/lmfs-a4-v4/stage12.log\n1797911074.2060944130 ./pack39.log\n1797911042.2880555890 ./fulldrop.log\n1797910950.1088759700 ./train-pair100.log\n1797909687.3637833620 ./stage9.log\n1797890320.3331375910 ./stage12.log\n1797890319.6791413350 ./stage11.log\n1797882461.5119006200 ./stage8.log\n1797877298.6098577780 ./rate.log\n1797869823.6987685510 ./reverse.log\n1797867229.5047516750 ./stage10.log\n1797861240.8443438850 ./pair.log\n1797853864.7479905440 ./extra.log\n",
+          "stderr": "Warning: Permanently added '172.23.148.80' (ED25519) to the list of known hosts.\n",
+          "exit_code": 0
+        }
+      }
+    }
+  }
+}

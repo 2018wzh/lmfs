@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林里有一条小路，走的人越多它越窄，走的人越少它越宽，是什么？\n只输出最简答案。","target":"独木桥","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间溪水整天哗哗响，却从不觉得口渴，为什么？\n只输出最简答案。","target":"它在唱歌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林子里有一把伞，下雨时没人撑，天晴时人人抢着要，是什么？\n只输出最简答案。","target":"蘑菇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山路上有个人越走越矮，停下来反而变高，为什么？\n只输出最简答案。","target":"他在下坡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林里有一间屋子，没有门也没有窗，里面却住着许多住户，是什么？\n只输出最简答案。","target":"蜂巢","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上种了一棵树，年年长高却从不长叶子，是什么？\n只输出最简答案。","target":"电线杆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间有一面镜子，照得见天照得见树，却照不见人，是什么？\n只输出最简答案。","target":"湖水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山路上有一串脚印，来时是两只，去时变成一只，为什么？\n只输出最简答案。","target":"人背着人走","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林里有个钟，没人敲它却天天响，是什么？\n只输出最简答案。","target":"泉水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上有块石头，太阳晒不热，雨淋不湿，是什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}

@@ -1,0 +1,1 @@
+SSHResult(success=True, stdout='File downloaded: /tmp/mb_adapter_bf16.safetensors.zst -> D:/Workspace/lmfs/lmfs-champ/v8/tmp_mb/mb_adapter_bf16.safetensors.zst', stderr='', exit_code=0)

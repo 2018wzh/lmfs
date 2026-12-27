@@ -1,0 +1,12 @@
+{
+  "lhs": "/sata/public/zhw/lmfs-v6/p0/model_run/checkpoint-epoch-000001",
+  "rhs": "/sata/public/zhw/lmfs-v5/arc_only/checkpoint-epoch-000001",
+  "alpha_right": 0.35,
+  "hashes": [
+    "6a0700b680e2bb6d7978eff0c30fe471e141df3cad4076c41890db230d262dd1",
+    "8514fea3ab7f21f9c124f0486bed7f03780572c152e74f4a4b9d3b8b17629650"
+  ],
+  "combined": "28dea0ddd5ec447303d792261552d8d2415c4e2026ba126f6b419ee8afe6229d",
+  "modules": 200,
+  "max_difference": 3.725290298461914e-09
+}

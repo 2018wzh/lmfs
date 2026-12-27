@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，候车人把行李放，四四方方载衣物，出门在外它帮忙\n只输出最简答案。","target":"箱子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，铁轨尽头等车来，一节一节连成串，载客千里面不改\n只输出最简答案。","target":"火车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，检票口前排队站，小小纸片握手中，凭它能进车厢间\n只输出最简答案。","target":"车票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，抬头望见它高悬，指针走动报时分，误了班次悔当年\n只输出最简答案。","target":"钟表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，站内小店卖热汤，一碗下肚暖心肠，碗筷相伴解饥荒\n只输出最简答案。","target":"面条","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，站前广场有它立，遮风挡雨又遮阳，行人路过歇歇脚\n只输出最简答案。","target":"雨棚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，候车椅上坐一人，低头看它不眨眼，消息万千在掌心\n只输出最简答案。","target":"手机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，瓢泼大雨从天降，人人手中撑起它，五颜六色花开放\n只输出最简答案。","target":"雨伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台编号二百一十一，清洁工人手中拿，竹枝扎成扫尘埃，地面干净靠它擦\n只输出最简答案。","target":"扫帚","meta":{"family":"synthetic"}}

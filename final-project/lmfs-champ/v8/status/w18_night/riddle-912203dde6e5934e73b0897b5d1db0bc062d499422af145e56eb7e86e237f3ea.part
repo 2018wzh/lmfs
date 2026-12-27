@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一二三四五号台上挂幕布，六七八九十号台下看戏，打一日常用物\n只输出最简答案。","target":"五幕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里演了三小时，观众都说好看，打一食物\n只输出最简答案。","target":"面包（饱）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n台上一人唱二人转，台下十人鼓掌，打一数字\n只输出最简答案。","target":"12","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口挂灯笼，照亮全场观众，打一电器\n只输出最简答案。","target":"台灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员出场前先照镜子，打一日常动作\n只输出最简答案。","target":"化妆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n观众席上有人打瞌睡，演员一开口他就醒，打一物\n只输出最简答案。","target":"闹钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里最安静的时候，打一成语\n只输出最简答案。","target":"鸦雀无声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n舞台幕布拉开又合上，打一标点符号\n只输出最简答案。","target":"括号","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员在台上走一圈回到原地，打一日常现象\n只输出最简答案。","target":"绕圈","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场散场后满地瓜子壳，打一清洁工具\n只输出最简答案。","target":"扫帚","meta":{"family":"synthetic"}}

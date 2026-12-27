@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间里转个不停，皮带牵着它干活，一停一开都有节奏，猜一工厂设备。\n只输出最简答案。","target":"电机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁架子上下两层，齿轮咬住它转，一松一紧夹住料，猜一夹具。\n只输出最简答案。","target":"台钳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一块铁板四角平，上面画满细线格，工人照着它下料，猜一工具。\n只输出最简答案。","target":"样板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆盘边上带细齿，一转动就切开料，火花四溅声音响，猜一工具。\n只输出最简答案。","target":"锯片","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n细长铁杆一头尖，量长度时贴着边，刻着密密麻麻线，猜一量具。\n只输出最简答案。","target":"钢尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n戴着它看火花飞，眼前透明挡飞屑，护住双眼不受伤，猜一劳保用品。\n只输出最简答案。","target":"护目镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n手上套着它干活，油污铁屑挡在外，五根指头各分开，猜一劳保用品。\n只输出最简答案。","target":"手套","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方正正装零件，一层一层码整齐，叉车一来就搬走，猜一工厂用具。\n只输出最简答案。","target":"托盘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁皮围成一圈墙，里面装着润滑油，机器转它跟着转，猜一零件。\n只输出最简答案。","target":"轴承","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n墙上挂着一块牌，红绿黄灯排成行，机器出事它就亮，猜一工厂设施。\n只输出最简答案。","target":"指示灯","meta":{"family":"synthetic"}}

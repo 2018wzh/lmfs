@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场上，小明跑得最快，却总是最后一个到终点，为什么？\n只输出最简答案。","target":"他在倒着跑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n教室里有一盏灯，白天晚上都亮着，却没人觉得浪费，为什么？\n只输出最简答案。","target":"那是画在墙上的灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上课铃响了，全班同学都站起来，老师却没有批评他们，为什么？\n只输出最简答案。","target":"那是音乐课要起立唱歌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小红把作业本撕成两半，老师反而表扬了她，为什么？\n只输出最简答案。","target":"那是草稿本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n学校食堂的馒头越吃越多，这是怎么回事？\n只输出最简答案。","target":"几个人合吃一个，越分越多","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小刚在操场上跳绳，跳了一百下却一下也没离开地面，为什么？\n只输出最简答案。","target":"他跳的是长绳，他在甩绳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上学路上小明看见一只钟，钟上指着十二点，可那时是早上八点，为什么？\n只输出最简答案。","target":"那是一只坏了停针的钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场上的旗杆没有风也会动，为什么？\n只输出最简答案。","target":"有人在拉升旗的绳子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n黑板上写了一个字，谁擦都擦不掉，为什么？\n只输出最简答案。","target":"那是水写的，干了自己消失","meta":{"family":"synthetic"}}

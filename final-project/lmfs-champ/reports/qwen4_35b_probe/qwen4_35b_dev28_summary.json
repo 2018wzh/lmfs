@@ -1,0 +1,404 @@
+{
+  "model": "qwen4-35b-a3b",
+  "endpoint": "http://127.0.0.1:18080/v1/chat/completions",
+  "host": "RTX3090x2-via-n100",
+  "split": "dev",
+  "calib_requests": 0,
+  "locked_holdout_requests": 0,
+  "total_cards_evaluated": 224,
+  "concurrency": 4,
+  "thinking_mode": "default_on",
+  "max_tokens_by_kind": {
+    "poem": 1024,
+    "riddle": 1024,
+    "code": 2048,
+    "arc": 3072
+  },
+  "grader": "local Windows eval_dev.py exact grade() + SandboxPool(4)",
+  "by_kind": {
+    "arc": {
+      "count": 56,
+      "strict_correct": 22,
+      "strict_acc": 0.3929,
+      "clean_correct": 28,
+      "clean_acc": 0.5,
+      "strict_review": 0,
+      "clean_review": 0,
+      "strict_points": 7.8571,
+      "clean_points": 10.0,
+      "points_max": 20,
+      "p50_ms": 10601.28,
+      "p95_ms": 14921.84,
+      "avg_completion_tokens": 1891.5,
+      "avg_reasoning_tokens": 1713.2,
+      "length_truncated": 4,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 3,
+      "sample_failures": [
+        {
+          "id": "bank-06-02",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 2757,
+          "preview": "[[6,8,8,1,2],[6,2,8,1,1],[9,7,6,1,7],[7,3,3,3,6]]"
+        },
+        {
+          "id": "bank-11-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 2769,
+          "preview": "[[3,3,0,6,1,4],[0,3,0,6,6,4],[2,0,6,1,0,0],[2,2,1,1,3,3]]"
+        },
+        {
+          "id": "bank-12-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 251,
+          "preview": "[[0,0,9,0,0,0],[9,9,9,9,9,9],[0,0,9,0,0,0],[0,0,9,0,0,0],[0,"
+        },
+        {
+          "id": "bank-18-01",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 792,
+          "preview": "[[9,0,9],[0,9,0],[9,0,9]]"
+        },
+        {
+          "id": "bank-20-02",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 3003,
+          "preview": "[[0,6,6,6,6,0,0,0,0,0],[0,6,0,0,6,0,0,0,0,0],[0,6,0,0,0,0,0,"
+        }
+      ]
+    },
+    "poem": {
+      "count": 56,
+      "strict_correct": 37,
+      "strict_acc": 0.6607,
+      "clean_correct": 37,
+      "clean_acc": 0.6607,
+      "strict_review": 0,
+      "clean_review": 0,
+      "strict_points": 13.2143,
+      "clean_points": 13.2143,
+      "points_max": 20,
+      "p50_ms": 1687.89,
+      "p95_ms": 3803.47,
+      "avg_completion_tokens": 391.25,
+      "avg_reasoning_tokens": 320.36,
+      "length_truncated": 1,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-06-06",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 416,
+          "preview": "卷耳\n\n采采卷耳，不盈顷筐。嗟我怀人，寘彼周行。\n\n陟彼崔嵬，我马虺隤。我姑酌彼金罍，维以不永怀。\n\n陟彼高冈，我马玄黄"
+        },
+        {
+          "id": "bank-08-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 310,
+          "preview": "月出皓兮。佼人懰兮。舒懮受兮。劳心慅兮。\n月出照兮。佼人燎兮。舒夭绍兮。劳心惨兮。"
+        },
+        {
+          "id": "bank-20-06",
+          "clean_reason": "mismatch",
+          "finish_reason": "length",
+          "tokens": 1024,
+          "preview": "**《陈风·衡门》**\n\n衡门之下，可以栖迟。泌之洋洋，可以乐饥。\n岂其食鱼，必河之鲂？岂其取妻，必齐之姜？\n岂其食鱼，"
+        },
+        {
+          "id": "bank-22-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 330,
+          "preview": "葛之覃兮，施于中谷，维叶莫莫。是刈是濩，为絺为绤，服之无斁。\n言告师氏，言告言归。薄污我私，薄澣我衣。害澣害否？归宁父母"
+        },
+        {
+          "id": "bank-23-05",
+          "clean_reason": "mismatch",
+          "finish_reason": "stop",
+          "tokens": 590,
+          "preview": "候人\n\n彼候人兮，何戈与祋。彼其之子，三百赤芾。\n\n维鹈在梁，不濡其翼。彼其之子，不称其服。\n\n维鹈在梁，不濡其咮。彼其"
+        }
+      ]
+    },
+    "riddle": {
+      "count": 56,
+      "strict_correct": 30,
+      "strict_acc": 0.5357,
+      "clean_correct": 30,
+      "clean_acc": 0.5357,
+      "strict_review": 26,
+      "clean_review": 26,
+      "strict_points": 10.7143,
+      "clean_points": 10.7143,
+      "points_max": 20,
+      "p50_ms": 1047.65,
+      "p95_ms": 5046.34,
+      "avg_completion_tokens": 265.12,
+      "avg_reasoning_tokens": 253.95,
+      "length_truncated": 0,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-06-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 254,
+          "preview": "5个角"
+        },
+        {
+          "id": "bank-11-08",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 468,
+          "preview": "4个字**（划掉“人”“从”“众”各一个，再加一个“众”：1+2+3+3=9人）"
+        },
+        {
+          "id": "bank-12-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 43,
+          "preview": "公鸡不下蛋——哪边都不滚"
+        },
+        {
+          "id": "bank-12-08",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 60,
+          "preview": "车（象棋里的“车”）"
+        },
+        {
+          "id": "bank-18-07",
+          "clean_reason": "semantic_check",
+          "finish_reason": "stop",
+          "tokens": 951,
+          "preview": "大阪**）"
+        }
+      ]
+    },
+    "code": {
+      "count": 56,
+      "strict_correct": 13,
+      "strict_acc": 0.2321,
+      "clean_correct": 49,
+      "clean_acc": 0.875,
+      "strict_review": 0,
+      "clean_review": 4,
+      "strict_points": 6.9643,
+      "clean_points": 26.25,
+      "points_max": 30,
+      "p50_ms": 1125.64,
+      "p95_ms": 10454.62,
+      "avg_completion_tokens": 399.61,
+      "avg_reasoning_tokens": 282.88,
+      "length_truncated": 2,
+      "errors": 0,
+      "empty_content": 0,
+      "format_errors_clean": 0,
+      "sample_failures": [
+        {
+          "id": "bank-19-12",
+          "clean_reason": "0/3",
+          "finish_reason": "length",
+          "tokens": 2048,
+          "preview": "from collections import deque\n\n\ndef swap_count(s):\n    \"\"\"\n "
+        },
+        {
+          "id": "bank-20-11",
+          "clean_reason": "0/3",
+          "finish_reason": "stop",
+          "tokens": 197,
+          "preview": "def decimal_to_binary(n):\n    \"\"\"Convert a nonnegative integ"
+        },
+        {
+          "id": "bank-20-12",
+          "clean_reason": "0/3",
+          "finish_reason": "length",
+          "tokens": 2048,
+          "preview": "def count_With_Odd_SetBits(n):\n    \"\"\"\n    Count integers in"
+        },
+        {
+          "id": "bank-27-11",
+          "clean_reason": "restricted_operation",
+          "finish_reason": "stop",
+          "tokens": 199,
+          "preview": "import sys\n\n\ndef max_Abs_Diff(arr, n):\n    if arr is None:\n "
+        },
+        {
+          "id": "bank-30-11",
+          "clean_reason": "restricted_operation",
+          "finish_reason": "stop",
+          "tokens": 574,
+          "preview": "import sys\n\n\ndef get_Inv_Count(arr, n):\n    \"\"\"Count pairs i"
+        }
+      ]
+    }
+  },
+  "strict_total_points": 38.75,
+  "clean_total_points": 60.1786,
+  "points_max": 90,
+  "math": "N/A (text-only model)",
+  "picture": "N/A (text-only model)",
+  "cast": "N/A (text-only model)",
+  "v3_s080_known_totals": {
+    "poem": "44/56 (15.71/20)",
+    "riddle": "26/56 (9.29/20, review=30)",
+    "code_greedy_eval": "45/56 (24.11/30)",
+    "code_greedy_d3": "46/56 (24.64/30)",
+    "code_codet_k6": "49/56 (26.25/30)",
+    "arc_no_d4": "14/56 (5.00/20)",
+    "arc_shared_4s": "17/56 (6.07/20)"
+  },
+  "overlap_vs_v3_s080": {
+    "arc_vs_v3_s080_fast": {
+      "n": 56,
+      "v3_correct": 7,
+      "qwen4_35b_correct": 28,
+      "both_right": 5,
+      "v3_wrong_35b_right": 23,
+      "v3_right_35b_wrong": 2,
+      "both_wrong": 26,
+      "rescue_ids": [
+        "bank-01-01",
+        "bank-01-02",
+        "bank-03-01",
+        "bank-03-02",
+        "bank-08-01",
+        "bank-08-02",
+        "bank-11-02",
+        "bank-18-02",
+        "bank-19-01",
+        "bank-20-01",
+        "bank-23-02",
+        "bank-24-02",
+        "bank-25-01",
+        "bank-26-01",
+        "bank-30-02",
+        "bank-35-01",
+        "bank-37-01",
+        "bank-37-02",
+        "bank-38-02",
+        "bank-40-01",
+        "bank-43-02",
+        "bank-45-01",
+        "bank-47-01"
+      ],
+      "regression_ids": [
+        "bank-12-01",
+        "bank-32-01"
+      ]
+    },
+    "arc_vs_v3_s080_shared4s": {
+      "n": 56,
+      "v3_correct": 17,
+      "qwen4_35b_correct": 28,
+      "both_right": 14,
+      "v3_wrong_35b_right": 14,
+      "v3_right_35b_wrong": 3,
+      "both_wrong": 25,
+      "rescue_ids": [
+        "bank-03-02",
+        "bank-11-02",
+        "bank-18-02",
+        "bank-19-01",
+        "bank-20-01",
+        "bank-23-02",
+        "bank-24-02",
+        "bank-25-01",
+        "bank-35-01",
+        "bank-38-02",
+        "bank-40-01",
+        "bank-43-02",
+        "bank-45-01",
+        "bank-47-01"
+      ],
+      "regression_ids": [
+        "bank-12-01",
+        "bank-30-01",
+        "bank-32-01"
+      ]
+    },
+    "code_vs_v3_s080_greedy_c0": {
+      "n": 56,
+      "v3_correct": 46,
+      "qwen4_35b_correct": 49,
+      "both_right": 41,
+      "v3_wrong_35b_right": 8,
+      "v3_right_35b_wrong": 5,
+      "both_wrong": 2,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-23-12",
+        "bank-26-11",
+        "bank-32-12",
+        "bank-35-12",
+        "bank-40-12",
+        "bank-45-11",
+        "bank-46-11"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-46-12"
+      ]
+    },
+    "code_vs_v3_s080_codet_k6": {
+      "n": 56,
+      "v3_correct": 49,
+      "qwen4_35b_correct": 49,
+      "both_right": 44,
+      "v3_wrong_35b_right": 5,
+      "v3_right_35b_wrong": 5,
+      "both_wrong": 2,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-32-12",
+        "bank-35-12",
+        "bank-40-12",
+        "bank-45-11"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-46-12"
+      ]
+    },
+    "code_vs_v3_s080_oracle_pass6": {
+      "n": 56,
+      "v3_correct": 53,
+      "qwen4_35b_correct": 49,
+      "both_right": 47,
+      "v3_wrong_35b_right": 2,
+      "v3_right_35b_wrong": 6,
+      "both_wrong": 1,
+      "rescue_ids": [
+        "bank-11-12",
+        "bank-35-12"
+      ],
+      "regression_ids": [
+        "bank-20-11",
+        "bank-20-12",
+        "bank-27-11",
+        "bank-30-11",
+        "bank-42-11",
+        "bank-46-12"
+      ]
+    },
+    "poem_riddle_note": "No local per-card JSONL for W9-V3 s080 poem/riddle (only eval_v3_s080_summary.json totals: poem=44/56, riddle=26/56)."
+  }
+}

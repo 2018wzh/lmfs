@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台衣架挂满行头，猜一生活用品：两根细棍夹住布料，门窗之间常成双。\n只输出最简答案。","target":"夹子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场幕布后藏着一只圆盘，猜一生活用品：白天挂墙看时辰，夜里静坐不出声。\n只输出最简答案。","target":"钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场座椅上落下一片柔软，猜一生活用品：四四方方铺在床，夜里伴人入梦乡。\n只输出最简答案。","target":"被子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场化妆间台面摆着一只小瓶，猜一生活用品：点点清香随身带，夏日驱蚊冬润肤。\n只输出最简答案。","target":"花露水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场观众席下藏着一把长柄，猜一生活用品：晴天收起雨天开，遮风挡雨随身带。\n只输出最简答案。","target":"伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场舞台边放着一只方盒，猜一生活用品：方方正正盛清水，洗衣洗菜离不了。\n只输出最简答案。","target":"盆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口台阶旁立着一根柱子，猜一生活用品：高高低低量长短，裁衣建房都用它。\n只输出最简答案。","target":"尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场侧幕旁挂着一幅布帘，猜一生活用品：挂在窗前挡日光，拉开合上两相宜。\n只输出最简答案。","target":"窗帘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场乐池里躺着一只圆筒，猜一生活用品：圆筒里面装热水，冬天捧手暖洋洋。\n只输出最简答案。","target":"热水袋","meta":{"family":"synthetic"}}

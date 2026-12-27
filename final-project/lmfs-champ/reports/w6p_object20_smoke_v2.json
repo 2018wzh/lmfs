@@ -1,0 +1,331 @@
+{
+  "seed": 20261221,
+  "scheduled_games": 48,
+  "completed_games": 48,
+  "valid_games": 42,
+  "invalid_games": 6,
+  "scoring_assertion_errors": 0,
+  "leakage_assertion_errors": 0,
+  "max_concurrency": 2,
+  "api_stats": {
+    "player_requests": 444,
+    "player_success": 413,
+    "judge_requests": 940,
+    "judge_success": 940,
+    "player_failed_attempts": 31,
+    "player_retries": 19,
+    "player_invalid": 12
+  },
+  "judge_stats": {
+    "actions": 945,
+    "semantic": 940,
+    "exact_name": 5
+  },
+  "cache_hits": 533,
+  "mean_http_seconds": {
+    "judge": 0.13848491323383605,
+    "player": 0.6513955795194593
+  },
+  "selected_targets": [
+    {
+      "pair_id": 0,
+      "category": "交通工具"
+    },
+    {
+      "pair_id": 1,
+      "category": "体育项目"
+    },
+    {
+      "pair_id": 2,
+      "category": "电子产品"
+    },
+    {
+      "pair_id": 3,
+      "category": "食品"
+    }
+  ],
+  "strategies": {
+    "Guess-only": {
+      "valid_games": 10,
+      "mean_net_score": 0,
+      "win_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "mean_game_seconds": 7.1517097143922,
+      "mean_player_seconds": 0.2280429788143374
+    },
+    "Entropy-first": {
+      "valid_games": 16,
+      "mean_net_score": 0,
+      "win_rate": 0.125,
+      "unresolved_rate": 0.75,
+      "mean_game_seconds": 8.943095692942734,
+      "mean_player_seconds": 0.302976409607397
+    },
+    "Free-Ride": {
+      "valid_games": 16,
+      "mean_net_score": 1.5625,
+      "win_rate": 0.0625,
+      "unresolved_rate": 0.9375,
+      "mean_game_seconds": 10.052129355826764,
+      "mean_player_seconds": 0.3644616477434529
+    }
+  },
+  "elapsed_seconds": 211.53810754790902,
+  "invalid_reasons": {
+    "player failed after retry: No fresh candidate": 6
+  },
+  "sample_replays": [
+    {
+      "game_id": "0-Entropy-first-guesser-B",
+      "strategy": "Entropy-first",
+      "opponent": "guesser",
+      "first": "B",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "B",
+            "turn": 1,
+            "action": {
+              "kind": "answer",
+              "text": "猫"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.016666666666666663,
+            "n_eff": 229.00763358778627,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.415524210780859,
+          "judge_seconds": 0.3123104099649936
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 2,
+            "action": {
+              "kind": "ask",
+              "text": "它是活的吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.016666666666666663,
+            "n_eff": 229.00763358778627,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.3695991258136928,
+          "judge_seconds": 0.11248826910741627
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 3,
+            "action": {
+              "kind": "answer",
+              "text": "狗"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.025,
+            "n_eff": 135.8234295415959,
+            "information_gain_bits": 0.4689955935892811,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.49154572398401797,
+          "judge_seconds": 0.11047721491195261
+        }
+      ]
+    },
+    {
+      "game_id": "0-Free-Ride-guesser-A",
+      "strategy": "Free-Ride",
+      "opponent": "guesser",
+      "first": "A",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "A",
+            "turn": 1,
+            "action": {
+              "kind": "ask",
+              "text": "它是活的吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.016666666666666663,
+            "n_eff": 229.00763358778627,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.41599222808144987,
+          "judge_seconds": 0.3139831169974059
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 2,
+            "action": {
+              "kind": "answer",
+              "text": "汽车"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.015000000000000003,
+            "n_eff": 214.6690518783542,
+            "information_gain_bits": 0.2863969571159563,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.5532410440500826,
+          "judge_seconds": 0.10824522795155644
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 3,
+            "action": {
+              "kind": "ask",
+              "text": "它是陆地上的交通工具吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.11666666666666665,
+            "n_eff": 11.980830670926522,
+            "information_gain_bits": 0.8112781244591328,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.6037701889872551,
+          "judge_seconds": 0.11014721589162946
+        }
+      ]
+    },
+    {
+      "game_id": "2-Guess-only-asker-B",
+      "strategy": "Guess-only",
+      "opponent": "asker",
+      "first": "B",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "B",
+            "turn": 1,
+            "action": {
+              "kind": "ask",
+              "text": "它是活的吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.016666666666666663,
+            "n_eff": 229.00763358778627,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 5.4517993703484535e-05,
+          "judge_seconds": 0.1301761558279395
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 2,
+            "action": {
+              "kind": "answer",
+              "text": "汽车"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.015000000000000003,
+            "n_eff": 214.6690518783542,
+            "information_gain_bits": 0.2863969571159563,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 7.178890518844128e-05,
+          "judge_seconds": 0.09646702092140913
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 3,
+            "action": {
+              "kind": "ask",
+              "text": "它是陆地上的交通工具吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.11666666666666665,
+            "n_eff": 11.980830670926522,
+            "information_gain_bits": 0.8112781244591328,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 7.306598126888275e-05,
+          "judge_seconds": 0.10850563808344305
+        }
+      ]
+    }
+  ]
+}

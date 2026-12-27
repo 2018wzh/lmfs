@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n推着它逛超市，装满东西不用提，四个轮子转不停，猜一物\n只输出最简答案。","target":"购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n拎在手里进超市，装完商品拎回家，猜一物\n只输出最简答案。","target":"购物袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市入口横杆拦，推车经过它抬起，猜一物\n只输出最简答案。","target":"闸机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里的小纸片，上面印着价格数，贴在商品显眼处，猜一物\n只输出最简答案。","target":"价签","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市收银台旁立，长长一张卷不停，结账时拉出一段，猜一物\n只输出最简答案。","target":"小票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市冷柜里面藏，低温保存不腐烂，牛奶鱼肉都靠它，猜一物\n只输出最简答案。","target":"冰柜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市门前玻璃门，人来人往自动开，猜一物\n只输出最简答案。","target":"感应门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里称重用的，圆盘上面放商品，指针摆动显示数，猜一物\n只输出最简答案。","target":"秤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市出口处摆放，投币才能推出来，用完归还退押金，猜一物\n只输出最简答案。","target":"购物车锁","meta":{"family":"synthetic"}}

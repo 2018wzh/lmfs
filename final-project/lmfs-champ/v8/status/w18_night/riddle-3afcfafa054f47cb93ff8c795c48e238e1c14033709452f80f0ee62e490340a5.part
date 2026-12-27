@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，熊猫最爱吃竹子，可它咬了一口就喊“不甜”，猜一种水果？\n只输出最简答案。","target":"甘蔗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，猴子拿着放大镜看月亮，猜一种电器？\n只输出最简答案。","target":"微波炉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，长颈鹿脖子太长，进门总要先低头，猜一种交通工具？\n只输出最简答案。","target":"吊车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，大象用鼻子吸水又喷出来，猜一种家用电器？\n只输出最简答案。","target":"加湿器","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，鹦鹉学人说话，越学越像“爸”，猜一种乐器？\n只输出最简答案。","target":"琵琶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，袋鼠蹦蹦跳跳去买菜，猜一种蔬菜？\n只输出最简答案。","target":"代菜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，斑马身上黑白相间，猜一种乐器？\n只输出最简答案。","target":"钢琴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，河马张大了嘴打哈欠，猜一种食品？\n只输出最简答案。","target":"河粉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，企鹅穿着燕尾服站在冰上，猜一种服装？\n只输出最简答案。","target":"礼服","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n165号动物园里，孔雀开屏时尾巴像扇子，猜一种日用品的谐音？\n只输出最简答案。","target":"伞子","meta":{"family":"synthetic"}}

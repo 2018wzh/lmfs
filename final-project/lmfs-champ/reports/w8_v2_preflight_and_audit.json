@@ -1,0 +1,805 @@
+{
+  "job": "W8-V2-Preflight",
+  "dataset_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix",
+  "gpu_touched": false,
+  "dataset_modified": false,
+  "inventory": {
+    "jsonl_files": {
+      "arc.jsonl": {
+        "count": 1100,
+        "sha256": "2354b730616136cc954bd19e6c2febb060a991861742a122a1299259f15469d1"
+      },
+      "cast.jsonl": {
+        "count": 1400,
+        "sha256": "347e752ca6c6dcf696c573247a2455152c26af3d90ea125c835c0869b6eeb20e"
+      },
+      "code.jsonl": {
+        "count": 2200,
+        "sha256": "31f16ee45f947d2220cb51b454684552c54471ae2eb63c7898df8ac7dffcedde"
+      },
+      "math.jsonl": {
+        "count": 1600,
+        "sha256": "c8f4a0976e73147374d5379788683e56427a1d60560593d5929e62557363a5e1"
+      },
+      "object.jsonl": {
+        "count": 300,
+        "sha256": "173b94e855dd859da97e4a2a6f9056e45bc4ff8051ba9af27eaa7715333a7112"
+      },
+      "picture.jsonl": {
+        "count": 650,
+        "sha256": "805b864ad2298c5f38fba16f383bc161c9a4c33795ea3783125b1b28799b6327"
+      },
+      "poem.jsonl": {
+        "count": 300,
+        "sha256": "b497aab31138b4d06b8ab2921739ff82370886a086750742d4c99438114e5c56"
+      },
+      "riddle.jsonl": {
+        "count": 450,
+        "sha256": "11a929f21d6c4175b681e060b4f20713eb3c7f9dd40175f18345af01408b869f"
+      }
+    },
+    "total_rows": 8000,
+    "image_subdir_counts": {
+      "cast": 1250,
+      "math": 1150,
+      "picture": 650,
+      "total_files": 3050
+    },
+    "handover_readme_or_manifest_files": []
+  },
+  "preflight": {
+    "status": "PASS",
+    "processor": "Qwen3VLProcessor",
+    "tokenized": 8000,
+    "image_count": 3650,
+    "decoded_images": 3650,
+    "image_decode_rate": 1.0,
+    "validation_errors": 0,
+    "leakage_errors": 0,
+    "bpe_errors": 0,
+    "processing_errors": 0,
+    "overlong_gt_8192": 0,
+    "max_length": 8192,
+    "token_distributions": {
+      "prompt": {
+        "P50": 173,
+        "P95": 582,
+        "P99": 1500,
+        "MAX": 3316
+      },
+      "visual": {
+        "P50": 0,
+        "P95": 330,
+        "P99": 336,
+        "MAX": 336
+      },
+      "target": {
+        "P50": 35,
+        "P95": 156,
+        "P99": 305,
+        "MAX": 462
+      },
+      "total": {
+        "P50": 179,
+        "P95": 750,
+        "P99": 1728,
+        "MAX": 3778
+      }
+    },
+    "token_definition": "prompt includes visual placeholders; target includes EOS; total = prompt + target",
+    "kind_counts": {
+      "arc": 1100,
+      "cast": 1400,
+      "code": 2200,
+      "math": 1600,
+      "object": 300,
+      "picture": 650,
+      "poem": 300,
+      "riddle": 450
+    },
+    "prefix_counts": {
+      "[GRID]": 500,
+      "[PROGRAM]": 600,
+      "[CAST]": 1250,
+      "[PICK]": 150,
+      "[CODE]": 2200,
+      "[CALC]": 950,
+      "[CHOICE]": 200,
+      "[MATH]": 450,
+      "[GUESS]": 180,
+      "[ASK]": 120,
+      "[PICTURE]": 650,
+      "[POEM]": 300,
+      "[RIDDLE]": 450
+    }
+  },
+  "cross_overlap_v1_clean_vs_v2": {
+    "v1_clean_total": 11851,
+    "v1_clean_unique_image_shas": 5077,
+    "v2_unique_image_shas": 3050,
+    "v2_missing_images": 0,
+    "v2_missing_image_samples": [],
+    "v2_internal_reused_image_sha_count": 600,
+    "v2_internal_reused_image_row_excess": 600,
+    "v2_internal_reused_samples": [
+      {
+        "sha256": "9007da5b0af08e63",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00002",
+          "cast:v2_cast_01025"
+        ]
+      },
+      {
+        "sha256": "fa7c232c73155b27",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00007",
+          "cast:v2_cast_00118"
+        ]
+      },
+      {
+        "sha256": "0864e7ca43e16129",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00009",
+          "cast:v2_cast_00891"
+        ]
+      },
+      {
+        "sha256": "75d9e10dbe28a16e",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00016",
+          "cast:v2_cast_00528"
+        ]
+      },
+      {
+        "sha256": "5853af5f2a3f9d22",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00024",
+          "cast:v2_cast_00380"
+        ]
+      },
+      {
+        "sha256": "4d1e0266b4160a1f",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00034",
+          "cast:v2_cast_00353"
+        ]
+      },
+      {
+        "sha256": "65972ab003db0916",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00045",
+          "cast:v2_cast_00448"
+        ]
+      },
+      {
+        "sha256": "7c9b773cd4f8c80b",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00051",
+          "cast:v2_cast_01359"
+        ]
+      },
+      {
+        "sha256": "34f119c18cce5446",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00052",
+          "cast:v2_cast_00566"
+        ]
+      },
+      {
+        "sha256": "75e7c06fb622f36a",
+        "count": 2,
+        "refs": [
+          "cast:v2_cast_00053",
+          "cast:v2_cast_00900"
+        ]
+      }
+    ],
+    "cross_dup_id_count": 0,
+    "cross_dup_pt_exact_count": 0,
+    "cross_dup_pt_norm_count": 0,
+    "cross_dup_image_sha256_count": 0,
+    "per_task": {
+      "arc": {
+        "v1_clean_count": 1700,
+        "v2_count": 1100,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "cast": {
+        "v1_clean_count": 2600,
+        "v2_count": 1400,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "code": {
+        "v1_clean_count": 774,
+        "v2_count": 2200,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "math": {
+        "v1_clean_count": 1477,
+        "v2_count": 1600,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "object": {
+        "v1_clean_count": 900,
+        "v2_count": 300,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "picture": {
+        "v1_clean_count": 1000,
+        "v2_count": 650,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "poem": {
+        "v1_clean_count": 1800,
+        "v2_count": 300,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      },
+      "riddle": {
+        "v1_clean_count": 1600,
+        "v2_count": 450,
+        "dup_id": 0,
+        "dup_pt_exact": 0,
+        "dup_pt_norm": 0,
+        "dup_image_sha256": 0
+      }
+    },
+    "dup_id_samples": [],
+    "dup_pt_exact_samples": [],
+    "dup_image_sha256_samples": []
+  },
+  "pollution_audit": {
+    "code": {
+      "total_rows": 2200,
+      "prefix_counts": {
+        "[CODE]": 2200
+      },
+      "hits_set_pos_count": 0,
+      "hits_set_pos_fraction": 0.0,
+      "hits_set_pos_fraction_of_code": 0.0,
+      "syntax_errors": 0,
+      "total_ast_parsed": 2200,
+      "unique_ast_skeletons": 2190,
+      "top5_skeleton_share": 0.0045,
+      "top10_skeleton_share": 0.0091,
+      "code_char_len_median": 192.0,
+      "code_char_len_mean": 201.6,
+      "code_line_len_median": 5.0,
+      "top10_skeletons": [
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_diagonal(points):\n    measures = [x + y for x, y in points]\n    return max((sum(measures[i:j]) for i in range(len(measures)) for j in range(i + 1, len(measures) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_row_sums(matrix):\n    series = [sum(v) for v in matrix]\n    return max((sum(series[i:j]) for i in range(len(series)) for j in range(i + 1, len(series) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges(a):\n    return max((sum(a[i:j]) for i in range(len(a)) for j in range(i + 1, len(a) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_column_maxima(matrix):\n    series = [max(v) for v in zip(*matrix)]\n    return max((sum(series[i:j]) for i in range(len(series)) for j in range(i + 1, len(series) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_legs(points):\n    measures = [abs(x - u) + abs(y - v) for (x, y), (u, v) in zip(points, points[1:])]\n    return max((sum(measures[i:j]) for i in range(len(measures)) for j in range(i + 1, len(measures) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_places(n):\n    digits_seq = list(map(int, str(n)))\n    return max((sum(digits_seq[i:j]) for i in range(len(digits_seq)) for j in range(i + 1, len(digits_seq) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_vowel_spots(s):\n    parts = [i for i, c in enumerate(s) if c in 'aeiouAEIOU']\n    return max((sum(parts[i:j]) for i in range(len(parts)) for j in range(i + 1, len(parts) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_chebyshev(points):\n    measures = [max(abs(x), abs(y)) for x, y in points]\n    return max((sum(measures[i:j]) for i in range(len(measures)) for j in range(i + 1, len(measures) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_manhattan(points):\n    measures = [abs(x) + abs(y) for x, y in points]\n    return max((sum(measures[i:j]) for i in range(len(measures)) for j in range(i + 1, len(measures) + 1, 2)), default=None)"
+        },
+        {
+          "count": 2,
+          "fraction": 0.0009,
+          "example": "def parity_ranges_column_variety(matrix):\n    series = [len(set(v)) for v in zip(*matrix)]\n    return max((sum(series[i:j]) for i in range(len(series)) for j in range(i + 1, len(series) + 1, 2)), default=None)"
+        }
+      ]
+    },
+    "math": {
+      "total_rows": 1600,
+      "prefix_counts": {
+        "[CALC]": 950,
+        "[CHOICE]": 200,
+        "[MATH]": 450
+      },
+      "rows_with_image": 1600,
+      "calc_count": 950,
+      "print_int_count": 0,
+      "int_result_count": 0,
+      "round_call_count": 0,
+      "floor_div_count": 0,
+      "blind_trunc_rule_count": 0,
+      "result_assign_count": 950,
+      "result_assign_rate": 1.0,
+      "calc_syntax_errors": 0,
+      "undefined_mean_count": 0,
+      "calc_char_len_median": 240.5,
+      "calc_char_len_mean": 234.0,
+      "calc_tok_approx_median": 41.0
+    },
+    "arc": {
+      "total_rows": 1100,
+      "prefix_counts": {
+        "[GRID]": 500,
+        "[PROGRAM]": 600
+      },
+      "program_count": 600,
+      "def_first_and_second_count": 0,
+      "double_flip_rule_count": 0,
+      "double_flip_heuristic_count": 21,
+      "identity_like_count": 0,
+      "program_syntax_errors": 0,
+      "unique_ast_skeletons": 600,
+      "top10_skeleton_share": 0.0167,
+      "top10_skeletons": [
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    filtered = [[x if x and r.count(x) == max((r.count(v) for v in r if v), default=0) else 0 for x in r] for r in grid]\n    out = [r[:] for r in filtered]\n    for i, r in enumerate(filtered):\n        pos = [j for j, v in enumerate(r) if v]\n        for l, t in zip(pos, pos[1:]):"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    filtered = [r[:] for r in grid]\n    for v in sorted({x for row in grid for x in row if x}):\n        p = [(i, j) for i, r in enumerate(grid) for j, x in enumerate(r) if x == v]\n        ys, xs = zip(*p)\n        for y in range(min(ys), max(ys) + 1):\n            for x in range(m"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    packed = [sorted(r, key=bool) for r in grid]\n    used = [i for i, r in enumerate(packed) if any(r)]\n    return packed[min(used):max(used) + 1] if used else [[0]]"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    filtered = [[sum((bool(v) for row in grid[i:i + 2] for v in row[j:j + 2])) for j in range(w - 1)] for i in range(h - 1)] if h > 1 and w > 1 else grid\n    h = len(filtered)\n    w = len(filtered[0])\n    points = [(i, j) for i, row in enum"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    compressed = [r for i, r in enumerate(grid) if not i or r != grid[i - 1]]\n    used = [j for j, c in enumerate(zip(*compressed)) if any(c)]\n    return [r[used[0]:used[-1] + 1] for r in compressed] if used else [[0]]"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    return [[0] * r.count(0) + list(filter(bool, r)) for r in grid]"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    lookup = {0: 0}\n    return [[lookup.setdefault(v, len(lookup)) for v in r] for r in grid]"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    w = len(grid[0])\n    filtered = [[r[j // 2 if j % 2 == 0 else -1 - j // 2] for j in range(w)] for r in grid]\n    w = len(filtered[0])\n    out = []\n    for row in filtered:\n        q = [j for j, x in enumerate(row) if x]\n        out.append([row[min(q, key=lambda k: abs(k - j)"
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    filtered = [[0] * w for _ in grid]\n    for i, r in enumerate(grid):\n        for j, v in enumerate(r):\n            ns = [grid[i + a][j + b] for a, b in [(0, 1), (0, -1), (1, 0), (-1, 0)] if 0 <= i + a < h and 0 <= j + b < w and grid[i + "
+        },
+        {
+          "count": 1,
+          "fraction": 0.0017,
+          "example": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    out = [[0] * w for _ in grid]\n    for i, row in enumerate(grid):\n        for j, v in enumerate(row):\n            nearby = [grid[y][x] for y, x in ((i - 1, j), (i + 1, j), (i, j - 1), (i, j + 1)) if 0 <= y < h and 0 <= x < w]\n           "
+        }
+      ]
+    },
+    "cast": {
+      "total_rows": 1400,
+      "prefix_counts": {
+        "[CAST]": 1250,
+        "[PICK]": 150
+      },
+      "rows_with_image": 1400,
+      "rows_without_image": 0,
+      "unique_image_paths": 1250,
+      "unique_image_sha256s": 1250,
+      "reused_image_sha256_count": 150,
+      "max_image_reuse_count": 2,
+      "answer_letter_distribution": {
+        "1": 7,
+        "2": 23,
+        "3": 5,
+        "4": 24,
+        "5": 23,
+        "6": 24,
+        "7": 7,
+        "8": 24,
+        "9": 13,
+        "A": 139,
+        "B": 139,
+        "C": 139,
+        "D": 139,
+        "E": 139,
+        "F": 139,
+        "G": 139,
+        "H": 138,
+        "I": 139
+      },
+      "unique_answer_names": 554,
+      "unique_candidate_names": 554,
+      "max_candidate_frequency": 54,
+      "top20_candidate_names": [
+        [
+          "姆克鹰",
+          54
+        ],
+        [
+          "阿萝拉",
+          52
+        ],
+        [
+          "头盖龙",
+          51
+        ],
+        [
+          "斯维因",
+          50
+        ],
+        [
+          "雷吉斯奇鲁",
+          48
+        ],
+        [
+          "帕路奇亚",
+          47
+        ],
+        [
+          "卑尔维斯",
+          46
+        ],
+        [
+          "烈娜塔·戈拉斯克",
+          46
+        ],
+        [
+          "天秤偶",
+          45
+        ],
+        [
+          "德莱厄斯",
+          44
+        ],
+        [
+          "迦娜",
+          44
+        ],
+        [
+          "长毛狗",
+          43
+        ],
+        [
+          "瑟提",
+          42
+        ],
+        [
+          "奥瑞利安·索尔",
+          42
+        ],
+        [
+          "姆克鸟",
+          42
+        ],
+        [
+          "卡兹克",
+          41
+        ],
+        [
+          "高傲雉鸡",
+          41
+        ],
+        [
+          "自爆磁怪",
+          41
+        ],
+        [
+          "蛋蛋",
+          41
+        ],
+        [
+          "克烈",
+          41
+        ]
+      ],
+      "top20_answer_names": [
+        [
+          "雷恩加尔",
+          4
+        ],
+        [
+          "布兰德",
+          4
+        ],
+        [
+          "崔斯特",
+          4
+        ],
+        [
+          "维克兹",
+          4
+        ],
+        [
+          "黑默丁格",
+          4
+        ],
+        [
+          "凯隐",
+          4
+        ],
+        [
+          "波比",
+          4
+        ],
+        [
+          "易",
+          4
+        ],
+        [
+          "卑尔维斯",
+          4
+        ],
+        [
+          "艾克",
+          4
+        ],
+        [
+          "兰博",
+          4
+        ],
+        [
+          "菲奥娜",
+          4
+        ],
+        [
+          "凯南",
+          4
+        ],
+        [
+          "俄洛伊",
+          4
+        ],
+        [
+          "纳尔",
+          4
+        ],
+        [
+          "纳亚菲利",
+          4
+        ],
+        [
+          "霞",
+          4
+        ],
+        [
+          "奎因",
+          4
+        ],
+        [
+          "拉莫斯",
+          4
+        ],
+        [
+          "塔姆",
+          4
+        ]
+      ],
+      "record_key_counts": {
+        "id": 1400,
+        "image": 1400,
+        "kind": 1400,
+        "meta": 1400,
+        "prefix": 1400,
+        "prompt": 1400,
+        "target": 1400
+      },
+      "top_level_audit_metadata_counts": {
+        "character_id": 0,
+        "franchise": 0,
+        "source_image_hash": 0,
+        "visible_tiles": 0,
+        "candidate_order": 0
+      },
+      "nested_meta_audit_metadata_counts": {
+        "character_id": 1400,
+        "franchise": 1400,
+        "source_image_hash": 1400,
+        "visible_tiles": 1400,
+        "candidate_order": 1400
+      }
+    }
+  },
+  "clean_v1_plus_v2_dry_run": {
+    "mode": "dry_run",
+    "summary": {
+      "total_input": 20000,
+      "total_kept": 19851,
+      "total_dropped": 149,
+      "v2_kept_added": 8000,
+      "dropped_rule_counts": {
+        "code_hits_set_pos_template": 126,
+        "math_blind_int_truncation": 23
+      },
+      "validation_error_count": 0,
+      "leakage_error_count": 0,
+      "images_copied": 0
+    },
+    "tasks": {
+      "arc": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 2800,
+        "v1_input": 1700,
+        "v1_kept": 1700,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 1100,
+        "v2_kept": 1100,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "cast": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 4000,
+        "v1_input": 2600,
+        "v1_kept": 2600,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 1400,
+        "v2_kept": 1400,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "code": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 2974,
+        "v1_input": 900,
+        "v1_kept": 774,
+        "v1_dropped": 126,
+        "v1_dropped_rule_counts": {
+          "code_hits_set_pos_template": 126
+        },
+        "v2_input": 2200,
+        "v2_kept": 2200,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "math": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 3077,
+        "v1_input": 1500,
+        "v1_kept": 1477,
+        "v1_dropped": 23,
+        "v1_dropped_rule_counts": {
+          "math_blind_int_truncation": 23
+        },
+        "v2_input": 1600,
+        "v2_kept": 1600,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "object": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 1200,
+        "v1_input": 900,
+        "v1_kept": 900,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 300,
+        "v2_kept": 300,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "picture": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 1650,
+        "v1_input": 1000,
+        "v1_kept": 1000,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 650,
+        "v2_kept": 650,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "poem": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 2100,
+        "v1_input": 1800,
+        "v1_kept": 1800,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 300,
+        "v2_kept": 300,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      },
+      "riddle": {
+        "present_in_v1": true,
+        "present_in_v2": true,
+        "kept_total": 2050,
+        "v1_input": 1600,
+        "v1_kept": 1600,
+        "v1_dropped": 0,
+        "v1_dropped_rule_counts": {},
+        "v2_input": 450,
+        "v2_kept": 450,
+        "v2_dropped": 0,
+        "v2_dropped_rule_counts": {},
+        "v2_validation_error_samples": [],
+        "v2_leakage_error_samples": []
+      }
+    }
+  }
+}

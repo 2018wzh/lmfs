@@ -1,0 +1,10 @@
+{
+  "cards": 48,
+  "illegal": 0,
+  "timeouts": 0,
+  "no_buzz": 0,
+  "paid": 0,
+  "health": true,
+  "cast_submitted": 6,
+  "proxy_cast_correct": 6
+}

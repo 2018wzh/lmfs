@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/sata/public/zhw/lmfs-v5/eval/eval_dev.py", line 682, in <module>
+    main()
+  File "/sata/public/zhw/lmfs-v5/eval/eval_dev.py", line 678, in main
+    asyncio.run(run(args))
+  File "/home/zhw/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/home/zhw/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/zhw/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/sata/public/zhw/lmfs-v5/eval/eval_dev.py", line 573, in run
+    run_info["cancel_pressure"]=await cancel_pressure(backend)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sata/public/zhw/lmfs-v5/eval/eval_dev.py", line 542, in cancel_pressure
+    raise RuntimeError(f"Cancellation pressure test failed: {row}")
+RuntimeError: Cancellation pressure test failed: {'id': 'a31b4b37d282479f802cb108e9d6e4de', 'cancelled': True, 'generation_token_delta': 0.0, 'running_requests_after': 0.0, 'next_ttft_ms': 35.83237901329994, 'next_elapsed_ms': 121.07064202427864}

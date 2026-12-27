@@ -1,0 +1,33 @@
+{
+  "scope": "Local practice only. Both participants share one deployed student. No prompts or response strings exported.",
+  "trial": "v7finalnoon",
+  "native_enabled": true,
+  "model_selects_from_nine": true,
+  "trace_files": 6,
+  "trace_sha": [
+    "8b7cc4bf094d361c8d6a48abca8b2ca3340313070c69cd341cb969d9e6a344a6",
+    "a602d8bdc51fd48d338ad518424d7f6b611e5a8f80ac5da44adb9a3f5787f4cf",
+    "8f6d3a5493a1090008c41cc1bb989227846c6c44dfb6c4b97ae6101b70732c50",
+    "fdefc14f697498dd26b648b7e2a6bad7a1b1b7191301d653c86deb833b303d4d",
+    "56713b9166519a81001a88e69253e37d7168ab0d407836c02528ad1acf102e4b",
+    "1d5ad933db0f3e9b12c4a46275c5fa13831ba92e9c5a1795d295fb36d143d03e"
+  ],
+  "counters": {
+    "native_requests": 30,
+    "recorded_returns": 30,
+    "segments": 15,
+    "closed": 1,
+    "two_image_closed": 1
+  },
+  "by_kind": {
+    "picture": {
+      "no_unique_close": 12
+    },
+    "math": {
+      "closed": 1,
+      "two_image_closed": 1,
+      "no_unique_close": 2
+    }
+  },
+  "weight": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6"
+}

@@ -1,0 +1,20 @@
+{
+  "rollouts": {
+    "n": 110,
+    "one_correct": 24,
+    "center_correct": 29,
+    "center_stable": 20,
+    "recoverable": 41,
+    "stable_options": 146,
+    "unique_label": 4
+  },
+  "second_view": {
+    "n": 110,
+    "one_correct": 21,
+    "center_correct": 28,
+    "center_stable": 23,
+    "recoverable": 42,
+    "stable_options": 127,
+    "unique_label": 2
+  }
+}

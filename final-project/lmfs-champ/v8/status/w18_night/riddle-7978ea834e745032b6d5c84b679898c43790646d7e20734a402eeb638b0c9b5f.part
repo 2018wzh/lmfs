@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家中有米，米旁有女，女在宝盖下，此字是什么？\n只输出最简答案。","target":"安","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一家四口围坐火边，火上有盖，此字是什么？\n只输出最简答案。","target":"煲","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n门前有水，水上横木，木下有心，此字是什么？\n只输出最简答案。","target":"闷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n屋内有猪，猪卧土上，此字是什么？\n只输出最简答案。","target":"家","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n口在屋顶下，屋顶下有木，此字是什么？\n只输出最简答案。","target":"困","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一人站在门边，门半开，此字是什么？\n只输出最简答案。","target":"闪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n米在皿中蒸，皿下有火，此字是什么？\n只输出最简答案。","target":"温","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n竹子在头顶，头上有刀，此字是什么？\n只输出最简答案。","target":"第","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两棵树并排，中间有日，此字是什么？\n只输出最简答案。","target":"林","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n人在床上睡，床上有木，此字是什么？\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}

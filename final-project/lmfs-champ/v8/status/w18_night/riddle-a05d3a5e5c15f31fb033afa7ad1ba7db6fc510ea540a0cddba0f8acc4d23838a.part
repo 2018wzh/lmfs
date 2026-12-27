@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑步时鞋带突然散了，运动员第一件事不是弯腰而是看表，为什么？\n只输出最简答案。","target":"他在比赛计时","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n篮球场上球员投球总进，裁判却一直摇头，为什么？\n只输出最简答案。","target":"他投的是界外球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跳远沙坑边的尺子自己会跑，运动员追不上，为什么？\n只输出最简答案。","target":"那是影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场广播员喊“各就各位”，看台上的人却全站起来，为什么？\n只输出最简答案。","target":"他们在给别人让座","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n足球守门员手套戴反了也不换，比赛照样进行，为什么？\n只输出最简答案。","target":"他戴的是观众手套","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道上所有人都朝同一个方向跑，只有一个人原地踏步，为什么？\n只输出最简答案。","target":"他在等发令枪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边饮水机的水越喝越多，为什么？\n只输出最简答案。","target":"天在下雨接满了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铅球运动员把球举过头顶却不扔，全场鼓掌，为什么？\n只输出最简答案。","target":"他在领奖台举奖杯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场旗杆的影子中午最短，旗子却没动，为什么？\n只输出最简答案。","target":"太阳升到最高了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n乒乓球台上球拍自己跳起来接球，为什么？\n只输出最简答案。","target":"球落在拍上弹起","meta":{"family":"synthetic"}}

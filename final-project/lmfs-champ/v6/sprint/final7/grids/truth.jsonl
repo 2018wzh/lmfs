@@ -1,0 +1,256 @@
+{"id": "2a817edeb5843d408e595c47", "cells": [[1, 1, 0], [1, 0, 1], [0, 0, 1]], "large": true, "kind": "border", "answer": 14, "group": "z7_grid_border_00"}
+{"id": "6b00470ee6ed8909634cfde4", "cells": [[1, 0, 0], [1, 0, 1], [0, 0, 1]], "large": true, "kind": "border", "answer": 12, "group": "z7_grid_border_00"}
+{"id": "991d2dd7f7071c7bdaacd438", "cells": [[4, 8, 4], [7, 2, 4], [2, 0, 7]], "large": true, "kind": "rows", "answer": 22, "group": "z7_grid_rows_00"}
+{"id": "2cea945f48e4af2297410265", "cells": [[4, 8, 4], [7, 2, 4], [2, 0, 1]], "large": true, "kind": "rows", "answer": 17, "group": "z7_grid_rows_00"}
+{"id": "eb2f77baf30b0c9ee1d4724a", "cells": [[2, 7, 8], [8, 3, 4], [1, 7, 4]], "large": true, "kind": "path", "answer": 25, "group": "z7_grid_path_00"}
+{"id": "1268ec9c5945b2bf96c97a25", "cells": [[2, 4, 8], [8, 3, 4], [1, 7, 4]], "large": true, "kind": "path", "answer": 24, "group": "z7_grid_path_00"}
+{"id": "8a87c92ed76069dce5bce9a1", "cells": [[6, 4, 4], [1, 1, 4], [7, 8, 6]], "large": true, "kind": "surface", "answer": 103, "group": "z7_grid_surface_00"}
+{"id": "5e60ec5bae4f689da186805b", "cells": [[6, 0, 4], [1, 1, 4], [7, 8, 6]], "large": true, "kind": "surface", "answer": 104, "group": "z7_grid_surface_00"}
+{"id": "7bc6d15122ef1979ad7ba230", "cells": [[0, 0, 0, 0], [1, 1, 1, 0], [1, 0, 0, 1]], "large": false, "kind": "border", "answer": 14, "group": "z7_grid_border_01"}
+{"id": "6e852af2f441897c879a9b7e", "cells": [[0, 0, 1, 0], [1, 1, 1, 0], [1, 0, 0, 1]], "large": false, "kind": "border", "answer": 16, "group": "z7_grid_border_01"}
+{"id": "d3c2f362f900a9f94e901792", "cells": [[5, 5, 5, 7], [7, 2, 8, 0], [0, 6, 3, 2]], "large": false, "kind": "rows", "answer": 5, "group": "z7_grid_rows_01"}
+{"id": "4488637c6cee1122f41ad7a6", "cells": [[5, 5, 5, 7], [7, 2, 8, 0], [4, 6, 3, 2]], "large": false, "kind": "rows", "answer": 7, "group": "z7_grid_rows_01"}
+{"id": "4bb0273151658613c035e6c0", "cells": [[5, 4, 3, 2], [6, 5, 6, 6], [2, 1, 2, 5]], "large": false, "kind": "path", "answer": 21, "group": "z7_grid_path_01"}
+{"id": "5a2644c9f9817cec5aa0cba5", "cells": [[5, 4, 3, 2], [6, 5, 6, 0], [2, 1, 2, 5]], "large": false, "kind": "path", "answer": 19, "group": "z7_grid_path_01"}
+{"id": "7ff6462f460b5ec308a8d921", "cells": [[8, 8, 4, 5], [2, 8, 3, 7], [2, 8, 2, 0]], "large": false, "kind": "surface", "answer": 123, "group": "z7_grid_surface_01"}
+{"id": "53c7a1018534d09756dda45b", "cells": [[8, 8, 4, 5], [2, 8, 3, 7], [2, 7, 2, 0]], "large": false, "kind": "surface", "answer": 121, "group": "z7_grid_surface_01"}
+{"id": "18c0500f1dd02780af90ee9c", "cells": [[1, 1, 0, 0], [0, 0, 1, 0], [1, 0, 1, 0], [1, 0, 0, 0]], "large": true, "kind": "border", "answer": 18, "group": "z7_grid_border_02"}
+{"id": "5637691bfbc6bc447f924232", "cells": [[1, 1, 0, 0], [0, 0, 1, 0], [1, 0, 1, 1], [1, 0, 0, 0]], "large": true, "kind": "border", "answer": 20, "group": "z7_grid_border_02"}
+{"id": "e540ecd802882a292965130d", "cells": [[3, 3, 5, 5], [6, 7, 7, 4], [2, 7, 4, 5], [1, 4, 6, 7]], "large": true, "kind": "rows", "answer": 26, "group": "z7_grid_rows_02"}
+{"id": "019599d97b9207e35d70c833", "cells": [[3, 3, 5, 5], [6, 7, 7, 4], [8, 7, 4, 5], [1, 4, 6, 7]], "large": true, "kind": "rows", "answer": 27, "group": "z7_grid_rows_02"}
+{"id": "33d7a604b5f0f5bbb9dc431c", "cells": [[5, 5, 8, 0], [7, 8, 1, 3], [8, 0, 6, 8], [7, 1, 1, 5]], "large": true, "kind": "path", "answer": 40, "group": "z7_grid_path_02"}
+{"id": "3d5fc705fc22ee83ea66254b", "cells": [[5, 5, 8, 0], [7, 8, 1, 3], [8, 8, 6, 8], [7, 1, 1, 5]], "large": true, "kind": "path", "answer": 47, "group": "z7_grid_path_02"}
+{"id": "5a5fca1dad0b8cfc87f62ffb", "cells": [[6, 6, 3, 4], [0, 7, 2, 3], [4, 0, 3, 4], [1, 7, 6, 6]], "large": true, "kind": "surface", "answer": 150, "group": "z7_grid_surface_02"}
+{"id": "f25512f0f8164cd57d5e07f0", "cells": [[6, 6, 1, 4], [0, 7, 2, 3], [4, 0, 3, 4], [1, 7, 6, 6]], "large": true, "kind": "surface", "answer": 152, "group": "z7_grid_surface_02"}
+{"id": "0118b106c39de3cdc5739057", "cells": [[0, 0, 1, 1, 0], [1, 1, 1, 0, 0], [0, 0, 1, 1, 1], [1, 1, 0, 0, 0]], "large": false, "kind": "border", "answer": 24, "group": "z7_grid_border_03"}
+{"id": "0f94d30f25870200f420cdee", "cells": [[0, 0, 1, 1, 0], [1, 1, 1, 0, 0], [0, 0, 1, 1, 1], [0, 1, 0, 0, 0]], "large": false, "kind": "border", "answer": 22, "group": "z7_grid_border_03"}
+{"id": "08fa23f6ba4972141dfff6de", "cells": [[3, 8, 8, 5, 0], [3, 8, 0, 5, 3], [3, 1, 8, 3, 8], [6, 8, 0, 0, 5]], "large": false, "kind": "rows", "answer": 1, "group": "z7_grid_rows_03"}
+{"id": "d78618a569e17e9f6b66b3fe", "cells": [[3, 8, 8, 5, 8], [3, 8, 0, 5, 3], [3, 1, 8, 3, 8], [6, 8, 0, 0, 5]], "large": false, "kind": "rows", "answer": 4, "group": "z7_grid_rows_03"}
+{"id": "32022eeb5f6f2dea330e09b4", "cells": [[6, 8, 2, 8, 5], [4, 3, 2, 3, 2], [6, 2, 2, 1, 3], [7, 1, 1, 2, 3]], "large": false, "kind": "path", "answer": 22, "group": "z7_grid_path_03"}
+{"id": "e7e4a2910a1542421f025452", "cells": [[7, 8, 2, 8, 5], [4, 3, 2, 3, 2], [6, 2, 2, 1, 3], [7, 1, 1, 2, 3]], "large": false, "kind": "path", "answer": 23, "group": "z7_grid_path_03"}
+{"id": "68aee34f742c00654283b185", "cells": [[3, 5, 4, 1, 1], [3, 0, 7, 6, 2], [7, 2, 2, 5, 7], [5, 2, 7, 6, 3]], "large": false, "kind": "surface", "answer": 173, "group": "z7_grid_surface_03"}
+{"id": "d679630e86fb343088f7b064", "cells": [[3, 5, 4, 1, 1], [3, 0, 7, 6, 2], [7, 2, 2, 5, 5], [5, 2, 7, 6, 3]], "large": false, "kind": "surface", "answer": 165, "group": "z7_grid_surface_03"}
+{"id": "e9a0160fa89871a6d22daa31", "cells": [[0, 1, 1, 1], [0, 0, 1, 1], [0, 0, 0, 0], [1, 0, 1, 0], [0, 0, 0, 0]], "large": true, "kind": "border", "answer": 18, "group": "z7_grid_border_04"}
+{"id": "236bdc03658f1708c942ddef", "cells": [[0, 0, 1, 1], [0, 0, 1, 1], [0, 0, 0, 0], [1, 0, 1, 0], [0, 0, 0, 0]], "large": true, "kind": "border", "answer": 16, "group": "z7_grid_border_04"}
+{"id": "972ce3dbf2196a124e22e857", "cells": [[1, 7, 3, 0], [7, 1, 5, 6], [0, 1, 2, 3], [8, 6, 6, 5], [6, 1, 1, 8]], "large": true, "kind": "rows", "answer": 33, "group": "z7_grid_rows_04"}
+{"id": "7014d70832bc0bcef2bf66ac", "cells": [[1, 6, 3, 0], [7, 1, 5, 6], [0, 1, 2, 3], [8, 6, 6, 5], [6, 1, 1, 8]], "large": true, "kind": "rows", "answer": 32, "group": "z7_grid_rows_04"}
+{"id": "23cb94d66de9eb2a6ff90bbc", "cells": [[7, 3, 4, 8], [2, 6, 8, 8], [2, 5, 6, 0], [8, 7, 3, 3], [3, 6, 3, 1]], "large": true, "kind": "path", "answer": 38, "group": "z7_grid_path_04"}
+{"id": "71c88b002de4ed3cfe9553eb", "cells": [[7, 3, 4, 8], [2, 5, 8, 8], [2, 5, 6, 0], [8, 7, 3, 3], [3, 6, 3, 1]], "large": true, "kind": "path", "answer": 37, "group": "z7_grid_path_04"}
+{"id": "bcce5083f67b6ae8d1734a6c", "cells": [[1, 0, 8, 3], [7, 0, 0, 2], [4, 1, 1, 5], [4, 1, 1, 6], [7, 7, 8, 3]], "large": true, "kind": "surface", "answer": 183, "group": "z7_grid_surface_04"}
+{"id": "32873ffd119c6537b5212a38", "cells": [[1, 0, 8, 3], [7, 0, 0, 2], [4, 1, 1, 5], [4, 6, 1, 6], [7, 7, 8, 3]], "large": true, "kind": "surface", "answer": 187, "group": "z7_grid_surface_04"}
+{"id": "ef0b6b647f745b2ad6089d8d", "cells": [[1, 1, 1, 0, 0], [1, 0, 1, 1, 0], [1, 0, 1, 1, 0], [0, 0, 0, 0, 1], [1, 1, 1, 1, 0]], "large": false, "kind": "border", "answer": 32, "group": "z7_grid_border_05"}
+{"id": "6480bdbf2a62118ff7484fcc", "cells": [[1, 1, 1, 0, 1], [1, 0, 1, 1, 0], [1, 0, 1, 1, 0], [0, 0, 0, 0, 1], [1, 1, 1, 1, 0]], "large": false, "kind": "border", "answer": 36, "group": "z7_grid_border_05"}
+{"id": "dea2e9afac84c3f75da7ef43", "cells": [[1, 7, 8, 0, 4], [8, 4, 4, 0, 6], [3, 0, 4, 5, 0], [4, 3, 7, 1, 7], [3, 6, 1, 4, 6]], "large": false, "kind": "rows", "answer": 2, "group": "z7_grid_rows_05"}
+{"id": "ecc4d2872c23d2bc7bb22a95", "cells": [[1, 7, 8, 0, 4], [8, 4, 4, 0, 6], [3, 0, 4, 5, 0], [4, 3, 7, 1, 7], [3, 6, 1, 4, 0]], "large": false, "kind": "rows", "answer": 1, "group": "z7_grid_rows_05"}
+{"id": "e3ff9262f8a42a17599aa79b", "cells": [[2, 5, 0, 7, 0], [7, 1, 3, 5, 2], [8, 8, 6, 3, 5], [7, 2, 5, 4, 7], [8, 5, 3, 2, 5]], "large": false, "kind": "path", "answer": 29, "group": "z7_grid_path_05"}
+{"id": "816459040c569eccedb513d7", "cells": [[2, 5, 0, 7, 0], [7, 1, 2, 5, 2], [8, 8, 6, 3, 5], [7, 2, 5, 4, 7], [8, 5, 3, 2, 5]], "large": false, "kind": "path", "answer": 28, "group": "z7_grid_path_05"}
+{"id": "bdfc7d71bf976623c0f24dd2", "cells": [[2, 3, 4, 0, 8], [3, 0, 8, 6, 6], [2, 5, 6, 3, 1], [8, 6, 5, 7, 6], [3, 0, 7, 4, 7]], "large": false, "kind": "surface", "answer": 230, "group": "z7_grid_surface_05"}
+{"id": "f0c561d6adda525f75292125", "cells": [[2, 3, 4, 0, 8], [3, 0, 8, 6, 6], [2, 8, 6, 3, 1], [8, 6, 5, 7, 6], [3, 0, 7, 4, 7]], "large": false, "kind": "surface", "answer": 238, "group": "z7_grid_surface_05"}
+{"id": "47cedb5baa1b82f9aa0c54f9", "cells": [[1, 1, 1], [1, 1, 1], [0, 1, 0], [1, 1, 1]], "large": true, "kind": "border", "answer": 18, "group": "z7_grid_border_06"}
+{"id": "a7124307bebb35106a806c19", "cells": [[1, 1, 1], [1, 1, 1], [0, 1, 1], [1, 1, 1]], "large": true, "kind": "border", "answer": 16, "group": "z7_grid_border_06"}
+{"id": "135bf519ab5694d133a9f411", "cells": [[0, 3, 4], [8, 1, 7], [3, 1, 5], [5, 1, 7]], "large": true, "kind": "rows", "answer": 24, "group": "z7_grid_rows_06"}
+{"id": "e422e8ecaaceb5b1e9be959a", "cells": [[0, 9, 4], [8, 1, 7], [3, 1, 5], [5, 1, 7]], "large": true, "kind": "rows", "answer": 29, "group": "z7_grid_rows_06"}
+{"id": "4be4758c363ee18a97b45329", "cells": [[0, 2, 3], [6, 1, 6], [0, 4, 1], [4, 5, 6]], "large": true, "kind": "path", "answer": 22, "group": "z7_grid_path_06"}
+{"id": "9832a393b98b362f6a2c4018", "cells": [[2, 2, 3], [6, 1, 6], [0, 4, 1], [4, 5, 6]], "large": true, "kind": "path", "answer": 24, "group": "z7_grid_path_06"}
+{"id": "187b455dc1cdbbf796f980a1", "cells": [[4, 7, 2], [8, 1, 3], [4, 4, 5], [5, 7, 7]], "large": true, "kind": "surface", "answer": 128, "group": "z7_grid_surface_06"}
+{"id": "0f48f139dc0732c10f2c7fc0", "cells": [[4, 7, 2], [8, 1, 3], [8, 4, 5], [5, 7, 7]], "large": true, "kind": "surface", "answer": 134, "group": "z7_grid_surface_06"}
+{"id": "8d418d943b37f12c2a34ae8b", "cells": [[1, 1, 0, 0, 1], [0, 1, 0, 1, 1], [1, 0, 1, 1, 1]], "large": false, "kind": "border", "answer": 24, "group": "z7_grid_border_07"}
+{"id": "e3f78a06e76619987abd91e4", "cells": [[1, 1, 1, 0, 1], [0, 1, 0, 1, 1], [1, 0, 1, 1, 1]], "large": false, "kind": "border", "answer": 26, "group": "z7_grid_border_07"}
+{"id": "29caada39b72e0d87d5fc7c8", "cells": [[2, 5, 2, 1, 3], [6, 0, 8, 5, 0], [8, 7, 8, 2, 3]], "large": false, "kind": "rows", "answer": 3, "group": "z7_grid_rows_07"}
+{"id": "ce59c8bd32116a30230997d0", "cells": [[2, 5, 2, 5, 3], [6, 0, 8, 5, 0], [8, 7, 8, 2, 3]], "large": false, "kind": "rows", "answer": 4, "group": "z7_grid_rows_07"}
+{"id": "00e15b4e37d0598dc8c69691", "cells": [[6, 8, 4, 6, 6], [5, 5, 8, 3, 2], [8, 5, 3, 4, 1]], "large": false, "kind": "path", "answer": 29, "group": "z7_grid_path_07"}
+{"id": "7ca2500d6c5353a08df6aed5", "cells": [[6, 2, 4, 6, 6], [5, 5, 8, 3, 2], [8, 5, 3, 4, 1]], "large": false, "kind": "path", "answer": 24, "group": "z7_grid_path_07"}
+{"id": "7c9cb5d93fac1866a9d8de37", "cells": [[3, 2, 5, 2, 3], [5, 7, 3, 7, 8], [1, 8, 8, 1, 8]], "large": false, "kind": "surface", "answer": 159, "group": "z7_grid_surface_07"}
+{"id": "3700cad888569da1f9c34e4e", "cells": [[3, 2, 5, 2, 3], [5, 7, 3, 7, 8], [1, 8, 8, 1, 9]], "large": false, "kind": "surface", "answer": 163, "group": "z7_grid_surface_07"}
+{"id": "e7577b3acd2155dc808413f6", "cells": [[0, 0, 1, 1, 1], [1, 1, 0, 1, 1], [0, 0, 1, 1, 1], [0, 1, 0, 0, 0]], "large": true, "kind": "border", "answer": 24, "group": "z7_grid_border_08"}
+{"id": "0f7ebffe3292e552faa93292", "cells": [[1, 0, 1, 1, 1], [1, 1, 0, 1, 1], [0, 0, 1, 1, 1], [0, 1, 0, 0, 0]], "large": true, "kind": "border", "answer": 26, "group": "z7_grid_border_08"}
+{"id": "98fdc3679b7e48b2b8409027", "cells": [[8, 5, 5, 7, 0], [7, 1, 8, 6, 3], [0, 7, 1, 1, 7], [4, 1, 0, 5, 7]], "large": true, "kind": "rows", "answer": 30, "group": "z7_grid_rows_08"}
+{"id": "0cf63227a0b784564ca2a5f9", "cells": [[8, 5, 5, 7, 0], [7, 1, 8, 6, 3], [0, 8, 1, 1, 7], [4, 1, 0, 5, 7]], "large": true, "kind": "rows", "answer": 31, "group": "z7_grid_rows_08"}
+{"id": "f21b794ce73c39a7ad12e19f", "cells": [[5, 2, 7, 5, 7], [8, 1, 8, 2, 3], [3, 2, 6, 0, 4], [7, 8, 8, 3, 5]], "large": true, "kind": "path", "answer": 47, "group": "z7_grid_path_08"}
+{"id": "d05355347bf84f73eaf50d53", "cells": [[5, 2, 7, 5, 7], [8, 1, 8, 2, 3], [3, 2, 6, 0, 4], [7, 2, 8, 3, 5]], "large": true, "kind": "path", "answer": 44, "group": "z7_grid_path_08"}
+{"id": "2dabd0fa6c4f76a9e29652ce", "cells": [[3, 1, 4, 7, 0], [8, 1, 7, 1, 4], [7, 8, 1, 8, 4], [6, 5, 5, 2, 0]], "large": true, "kind": "surface", "answer": 202, "group": "z7_grid_surface_08"}
+{"id": "be62539e38ac3060e932d534", "cells": [[3, 1, 4, 7, 2], [8, 1, 7, 1, 4], [7, 8, 1, 8, 4], [6, 5, 5, 2, 0]], "large": true, "kind": "surface", "answer": 203, "group": "z7_grid_surface_08"}
+{"id": "a43b9b34e64f41be9a17cc2d", "cells": [[0, 0, 1, 0], [0, 0, 1, 0], [1, 0, 1, 1], [0, 0, 0, 1], [1, 1, 1, 0]], "large": false, "kind": "border", "answer": 24, "group": "z7_grid_border_09"}
+{"id": "e5d2d04619ba503deb55c76f", "cells": [[0, 0, 1, 0], [0, 0, 1, 0], [1, 0, 1, 1], [0, 0, 1, 1], [1, 1, 1, 0]], "large": false, "kind": "border", "answer": 22, "group": "z7_grid_border_09"}
+{"id": "4c5c550dd2be4d55923ad37b", "cells": [[5, 1, 7, 4], [7, 8, 8, 3], [8, 8, 6, 0], [5, 5, 7, 1], [4, 3, 5, 1]], "large": false, "kind": "rows", "answer": 6, "group": "z7_grid_rows_09"}
+{"id": "0e32479344701488aaa095ab", "cells": [[5, 1, 7, 4], [7, 8, 8, 3], [8, 8, 6, 0], [5, 5, 7, 3], [4, 3, 5, 1]], "large": false, "kind": "rows", "answer": 8, "group": "z7_grid_rows_09"}
+{"id": "7d08c87b41cf061f536471a2", "cells": [[5, 0, 6, 6], [2, 4, 6, 3], [8, 5, 4, 1], [5, 2, 2, 3], [8, 3, 6, 4]], "large": false, "kind": "path", "answer": 25, "group": "z7_grid_path_09"}
+{"id": "7bf52d33c02ec3328ebb0c8a", "cells": [[5, 0, 6, 6], [2, 4, 6, 3], [8, 5, 4, 1], [5, 2, 2, 3], [8, 3, 2, 4]], "large": false, "kind": "path", "answer": 24, "group": "z7_grid_path_09"}
+{"id": "48a5c89dab97e50345e7e117", "cells": [[1, 8, 3, 3], [8, 4, 1, 6], [6, 6, 2, 0], [5, 8, 7, 3], [0, 0, 0, 4]], "large": false, "kind": "surface", "answer": 172, "group": "z7_grid_surface_09"}
+{"id": "1345e0a37f854e3040518f88", "cells": [[1, 8, 3, 3], [8, 4, 1, 6], [0, 6, 2, 0], [5, 8, 7, 3], [0, 0, 0, 4]], "large": false, "kind": "surface", "answer": 181, "group": "z7_grid_surface_09"}
+{"id": "4fdae84602a9a789b97f2166", "cells": [[0, 0, 1, 0, 1], [0, 0, 1, 0, 0], [1, 0, 1, 0, 0], [1, 0, 0, 0, 1], [1, 0, 0, 1, 1]], "large": true, "kind": "border", "answer": 28, "group": "z7_grid_border_10"}
+{"id": "a8603dba4c34d3d764492598", "cells": [[0, 0, 1, 0, 1], [0, 0, 1, 0, 0], [1, 0, 1, 0, 0], [1, 0, 0, 0, 0], [1, 0, 0, 1, 1]], "large": true, "kind": "border", "answer": 26, "group": "z7_grid_border_10"}
+{"id": "3ee47e47d592d9ac2f92c94c", "cells": [[3, 5, 5, 5, 1], [6, 3, 2, 4, 8], [2, 2, 0, 7, 0], [2, 4, 4, 4, 2], [7, 7, 8, 4, 0]], "large": true, "kind": "rows", "answer": 32, "group": "z7_grid_rows_10"}
+{"id": "15e1325f7cb80775f686ea7f", "cells": [[3, 5, 5, 5, 1], [6, 3, 2, 9, 8], [2, 2, 0, 7, 0], [2, 4, 4, 4, 2], [7, 7, 8, 4, 0]], "large": true, "kind": "rows", "answer": 33, "group": "z7_grid_rows_10"}
+{"id": "107217ff7640c917a5f06f3c", "cells": [[8, 7, 7, 8, 0], [2, 2, 1, 3, 8], [5, 6, 8, 1, 5], [8, 8, 4, 8, 0], [5, 8, 7, 6, 8]], "large": true, "kind": "path", "answer": 60, "group": "z7_grid_path_10"}
+{"id": "a9de9556ea8ebab77e2776f7", "cells": [[8, 7, 7, 8, 0], [2, 4, 1, 3, 8], [5, 6, 8, 1, 5], [8, 8, 4, 8, 0], [5, 8, 7, 6, 8]], "large": true, "kind": "path", "answer": 62, "group": "z7_grid_path_10"}
+{"id": "d417111609e98dde327aad06", "cells": [[7, 7, 4, 8, 4], [3, 2, 0, 3, 6], [6, 4, 5, 4, 2], [0, 0, 7, 2, 4], [3, 2, 0, 8, 7]], "large": true, "kind": "surface", "answer": 237, "group": "z7_grid_surface_10"}
+{"id": "c7f8fb8ae7ed9e09b5e03b94", "cells": [[7, 7, 4, 8, 4], [1, 2, 0, 3, 6], [6, 4, 5, 4, 2], [0, 0, 7, 2, 4], [3, 2, 0, 8, 7]], "large": true, "kind": "surface", "answer": 239, "group": "z7_grid_surface_10"}
+{"id": "11768dbe42c3713d98b1f71f", "cells": [[0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 0, 1]], "large": false, "kind": "border", "answer": 16, "group": "z7_grid_border_11"}
+{"id": "d9c5ac1abf59108f7e1a8bda", "cells": [[1, 0, 0], [1, 0, 0], [0, 1, 0], [1, 0, 1]], "large": false, "kind": "border", "answer": 18, "group": "z7_grid_border_11"}
+{"id": "14d734a39280069b5579061a", "cells": [[4, 3, 6], [2, 7, 1], [6, 5, 4], [4, 8, 6]], "large": false, "kind": "rows", "answer": 12, "group": "z7_grid_rows_11"}
+{"id": "d793a7efc33875073ac631f5", "cells": [[4, 3, 6], [2, 7, 1], [6, 5, 4], [5, 8, 6]], "large": false, "kind": "rows", "answer": 13, "group": "z7_grid_rows_11"}
+{"id": "414215cefcc43d72435f91e8", "cells": [[6, 2, 0], [1, 7, 2], [4, 6, 5], [8, 2, 4]], "large": false, "kind": "path", "answer": 19, "group": "z7_grid_path_11"}
+{"id": "f3508f90cb2704f211bef51a", "cells": [[6, 2, 0], [1, 7, 2], [4, 6, 5], [8, 2, 9]], "large": false, "kind": "path", "answer": 24, "group": "z7_grid_path_11"}
+{"id": "58f96459392b35a75e1ae1ba", "cells": [[2, 4, 3], [0, 2, 2], [3, 2, 0], [4, 0, 3]], "large": false, "kind": "surface", "answer": 73, "group": "z7_grid_surface_11"}
+{"id": "c2b96d353eeed7415193b193", "cells": [[2, 4, 3], [0, 2, 2], [3, 2, 0], [4, 5, 3]], "large": false, "kind": "surface", "answer": 76, "group": "z7_grid_surface_11"}
+{"id": "e636f1ec0ae652f5d5769993", "cells": [[1, 1, 0, 1, 0], [1, 0, 1, 0, 1], [1, 0, 1, 1, 0]], "large": true, "kind": "border", "answer": 26, "group": "z7_grid_border_12"}
+{"id": "0332d9b3dd3ff4f20df88436", "cells": [[1, 1, 0, 1, 0], [1, 0, 0, 0, 1], [1, 0, 1, 1, 0]], "large": true, "kind": "border", "answer": 24, "group": "z7_grid_border_12"}
+{"id": "14abf764c0c39851d955fc06", "cells": [[1, 5, 5, 8, 3], [8, 3, 6, 4, 1], [4, 7, 7, 2, 1]], "large": true, "kind": "rows", "answer": 23, "group": "z7_grid_rows_12"}
+{"id": "96df0c33f8d56f5480a3675c", "cells": [[1, 5, 5, 8, 3], [8, 3, 6, 4, 9], [4, 7, 7, 2, 1]], "large": true, "kind": "rows", "answer": 24, "group": "z7_grid_rows_12"}
+{"id": "613cfeb6bbd86b50e017ae2b", "cells": [[8, 2, 3, 5, 8], [4, 3, 7, 4, 5], [6, 6, 4, 7, 0]], "large": true, "kind": "path", "answer": 35, "group": "z7_grid_path_12"}
+{"id": "5b90e3bc87d92a8f492eb3b0", "cells": [[8, 2, 3, 5, 8], [4, 3, 7, 4, 5], [6, 6, 5, 7, 0]], "large": true, "kind": "path", "answer": 36, "group": "z7_grid_path_12"}
+{"id": "f3c869a1a2ee8e57524bb781", "cells": [[1, 5, 3, 8, 4], [1, 7, 6, 1, 1], [7, 5, 8, 4, 3]], "large": true, "kind": "surface", "answer": 147, "group": "z7_grid_surface_12"}
+{"id": "1704a32deff3a0a4dbd45644", "cells": [[1, 5, 3, 8, 4], [1, 7, 6, 1, 1], [3, 5, 8, 4, 3]], "large": true, "kind": "surface", "answer": 135, "group": "z7_grid_surface_12"}
+{"id": "fe22065b2d22278685506629", "cells": [[0, 0, 0], [0, 0, 0], [1, 1, 0]], "large": false, "kind": "border", "answer": 6, "group": "z7_grid_border_13"}
+{"id": "dbdfeeb2df54f3a8785896dc", "cells": [[0, 0, 0], [0, 0, 0], [1, 0, 0]], "large": false, "kind": "border", "answer": 4, "group": "z7_grid_border_13"}
+{"id": "016a171eade74a427afad2a4", "cells": [[3, 3, 6], [4, 6, 2], [6, 5, 7]], "large": false, "kind": "rows", "answer": 10, "group": "z7_grid_rows_13"}
+{"id": "ee18fa5508e5202ba5a65fd0", "cells": [[3, 3, 6], [4, 6, 2], [6, 3, 7]], "large": false, "kind": "rows", "answer": 8, "group": "z7_grid_rows_13"}
+{"id": "76ae86fda373edf783540871", "cells": [[1, 2, 0], [2, 0, 3], [2, 3, 3]], "large": false, "kind": "path", "answer": 9, "group": "z7_grid_path_13"}
+{"id": "7f95411b63fcfb5615f90c06", "cells": [[1, 2, 0], [2, 0, 2], [2, 3, 3]], "large": false, "kind": "path", "answer": 8, "group": "z7_grid_path_13"}
+{"id": "9096b85a19c2169a91226307", "cells": [[5, 0, 0], [8, 4, 3], [0, 3, 2]], "large": false, "kind": "surface", "answer": 68, "group": "z7_grid_surface_13"}
+{"id": "e525bd0e1daddd7ca3b1cf81", "cells": [[0, 0, 0], [8, 4, 3], [0, 3, 2]], "large": false, "kind": "surface", "answer": 57, "group": "z7_grid_surface_13"}
+{"id": "5ca03b2c6df5969cb6f52fd6", "cells": [[0, 0, 0, 1], [0, 1, 0, 0], [1, 0, 0, 1]], "large": true, "kind": "border", "answer": 16, "group": "z7_grid_border_14"}
+{"id": "ac765e6eab7ff82975451dbd", "cells": [[1, 0, 0, 1], [0, 1, 0, 0], [1, 0, 0, 1]], "large": true, "kind": "border", "answer": 20, "group": "z7_grid_border_14"}
+{"id": "e9bc863842b5f5e59ef53e38", "cells": [[7, 2, 4, 8], [5, 6, 7, 6], [8, 8, 5, 0]], "large": true, "kind": "rows", "answer": 23, "group": "z7_grid_rows_14"}
+{"id": "2d6a4380061cea554b58236f", "cells": [[7, 2, 4, 6], [5, 6, 7, 6], [8, 8, 5, 0]], "large": true, "kind": "rows", "answer": 22, "group": "z7_grid_rows_14"}
+{"id": "76a8b3a2e026115ffb09d4c9", "cells": [[6, 0, 2, 3], [1, 8, 8, 2], [8, 6, 7, 4]], "large": true, "kind": "path", "answer": 34, "group": "z7_grid_path_14"}
+{"id": "7e89cb96046640b2d494b494", "cells": [[5, 0, 2, 3], [1, 8, 8, 2], [8, 6, 7, 4]], "large": true, "kind": "path", "answer": 33, "group": "z7_grid_path_14"}
+{"id": "64a13fc7b721cecba2adf22f", "cells": [[1, 5, 2, 5], [8, 0, 3, 8], [2, 4, 8, 4]], "large": true, "kind": "surface", "answer": 141, "group": "z7_grid_surface_14"}
+{"id": "4d405b4cf44ac4f02a655859", "cells": [[1, 5, 2, 5], [7, 0, 3, 8], [2, 4, 8, 4]], "large": true, "kind": "surface", "answer": 137, "group": "z7_grid_surface_14"}
+{"id": "5115a14b3a114ce27d194d00", "cells": [[0, 0, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [1, 0, 0, 1]], "large": false, "kind": "border", "answer": 16, "group": "z7_grid_border_15"}
+{"id": "f2ad428ac59c383821e84624", "cells": [[0, 0, 1, 0], [0, 0, 1, 1], [0, 0, 0, 1], [0, 0, 0, 1]], "large": false, "kind": "border", "answer": 12, "group": "z7_grid_border_15"}
+{"id": "145ef30cdff08aa6007506cb", "cells": [[2, 8, 6, 2], [0, 7, 5, 3], [4, 7, 6, 4], [1, 1, 3, 3]], "large": false, "kind": "rows", "answer": 7, "group": "z7_grid_rows_15"}
+{"id": "fb9a97abfeeb889c45234e2b", "cells": [[2, 8, 0, 2], [0, 7, 5, 3], [4, 7, 6, 4], [1, 1, 3, 3]], "large": false, "kind": "rows", "answer": 5, "group": "z7_grid_rows_15"}
+{"id": "8d05cca5fe82589e1bbee9b7", "cells": [[2, 5, 1, 5], [3, 8, 3, 7], [1, 1, 2, 6], [5, 2, 2, 3]], "large": false, "kind": "path", "answer": 14, "group": "z7_grid_path_15"}
+{"id": "97c2c4cbffb63407d6ddf661", "cells": [[2, 5, 1, 5], [3, 8, 3, 7], [1, 1, 2, 6], [5, 2, 2, 6]], "large": false, "kind": "path", "answer": 17, "group": "z7_grid_path_15"}
+{"id": "21ec1b98374eea3e5d05e113", "cells": [[2, 6, 4, 7], [7, 2, 3, 7], [5, 1, 4, 3], [7, 7, 4, 8]], "large": false, "kind": "surface", "answer": 172, "group": "z7_grid_surface_15"}
+{"id": "c9a925b7a521b492b5f668d8", "cells": [[2, 6, 4, 7], [7, 2, 3, 7], [5, 1, 4, 3], [6, 7, 4, 8]], "large": false, "kind": "surface", "answer": 170, "group": "z7_grid_surface_15"}
+{"id": "13568fabb44a83b8ead67d38", "cells": [[0, 0, 0], [1, 0, 0], [1, 1, 1], [1, 1, 1]], "large": true, "kind": "border", "answer": 12, "group": "z7_grid_border_16"}
+{"id": "5a9cca208b3d35d08d4f1802", "cells": [[0, 1, 0], [1, 0, 0], [1, 1, 1], [1, 1, 1]], "large": true, "kind": "border", "answer": 16, "group": "z7_grid_border_16"}
+{"id": "c5f7824c3047d7b921d1fec9", "cells": [[7, 5, 3], [3, 6, 4], [8, 5, 8], [4, 5, 8]], "large": true, "kind": "rows", "answer": 29, "group": "z7_grid_rows_16"}
+{"id": "2adb557bc6fc22a2df35c159", "cells": [[4, 5, 3], [3, 6, 4], [8, 5, 8], [4, 5, 8]], "large": true, "kind": "rows", "answer": 27, "group": "z7_grid_rows_16"}
+{"id": "4407620487e2b9afa27c636b", "cells": [[3, 5, 0], [1, 8, 4], [4, 3, 2], [0, 8, 2]], "large": true, "kind": "path", "answer": 29, "group": "z7_grid_path_16"}
+{"id": "ce3d5289976eb291f9041610", "cells": [[3, 5, 0], [1, 8, 4], [4, 1, 2], [0, 8, 2]], "large": true, "kind": "path", "answer": 27, "group": "z7_grid_path_16"}
+{"id": "ba90cbb81744b59c41c35347", "cells": [[4, 7, 6], [2, 3, 6], [2, 4, 2], [6, 8, 0]], "large": true, "kind": "surface", "answer": 113, "group": "z7_grid_surface_16"}
+{"id": "1177988926939e27faa40c60", "cells": [[4, 3, 6], [2, 3, 6], [2, 4, 2], [6, 8, 0]], "large": true, "kind": "surface", "answer": 105, "group": "z7_grid_surface_16"}
+{"id": "4c120465f643eb56cdb77835", "cells": [[1, 0, 0, 1, 1], [0, 0, 1, 1, 0], [1, 0, 1, 1, 0]], "large": false, "kind": "border", "answer": 20, "group": "z7_grid_border_17"}
+{"id": "da9fc390aee1804fdc9c5696", "cells": [[1, 0, 0, 1, 0], [0, 0, 1, 1, 0], [1, 0, 1, 1, 0]], "large": false, "kind": "border", "answer": 18, "group": "z7_grid_border_17"}
+{"id": "90b79db1039c85d94aafb4fe", "cells": [[3, 2, 7, 2, 3], [6, 7, 1, 7, 8], [0, 2, 2, 8, 8]], "large": false, "kind": "rows", "answer": 3, "group": "z7_grid_rows_17"}
+{"id": "c34debb7e202e814b0a978ba", "cells": [[3, 2, 7, 2, 3], [6, 7, 1, 7, 0], [0, 2, 2, 8, 8]], "large": false, "kind": "rows", "answer": 2, "group": "z7_grid_rows_17"}
+{"id": "999144cf94014e3b111e23a6", "cells": [[3, 2, 6, 4, 8], [0, 5, 0, 5, 3], [7, 2, 8, 1, 7]], "large": false, "kind": "path", "answer": 21, "group": "z7_grid_path_17"}
+{"id": "94af05dc5247bf70db5d8f85", "cells": [[3, 2, 6, 4, 8], [5, 5, 0, 5, 3], [7, 2, 8, 1, 7]], "large": false, "kind": "path", "answer": 23, "group": "z7_grid_path_17"}
+{"id": "4572ac69e2467c7c241dbc8f", "cells": [[1, 4, 3, 6, 5], [8, 1, 7, 3, 6], [0, 0, 7, 8, 4]], "large": false, "kind": "surface", "answer": 149, "group": "z7_grid_surface_17"}
+{"id": "98360f1bc1c3b17772114012", "cells": [[6, 4, 3, 6, 5], [8, 1, 7, 3, 6], [0, 0, 7, 8, 4]], "large": false, "kind": "surface", "answer": 153, "group": "z7_grid_surface_17"}
+{"id": "b6854330fb87c16b8c4639fd", "cells": [[0, 0, 0], [0, 0, 1], [1, 1, 0]], "large": true, "kind": "border", "answer": 10, "group": "z7_grid_border_18"}
+{"id": "e1efdac6730d82803b24775c", "cells": [[0, 0, 1], [0, 0, 1], [1, 1, 0]], "large": true, "kind": "border", "answer": 12, "group": "z7_grid_border_18"}
+{"id": "73ee5012e99ac3bbb00536da", "cells": [[1, 7, 0], [0, 6, 7], [4, 8, 1]], "large": true, "kind": "rows", "answer": 22, "group": "z7_grid_rows_18"}
+{"id": "95cf39ab1a54d7d29eb365cd", "cells": [[1, 7, 0], [0, 6, 7], [4, 2, 1]], "large": true, "kind": "rows", "answer": 18, "group": "z7_grid_rows_18"}
+{"id": "1f6c8162174305b78ac572ea", "cells": [[1, 7, 5], [8, 1, 4], [1, 1, 6]], "large": true, "kind": "path", "answer": 23, "group": "z7_grid_path_18"}
+{"id": "3180c196ef27424453f6bdc5", "cells": [[1, 7, 5], [8, 1, 4], [1, 1, 8]], "large": true, "kind": "path", "answer": 25, "group": "z7_grid_path_18"}
+{"id": "aca2913d0c80af6c59ad694a", "cells": [[6, 2, 8], [0, 6, 4], [6, 1, 8]], "large": true, "kind": "surface", "answer": 130, "group": "z7_grid_surface_18"}
+{"id": "4164b2d668f792ec12bc0250", "cells": [[6, 2, 8], [7, 6, 4], [6, 1, 8]], "large": true, "kind": "surface", "answer": 123, "group": "z7_grid_surface_18"}
+{"id": "bf1b8c845161de1117163994", "cells": [[0, 0, 1, 1], [0, 1, 0, 0], [1, 1, 1, 1]], "large": false, "kind": "border", "answer": 18, "group": "z7_grid_border_19"}
+{"id": "d6fc95a28d98d093320b08f7", "cells": [[0, 0, 1, 1], [0, 0, 0, 0], [1, 1, 1, 1]], "large": false, "kind": "border", "answer": 16, "group": "z7_grid_border_19"}
+{"id": "af1eefa6f891f21d7df88447", "cells": [[3, 2, 6, 6], [8, 4, 4, 2], [8, 8, 2, 0]], "large": false, "kind": "rows", "answer": 4, "group": "z7_grid_rows_19"}
+{"id": "99df9f3d5937c0aa34f2f69a", "cells": [[3, 2, 6, 6], [8, 4, 0, 2], [8, 8, 2, 0]], "large": false, "kind": "rows", "answer": 2, "group": "z7_grid_rows_19"}
+{"id": "1951404ba71c56ca16e54e81", "cells": [[5, 2, 1, 0], [4, 1, 3, 6], [8, 8, 6, 1]], "large": false, "kind": "path", "answer": 15, "group": "z7_grid_path_19"}
+{"id": "a3ac1b7c167e74f4054c7877", "cells": [[5, 2, 1, 1], [4, 1, 3, 6], [8, 8, 6, 1]], "large": false, "kind": "path", "answer": 16, "group": "z7_grid_path_19"}
+{"id": "274ad073b5c86b4359449e94", "cells": [[4, 2, 5, 6], [5, 2, 0, 7], [1, 7, 6, 0]], "large": false, "kind": "surface", "answer": 124, "group": "z7_grid_surface_19"}
+{"id": "7416c67f72c1eccc1bd0966d", "cells": [[6, 2, 5, 6], [5, 2, 0, 7], [1, 7, 6, 0]], "large": false, "kind": "surface", "answer": 130, "group": "z7_grid_surface_19"}
+{"id": "b4e2de9f1fba73c8df84d2d2", "cells": [[1, 0, 1, 0], [0, 0, 0, 1], [1, 0, 0, 1], [1, 0, 0, 0]], "large": true, "kind": "border", "answer": 20, "group": "z7_grid_border_20"}
+{"id": "08dc7206cb3e86d010382121", "cells": [[1, 0, 1, 0], [0, 0, 0, 0], [1, 0, 0, 1], [1, 0, 0, 0]], "large": true, "kind": "border", "answer": 18, "group": "z7_grid_border_20"}
+{"id": "f27fd4b20f75271320baac99", "cells": [[3, 2, 7, 5], [1, 7, 7, 6], [7, 2, 7, 3], [4, 6, 0, 4]], "large": true, "kind": "rows", "answer": 27, "group": "z7_grid_rows_20"}
+{"id": "b855aa00d00a3113bd9968af", "cells": [[3, 2, 7, 5], [1, 7, 7, 6], [7, 2, 7, 3], [4, 2, 0, 4]], "large": true, "kind": "rows", "answer": 25, "group": "z7_grid_rows_20"}
+{"id": "05326c682072746ffffb612a", "cells": [[2, 7, 0, 3], [4, 1, 4, 5], [4, 1, 8, 3], [0, 0, 4, 8]], "large": true, "kind": "path", "answer": 34, "group": "z7_grid_path_20"}
+{"id": "9d50c86fe99e72d256abb04c", "cells": [[2, 7, 0, 3], [4, 1, 7, 5], [4, 1, 8, 3], [0, 0, 4, 8]], "large": true, "kind": "path", "answer": 37, "group": "z7_grid_path_20"}
+{"id": "cee714ccccb9fbaee933108b", "cells": [[7, 2, 0, 3], [4, 0, 8, 4], [3, 2, 4, 0], [7, 0, 2, 6]], "large": true, "kind": "surface", "answer": 158, "group": "z7_grid_surface_20"}
+{"id": "4538254bff5c94721920212f", "cells": [[7, 2, 0, 3], [0, 0, 8, 4], [3, 2, 4, 0], [7, 0, 2, 6]], "large": true, "kind": "surface", "answer": 155, "group": "z7_grid_surface_20"}
+{"id": "c436de4a135501bb6e19049d", "cells": [[1, 0, 0, 1, 0], [0, 1, 1, 0, 0], [1, 0, 0, 0, 1], [0, 1, 1, 1, 0]], "large": false, "kind": "border", "answer": 30, "group": "z7_grid_border_21"}
+{"id": "f7e53b79b258f8b779e7a5b2", "cells": [[1, 0, 0, 1, 0], [0, 1, 1, 0, 0], [0, 0, 0, 0, 1], [0, 1, 1, 1, 0]], "large": false, "kind": "border", "answer": 26, "group": "z7_grid_border_21"}
+{"id": "a85cd6b7cdbf48b43d3ac3cc", "cells": [[5, 6, 4, 4, 4], [2, 7, 0, 5, 2], [5, 4, 1, 2, 4], [1, 7, 3, 4, 0]], "large": false, "kind": "rows", "answer": 5, "group": "z7_grid_rows_21"}
+{"id": "5579a0359e83350e6b05bfb0", "cells": [[5, 6, 4, 4, 4], [2, 7, 0, 5, 2], [5, 4, 3, 2, 4], [1, 7, 3, 4, 0]], "large": false, "kind": "rows", "answer": 6, "group": "z7_grid_rows_21"}
+{"id": "baa0a87eda63d618abf66324", "cells": [[0, 5, 3, 7, 3], [8, 2, 0, 8, 8], [6, 8, 4, 0, 1], [4, 6, 0, 7, 1]], "large": false, "kind": "path", "answer": 13, "group": "z7_grid_path_21"}
+{"id": "7bcddc11a16eda4cc1afa46b", "cells": [[0, 5, 3, 7, 3], [8, 2, 0, 8, 8], [6, 8, 4, 0, 1], [4, 6, 0, 0, 1]], "large": false, "kind": "path", "answer": 12, "group": "z7_grid_path_21"}
+{"id": "0c05abd37c9501c970a05726", "cells": [[6, 5, 0, 8, 1], [3, 0, 1, 6, 3], [4, 3, 0, 6, 7], [4, 6, 3, 4, 1]], "large": false, "kind": "surface", "answer": 173, "group": "z7_grid_surface_21"}
+{"id": "161fac6d2177d0323fed0368", "cells": [[6, 5, 0, 8, 1], [3, 0, 1, 6, 3], [4, 3, 0, 6, 6], [4, 6, 3, 4, 1]], "large": false, "kind": "surface", "answer": 169, "group": "z7_grid_surface_21"}
+{"id": "31f746a18fc575620deb533e", "cells": [[1, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 0], [1, 0, 1, 0], [0, 0, 1, 1]], "large": true, "kind": "border", "answer": 26, "group": "z7_grid_border_22"}
+{"id": "c68eb8f37332ec724e452d80", "cells": [[1, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 1, 1]], "large": true, "kind": "border", "answer": 22, "group": "z7_grid_border_22"}
+{"id": "7135f35d35856311187fa660", "cells": [[8, 6, 8, 3], [6, 1, 8, 8], [8, 2, 5, 3], [0, 0, 4, 1], [2, 5, 3, 0]], "large": true, "kind": "rows", "answer": 33, "group": "z7_grid_rows_22"}
+{"id": "2bb9bc36a8d7ed58d8739bf9", "cells": [[8, 6, 8, 3], [6, 1, 8, 8], [8, 2, 5, 3], [0, 0, 4, 1], [2, 5, 3, 8]], "large": true, "kind": "rows", "answer": 36, "group": "z7_grid_rows_22"}
+{"id": "f719ca615da0acd6b02be458", "cells": [[2, 6, 2, 7], [5, 8, 8, 1], [4, 3, 8, 8], [2, 1, 0, 2], [0, 1, 0, 5]], "large": true, "kind": "path", "answer": 47, "group": "z7_grid_path_22"}
+{"id": "cfc8275f8585191013e7fd73", "cells": [[2, 6, 2, 7], [5, 3, 8, 1], [4, 3, 8, 8], [2, 1, 0, 2], [0, 1, 0, 5]], "large": true, "kind": "path", "answer": 42, "group": "z7_grid_path_22"}
+{"id": "5559914443b9eaabaefcab42", "cells": [[5, 5, 7, 0], [5, 1, 0, 4], [5, 3, 5, 6], [3, 5, 6, 0], [8, 6, 6, 4]], "large": true, "kind": "surface", "answer": 179, "group": "z7_grid_surface_22"}
+{"id": "c5b1c6ceffff42534647119b", "cells": [[5, 5, 7, 0], [5, 1, 0, 4], [5, 3, 5, 0], [3, 5, 6, 0], [8, 6, 6, 4]], "large": true, "kind": "surface", "answer": 172, "group": "z7_grid_surface_22"}
+{"id": "14a97cb4a7440344df758f33", "cells": [[0, 1, 0, 0, 0], [1, 1, 1, 1, 0], [1, 0, 1, 1, 0], [0, 1, 0, 0, 0], [0, 1, 0, 1, 0]], "large": false, "kind": "border", "answer": 26, "group": "z7_grid_border_23"}
+{"id": "399845f34d6cb19a758324a6", "cells": [[0, 1, 0, 0, 0], [1, 1, 1, 1, 0], [1, 0, 1, 1, 0], [0, 1, 0, 0, 0], [0, 1, 0, 1, 1]], "large": false, "kind": "border", "answer": 28, "group": "z7_grid_border_23"}
+{"id": "f340356c65b0a685252bb0e6", "cells": [[4, 6, 1, 2, 6], [4, 0, 8, 5, 0], [1, 3, 0, 3, 3], [4, 8, 3, 0, 5], [3, 0, 5, 1, 6]], "large": false, "kind": "rows", "answer": 1, "group": "z7_grid_rows_23"}
+{"id": "15770403159ac663e5169975", "cells": [[4, 6, 1, 2, 6], [4, 0, 8, 5, 0], [1, 3, 0, 3, 3], [4, 8, 3, 6, 5], [3, 0, 5, 1, 6]], "large": false, "kind": "rows", "answer": 4, "group": "z7_grid_rows_23"}
+{"id": "82f8ef5e94c1f55153f0afc8", "cells": [[3, 0, 1, 4, 4], [2, 4, 0, 0, 3], [4, 5, 4, 4, 3], [8, 2, 4, 6, 1], [5, 7, 8, 0, 7]], "large": false, "kind": "path", "answer": 18, "group": "z7_grid_path_23"}
+{"id": "60da0cff10825cf4d41ca7c8", "cells": [[3, 0, 0, 4, 4], [2, 4, 0, 0, 3], [4, 5, 4, 4, 3], [8, 2, 4, 6, 1], [5, 7, 8, 0, 7]], "large": false, "kind": "path", "answer": 17, "group": "z7_grid_path_23"}
+{"id": "0ab59524bfc6b9c9ee400022", "cells": [[7, 2, 1, 6, 0], [7, 4, 6, 2, 0], [8, 1, 6, 2, 5], [4, 3, 2, 4, 5], [6, 4, 7, 3, 3]], "large": false, "kind": "surface", "answer": 211, "group": "z7_grid_surface_23"}
+{"id": "ac9e0effd05506c5bd729e79", "cells": [[0, 2, 1, 6, 0], [7, 4, 6, 2, 0], [8, 1, 6, 2, 5], [4, 3, 2, 4, 5], [6, 4, 7, 3, 3]], "large": false, "kind": "surface", "answer": 200, "group": "z7_grid_surface_23"}
+{"id": "03d16b5561c3a1598587153b", "cells": [[1, 1, 1, 0], [0, 1, 1, 1], [1, 1, 0, 0]], "large": true, "kind": "border", "answer": 16, "group": "z7_grid_border_24"}
+{"id": "3de612376fb0a1633883d673", "cells": [[1, 1, 1, 0], [0, 1, 0, 1], [1, 1, 0, 0]], "large": true, "kind": "border", "answer": 18, "group": "z7_grid_border_24"}
+{"id": "4e7d5d4a7c5fe5efc185b6f9", "cells": [[5, 4, 8, 4], [3, 2, 3, 3], [8, 3, 5, 7]], "large": true, "kind": "rows", "answer": 19, "group": "z7_grid_rows_24"}
+{"id": "0c51c18696f8d99f26f22ff2", "cells": [[5, 4, 8, 4], [3, 2, 3, 3], [5, 3, 5, 7]], "large": true, "kind": "rows", "answer": 18, "group": "z7_grid_rows_24"}
+{"id": "efc9a266231dd991170abb79", "cells": [[4, 7, 5, 0], [0, 8, 1, 6], [6, 0, 7, 6]], "large": true, "kind": "path", "answer": 33, "group": "z7_grid_path_24"}
+{"id": "4c70b92b6f57cd7de6a66ae8", "cells": [[4, 5, 5, 0], [0, 8, 1, 6], [6, 0, 7, 6]], "large": true, "kind": "path", "answer": 31, "group": "z7_grid_path_24"}
+{"id": "f2f0159d4f703ee4a25f5644", "cells": [[6, 8, 0, 0], [1, 8, 4, 1], [7, 6, 0, 5]], "large": true, "kind": "surface", "answer": 123, "group": "z7_grid_surface_24"}
+{"id": "12bc86d77f989005ac48ff8f", "cells": [[6, 8, 5, 0], [1, 8, 4, 1], [7, 6, 0, 5]], "large": true, "kind": "surface", "answer": 126, "group": "z7_grid_surface_24"}
+{"id": "b1f6e4e5ec0887ed415c72d8", "cells": [[0, 0, 0, 0], [1, 0, 1, 0], [1, 0, 1, 1], [1, 1, 0, 0]], "large": false, "kind": "border", "answer": 18, "group": "z7_grid_border_25"}
+{"id": "7d183b5028e977b0cc46f00b", "cells": [[0, 0, 0, 0], [1, 0, 1, 0], [1, 0, 1, 1], [1, 1, 0, 1]], "large": false, "kind": "border", "answer": 20, "group": "z7_grid_border_25"}
+{"id": "cfaf23026db933cdf0f3e2a2", "cells": [[3, 6, 8, 8], [0, 8, 0, 8], [4, 5, 0, 1], [7, 7, 7, 0]], "large": false, "kind": "rows", "answer": 3, "group": "z7_grid_rows_25"}
+{"id": "476582bfff48ff48bbe3b60a", "cells": [[3, 6, 8, 8], [0, 8, 0, 8], [4, 5, 6, 1], [7, 7, 7, 0]], "large": false, "kind": "rows", "answer": 4, "group": "z7_grid_rows_25"}
+{"id": "76ae610a76d20d1b3caf45b2", "cells": [[0, 1, 7, 4], [2, 0, 8, 6], [6, 0, 2, 7], [7, 8, 7, 0]], "large": false, "kind": "path", "answer": 10, "group": "z7_grid_path_25"}
+{"id": "69650afb772a9e1bc17688d8", "cells": [[0, 1, 7, 4], [2, 0, 8, 6], [6, 0, 2, 1], [7, 8, 7, 0]], "large": false, "kind": "path", "answer": 4, "group": "z7_grid_path_25"}
+{"id": "a51d20dbb743d3fa0277a1fd", "cells": [[3, 3, 7, 8], [8, 3, 8, 5], [8, 3, 3, 0], [4, 6, 8, 2]], "large": false, "kind": "surface", "answer": 163, "group": "z7_grid_surface_25"}
+{"id": "fdb696a1275ca71a7407eb64", "cells": [[3, 3, 7, 8], [8, 3, 8, 5], [8, 3, 3, 0], [4, 9, 8, 2]], "large": false, "kind": "surface", "answer": 171, "group": "z7_grid_surface_25"}
+{"id": "3bab4e225016c25829f9c700", "cells": [[1, 1, 0, 0, 0], [0, 1, 0, 1, 0], [1, 1, 0, 1, 1], [1, 1, 0, 1, 0]], "large": true, "kind": "border", "answer": 24, "group": "z7_grid_border_26"}
+{"id": "540bae32861d652839ebcc01", "cells": [[1, 1, 0, 0, 0], [0, 1, 0, 1, 0], [1, 1, 0, 1, 1], [1, 1, 0, 0, 0]], "large": true, "kind": "border", "answer": 22, "group": "z7_grid_border_26"}
+{"id": "69aa7e4ece5717ee2840a275", "cells": [[2, 6, 8, 4, 1], [6, 3, 7, 0, 0], [0, 3, 5, 7, 6], [6, 4, 2, 5, 3]], "large": true, "kind": "rows", "answer": 28, "group": "z7_grid_rows_26"}
+{"id": "8758e8414aacde2e0f49a2ea", "cells": [[2, 6, 8, 4, 1], [6, 3, 7, 0, 0], [0, 3, 5, 7, 6], [5, 4, 2, 5, 3]], "large": true, "kind": "rows", "answer": 27, "group": "z7_grid_rows_26"}
+{"id": "ac61f7df3158eee0f9e95f58", "cells": [[3, 2, 0, 6, 7], [4, 1, 3, 1, 5], [2, 5, 7, 8, 8], [1, 1, 4, 1, 2]], "large": true, "kind": "path", "answer": 39, "group": "z7_grid_path_26"}
+{"id": "034589e35460b71cc9381580", "cells": [[3, 2, 7, 6, 7], [4, 1, 3, 1, 5], [2, 5, 7, 8, 8], [1, 1, 4, 1, 2]], "large": true, "kind": "path", "answer": 40, "group": "z7_grid_path_26"}
+{"id": "155a398a9a4df47f18387348", "cells": [[8, 4, 1, 2, 5], [4, 2, 5, 0, 1], [0, 1, 8, 2, 2], [2, 2, 4, 3, 1]], "large": true, "kind": "surface", "answer": 150, "group": "z7_grid_surface_26"}
+{"id": "456b49934f0a3ebf1546d863", "cells": [[8, 4, 1, 2, 5], [4, 2, 2, 0, 1], [0, 1, 8, 2, 2], [2, 2, 4, 3, 1]], "large": true, "kind": "surface", "answer": 144, "group": "z7_grid_surface_26"}
+{"id": "d1c004c4e3e5c25d395616ac", "cells": [[1, 0, 0, 1], [0, 0, 0, 0], [0, 1, 1, 1], [0, 0, 1, 0], [1, 1, 0, 1]], "large": false, "kind": "border", "answer": 28, "group": "z7_grid_border_27"}
+{"id": "ef736481a7f21f9554ecd436", "cells": [[1, 0, 0, 1], [0, 0, 0, 0], [0, 1, 1, 1], [0, 0, 1, 0], [0, 1, 0, 1]], "large": false, "kind": "border", "answer": 26, "group": "z7_grid_border_27"}
+{"id": "26738894e97b2c7fad9f89b6", "cells": [[2, 6, 3, 5], [1, 4, 2, 6], [6, 8, 8, 2], [0, 3, 5, 1], [5, 8, 6, 3]], "large": false, "kind": "rows", "answer": 8, "group": "z7_grid_rows_27"}
+{"id": "46a0be467f12125034b47f17", "cells": [[2, 6, 3, 5], [1, 4, 2, 6], [6, 8, 8, 5], [0, 3, 5, 1], [5, 8, 6, 3]], "large": false, "kind": "rows", "answer": 11, "group": "z7_grid_rows_27"}
+{"id": "103785683653a3d69407096d", "cells": [[3, 7, 2, 2], [6, 4, 2, 4], [5, 4, 1, 1], [3, 7, 4, 1], [6, 3, 4, 0]], "large": false, "kind": "path", "answer": 17, "group": "z7_grid_path_27"}
+{"id": "cde91033eb77f4593de7d67c", "cells": [[3, 7, 2, 2], [6, 4, 2, 4], [5, 4, 3, 1], [3, 7, 4, 1], [6, 3, 4, 0]], "large": false, "kind": "path", "answer": 19, "group": "z7_grid_path_27"}
+{"id": "017b25e0d6e934755881e117", "cells": [[1, 2, 2, 8], [6, 4, 4, 3], [3, 4, 6, 0], [0, 8, 3, 5], [7, 6, 1, 4]], "large": false, "kind": "surface", "answer": 178, "group": "z7_grid_surface_27"}
+{"id": "3cb541942d4b3a8b2dba1cf7", "cells": [[1, 2, 2, 8], [6, 6, 4, 3], [3, 4, 6, 0], [0, 8, 3, 5], [7, 6, 1, 4]], "large": false, "kind": "surface", "answer": 182, "group": "z7_grid_surface_27"}
+{"id": "5732bf0c9b3b70a05c7cf763", "cells": [[1, 1, 1, 0, 0], [0, 0, 0, 1, 0], [1, 0, 1, 1, 1], [1, 1, 0, 0, 1], [0, 1, 1, 1, 0]], "large": true, "kind": "border", "answer": 34, "group": "z7_grid_border_28"}
+{"id": "c376ea35e08bdb7a6e45ea58", "cells": [[1, 1, 1, 0, 0], [0, 1, 0, 1, 0], [1, 0, 1, 1, 1], [1, 1, 0, 0, 1], [0, 1, 1, 1, 0]], "large": true, "kind": "border", "answer": 36, "group": "z7_grid_border_28"}
+{"id": "1eb0ce7e1e5151fcd78f654c", "cells": [[7, 8, 5, 2, 3], [0, 3, 4, 4, 3], [8, 6, 5, 2, 5], [2, 2, 4, 5, 0], [0, 6, 8, 0, 5]], "large": true, "kind": "rows", "answer": 33, "group": "z7_grid_rows_28"}
+{"id": "fd9a22f5af5915a621dc28c3", "cells": [[7, 8, 5, 2, 3], [0, 3, 4, 4, 3], [8, 6, 5, 2, 5], [2, 2, 4, 5, 0], [0, 6, 7, 0, 5]], "large": true, "kind": "rows", "answer": 32, "group": "z7_grid_rows_28"}
+{"id": "7b69b9c3640021dc0a210b5b", "cells": [[7, 0, 7, 4, 4], [8, 7, 5, 8, 0], [7, 2, 4, 4, 2], [8, 5, 7, 4, 7], [0, 3, 0, 3, 5]], "large": true, "kind": "path", "answer": 58, "group": "z7_grid_path_28"}
+{"id": "0032e51fee8bbde36c5c9478", "cells": [[6, 0, 7, 4, 4], [8, 7, 5, 8, 0], [7, 2, 4, 4, 2], [8, 5, 7, 4, 7], [0, 3, 0, 3, 5]], "large": true, "kind": "path", "answer": 57, "group": "z7_grid_path_28"}
+{"id": "abc774b75541e86c2054007b", "cells": [[5, 7, 1, 4, 5], [3, 0, 3, 2, 4], [6, 0, 5, 5, 5], [2, 7, 4, 3, 4], [2, 7, 4, 6, 6]], "large": true, "kind": "surface", "answer": 207, "group": "z7_grid_surface_28"}
+{"id": "44825cf841eac13622aeebfa", "cells": [[5, 7, 3, 4, 5], [3, 0, 3, 2, 4], [6, 0, 5, 5, 5], [2, 7, 4, 3, 4], [2, 7, 4, 6, 6]], "large": true, "kind": "surface", "answer": 203, "group": "z7_grid_surface_28"}
+{"id": "a0557575963770858b3ea3fd", "cells": [[1, 1, 1], [1, 0, 1], [1, 1, 1], [1, 0, 0]], "large": false, "kind": "border", "answer": 18, "group": "z7_grid_border_29"}
+{"id": "6b98f941141fa22a5bb3ad5a", "cells": [[1, 1, 1], [1, 0, 1], [0, 1, 1], [1, 0, 0]], "large": false, "kind": "border", "answer": 20, "group": "z7_grid_border_29"}
+{"id": "afa647823d178cf229ad9787", "cells": [[0, 5, 1], [7, 8, 8], [3, 2, 4], [3, 7, 5]], "large": false, "kind": "rows", "answer": 12, "group": "z7_grid_rows_29"}
+{"id": "9094404d98c5021d2ac14aa2", "cells": [[0, 5, 1], [7, 8, 8], [3, 4, 4], [3, 7, 5]], "large": false, "kind": "rows", "answer": 13, "group": "z7_grid_rows_29"}
+{"id": "1d4b21c3b2b428d3dff52824", "cells": [[2, 7, 0], [2, 7, 6], [0, 8, 7], [3, 4, 2]], "large": false, "kind": "path", "answer": 13, "group": "z7_grid_path_29"}
+{"id": "f0ada512cba971641901bd00", "cells": [[2, 7, 0], [2, 7, 6], [0, 8, 7], [3, 4, 1]], "large": false, "kind": "path", "answer": 12, "group": "z7_grid_path_29"}
+{"id": "874c15d0ec448f6de1e75854", "cells": [[0, 1, 0], [8, 4, 1], [7, 2, 8], [0, 7, 2]], "large": false, "kind": "surface", "answer": 117, "group": "z7_grid_surface_29"}
+{"id": "cc99a463880464d5553d1254", "cells": [[3, 1, 0], [8, 4, 1], [7, 2, 8], [0, 7, 2]], "large": false, "kind": "surface", "answer": 122, "group": "z7_grid_surface_29"}
+{"id": "77a1ce0874c03ffecd03a5af", "cells": [[0, 0, 0, 1, 0], [1, 1, 0, 0, 1], [1, 1, 1, 1, 0]], "large": true, "kind": "border", "answer": 20, "group": "z7_grid_border_30"}
+{"id": "e7d2b575d06a6e368425a717", "cells": [[0, 0, 1, 1, 0], [1, 1, 0, 0, 1], [1, 1, 1, 1, 0]], "large": true, "kind": "border", "answer": 22, "group": "z7_grid_border_30"}
+{"id": "86b1ea95a33c6a748048a608", "cells": [[1, 2, 3, 8, 6], [4, 6, 2, 5, 1], [6, 0, 6, 0, 8]], "large": true, "kind": "rows", "answer": 22, "group": "z7_grid_rows_30"}
+{"id": "f828d8251dca082678d5a908", "cells": [[1, 2, 3, 8, 6], [4, 9, 2, 5, 1], [6, 0, 6, 0, 8]], "large": true, "kind": "rows", "answer": 25, "group": "z7_grid_rows_30"}
+{"id": "11896fad73bde894ed229768", "cells": [[1, 1, 4, 3, 5], [5, 4, 3, 1, 5], [5, 1, 5, 1, 8]], "large": true, "kind": "path", "answer": 27, "group": "z7_grid_path_30"}
+{"id": "a319f7d0d403ce528a6de696", "cells": [[1, 1, 4, 3, 5], [5, 4, 3, 1, 5], [9, 1, 5, 1, 8]], "large": true, "kind": "path", "answer": 30, "group": "z7_grid_path_30"}
+{"id": "3e24469d8b531201b86e5344", "cells": [[0, 8, 7, 5, 6], [2, 4, 4, 3, 2], [8, 1, 6, 8, 8]], "large": true, "kind": "surface", "answer": 164, "group": "z7_grid_surface_30"}
+{"id": "87be9b123438c266ec842f82", "cells": [[0, 8, 7, 5, 6], [2, 4, 4, 3, 0], [8, 1, 6, 8, 8]], "large": true, "kind": "surface", "answer": 167, "group": "z7_grid_surface_30"}
+{"id": "9bb9ece882b2d39ce6ffc93d", "cells": [[0, 1, 0], [0, 1, 0], [1, 1, 1]], "large": false, "kind": "border", "answer": 12, "group": "z7_grid_border_31"}
+{"id": "ae9f54214a48275e5cfa7001", "cells": [[0, 0, 0], [0, 1, 0], [1, 1, 1]], "large": false, "kind": "border", "answer": 10, "group": "z7_grid_border_31"}
+{"id": "bbdd410822fd49e8ab6174b4", "cells": [[8, 3, 2], [5, 2, 6], [8, 7, 5]], "large": false, "kind": "rows", "answer": 9, "group": "z7_grid_rows_31"}
+{"id": "092abafb2758938f933a99ac", "cells": [[8, 3, 2], [5, 2, 6], [3, 7, 5]], "large": false, "kind": "rows", "answer": 7, "group": "z7_grid_rows_31"}
+{"id": "e8f6575cd47a4f430afd6820", "cells": [[1, 5, 2], [8, 8, 2], [1, 5, 4]], "large": false, "kind": "path", "answer": 14, "group": "z7_grid_path_31"}
+{"id": "a73c9074517253e7f1121ec4", "cells": [[7, 5, 2], [8, 8, 2], [1, 5, 4]], "large": false, "kind": "path", "answer": 20, "group": "z7_grid_path_31"}
+{"id": "7608208c96c2f646e9f78462", "cells": [[8, 7, 8], [8, 4, 4], [0, 6, 2]], "large": false, "kind": "surface", "answer": 104, "group": "z7_grid_surface_31"}
+{"id": "2f1550c4d15df86f015f61dd", "cells": [[4, 7, 8], [8, 4, 4], [0, 6, 2]], "large": false, "kind": "surface", "answer": 102, "group": "z7_grid_surface_31"}

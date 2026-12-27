@@ -1,0 +1,11 @@
+{
+  "n": 3072,
+  "regime": "public305_known_text_not_title_holdout",
+  "groups": 305,
+  "modes": {
+    "name": 1220,
+    "title": 305,
+    "fragment": 915
+  },
+  "sha256": "03310bb235ea2aa6e980e983b78d2aba95de5ba93bb6c2394f11afdcf7c08af8"
+}

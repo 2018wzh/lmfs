@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集西头卖汤饼的摊子，摊主说“我煮的汤饼最养人”，猜一古代市集常见食物（谐音：养人→羊人？不，取汤饼煮得“烂”）。\n只输出最简答案。","target":"烂汤饼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖伞的摊主把伞撑开说“这伞能遮雨”，旁边卖糖的说“我的糖也能遮雨”，猜一糖果名（谐音：遮雨→蔗雨）。\n只输出最简答案。","target":"蔗糖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖酒的坛子写着“此酒不掺水”，猜一酒名（谐音：不掺→不搀）。\n只输出最简答案。","target":"不搀酒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖扇子的摊主说“我这扇子扇风最凉”，猜一扇子名（谐音：扇风→擅风）。\n只输出最简答案。","target":"擅风扇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖盐的摊主说“我这盐咸得正好”，猜一盐名（谐音：咸得正好→闲得正号）。\n只输出最简答案。","target":"闲盐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖油的挑担说“我这油一滴不漏”，猜一油名（谐音：不漏→不露）。\n只输出最简答案。","target":"不露油","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖茶的摊主说“我这茶喝了不困”，猜一茶名（谐音：不困→不瞌）。\n只输出最简答案。","target":"不瞌茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖灯笼的摊主说“我这灯笼夜里最亮”，猜一灯笼名（谐音：最亮→醉亮）。\n只输出最简答案。","target":"醉亮灯","meta":{"family":"synthetic"}}

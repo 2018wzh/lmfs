@@ -1,0 +1,154 @@
+{
+  "processor": "Qwen3VLProcessor",
+  "total": 19985,
+  "files": {
+    "arc.jsonl": {
+      "count": 2785,
+      "sha256": "0cb28c308ac2ccb9ae1260f32b4208b4c7e0c5fa9bd99db6e7bcf8e5616ef420",
+      "kind": {
+        "arc": 2785
+      },
+      "prefix": {
+        "[PROGRAM]": 1397,
+        "[GRID]": 1388
+      }
+    },
+    "cast.jsonl": {
+      "count": 4000,
+      "sha256": "98e68e218b846e10e8797fd32b5fd309b8f2d4a2dcaaa255225dddd65431d992",
+      "kind": {
+        "cast": 4000
+      },
+      "prefix": {
+        "[CAST]": 3850,
+        "[PICK]": 150
+      }
+    },
+    "code.jsonl": {
+      "count": 3100,
+      "sha256": "cea4be666c2d9f7e70988c72b831e12821f4bcf41f362836db6890760777f04c",
+      "kind": {
+        "code": 3100
+      },
+      "prefix": {
+        "[CODE]": 2900,
+        "[TEST]": 200
+      }
+    },
+    "math.jsonl": {
+      "count": 3100,
+      "sha256": "17e18dc1d8cb71f2de4d9af6c8c86fcf580bddd22d39e820e88a8e777e281675",
+      "kind": {
+        "math": 3100
+      },
+      "prefix": {
+        "[MATH]": 950,
+        "[CALC]": 1550,
+        "[CHOICE]": 600
+      }
+    },
+    "object.jsonl": {
+      "count": 1200,
+      "sha256": "d981291c776730fa2b30e7183239961928e87a19533947e5c32fb3da3ff7e0c6",
+      "kind": {
+        "object": 1200
+      },
+      "prefix": {
+        "[ASK]": 684,
+        "[GUESS]": 516
+      }
+    },
+    "picture.jsonl": {
+      "count": 1650,
+      "sha256": "3b78126359c89f955daabdc3ad1b27693a99428e1e3d323b9d39da6858ae8692",
+      "kind": {
+        "picture": 1650
+      },
+      "prefix": {
+        "[PICTURE]": 1650
+      }
+    },
+    "poem.jsonl": {
+      "count": 2100,
+      "sha256": "017bade453f0979d8bf6f1a625d84f0e5ab852324428aae8502314383c0f08ec",
+      "kind": {
+        "poem": 2100
+      },
+      "prefix": {
+        "[POEM]": 2100
+      }
+    },
+    "riddle.jsonl": {
+      "count": 2050,
+      "sha256": "a0213acd743cfc590f6574d26aee9fc0c30cc55b9d865299028bee60193f22b5",
+      "kind": {
+        "riddle": 2050
+      },
+      "prefix": {
+        "[RIDDLE]": 2050
+      }
+    }
+  },
+  "kind": {
+    "arc": 2785,
+    "cast": 4000,
+    "code": 3100,
+    "math": 3100,
+    "object": 1200,
+    "picture": 1650,
+    "poem": 2100,
+    "riddle": 2050
+  },
+  "prefix": {
+    "[PROGRAM]": 1397,
+    "[GRID]": 1388,
+    "[CAST]": 3850,
+    "[PICK]": 150,
+    "[CODE]": 2900,
+    "[TEST]": 200,
+    "[MATH]": 950,
+    "[CALC]": 1550,
+    "[CHOICE]": 600,
+    "[ASK]": 684,
+    "[GUESS]": 516,
+    "[PICTURE]": 1650,
+    "[POEM]": 2100,
+    "[RIDDLE]": 2050
+  },
+  "token_distributions": {
+    "prompt": {
+      "P50": 161,
+      "P95": 580,
+      "P99": 1578,
+      "MAX": 4268
+    },
+    "visual": {
+      "P50": 0,
+      "P95": 264,
+      "P99": 336,
+      "MAX": 368
+    },
+    "target": {
+      "P50": 8,
+      "P95": 160,
+      "P99": 304,
+      "MAX": 515
+    },
+    "total": {
+      "P50": 177,
+      "P95": 738,
+      "P99": 1788,
+      "MAX": 4378
+    }
+  },
+  "tokenized": 19985,
+  "image_count": 8750,
+  "decoded_images": 8750,
+  "image_decode_rate": 1.0,
+  "validation_errors": 0,
+  "leakage_errors": 0,
+  "errors": [],
+  "overlong": [],
+  "max_length": 8192,
+  "token_definition": "prompt includes visual placeholders; target includes EOS; total = prompt + target"
+}

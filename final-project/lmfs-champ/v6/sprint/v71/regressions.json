@@ -1,0 +1,6152 @@
+{
+  "scope": "Aggregate and anonymous decision comparisons for frozen local Dev. No prompts, answers, raw output, images, or weights.",
+  "math": {
+    "vh71_a": {
+      "all": {
+        "n": 56,
+        "hit": 30,
+        "regressed": 2,
+        "rescued": 2,
+        "cut": 19,
+        "prior_cut": 17,
+        "view_ok": 49,
+        "view_vote": 33
+      },
+      "deep": {
+        "n": 49,
+        "hit": 24,
+        "regressed": 2,
+        "rescued": 2,
+        "cut": 19,
+        "prior_cut": 17,
+        "view_ok": 49,
+        "view_vote": 33
+      },
+      "duplicate": {
+        "n": 8,
+        "hit": 8,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 8,
+        "view_vote": 5
+      },
+      "conflict": {
+        "n": 31,
+        "hit": 13,
+        "regressed": 2,
+        "rescued": 1,
+        "cut": 7,
+        "prior_cut": 4,
+        "view_ok": 31,
+        "view_vote": 25
+      },
+      "verified": {
+        "n": 7,
+        "hit": 6,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 0,
+        "view_vote": 0
+      },
+      "two_scripts_and_fast": {
+        "n": 7,
+        "hit": 6,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 0,
+        "view_vote": 0
+      },
+      "truncated": {
+        "n": 4,
+        "hit": 0,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 9,
+        "prior_cut": 10,
+        "view_ok": 4,
+        "view_vote": 1
+      },
+      "missing": {
+        "n": 6,
+        "hit": 3,
+        "regressed": 0,
+        "rescued": 1,
+        "cut": 3,
+        "prior_cut": 3,
+        "view_ok": 6,
+        "view_vote": 2
+      }
+    },
+    "vh71_b": {
+      "all": {
+        "n": 56,
+        "hit": 28,
+        "regressed": 3,
+        "rescued": 2,
+        "cut": 17,
+        "prior_cut": 18,
+        "view_ok": 49,
+        "view_vote": 32
+      },
+      "deep": {
+        "n": 49,
+        "hit": 22,
+        "regressed": 3,
+        "rescued": 2,
+        "cut": 17,
+        "prior_cut": 18,
+        "view_ok": 49,
+        "view_vote": 32
+      },
+      "duplicate": {
+        "n": 9,
+        "hit": 9,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 9,
+        "view_vote": 4
+      },
+      "conflict": {
+        "n": 31,
+        "hit": 12,
+        "regressed": 3,
+        "rescued": 1,
+        "cut": 4,
+        "prior_cut": 3,
+        "view_ok": 31,
+        "view_vote": 23
+      },
+      "verified": {
+        "n": 7,
+        "hit": 6,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 0,
+        "view_vote": 0
+      },
+      "two_scripts_and_fast": {
+        "n": 7,
+        "hit": 6,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 0,
+        "prior_cut": 0,
+        "view_ok": 0,
+        "view_vote": 0
+      },
+      "truncated": {
+        "n": 5,
+        "hit": 0,
+        "regressed": 0,
+        "rescued": 0,
+        "cut": 13,
+        "prior_cut": 14,
+        "view_ok": 5,
+        "view_vote": 2
+      },
+      "missing": {
+        "n": 4,
+        "hit": 1,
+        "regressed": 0,
+        "rescued": 1,
+        "cut": 0,
+        "prior_cut": 1,
+        "view_ok": 4,
+        "view_vote": 3
+      }
+    }
+  },
+  "changed_or_math": {
+    "bank-01-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1316,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 97,
+        "final_ms": 778,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 99,
+        "final_ms": 1176,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1309,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-01-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 95,
+        "final_ms": 1043,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 1294,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1422,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 96,
+        "final_ms": 676,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-03-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 159,
+        "final_ms": 1128,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 106,
+        "final_ms": 703,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 116,
+        "final_ms": 984,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_2_2_top",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 827,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-03-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 144,
+        "final_ms": 463,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 1059,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 103,
+        "final_ms": 348,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 1112,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-06-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 2874,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          192,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 97,
+        "final_ms": 1854,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 96,
+        "final_ms": 2186,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 2433,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      }
+    },
+    "bank-06-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1766,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 2347,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 1305,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 728,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-08-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1839,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 99,
+        "final_ms": 1550,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 144,
+        "final_ms": 2527,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          208,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 1558,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      }
+    },
+    "bank-08-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 122,
+        "final_ms": 1550,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 118,
+        "final_ms": 2085,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 162,
+        "final_ms": 1640,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 123,
+        "final_ms": 2240,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-11-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 122,
+        "final_ms": 1332,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 108,
+        "final_ms": 838,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 121,
+        "final_ms": 1597,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 121,
+        "final_ms": 1642,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-11-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 556,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 109,
+        "final_ms": 1467,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 562,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 967,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-12-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 1401,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1593,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 100,
+        "final_ms": 1317,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1064,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-12-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 114,
+        "final_ms": 1623,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          96,
+          96
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 100,
+        "final_ms": 696,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 110,
+        "final_ms": 1636,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          96,
+          96
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 111,
+        "final_ms": 1593,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-18-02": {
+      "kind": "arc",
+      "vh71_a": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 988,
+        "final_ms": 4961,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 7,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 994,
+        "final_ms": 4966,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 7,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 995,
+        "final_ms": 4968,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 7,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 995,
+        "final_ms": 4967,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-18-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 106,
+        "final_ms": 1065,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 103,
+        "final_ms": 827,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1087,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 859,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-18-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 123,
+        "final_ms": 1265,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          80,
+          80
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 120,
+        "final_ms": 1238,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 120,
+        "final_ms": 1275,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          80,
+          80
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 120,
+        "final_ms": 1244,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-19-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 926,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 659,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 1017,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 829,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-19-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 661,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1096,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 108,
+        "final_ms": 661,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 112,
+        "final_ms": 1294,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-20-01": {
+      "kind": "arc",
+      "vh71_a": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 172,
+        "final_ms": 4143,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 174,
+        "final_ms": 4145,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 170,
+        "final_ms": 4141,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 173,
+        "final_ms": 4145,
+        "source": "arc_d4_vote_4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-20-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 1277,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 100,
+        "final_ms": 756,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 102,
+        "final_ms": 1343,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 816,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-20-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 1794,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "wrong",
+        "first_ms": 100,
+        "final_ms": 1662,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 1673,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1605,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-22-06": {
+      "kind": "poem",
+      "vh71_a": {
+        "kind": "poem",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 253,
+        "final_ms": 2018,
+        "source": "verse_title",
+        "changed": false,
+        "decision": "first_valid",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "poem",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 256,
+        "final_ms": 1718,
+        "source": "verse_title",
+        "changed": false,
+        "decision": "score",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 12,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-22-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 2923,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 2381,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 3
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 117,
+        "final_ms": 3326,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          224,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 3
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 2370,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 4
+      }
+    },
+    "bank-22-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 122,
+        "final_ms": 3240,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          48,
+          48
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 116,
+        "final_ms": 3062,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 114,
+        "final_ms": 2360,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 120,
+        "final_ms": 3149,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-23-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 1991,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 115,
+        "final_ms": 2890,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 2477,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 112,
+        "final_ms": 1437,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-23-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 2618,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 2420,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 3287,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 118,
+        "final_ms": 3045,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      }
+    },
+    "bank-24-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 111,
+        "final_ms": 1222,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 601,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 901,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 616,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-24-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 99,
+        "final_ms": 1017,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 1132,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 111,
+        "final_ms": 1683,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 1124,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-24-14": {
+      "kind": "cast",
+      "vh71_a": {
+        "kind": "cast",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 603,
+        "final_ms": 603,
+        "source": "cast_verify_excluded_rerank",
+        "changed": false,
+        "decision": "switched",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 6,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "cast",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 579,
+        "final_ms": 579,
+        "source": "cast_verify_excluded_rerank",
+        "changed": false,
+        "decision": "unconfirmed",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 6,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "cast",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 612,
+        "final_ms": 612,
+        "source": "cast_verify_excluded_rerank",
+        "changed": false,
+        "decision": "switched",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 6,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "cast",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 620,
+        "final_ms": 620,
+        "source": "cast_verify_excluded_rerank",
+        "changed": false,
+        "decision": "unconfirmed",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 6,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-25-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1487,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 97,
+        "final_ms": 927,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 1549,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 934,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-25-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 122,
+        "final_ms": 2047,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 115,
+        "final_ms": 2025,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 123,
+        "final_ms": 2108,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 122,
+        "final_ms": 2026,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-26-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 101,
+        "final_ms": 1191,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 109,
+        "final_ms": 1504,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 102,
+        "final_ms": 1916,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 1604,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      }
+    },
+    "bank-26-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 106,
+        "final_ms": 1509,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 808,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 1616,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 112,
+        "final_ms": 2277,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-27-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 97,
+        "final_ms": 622,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 96,
+        "final_ms": 1168,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 98,
+        "final_ms": 621,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1070,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-27-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 119,
+        "final_ms": 1674,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 118,
+        "final_ms": 2134,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 121,
+        "final_ms": 1843,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 122,
+        "final_ms": 2106,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-30-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 1246,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 708,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 1305,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 795,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-30-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 559,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 1623,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 97,
+        "final_ms": 519,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1870,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-31-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1459,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_2_2_top",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 1,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 107,
+        "final_ms": 1926,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 1963,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 1,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 1923,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-31-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 110,
+        "final_ms": 1777,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          224,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 100,
+        "final_ms": 846,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1496,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 106,
+        "final_ms": 844,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-32-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 116,
+        "final_ms": 1674,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          96,
+          96
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 108,
+        "final_ms": 737,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 108,
+        "final_ms": 1225,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 117,
+        "final_ms": 1714,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-32-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 1596,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 111,
+        "final_ms": 1851,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 1475,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1462,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-35-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 99,
+        "final_ms": 3058,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 109,
+        "final_ms": 4017,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 3
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 2927,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          160,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 2349,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 4
+      }
+    },
+    "bank-35-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 3510,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          64,
+          64
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 101,
+        "final_ms": 2039,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 109,
+        "final_ms": 3401,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          64,
+          64
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 3442,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-37-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 3459,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          224,
+          160,
+          176,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 4
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 97,
+        "final_ms": 2337,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 4
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 98,
+        "final_ms": 3443,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": "deep",
+        "reason": "truncated",
+        "caps": [
+          224,
+          160,
+          176,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 4
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 98,
+        "final_ms": 2359,
+        "source": "math_multi_calc:single_calc:agree_boost",
+        "changed": false,
+        "decision": "single_calc:agree_boost",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 3
+      }
+    },
+    "bank-37-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 113,
+        "final_ms": 3800,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          48,
+          48
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 3754,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 3761,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          48,
+          48
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 3772,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-38-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1794,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 103,
+        "final_ms": 2750,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 99,
+        "final_ms": 1788,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 2803,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-38-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 112,
+        "final_ms": 2893,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 101,
+        "final_ms": 2027,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "fast_fallback_no_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 109,
+        "final_ms": 2548,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 102,
+        "final_ms": 2105,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-40-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 2412,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 103,
+        "final_ms": 2763,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 2426,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1925,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-40-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 106,
+        "final_ms": 2183,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          48,
+          48
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 101,
+        "final_ms": 762,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 98,
+        "final_ms": 1395,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 2275,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-42-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 2194,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          96,
+          96
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 2055,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 103,
+        "final_ms": 2138,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1923,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-42-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 2246,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 1,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 101,
+        "final_ms": 1071,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 1929,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 1,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 2415,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-43-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 95,
+        "final_ms": 1851,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 2015,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 2222,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 106,
+        "final_ms": 2154,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-43-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 100,
+        "final_ms": 2077,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          128,
+          128
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 97,
+        "final_ms": 1082,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 96,
+        "final_ms": 1923,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 100,
+        "final_ms": 1566,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-45-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 3040,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          80,
+          80
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 97,
+        "final_ms": 1254,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 2994,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          80,
+          80
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "wrong",
+        "first_ms": 105,
+        "final_ms": 3006,
+        "source": "math_multi_calc:calc_majority",
+        "changed": true,
+        "decision": "calc_majority",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-45-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 98,
+        "final_ms": 2618,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 102,
+        "final_ms": 2918,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 102,
+        "final_ms": 2567,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 100,
+        "final_ms": 2006,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-45-11": {
+      "kind": "code",
+      "vh71_a": {
+        "kind": "code",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 836,
+        "final_ms": 4233,
+        "source": "code_fast",
+        "changed": false,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 10,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "code",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 848,
+        "final_ms": 4552,
+        "source": "code_codet_C4",
+        "changed": true,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 10,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-46-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 117,
+        "final_ms": 2852,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          144,
+          144
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 1249,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 2725,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          224,
+          160,
+          224,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 111,
+        "final_ms": 2137,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-46-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 104,
+        "final_ms": 1904,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 112,
+        "final_ms": 1741,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 110,
+        "final_ms": 2501,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "split_1_1_top",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          48,
+          48
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 2
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 111,
+        "final_ms": 2508,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-47-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1557,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1047,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 1376,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 110,
+        "final_ms": 1794,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-47-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 111,
+        "final_ms": 2040,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 111,
+        "final_ms": 1897,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          4
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 110,
+        "final_ms": 2023,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": "deep",
+        "reason": "conflict",
+        "caps": [
+          160,
+          160,
+          112,
+          112
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "correct",
+        "first_ms": 102,
+        "final_ms": 1102,
+        "source": "math_multi_calc:multi_calc_consensus",
+        "changed": true,
+        "decision": "multi_calc_consensus",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-49-09": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 109,
+        "final_ms": 2040,
+        "source": "math_multi_calc:single_calc:accept_verified_calc",
+        "changed": true,
+        "decision": "single_calc:accept_verified_calc",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 104,
+        "final_ms": 1991,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 97,
+        "final_ms": 2190,
+        "source": "math_fast",
+        "changed": false,
+        "decision": "high_disagreement_keep_fast",
+        "mode": "deep",
+        "reason": "missing",
+        "caps": [
+          160,
+          160,
+          160,
+          160
+        ],
+        "input_view": true,
+        "zoom_in_cluster": true,
+        "group_size": [
+          1,
+          1,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 108,
+        "final_ms": 2599,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2,
+          1
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 1
+      }
+    },
+    "bank-49-10": {
+      "kind": "math",
+      "vh71_a": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 399,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "verified",
+        "reason": "two_scripts_and_fast",
+        "caps": [
+          160,
+          160
+        ],
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 3,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning2": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 101,
+        "final_ms": 849,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "vh71_b": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 107,
+        "final_ms": 2399,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": "deep",
+        "reason": "duplicate",
+        "caps": [
+          160,
+          160,
+          64,
+          64
+        ],
+        "input_view": true,
+        "zoom_in_cluster": false,
+        "group_size": [
+          2
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "math",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 105,
+        "final_ms": 746,
+        "source": "math_multi_calc:fast_plus_multi_calc_agree",
+        "changed": false,
+        "decision": "fast_plus_multi_calc_agree",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [
+          3
+        ],
+        "requests": 5,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-27-07": {
+      "kind": "riddle",
+      "vh71_b": {
+        "kind": "riddle",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 78,
+        "final_ms": 213,
+        "source": "riddle_verify_rerank",
+        "changed": false,
+        "decision": "keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 4,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "riddle",
+        "fast": "review",
+        "final": "review",
+        "first_ms": 73,
+        "final_ms": 212,
+        "source": "riddle_verify_rerank",
+        "changed": false,
+        "decision": "keep_fast",
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 4,
+        "exact": 0,
+        "cut": 0
+      }
+    },
+    "bank-30-02": {
+      "kind": "arc",
+      "vh71_b": {
+        "kind": "arc",
+        "fast": "wrong",
+        "final": "wrong",
+        "first_ms": 794,
+        "final_ms": 4170,
+        "source": "arc_fast_grid",
+        "changed": false,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 8,
+        "exact": 0,
+        "cut": 0
+      },
+      "mb_tuning": {
+        "kind": "arc",
+        "fast": "correct",
+        "final": "correct",
+        "first_ms": 802,
+        "final_ms": 4447,
+        "source": "arc_fast_grid",
+        "changed": false,
+        "decision": null,
+        "mode": null,
+        "reason": null,
+        "caps": null,
+        "input_view": false,
+        "zoom_in_cluster": false,
+        "group_size": [],
+        "requests": 7,
+        "exact": 0,
+        "cut": 0
+      }
+    }
+  },
+  "stable_lost": [
+    "bank-03-09",
+    "bank-32-10",
+    "bank-42-09",
+    "bank-46-10"
+  ],
+  "stable_gained": [
+    "bank-18-02",
+    "bank-20-01",
+    "bank-24-14",
+    "bank-42-10"
+  ]
+}

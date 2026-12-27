@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"草坡","meta":{"family":"teacher","caption":"一张到站时间与班次发车时间对照表，左侧显示到站时间为08:25，右侧列出山泉、琴台、桃源、草坡、竹林五个终点的发车时间。"},"image":"images/440d05ee042b6ff522ebdd4392ebad1ad2a4151dfd2e03b63472c58e57fae024.png"}

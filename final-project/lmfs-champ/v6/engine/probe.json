@@ -1,0 +1,166 @@
+{
+  "synthetic_only": true,
+  "hints": [
+    {
+      "kind": "picture",
+      "preview": true,
+      "calls_after_hint": 1,
+      "hint_in_request": true,
+      "answer": "青松",
+      "respects_hint": true
+    },
+    {
+      "kind": "picture",
+      "preview": false,
+      "calls_after_hint": 1,
+      "hint_in_request": true,
+      "answer": "青松",
+      "respects_hint": true
+    },
+    {
+      "kind": "poem",
+      "preview": true,
+      "calls_after_hint": 1,
+      "hint_in_request": true,
+      "answer": "春山如画，清泉白石。",
+      "respects_hint": true
+    },
+    {
+      "kind": "poem",
+      "preview": false,
+      "calls_after_hint": 1,
+      "hint_in_request": true,
+      "answer": "春山如画，清泉白石。",
+      "respects_hint": true
+    }
+  ],
+  "calc": {
+    "source": "split_2_2_keep_fast",
+    "chosen": "4",
+    "confidence": 0.55,
+    "clusters": [
+      {
+        "value": "4",
+        "float_val": 4.0,
+        "sources": [
+          "CALC3"
+        ],
+        "distinct_asts": 1,
+        "has_fast": true
+      },
+      {
+        "value": "3",
+        "float_val": 3.0,
+        "sources": [
+          "CALC0"
+        ],
+        "distinct_asts": 1,
+        "has_fast": false
+      }
+    ]
+  },
+  "unchanged": [
+    {
+      "wrong_copies": false,
+      "used": 0,
+      "preview_batches": 1,
+      "fast_calls": 1,
+      "calc_batches": [
+        4
+      ],
+      "distinct_request_sets": 1,
+      "candidates": [
+        [
+          "4",
+          "math_fast",
+          0.7
+        ],
+        [
+          "4",
+          "math_multi_calc:fast_plus_multi_calc_agree",
+          0.95
+        ]
+      ],
+      "actions": [
+        {
+          "action": "buzz",
+          "value": null,
+          "rev": 2
+        },
+        {
+          "action": "answer",
+          "value": "4",
+          "rev": 3
+        }
+      ]
+    },
+    {
+      "wrong_copies": true,
+      "used": 0,
+      "preview_batches": 1,
+      "fast_calls": 1,
+      "calc_batches": [
+        4
+      ],
+      "distinct_request_sets": 1,
+      "candidates": [
+        [
+          "4",
+          "math_fast",
+          0.7
+        ],
+        [
+          "4",
+          "math_multi_calc:split_2_2_keep_fast",
+          0.55
+        ]
+      ],
+      "actions": [
+        {
+          "action": "buzz",
+          "value": null,
+          "rev": 2
+        },
+        {
+          "action": "help",
+          "value": null,
+          "rev": 3
+        }
+      ]
+    },
+    {
+      "wrong_copies": true,
+      "used": 2,
+      "preview_batches": 1,
+      "fast_calls": 1,
+      "calc_batches": [
+        4
+      ],
+      "distinct_request_sets": 1,
+      "candidates": [
+        [
+          "4",
+          "math_fast",
+          0.7
+        ],
+        [
+          "4",
+          "math_multi_calc:split_2_2_keep_fast",
+          0.55
+        ]
+      ],
+      "actions": [
+        {
+          "action": "buzz",
+          "value": null,
+          "rev": 2
+        },
+        {
+          "action": "answer",
+          "value": "4",
+          "rev": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "matched_two_variants": 155,
+    "syntax_or_budget": 111,
+    "failed_test": 2,
+    "failed_examples": 63,
+    "empty_or_truncated": 149
+  },
+  "sha256": "e6a48cb3bc9e9c5ba7e653ae0bb29fed70e2037f03f0ceb648ee8b58e5159087",
+  "n": 480,
+  "admitted": 155
+}

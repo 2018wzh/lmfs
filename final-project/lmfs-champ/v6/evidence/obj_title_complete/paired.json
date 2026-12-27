@@ -1,0 +1,68 @@
+{
+  "scope": "offline 20Q proxy, 48 targets, paired on seat and opponent; historical controls, no official grade",
+  "totals": {
+    "B4E2": {
+      "total_games": 192,
+      "valid_games": 192,
+      "elapsed_s": 629.58,
+      "scoring_errors": 0,
+      "leakage_errors": 0,
+      "max_qengine_concurrency": 2,
+      "unresolved": 101,
+      "win": 48,
+      "loss": 43,
+      "mean_net": 0.651,
+      "degraded": 0
+    },
+    "A3": {
+      "total_games": 192,
+      "valid_games": 192,
+      "elapsed_s": 624.71,
+      "scoring_errors": 0,
+      "leakage_errors": 0,
+      "max_qengine_concurrency": 2,
+      "win": 58,
+      "unresolved": 98,
+      "loss": 36,
+      "mean_net": 2.8646,
+      "degraded": 0
+    },
+    "obj_title_complete": {
+      "total_games": 192,
+      "valid_games": 192,
+      "elapsed_s": 1020.6,
+      "scoring_errors": 0,
+      "leakage_errors": 0,
+      "max_qengine_concurrency": 2,
+      "unresolved": 105,
+      "loss": 37,
+      "win": 50,
+      "mean_net": 1.6927,
+      "degraded": 3
+    }
+  },
+  "b4_minus_a3": {
+    "groups": 48,
+    "delta": -2.2135,
+    "percentile_95": [
+      -4.6875,
+      0.1302
+    ]
+  },
+  "candidate_minus_b4": {
+    "groups": 48,
+    "delta": 1.0417,
+    "percentile_95": [
+      -2.0833,
+      4.2969
+    ]
+  },
+  "candidate_minus_a3": {
+    "groups": 48,
+    "delta": -1.1719,
+    "percentile_95": [
+      -4.2969,
+      1.6927
+    ]
+  }
+}

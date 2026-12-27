@@ -1,0 +1,15 @@
+free MiB 53031 own MiB 0 port free True
+own server 2577607
+models 200 ['/ai/lmfs2026/gjzwzh/v8/base_mb', 'pic3', 'cast-v8'] peak 15936
+bank-01-01 arc arc_d4_vote_16 100 20 {'/ai/lmfs2026/gjzwzh/v8/base_mb'} 7.0
+bank-01-03 picture picture_alt_review 4 4 {'pic3'} 0.95
+bank-01-05 poem poem_fast 63 1 {'/ai/lmfs2026/gjzwzh/v8/base_mb'} 0.26
+bank-01-07 riddle riddle_verify_rerank 2 2 {'pic3'} 0.23
+bank-01-09 math math_multi_calc:fast_plus_multi_calc_agree 2 3 {'/ai/lmfs2026/gjzwzh/v8/base_mb'} 0.63
+bank-01-11 code code_fast 173 10 {'/ai/lmfs2026/gjzwzh/v8/base_mb'} 1.77
+bank-01-13 cast cast_verify_excluded_rerank 4 3 {'cast-v8'} 0.62
+bank-01-15 object answer 2 1 {'/ai/lmfs2026/gjzwzh/v8/base_mb'} 0.18
+{'bank': '01', 'questions': 8, 'calib_requests': 0, 'locked_holdout_requests': 0, 'errors': 0, 'timeouts': 0, 'empty': 0, 'http_errors': []}
+server exit 0
+peak MiB 16080 samples 278 own final MiB 0 port free True
+SMOKE PASS

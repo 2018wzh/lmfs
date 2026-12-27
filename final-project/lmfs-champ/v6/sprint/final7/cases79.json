@@ -1,0 +1,23 @@
+{
+  "picture_targets": 64,
+  "tests": 64,
+  "reference_verified": 192,
+  "replay": 128,
+  "object_index": true,
+  "rejected_options": 0,
+  "by_mode": {
+    "audit": 64
+  },
+  "by_kind": {
+    "math": 40,
+    "code": 82,
+    "picture": 64,
+    "cast": 18,
+    "poem": 18,
+    "arc": 14,
+    "riddle": 12,
+    "object": 8
+  },
+  "train": "54feb53e85bbf76c0fd62a5f87019e3422849a2c8f93dd01794485f50c5a9496",
+  "dataset": "d12b643481521db52c3812034f9f31a67dd063e389bf482ca1a91d761d8b60db"
+}

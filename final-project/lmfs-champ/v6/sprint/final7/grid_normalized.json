@@ -1,0 +1,93 @@
+{
+  "scope": "Post hoc format normalization, separately from strict decoding. No repairs to cell values, missing data, or natural language.",
+  "formats": {
+    "fenced_json": 192,
+    "bare_json": 59,
+    "array_per_row": 2
+  },
+  "all": {
+    "n": 256,
+    "valid": 253,
+    "hit": 253,
+    "pairs": 128,
+    "both": 125,
+    "mean_tokens": 56.652,
+    "mean_ms": 200.069,
+    "mean_reported_thinking": 0,
+    "finish": {
+      "parsed": 253,
+      "rejected": 3
+    },
+    "exact_facts": 253,
+    "correct_after_wrong_facts": 0,
+    "exact_but_failed": 0
+  },
+  "categories": {
+    "border": {
+      "n": 64,
+      "valid": 64,
+      "hit": 64,
+      "pairs": 32,
+      "both": 32,
+      "mean_tokens": 49.047,
+      "mean_ms": 187.298,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 64
+      },
+      "exact_facts": 64,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "path": {
+      "n": 64,
+      "valid": 63,
+      "hit": 63,
+      "pairs": 32,
+      "both": 31,
+      "mean_tokens": 59.609,
+      "mean_ms": 201.191,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 63,
+        "rejected": 1
+      },
+      "exact_facts": 63,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows": {
+      "n": 64,
+      "valid": 62,
+      "hit": 62,
+      "pairs": 32,
+      "both": 30,
+      "mean_tokens": 57.812,
+      "mean_ms": 199.736,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 62,
+        "rejected": 2
+      },
+      "exact_facts": 62,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "surface": {
+      "n": 64,
+      "valid": 64,
+      "hit": 64,
+      "pairs": 32,
+      "both": 32,
+      "mean_tokens": 60.141,
+      "mean_ms": 212.052,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 64
+      },
+      "exact_facts": 64,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    }
+  }
+}

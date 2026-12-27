@@ -1,0 +1,29 @@
+{
+  "model": "merged_ep2_s080",
+  "scale": 0.8,
+  "vllm": "0.35.0",
+  "dtype": "bfloat16",
+  "max_model_len": 8192,
+  "gpu_memory_utilization": 0.8,
+  "arc_search_budget_s": 4.0,
+  "use_w7c_guards": true,
+  "only_fitted_param": "cast_temperature",
+  "calib_requests_before_freeze": 0,
+  "locked_holdout_requests": 0,
+  "sealed_at_utc": "2026-12-22T15:15:35Z",
+  "cast_temperature": 2.394996992501495,
+  "model_sha256": "ef729ea200b28ae535e1d4c938f93ecf2d67ed4cb43ece6a1b3bfdcdf03591e0",
+  "harness_sha256": "4695af1993ca3b2ff1471efe628a352ba427987d19e5cdb214645a19bf3d4698",
+  "manifest_sha256": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+  "gate_h_rehearsal": {
+    "matches_completed": 3,
+    "total_cards_completed": 48,
+    "total_crashes": 0,
+    "total_illegal_actions": 0,
+    "total_timeouts": 0,
+    "total_paid_helps": 0,
+    "all_health_transitions_ok": true,
+    "cast_temperature": 2.394996992501495,
+    "arc_search_budget_s": 4.0
+  }
+}

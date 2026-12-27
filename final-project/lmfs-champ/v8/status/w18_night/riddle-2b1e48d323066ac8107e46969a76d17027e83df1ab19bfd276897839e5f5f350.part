@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园篱边立木桩，一横一竖稳当当，风吹雨打都不动，来往行人靠它旁（打一物）\n只输出最简答案。","target":"栅栏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n春日园里撒下籽，日日浇水勤护理，秋来开出五彩花，芬芳满院惹人醉（打一活动）\n只输出最简答案。","target":"种花","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园角落一张凳，两只脚儿站得稳，走累的人坐一坐，歇息片刻再启程（打一物）\n只输出最简答案。","target":"长椅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n细长管子弯又弯，一头接水一头散，花园草木渴了时，洒下甘霖润心田（打一物）\n只输出最简答案。","target":"水管","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n园路两旁排成行，白天沉默夜放光，行人走过它照耀，指引归途不迷茫（打一物）\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园深处小木屋，尖尖屋顶四方肚，里面住着小工具，园丁取用很方便（打一物）\n只输出最简答案。","target":"工具棚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n园中树上挂红果，圆圆胖胖惹人馋，摘下放进篮子里，酸甜滋味满口香（打一物）\n只输出最简答案。","target":"苹果","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园小径石铺成，一块一块紧相连，雨天不沾泥和土，行人走过脚步轻（打一物）\n只输出最简答案。","target":"石板路","meta":{"family":"synthetic"}}

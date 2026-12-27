@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上两队争，一球飞来飞又去，谁先投进谁欢笑，篮下高悬铁圈圈。\n只输出最简答案。","target":"篮球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场中央立网隔，双方轮流拍球过，不能落地不能停，一局打到二十分。\n只输出最简答案。","target":"排球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n绿茵场上两队追，脚踢圆球进网门，守门员扑救忙不停，全场九十分钟。\n只输出最简答案。","target":"足球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一人一桌一杆挥，红球白球落袋中，十五彩球排三角，先收黑八者为胜。\n只输出最简答案。","target":"台球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上画白线，跑跳投掷样样行，四年一度聚一堂，五环旗下展风采。\n只输出最简答案。","target":"奥运会","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场边上一排椅，观众坐着看比赛，呐喊助威声不断，中场休息买水喝。\n只输出最简答案。","target":"看台","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上吹哨人，手持秒表计分忙，违规犯规他来判，公平公正不偏袒。\n只输出最简答案。","target":"裁判","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长长跑道画白线，起跑蹲踞听枪声，百米冲刺谁最快，终点红线胸前撞。\n只输出最简答案。","target":"赛跑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两根柱子一横杆，助跑起跳背越过，越过高杆不碰落，跳得最高者获胜。\n只输出最简答案。","target":"跳高","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上三人组，两队对抗一裁判，犯规罚球站线外，最后得分定输赢。\n只输出最简答案。","target":"篮球赛","meta":{"family":"synthetic"}}

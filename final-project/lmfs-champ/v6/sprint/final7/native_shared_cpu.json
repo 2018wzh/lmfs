@@ -1,0 +1,16 @@
+{
+  "native85": {
+    "cpu_tests": 6,
+    "launch_hash": "f687d086fe74dfaf157239191b2de66ec31aa3ce8aaef6de4ab8ffc68faa8097",
+    "max_images": 2,
+    "live": false,
+    "assigned": false
+  },
+  "native86": {
+    "cpu_tests": 6,
+    "launch_hash": "9da601cfcaf59d9eeda3da78199ed8e17e0ff0a05d4dec6bfa5ee49e6649016e",
+    "max_images": 2,
+    "live": false,
+    "assigned": false
+  }
+}

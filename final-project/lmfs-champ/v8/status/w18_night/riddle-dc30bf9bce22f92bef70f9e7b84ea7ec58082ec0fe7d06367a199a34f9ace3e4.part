@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n在市集上，卖油郎的油瓶和卖醋郎的醋瓶并排摆着，谁也不肯先挪开，说是“油盐不进”。请问这两个瓶子为什么不倒？\n只输出最简答案。","target":"因为瓶中有油有醋，重心稳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n赶集的老汉挑着两筐鸡蛋，走过独木桥时桥晃得厉害，他却不扶担子也不停步，为什么鸡蛋一个没碎？\n只输出最简答案。","target":"因为他挑的是空筐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上有个铜钱，正面写着“通宝”，反面什么也没有，为什么买家看了都说它值钱？\n只输出最简答案。","target":"因为反面是一整块铜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上两人争一把伞，都说伞是自己的，县官只问了一句就断了案，他问的是什么？\n只输出最简答案。","target":"问伞哪面朝上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖柴的汉子背着一捆柴过市，有人问他柴有多重，他说“比我的影子重”，为什么？\n只输出最简答案。","target":"因为影子没有重量","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上的磨刀匠吆喝了一整天，嗓子没哑，刀却全卖光了，为什么？\n只输出最简答案。","target":"因为他卖的是磨刀石","meta":{"family":"synthetic"}}

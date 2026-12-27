@@ -1,0 +1,210 @@
+{
+  "z7mathonly_a": [
+    {
+      "id": "f5ecae342231",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "balance",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_balance",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "764cb14bbde9",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "top_surface",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_top_surface",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ],
+  "z7mathonly_b": [
+    {
+      "id": "f5ecae342231",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "balance",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_balance",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "764cb14bbde9",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "top_surface",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_top_surface",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ],
+  "z7arconly_a": [
+    {
+      "id": "2168dee177c8",
+      "kind": "arc",
+      "verifier": "arc_rules",
+      "rule": "object_relation_component",
+      "decision": null,
+      "slots": null,
+      "same": null,
+      "changed": true,
+      "source": "arc_cpu_solver",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ],
+  "z7arconly_b": [
+    {
+      "id": "2168dee177c8",
+      "kind": "arc",
+      "verifier": "arc_rules",
+      "rule": "object_relation_component",
+      "decision": null,
+      "slots": null,
+      "same": null,
+      "changed": true,
+      "source": "arc_cpu_solver",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ],
+  "z7proof_a": [
+    {
+      "id": "f5ecae342231",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "balance",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_balance",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "764cb14bbde9",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "top_surface",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_top_surface",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "2168dee177c8",
+      "kind": "arc",
+      "verifier": "arc_rules",
+      "rule": "object_relation_component",
+      "decision": null,
+      "slots": null,
+      "same": null,
+      "changed": true,
+      "source": "arc_cpu_solver",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ],
+  "z7proof_b": [
+    {
+      "id": "f5ecae342231",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "balance",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_balance",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "764cb14bbde9",
+      "kind": "math",
+      "verifier": "quantity_check",
+      "rule": "top_surface",
+      "decision": "recomputed",
+      "slots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "same": false,
+      "changed": true,
+      "source": "math_multi_calc:quantity_top_surface",
+      "base_grade": "wrong",
+      "grade": "correct"
+    },
+    {
+      "id": "2168dee177c8",
+      "kind": "arc",
+      "verifier": "arc_rules",
+      "rule": "object_relation_component",
+      "decision": null,
+      "slots": null,
+      "same": null,
+      "changed": true,
+      "source": "arc_cpu_solver",
+      "base_grade": "wrong",
+      "grade": "correct"
+    }
+  ]
+}

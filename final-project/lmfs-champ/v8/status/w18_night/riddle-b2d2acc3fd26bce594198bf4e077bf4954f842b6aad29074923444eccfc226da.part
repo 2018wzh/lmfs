@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在厨房里越洗越脏？\n只输出最简答案。","target":"水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一个东西，你越用它它越短，它是什么？\n只输出最简答案。","target":"蜡烛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西放在厨房里，生的时候能吃，熟了就不能吃？\n只输出最简答案。","target":"水果","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有个东西，有头无脚，有嘴不吃饭，天天站着看人做饭，是什么？\n只输出最简答案。","target":"锅铲","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在厨房里，你把它倒过来，它反而装得更多？\n只输出最简答案。","target":"漏斗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里什么刀切不动任何东西？\n只输出最简答案。","target":"冰刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在厨房里，白天瘦晚上胖，用完就靠墙？\n只输出最简答案。","target":"抹布","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有个东西，你越切它越少，但切完还是完整的，是什么？\n只输出最简答案。","target":"蛋糕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里什么锅不能煮东西？\n只输出最简答案。","target":"背锅","meta":{"family":"synthetic"}}

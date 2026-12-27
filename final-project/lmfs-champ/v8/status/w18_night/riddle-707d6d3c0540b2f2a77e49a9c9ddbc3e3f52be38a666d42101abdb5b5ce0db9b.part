@@ -1,0 +1,1 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工人把一件产品从一楼搬到三楼用了3分钟，从三楼搬到六楼却只用了1分钟，为什么？\n只输出最简答案。","target":"电梯坏了，下楼走着搬的","meta":{"family":"synthetic"}}

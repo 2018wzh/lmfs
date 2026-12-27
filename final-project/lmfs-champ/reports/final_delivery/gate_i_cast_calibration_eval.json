@@ -1,0 +1,18 @@
+{
+  "temperature": 2.394996992501495,
+  "n_samples": 24,
+  "top1_match_rate": 1.0,
+  "accuracy": 0.5416666666666666,
+  "nll_raw": 1.8780885555814013,
+  "nll_calibrated": 1.534303935706409,
+  "brier_raw": 0.6720336597782904,
+  "brier_calibrated": 0.6532018506850219,
+  "ece_raw": 0.24590129545794853,
+  "ece_calibrated": 0.18043443331066128,
+  "mean_top1_prob_raw": 0.7293072670541747,
+  "mean_top1_prob_calibrated": 0.4544346220437532,
+  "hiconf_08_err_raw": 0.3333333333333333,
+  "hiconf_08_err_calibrated": 0.0,
+  "split": "locked_holdout",
+  "input_sha256": "4ad2ae36dd081a0663049cf6b6f00fbb7f4cf1e4444136e04356d2d2e6447bce"
+}

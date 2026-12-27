@@ -1,0 +1,17 @@
+test_active_help_and_stale (test_engine.Engine.test_active_help_and_stale) ... ok
+test_cancel_retry_and_budget (test_engine.Engine.test_cancel_retry_and_budget) ... ok
+test_cast (test_engine.Engine.test_cast) ... ok
+test_early_cancel (test_engine.Engine.test_early_cancel) ... ok
+test_margin_no_more_generation (test_engine.Engine.test_margin_no_more_generation) ... ok
+test_poem (test_engine.Engine.test_poem) ... ok
+test_probes (test_engine.Engine.test_probes) ... Executing <Task pending name='Task-47' coro=<Engine.test_probes() running at D:\Workspace\lmfs\lmfs-champ\v6\engine\test_engine.py:24> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\Python\313\Lib\asyncio\base_events.py:459> cb=[_run_until_complete_cb() at D:\Python\313\Lib\asyncio\base_events.py:181] created at D:\Python\313\Lib\asyncio\runners.py:100> took 0.172 seconds
+Executing <Task pending name='Task-47' coro=<Engine.test_probes() running at D:\Workspace\lmfs\lmfs-champ\v6\engine\test_engine.py:24> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\Python\313\Lib\asyncio\base_events.py:459> cb=[_run_until_complete_cb() at D:\Python\313\Lib\asyncio\base_events.py:181] created at D:\Python\313\Lib\asyncio\runners.py:100> took 0.157 seconds
+Executing <Task pending name='Task-47' coro=<Engine.test_probes() running at D:\Workspace\lmfs\lmfs-champ\v6\engine\test_engine.py:24> wait_for=<Future pending cb=[Task.task_wakeup()] created at D:\Python\313\Lib\asyncio\base_events.py:459> cb=[_run_until_complete_cb() at D:\Python\313\Lib\asyncio\base_events.py:181] created at D:\Python\313\Lib\asyncio\runners.py:100> took 0.148 seconds
+ok
+test_signature (test_engine.Engine.test_signature) ... ok
+test_versions (test_engine.Engine.test_versions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.788s
+
+OK

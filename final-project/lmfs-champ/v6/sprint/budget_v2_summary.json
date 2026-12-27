@@ -1,0 +1,313 @@
+{
+  "scope": "Training-side original synthetic diagrams, all 308 images known to the data-development project. Neither held-out model results nor official Dev.",
+  "mapping": {
+    "0": "numeric answer",
+    "320": "numeric answer with thinking budget",
+    "-1": "image-only transcription plus independent code",
+    "-2": "teacher-written Python at 160 tokens",
+    "adaptive": "direct on adjacent-angle questions, transcription plus deterministic solver otherwise"
+  },
+  "results": {
+    "pilot": {
+      "0": {
+        "correct": 24,
+        "by_family": {
+          "route": 3,
+          "angular": 12,
+          "percent": 1,
+          "stack": 8
+        },
+        "both_correct": 8,
+        "n": 48,
+        "pairs": 24,
+        "finish": {
+          "stop": 48
+        },
+        "mean_tokens": 3.54,
+        "mean_thinking": 0,
+        "p50_ms": 87.13,
+        "p95_ms": 118.01
+      },
+      "320": {
+        "correct": 31,
+        "by_family": {
+          "route": 2,
+          "angular": 12,
+          "percent": 5,
+          "stack": 12
+        },
+        "both_correct": 14,
+        "n": 48,
+        "pairs": 24,
+        "finish": {
+          "stop": 46,
+          "length": 2
+        },
+        "mean_tokens": 234.31,
+        "mean_thinking": 226.1,
+        "p50_ms": 613.5,
+        "p95_ms": 897.53
+      },
+      "-1": {
+        "correct": 12,
+        "by_family": {
+          "route": 0,
+          "angular": 12,
+          "percent": 0,
+          "stack": 0
+        },
+        "both_correct": 6,
+        "n": 48,
+        "pairs": 24,
+        "finish": {
+          "stop": 48
+        },
+        "mean_tokens": 40.62,
+        "mean_thinking": 0,
+        "p50_ms": 169.48,
+        "p95_ms": 325.61
+      },
+      "-2": {
+        "correct": 29,
+        "by_family": {
+          "route": 5,
+          "angular": 10,
+          "percent": 2,
+          "stack": 12
+        },
+        "both_correct": 13,
+        "n": 48,
+        "pairs": 24,
+        "finish": {
+          "length": 11,
+          "stop": 37
+        },
+        "mean_tokens": 72.21,
+        "mean_thinking": 0,
+        "p50_ms": 186.94,
+        "p95_ms": 463.62
+      },
+      "adaptive": {
+        "correct": 12,
+        "by_family": {
+          "route": 0,
+          "angular": 12,
+          "percent": 0,
+          "stack": 0
+        },
+        "both_correct": 6,
+        "n": 48,
+        "pairs": 24,
+        "finish": {
+          "stop": 48
+        },
+        "mean_tokens": 39.62,
+        "mean_thinking": 0,
+        "p50_ms": 169.48,
+        "p95_ms": 325.61
+      }
+    },
+    "remaining": {
+      "0": {
+        "correct": 92,
+        "by_family": {
+          "percent": 11,
+          "stack": 26,
+          "angular": 49,
+          "route": 6
+        },
+        "both_correct": 31,
+        "n": 260,
+        "pairs": 130,
+        "finish": {
+          "stop": 260
+        },
+        "mean_tokens": 3.99,
+        "mean_thinking": 0,
+        "p50_ms": 88.83,
+        "p95_ms": 136.35
+      },
+      "320": {
+        "correct": 170,
+        "by_family": {
+          "percent": 21,
+          "stack": 76,
+          "angular": 71,
+          "route": 2
+        },
+        "both_correct": 80,
+        "n": 260,
+        "pairs": 130,
+        "finish": {
+          "stop": 247,
+          "length": 13
+        },
+        "mean_tokens": 220.66,
+        "mean_thinking": 212.53,
+        "p50_ms": 565.6,
+        "p95_ms": 860.72
+      },
+      "-1": {
+        "correct": 75,
+        "by_family": {
+          "percent": 9,
+          "stack": 0,
+          "angular": 66,
+          "route": 0
+        },
+        "both_correct": 33,
+        "n": 260,
+        "pairs": 130,
+        "finish": {
+          "stop": 257,
+          "length": 3
+        },
+        "mean_tokens": 40.83,
+        "mean_thinking": 0,
+        "p50_ms": 163.13,
+        "p95_ms": 315.21
+      },
+      "-2": {
+        "correct": 175,
+        "by_family": {
+          "percent": 16,
+          "stack": 76,
+          "angular": 65,
+          "route": 18
+        },
+        "both_correct": 76,
+        "n": 260,
+        "pairs": 130,
+        "finish": {
+          "stop": 200,
+          "length": 60
+        },
+        "mean_tokens": 76.5,
+        "mean_thinking": 0,
+        "p50_ms": 189.56,
+        "p95_ms": 469.9
+      },
+      "adaptive": {
+        "correct": 58,
+        "by_family": {
+          "percent": 9,
+          "stack": 0,
+          "angular": 49,
+          "route": 0
+        },
+        "both_correct": 23,
+        "n": 260,
+        "pairs": 130,
+        "finish": {
+          "stop": 257,
+          "length": 3
+        },
+        "mean_tokens": 40.05,
+        "mean_thinking": 0,
+        "p50_ms": 160.92,
+        "p95_ms": 315.21
+      }
+    },
+    "all": {
+      "0": {
+        "correct": 116,
+        "by_family": {
+          "angular": 61,
+          "percent": 12,
+          "route": 9,
+          "stack": 34
+        },
+        "both_correct": 39,
+        "n": 308,
+        "pairs": 154,
+        "finish": {
+          "stop": 308
+        },
+        "mean_tokens": 3.92,
+        "mean_thinking": 0,
+        "p50_ms": 88.67,
+        "p95_ms": 135.72
+      },
+      "320": {
+        "correct": 201,
+        "by_family": {
+          "angular": 83,
+          "percent": 26,
+          "route": 4,
+          "stack": 88
+        },
+        "both_correct": 94,
+        "n": 308,
+        "pairs": 154,
+        "finish": {
+          "stop": 293,
+          "length": 15
+        },
+        "mean_tokens": 222.79,
+        "mean_thinking": 214.65,
+        "p50_ms": 571.62,
+        "p95_ms": 875.87
+      },
+      "-1": {
+        "correct": 87,
+        "by_family": {
+          "angular": 78,
+          "percent": 9,
+          "route": 0,
+          "stack": 0
+        },
+        "both_correct": 39,
+        "n": 308,
+        "pairs": 154,
+        "finish": {
+          "stop": 305,
+          "length": 3
+        },
+        "mean_tokens": 40.8,
+        "mean_thinking": 0,
+        "p50_ms": 165.84,
+        "p95_ms": 318.78
+      },
+      "-2": {
+        "correct": 204,
+        "by_family": {
+          "angular": 75,
+          "percent": 18,
+          "route": 23,
+          "stack": 88
+        },
+        "both_correct": 89,
+        "n": 308,
+        "pairs": 154,
+        "finish": {
+          "stop": 237,
+          "length": 71
+        },
+        "mean_tokens": 75.83,
+        "mean_thinking": 0,
+        "p50_ms": 188.83,
+        "p95_ms": 468.72
+      },
+      "adaptive": {
+        "correct": 70,
+        "by_family": {
+          "angular": 61,
+          "percent": 9,
+          "route": 0,
+          "stack": 0
+        },
+        "both_correct": 29,
+        "n": 308,
+        "pairs": 154,
+        "finish": {
+          "stop": 305,
+          "length": 3
+        },
+        "mean_tokens": 39.98,
+        "mean_thinking": 0,
+        "p50_ms": 163.69,
+        "p95_ms": 318.78
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一个人在厨房里用同样的动作炒了十道菜，每道菜的味道却完全不同，为什么？\n只输出最简答案。","target":"调料不同","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一把刀，能切菜切肉却从来不伤手，它是什么刀？\n只输出最简答案。","target":"剪刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有个东西越用越短，却没人抱怨，它是什么？\n只输出最简答案。","target":"蜡烛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n锅里的水烧开了，厨师却不关火，为什么？\n只输出最简答案。","target":"在煮饺子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一个人在厨房里把菜洗了三遍还要再洗，为什么？\n只输出最简答案。","target":"洗的是碗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有个东西白天站着晚上躺下，它是什么？\n只输出最简答案。","target":"扫帚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨师在厨房里放了一把盐，菜却一点不咸，为什么？\n只输出最简答案。","target":"盐还没下锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有样东西天天开口说话却从不吃饭，它是什么？\n只输出最简答案。","target":"水龙头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一个人在厨房里切洋葱却不流泪，为什么？\n只输出最简答案。","target":"戴了眼镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有个东西你越往里放东西它越轻，它是什么？\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}

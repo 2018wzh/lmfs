@@ -1,0 +1,50 @@
+{
+  "anchor73": {
+    "launcher": "d83e40fddc40fe7fe2a4af7d6c533932d2c80f345d6e8715e2121eed30f26423",
+    "tests": [
+      "Ran 6 tests in 0.008s",
+      "",
+      "OK"
+    ]
+  },
+  "proof74": {
+    "launcher": "0cf6d6fb24621ad145a6360cb384188d551f7b6483c3ea15b97e528ad2f58b4e",
+    "tests": [
+      "Ran 6 tests in 0.007s",
+      "",
+      "OK"
+    ]
+  },
+  "roles77": {
+    "launcher": "acf2ad0300517dd4a28013010638bdac2f3d75d884a211b5ea9c9e83c741c8f7",
+    "tests": [
+      "Ran 6 tests in 0.007s",
+      "",
+      "OK"
+    ]
+  },
+  "evidence78": {
+    "launcher": "3e68b9120a91c0af86833d60ae08e66970e95a012677536d32f33afd473f8058",
+    "tests": [
+      "Ran 6 tests in 0.007s",
+      "",
+      "OK"
+    ]
+  },
+  "resolve80": {
+    "launcher": "fc03c1e4a6edecd5175ca83e7af8c125b82f0939e1b2bb106d34b9b8d77673ca",
+    "tests": [
+      "Ran 6 tests in 0.007s",
+      "",
+      "OK"
+    ]
+  },
+  "relations81": {
+    "launcher": "1242e0924e380e790bf577d2a8ecd34e91b77f1b3349738915c5066a244c9d72",
+    "tests": [
+      "Ran 6 tests in 0.007s",
+      "",
+      "OK"
+    ]
+  }
+}

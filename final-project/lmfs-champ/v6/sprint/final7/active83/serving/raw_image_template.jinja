@@ -1,0 +1,1 @@
+{% for m in messages %}{% for item in m.content %}{% if item.type == 'image' %}<|vision_start|><|image_pad|><|vision_end|>{% elif item.type == 'text' %}{{ item.text }}{% endif %}{% endfor %}{% endfor %}

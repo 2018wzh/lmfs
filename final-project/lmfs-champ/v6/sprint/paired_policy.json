@@ -1,0 +1,128 @@
+{
+  "input_sha256": "7530cb7c0c01ef2a682eacea09c66ad76aa564f8398b139b3a1e47d53072fdc8",
+  "banks": 28,
+  "seeds": [
+    6101,
+    6102
+  ],
+  "comparisons": {
+    "shared": {
+      "tags": [
+        "shared_retest",
+        "mb_shared_4"
+      ],
+      "slot": 5,
+      "scores": [
+        101.42857142857143,
+        101.42857142857143
+      ],
+      "hits": {
+        "poem": [
+          51,
+          51
+        ],
+        "math": [
+          30,
+          29
+        ],
+        "arc": [
+          25,
+          25
+        ],
+        "cast": [
+          30,
+          30
+        ],
+        "code": [
+          48,
+          48
+        ],
+        "picture": [
+          34,
+          34
+        ],
+        "riddle": [
+          27,
+          28
+        ]
+      },
+      "mean": 101.42857142857143,
+      "per_bank_gap_to_110": 8.57142857142857,
+      "primary_p95_ms": [
+        4535.6213029590435,
+        4449.93219099706
+      ],
+      "whole_peak_mib": [
+        15724,
+        15754
+      ],
+      "model_calls": [
+        1902,
+        1897
+      ]
+    },
+    "extra": {
+      "tags": [
+        "mb_tuning2",
+        "mb_tuning"
+      ],
+      "slot": 4,
+      "scores": [
+        101.78571428571429,
+        101.96428571428572
+      ],
+      "hits": {
+        "poem": [
+          52,
+          51
+        ],
+        "math": [
+          30,
+          29
+        ],
+        "arc": [
+          24,
+          25
+        ],
+        "cast": [
+          30,
+          30
+        ],
+        "code": [
+          48,
+          49
+        ],
+        "picture": [
+          34,
+          34
+        ],
+        "riddle": [
+          28,
+          28
+        ]
+      },
+      "mean": 101.875,
+      "per_bank_gap_to_110": 8.125,
+      "primary_p95_ms": [
+        4535.883365024347,
+        4446.748013026081
+      ],
+      "whole_peak_mib": [
+        15732,
+        15594
+      ],
+      "model_calls": [
+        1998,
+        1993
+      ]
+    }
+  },
+  "paired_points": 0.44642857142857145,
+  "cluster95": [
+    -0.5357142857142857,
+    1.5178571428571428
+  ],
+  "banks_improved": 3,
+  "banks_worse": 2,
+  "scope": "Dev only. Average two seeds within each bank before resampling. Different physical 5090 by arm. No independent blind claim."
+}

@@ -1,0 +1,15 @@
+cast_cast 384
+distilled_arc 193
+distilled_math 412
+geometry_math 560
+pictures_picture 181
+replay_code 129
+replay_object 440
+rules_arc 240
+v4_arc 610
+v4_math 580
+v4_picture 133
+v4_riddle 426
+verses_poem 1120
+{'rejected': Counter(), 'accepted_checks_hits': 0, 'source_index_sizes': [2941, 1308, 2867], 'train': {'n': 5408, 'kinds': Counter({'math': 1552, 'poem': 1120, 'arc': 1043, 'object': 440, 'riddle': 426, 'cast': 384, 'picture': 314, 'code': 129}), 'groups': 2125, 'sha256': 'fdd25d2bbd96da0e63737b289740716697a864e7f5f81bd2b6e8e8364c1c2a17'}, 'dev': {'n': 0, 'kinds': Counter(), 'groups': 0, 'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'}, 'check': {'n': 0, 'kinds': Counter(), 'groups': 0, 'sha256': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'}}
+98b86a1087f708aac2285fd0f4d7ca2c0c3711a1c9979ee44bf614b60ac7138a

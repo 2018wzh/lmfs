@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车室的长椅上坐着三个人，一个在看报，一个在打盹，还有一个在发呆。请问谁最忙？\n只输出最简答案。","target":"看报的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站广播里说“开往故乡的列车正在检票”，可站台上没有一个人动。为什么？\n只输出最简答案。","target":"那是广播里的旧录音","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站每天人来人往，可有一个地方的人只进不出。是哪里？\n只输出最简答案。","target":"检票口","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站的钟挂在墙上，指针不动却没人去修。为什么？\n只输出最简答案。","target":"那是画上去的钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n旅客在站台上等车，车来了他却不上，说车太脏。为什么？\n只输出最简答案。","target":"那是洗车的水车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站卖的热水两元一杯，可有人喝完却退了一元钱。为什么？\n只输出最简答案。","target":"杯子押金一元","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站里有个人一直盯着时刻表看，却一个字也看不懂。为什么？\n只输出最简答案。","target":"他是外国人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站的候车室明明有座位，可所有人都站着。为什么？\n只输出最简答案。","target":"座位刚刷了油漆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上一个小孩哭着说找不到妈妈，可妈妈就在他身后。为什么？\n只输出最简答案。","target":"他在照镜子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站门口的伞架上有十把伞，走的时候只剩九把。谁拿走了？\n只输出最简答案。","target":"伞自己数错了","meta":{"family":"synthetic"}}

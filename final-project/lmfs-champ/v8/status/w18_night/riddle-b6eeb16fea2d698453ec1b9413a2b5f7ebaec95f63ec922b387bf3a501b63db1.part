@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边拾贝装满筐，太阳一出闪金光。打一物\n只输出最简答案。","target":"贝壳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n潮来潮去它不动，千疮百孔立滩中。打一物\n只输出最简答案。","target":"礁石","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一身白衣不染尘，海边飞起飞落频。打一鸟\n只输出最简答案。","target":"海鸥","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n弯弯一把镰，夜夜挂天边。打一天体\n只输出最简答案。","target":"月亮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n白天看不见，夜里满天闪。打一天体\n只输出最简答案。","target":"星星","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n远看一片蓝，近看水连天。打一自然景\n只输出最简答案。","target":"大海","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n细沙铺满地，赤脚踩上去。打一物\n只输出最简答案。","target":"沙滩","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n风吹浪打它不摇，扎根海底任潮高。打一植物\n只输出最简答案。","target":"海草","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一身硬壳披铠甲，横着走路不向前。打一动物\n只输出最简答案。","target":"螃蟹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆圆满满挂椰树，里面藏着白汁露。打一果实\n只输出最简答案。","target":"椰子","meta":{"family":"synthetic"}}

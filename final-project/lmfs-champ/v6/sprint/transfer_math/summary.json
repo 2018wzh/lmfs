@@ -1,0 +1,41 @@
+{
+  "scope": "Diagnostic only, synthetic pairs. Do not train or mix with evaluation.",
+  "seed": 741927,
+  "images": 96,
+  "pairs": 48,
+  "families": {
+    "angular": 24,
+    "percent": 24,
+    "stack": 24,
+    "route": 24
+  },
+  "train_gate_pass": 96,
+  "unique_file_and_pixel_hashes": 192,
+  "historical_manifests": 15,
+  "historical_image_rows": 8744,
+  "unique_historical_images": 1646,
+  "base_files": 2990,
+  "unique_bases": 2206,
+  "unique_base_pixels": 2206,
+  "history_collisions": 0,
+  "paired_delta_ok": 48,
+  "checked_rule_and_sandbox": 96,
+  "max_script_tokens": 137,
+  "fonts": {
+    "verdana.ttf": "6a8481fe107ee547893c018b13dba291c2020bec3de5da6525d9ac09f6bc2105",
+    "georgia.ttf": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+    "tahoma.ttf": "9af03d4ad44a3b413d92f7de48b94aa7cc8a1471a75d498406eae837f62ee1d1",
+    "calibri.ttf": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+    "trebuc.ttf": "fe3e8bdd64c1c9f3b9cf5189d06510c80d72cec28e03d04bffc560f77eec58d1",
+    "segoeui.ttf": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e",
+    "consola.ttf": "cf00b507b3286870cc5064ebd0633c303f70b491a4af25eec2d32df413db0179",
+    "arialbd.ttf": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af"
+  },
+  "sha256": {
+    "tasks.json": "7806978cc9d72c0eaa3332562bbf40921c1064ce2e2b4acb24da30a39a4a4201",
+    "probe_inputs.tgz": "61cb61121c50b88a98404ba6039b23a8780e185707ea208e452981bb78e5ce6f",
+    "records.jsonl": "6580249bab26f8807a07b1035139458f3f787a9d3074266b76915625a20acb36",
+    "local_checks.jsonl": "62efa1c31baa4a8f34226598246b954ed57da9edbe56fd2f1b8459b8b1a80d96",
+    "history_hashes.json": "3decf3d3f09f87e6770cdd5e2e6b02c411891f4e726df5f50542f9746c6e513c"
+  }
+}

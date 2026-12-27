@@ -1,0 +1,5910 @@
+{
+  "runs": {
+    "all_a": {
+      "recipe": {
+        "tag": "all_a",
+        "version": "fix01",
+        "seed": 6101,
+        "arms": "cast,math,code,picture,poem,riddle,arc",
+        "model": "champion_v3_gen2",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:11:40+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_CAST_ALT": "1",
+          "V7_MATH_ALT": "1",
+          "V7_CODE_ALT": "1",
+          "V7_PICTURE_ALT": "1",
+          "V7_POEM_ALT": "1",
+          "V7_RIDDLE_ALT": "1",
+          "V7_ARC_EXTRA": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 96.78571428571429,
+        "fast_points": 87.14285714285714,
+        "final_p95_ms": 3688.740505021997,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 49,
+          "WRONG_ANSWER": 141,
+          "VERIFIER_REGRESSION": 3,
+          "TEST_FAILURE": 10,
+          "WRONG_CHOICE": 24
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 43,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.357142857142858,
+          "fast_p50_ms": 261.49456202983856,
+          "fast_p95_ms": 424.5687879738398,
+          "final_p50_ms": 505.82817650865763,
+          "final_p95_ms": 1458.1886769738048,
+          "empty": 0,
+          "requests": 247,
+          "token_count": 7992,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 30,
+            "poem_verify_rerank": 1,
+            "poem_verify_repair": 1
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 15,
+          "final_correct": 26,
+          "rescued": 12,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 5.357142857142857,
+          "final_points": 9.285714285714286,
+          "fast_p50_ms": 98.1851024844218,
+          "fast_p95_ms": 121.67643598513678,
+          "final_p50_ms": 1034.8427860008087,
+          "final_p95_ms": 1638.6677240370773,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 17426,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_fast": 16,
+            "math_multi_calc:calc_majority": 15,
+            "math_multi_calc:multi_calc_consensus": 6,
+            "math_multi_calc:single_calc:accept_verified_calc": 3
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 22,
+          "rescued": 15,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.857142857142857,
+          "fast_p50_ms": 392.84184350981377,
+          "fast_p95_ms": 1070.231466961559,
+          "final_p50_ms": 2264.1275210189633,
+          "final_p95_ms": 5041.955792985391,
+          "empty": 0,
+          "requests": 377,
+          "token_count": 22930,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_8": 11,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 172.68133352627046,
+          "fast_p95_ms": 291.3449929910712,
+          "final_p50_ms": 172.80660950927995,
+          "final_p95_ms": 291.43285600002855,
+          "empty": 0,
+          "requests": 198,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 46,
+          "final_correct": 46,
+          "rescued": 2,
+          "regressed": 2,
+          "review": 0,
+          "fast_points": 24.642857142857142,
+          "final_points": 24.642857142857142,
+          "fast_p50_ms": 582.2956620249897,
+          "fast_p95_ms": 1654.6426119748503,
+          "final_p50_ms": 1513.9905244868714,
+          "final_p95_ms": 3923.5756680136546,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32439,
+          "selected": {
+            "code_fast": 50,
+            "code_codet_C1": 1,
+            "code_codet_C2": 2,
+            "code_codet_C5": 3
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 36,
+          "final_correct": 36,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 20,
+          "fast_points": 12.857142857142858,
+          "final_points": 12.857142857142858,
+          "fast_p50_ms": 122.42177251027897,
+          "fast_p95_ms": 149.5093459961936,
+          "final_p50_ms": 222.93682748568244,
+          "final_p95_ms": 412.6708389958367,
+          "empty": 0,
+          "requests": 122,
+          "token_count": 455,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 44.499084004200995,
+          "fast_p95_ms": 77.73601898225024,
+          "final_p50_ms": 86.18950899108313,
+          "final_p95_ms": 179.811061010696,
+          "empty": 0,
+          "requests": 126,
+          "token_count": 317,
+          "selected": {
+            "riddle_verify_rerank": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 39.16654726897832,
+        "inference_seconds": 233.72578672500094,
+        "total_seconds": 233.9006818989874,
+        "dev_model_requests": 1986,
+        "peak_observed_gpu_mib": 25622,
+        "cancel_pressure": [
+          {
+            "id": "9ff18c0396ac44c192e6fa4a79fb855a",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 23.912639007903636,
+            "next_elapsed_ms": 63.988574023824185
+          },
+          {
+            "id": "74ae196df5ba48a28e06519064d12efe",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.98476399946958,
+            "next_elapsed_ms": 59.705698979087174
+          },
+          {
+            "id": "5da60e2f46db4f6286266c9e2601ba05",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.828055017162114,
+            "next_elapsed_ms": 58.699387998785824
+          },
+          {
+            "id": "e5ed4be307894a6f84dbec65ddf2c306",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.30100397253409,
+            "next_elapsed_ms": 58.250576024875045
+          },
+          {
+            "id": "6021eac425dc406ebff727dfe246fcba",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.88129598228261,
+            "next_elapsed_ms": 59.66439098119736
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:15:47+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4449.136889947113,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 140,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 85,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 90,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 50,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 65,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 65
+      }
+    },
+    "all_b": {
+      "recipe": {
+        "tag": "all_b",
+        "version": "fix01",
+        "seed": 6102,
+        "arms": "cast,math,code,picture,poem,riddle,arc",
+        "model": "champion_v3_gen2",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:12:29+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_CAST_ALT": "1",
+          "V7_MATH_ALT": "1",
+          "V7_CODE_ALT": "1",
+          "V7_PICTURE_ALT": "1",
+          "V7_POEM_ALT": "1",
+          "V7_RIDDLE_ALT": "1",
+          "V7_ARC_EXTRA": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 97.5,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 4123.1189940008335,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 50,
+          "WRONG_ANSWER": 139,
+          "TEST_FAILURE": 8,
+          "WRONG_CHOICE": 24
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 44,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.714285714285714,
+          "fast_p50_ms": 267.43149300455116,
+          "fast_p95_ms": 422.5574749871157,
+          "final_p50_ms": 482.1046769793611,
+          "final_p95_ms": 1387.9841890302487,
+          "empty": 0,
+          "requests": 263,
+          "token_count": 8237,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 28,
+            "poem_verify_repair": 1,
+            "poem_verify_rerank": 3
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 16,
+          "final_correct": 25,
+          "rescued": 9,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.714285714285714,
+          "final_points": 8.928571428571429,
+          "fast_p50_ms": 99.35454797232524,
+          "fast_p95_ms": 121.54168199049309,
+          "final_p50_ms": 1040.8279995026533,
+          "final_p95_ms": 1643.283856974449,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 17088,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 17,
+            "math_fast": 18,
+            "math_multi_calc:calc_majority": 9,
+            "math_multi_calc:multi_calc_consensus": 7,
+            "math_multi_calc:single_calc:accept_verified_calc": 4,
+            "math_multi_calc:single_calc:agree_boost": 1
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 22,
+          "rescued": 15,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.857142857142857,
+          "fast_p50_ms": 368.91163399559446,
+          "fast_p95_ms": 1069.820968026761,
+          "final_p50_ms": 2277.311212499626,
+          "final_p95_ms": 5041.823178995401,
+          "empty": 0,
+          "requests": 377,
+          "token_count": 22966,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_8": 11,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 171.29305400885642,
+          "fast_p95_ms": 290.37121700821444,
+          "final_p50_ms": 171.44205400836654,
+          "final_p95_ms": 290.4924220056273,
+          "empty": 0,
+          "requests": 192,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 48,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 25.714285714285715,
+          "fast_p50_ms": 583.0751960165799,
+          "fast_p95_ms": 1682.6794770313427,
+          "final_p50_ms": 1521.7844569997396,
+          "final_p95_ms": 4507.767155999318,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32511,
+          "selected": {
+            "code_fast": 54,
+            "code_codet_C3": 1,
+            "code_codet_C0": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 34,
+          "final_correct": 35,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 21,
+          "fast_points": 12.142857142857142,
+          "final_points": 12.5,
+          "fast_p50_ms": 123.00678598694503,
+          "fast_p95_ms": 144.00042599299923,
+          "final_p50_ms": 225.29229850624688,
+          "final_p95_ms": 370.4548699897714,
+          "empty": 0,
+          "requests": 124,
+          "token_count": 454,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 45.22923397598788,
+          "fast_p95_ms": 77.26784003898501,
+          "final_p50_ms": 86.51165149058215,
+          "final_p95_ms": 168.678104004357,
+          "empty": 0,
+          "requests": 126,
+          "token_count": 317,
+          "selected": {
+            "riddle_verify_rerank": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 42.174084516009316,
+        "inference_seconds": 237.1567532379995,
+        "total_seconds": 237.4008866630029,
+        "dev_model_requests": 2000,
+        "peak_observed_gpu_mib": 25832,
+        "cancel_pressure": [
+          {
+            "id": "700af2c27ac1460aa411d4065784c38f",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.71005605487153,
+            "next_elapsed_ms": 62.583182007074356
+          },
+          {
+            "id": "5e7cb261334a42f2b213084d9a300c10",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.841033986769617,
+            "next_elapsed_ms": 58.82977700093761
+          },
+          {
+            "id": "f803d91445b243a6a5a09c48ac9ff518",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.46709498204291,
+            "next_elapsed_ms": 59.320468979422
+          },
+          {
+            "id": "b3cd6deadf5248ff80b32782eed348d6",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.41771898418665,
+            "next_elapsed_ms": 59.847099997568876
+          },
+          {
+            "id": "e3211283b7fc4ba09dbd7a2ee227d5e6",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.171150994021446,
+            "next_elapsed_ms": 58.993996994104236
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:16:41+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4542.843611037824,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 130,
+        "bank-06": 130,
+        "bank-08": 130,
+        "bank-11": 95,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 100,
+        "bank-27": 95,
+        "bank-30": 75,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 65,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 65,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "arcprobe_a": {
+      "recipe": {
+        "tag": "arcprobe_a",
+        "version": "fix02",
+        "seed": 6101,
+        "arms": "arc,parallel,picture",
+        "model": "champion_v3_gen2",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:34:02+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_ARC_EXTRA": "1",
+          "V7_ARC_BATCH": "1",
+          "V7_PICTURE_ALT": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "6a1ebeed857ffbd6813b38db45676a9a0882b19e891f16e5f0805e3fd79402c8",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "c9b2250b81fbc795052f2c3862a7a6d86b3f862b4aa6901bdf532871d6557de7",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "c4208f9b1fdb6a9754ffa23418b00034dc45f0133a1f30aff17d1e66aab06a21"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 97.67857142857143,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 2825.306530983653,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 49,
+          "WRONG_ANSWER": 139,
+          "TEST_FAILURE": 9,
+          "WRONG_CHOICE": 24,
+          "VERIFIER_REGRESSION": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 43,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.357142857142858,
+          "fast_p50_ms": 248.90994498855434,
+          "fast_p95_ms": 405.6390440091491,
+          "final_p50_ms": 480.5105889972765,
+          "final_p95_ms": 1425.1564880250953,
+          "empty": 0,
+          "requests": 247,
+          "token_count": 8822,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 30,
+            "poem_verify_rerank": 1,
+            "poem_verify_repair": 1
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 15,
+          "final_correct": 27,
+          "rescued": 12,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.357142857142857,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 97.74836199358106,
+          "fast_p95_ms": 119.04966196743771,
+          "final_p50_ms": 1008.8037815294228,
+          "final_p95_ms": 1644.6427849587053,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 16868,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_fast": 19,
+            "math_multi_calc:multi_calc_consensus": 7,
+            "math_multi_calc:calc_majority": 10,
+            "math_multi_calc:single_calc:agree_boost": 1,
+            "math_multi_calc:single_calc:accept_verified_calc": 3
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 22,
+          "rescued": 15,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.857142857142857,
+          "fast_p50_ms": 364.52501598978415,
+          "fast_p95_ms": 1166.3318409700878,
+          "final_p50_ms": 1437.5026679772418,
+          "final_p95_ms": 4819.635552994441,
+          "empty": 0,
+          "requests": 446,
+          "token_count": 30873,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 20,
+            "arc_d4_vote_8": 16,
+            "arc_d4_vote_4": 1
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 165.87118798634037,
+          "fast_p95_ms": 233.42378699453548,
+          "final_p50_ms": 165.98239101585932,
+          "final_p95_ms": 233.52105700178072,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 47,
+          "rescued": 1,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 25.178571428571427,
+          "fast_p50_ms": 580.4535674978979,
+          "fast_p95_ms": 1653.865805012174,
+          "final_p50_ms": 1515.7968394923955,
+          "final_p95_ms": 3955.270742997527,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32417,
+          "selected": {
+            "code_fast": 52,
+            "code_codet_C1": 1,
+            "code_codet_C2": 2,
+            "code_codet_C5": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 35,
+          "final_correct": 36,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 20,
+          "fast_points": 12.5,
+          "final_points": 12.857142857142858,
+          "fast_p50_ms": 123.45815199660137,
+          "fast_p95_ms": 145.52340999944136,
+          "final_p50_ms": 223.14412301057018,
+          "final_p95_ms": 392.05513504566625,
+          "empty": 0,
+          "requests": 124,
+          "token_count": 455,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 44.907097006216645,
+          "fast_p95_ms": 68.70871898718178,
+          "final_p50_ms": 44.94346500723623,
+          "final_p95_ms": 68.75303899869323,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 65.25517121196026,
+        "inference_seconds": 236.59585786098614,
+        "total_seconds": 236.81896388099995,
+        "dev_model_requests": 1944,
+        "peak_observed_gpu_mib": 25758,
+        "cancel_pressure": [
+          {
+            "id": "4204f3b3ebc5433ea22bd85a41e63d6c",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.501574035733938,
+            "next_elapsed_ms": 60.97296701045707
+          },
+          {
+            "id": "d2c42d53ecaf48e2b2a73ca235f1bf0c",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.685057970695198,
+            "next_elapsed_ms": 61.119086982216686
+          },
+          {
+            "id": "ce0b93c66d72491a883e8fb5d7b56fc0",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.387977001722902,
+            "next_elapsed_ms": 61.977360979653895
+          },
+          {
+            "id": "11f9b3528d3d4f80ad00a93790ccaaf6",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 22.282812045887113,
+            "next_elapsed_ms": 62.33613402582705
+          },
+          {
+            "id": "d52b2f50c9664665a9157a34e7efffc5",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.262831028550863,
+            "next_elapsed_ms": 58.51774604525417
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:38:12+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 3114.685084030498,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 140,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 85,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 90,
+        "bank-27": 95,
+        "bank-30": 75,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 115,
+        "bank-40": 50,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "batch_b": {
+      "recipe": {
+        "tag": "batch_b",
+        "version": "fix02",
+        "seed": 6101,
+        "arms": "arc,parallel,picture",
+        "model": "gb",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:39:25+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_ARC_EXTRA": "1",
+          "V7_ARC_BATCH": "1",
+          "V7_PICTURE_ALT": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "6a1ebeed857ffbd6813b38db45676a9a0882b19e891f16e5f0805e3fd79402c8",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "c9b2250b81fbc795052f2c3862a7a6d86b3f862b4aa6901bdf532871d6557de7",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "c4208f9b1fdb6a9754ffa23418b00034dc45f0133a1f30aff17d1e66aab06a21"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 97.85714285714286,
+        "fast_points": 88.39285714285714,
+        "final_p95_ms": 2869.9529669829644,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 47,
+          "WRONG_ANSWER": 135,
+          "TEST_FAILURE": 11,
+          "WRONG_CHOICE": 27,
+          "VERIFIER_REGRESSION": 2
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 49,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 16.785714285714285,
+          "final_points": 17.5,
+          "fast_p50_ms": 252.78423400595784,
+          "fast_p95_ms": 404.339580971282,
+          "final_p50_ms": 467.74898600415327,
+          "final_p95_ms": 1453.0399009818211,
+          "empty": 0,
+          "requests": 264,
+          "token_count": 10734,
+          "selected": {
+            "poem_fast": 28,
+            "verse_title": 28
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 18,
+          "final_correct": 27,
+          "rescued": 10,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 6.428571428571429,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 101.70978851965629,
+          "fast_p95_ms": 125.60294702416286,
+          "final_p50_ms": 1057.6750409964006,
+          "final_p95_ms": 1706.8115139845759,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 13126,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 15,
+            "math_multi_calc:calc_majority": 10,
+            "math_fast": 17,
+            "math_multi_calc:single_calc:accept_verified_calc": 4,
+            "math_multi_calc:single_calc:agree_boost": 2,
+            "math_multi_calc:multi_calc_consensus": 8
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 8,
+          "final_correct": 22,
+          "rescued": 15,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 2.857142857142857,
+          "final_points": 7.857142857142857,
+          "fast_p50_ms": 398.72216345975175,
+          "fast_p95_ms": 1065.4850969440304,
+          "final_p50_ms": 1457.874271000037,
+          "final_p95_ms": 4722.974463948049,
+          "empty": 0,
+          "requests": 452,
+          "token_count": 31454,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 15,
+            "arc_d4_vote_8": 22
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 29,
+          "final_correct": 29,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.535714285714286,
+          "final_points": 15.535714285714286,
+          "fast_p50_ms": 168.7194934929721,
+          "fast_p95_ms": 233.5063760401681,
+          "final_p50_ms": 168.82135049672797,
+          "final_p95_ms": 233.64779603434727,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 44,
+          "final_correct": 45,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 23.571428571428573,
+          "final_points": 24.107142857142858,
+          "fast_p50_ms": 603.3229310123716,
+          "fast_p95_ms": 1471.0556679638103,
+          "final_p50_ms": 1596.0793780104723,
+          "final_p95_ms": 3960.4484679875895,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 33297,
+          "selected": {
+            "code_fast": 53,
+            "code_codet_C1": 1,
+            "code_codet_C2": 1,
+            "code_codet_C3": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 36,
+          "final_correct": 36,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 20,
+          "fast_points": 12.857142857142858,
+          "final_points": 12.857142857142858,
+          "fast_p50_ms": 125.67871098872274,
+          "fast_p95_ms": 143.3478650287725,
+          "final_p50_ms": 225.26916698552668,
+          "final_p95_ms": 378.3367879805155,
+          "empty": 0,
+          "requests": 124,
+          "token_count": 454,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 29,
+          "final_correct": 29,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 27,
+          "fast_points": 10.357142857142858,
+          "final_points": 10.357142857142858,
+          "fast_p50_ms": 44.404207495972514,
+          "fast_p95_ms": 69.49584896210581,
+          "final_p50_ms": 44.451178022427484,
+          "final_p95_ms": 69.54228295944631,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "76f8e8fe7a8fd014b58001fb2d8e44b766eaf95bc72a8892c552eaaae06c985d",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 44.18660593498498,
+        "inference_seconds": 218.85792114702053,
+        "total_seconds": 219.13008418504614,
+        "dev_model_requests": 1960,
+        "peak_observed_gpu_mib": 25672,
+        "cancel_pressure": [
+          {
+            "id": "91b9da2f550242769d7a649eb6cdaf45",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 26.33703697938472,
+            "next_elapsed_ms": 66.83625001460314
+          },
+          {
+            "id": "4ec8424dd8a04bee92e55f5eb58c5b8f",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 27.31289796065539,
+            "next_elapsed_ms": 67.59170396253467
+          },
+          {
+            "id": "34fd5086381c44f3a46d30eae3e88b9c",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 27.53289701649919,
+            "next_elapsed_ms": 67.2685700119473
+          },
+          {
+            "id": "d4793d6b43bb4be2b8f64670dcd8f2f8",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 26.504718989599496,
+            "next_elapsed_ms": 66.37163099367172
+          },
+          {
+            "id": "426d4a50ceaa403fb3d8d33ca971839d",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 30.096704955212772,
+            "next_elapsed_ms": 70.22776600206271
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:43:17+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 2920.8774939761497,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 135,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 70,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 80,
+        "bank-20": 65,
+        "bank-22": 120,
+        "bank-23": 70,
+        "bank-24": 65,
+        "bank-25": 85,
+        "bank-26": 85,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 90,
+        "bank-32": 85,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 65,
+        "bank-42": 85,
+        "bank-43": 125,
+        "bank-45": 65,
+        "bank-46": 100,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "fix_a": {
+      "recipe": {
+        "tag": "fix_a",
+        "version": "fix01",
+        "seed": 6101,
+        "arms": "none",
+        "model": "champion_v3_gen2",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:02:03+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 96.25,
+        "fast_points": 86.42857142857143,
+        "final_p95_ms": 3653.4251580014825,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 51,
+          "WRONG_ANSWER": 141,
+          "TEST_FAILURE": 9,
+          "WRONG_CHOICE": 24,
+          "VERIFIER_REGRESSION": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 41,
+          "final_correct": 42,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 14.642857142857142,
+          "final_points": 15.0,
+          "fast_p50_ms": 252.86150100873783,
+          "fast_p95_ms": 408.03255001083016,
+          "final_p50_ms": 483.59164950670674,
+          "final_p95_ms": 1429.5592510025017,
+          "empty": 0,
+          "requests": 250,
+          "token_count": 9005,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 29,
+            "poem_verify_rerank": 1,
+            "poem_verify_repair": 2
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 16,
+          "final_correct": 27,
+          "rescued": 11,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.714285714285714,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 99.30002797045745,
+          "fast_p95_ms": 123.75155999325216,
+          "final_p50_ms": 1033.0228749953676,
+          "final_p95_ms": 1646.0713159758598,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 17132,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_multi_calc:single_calc:accept_verified_calc": 6,
+            "math_multi_calc:calc_majority": 12,
+            "math_multi_calc:multi_calc_consensus": 7,
+            "math_fast": 14,
+            "math_multi_calc:single_calc:agree_boost": 1
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 21,
+          "rescued": 14,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.5,
+          "fast_p50_ms": 317.411844531307,
+          "fast_p95_ms": 1031.0771039803512,
+          "final_p50_ms": 2274.077298498014,
+          "final_p95_ms": 5002.557117026299,
+          "empty": 0,
+          "requests": 388,
+          "token_count": 23488,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 12,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 167.56015349528752,
+          "fast_p95_ms": 231.03531799279153,
+          "final_p50_ms": 167.6592445001006,
+          "final_p95_ms": 231.17685900069773,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 46,
+          "final_correct": 47,
+          "rescued": 2,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 24.642857142857142,
+          "final_points": 25.178571428571427,
+          "fast_p50_ms": 581.3781990145799,
+          "fast_p95_ms": 1657.755083986558,
+          "final_p50_ms": 1516.6551299917046,
+          "final_p95_ms": 3945.051639981102,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32417,
+          "selected": {
+            "code_fast": 51,
+            "code_codet_C1": 1,
+            "code_codet_C2": 2,
+            "code_codet_C5": 2
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 34,
+          "final_correct": 34,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 22,
+          "fast_points": 12.142857142857142,
+          "final_points": 12.142857142857142,
+          "fast_p50_ms": 124.04280548798852,
+          "fast_p95_ms": 144.81981500284746,
+          "final_p50_ms": 124.09766696509905,
+          "final_p95_ms": 144.86580400262028,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 228,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 46.00415748427622,
+          "fast_p95_ms": 71.30830403184518,
+          "final_p50_ms": 46.04591301176697,
+          "final_p95_ms": 71.3440960389562,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 61.26462347601773,
+        "inference_seconds": 257.2391448740382,
+        "total_seconds": 257.4974658390274,
+        "dev_model_requests": 1834,
+        "peak_observed_gpu_mib": 25692,
+        "cancel_pressure": [
+          {
+            "id": "96ec5244148f450caeab2dba050f5dba",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.49538800586015,
+            "next_elapsed_ms": 61.74776400439441
+          },
+          {
+            "id": "5a6cf4701fa04974b058d37ae1817c0a",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.22864099126309,
+            "next_elapsed_ms": 60.876870003994554
+          },
+          {
+            "id": "d87ef7800b9e4cd894eb09138c7182db",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.637541019823402,
+            "next_elapsed_ms": 61.25313002848998
+          },
+          {
+            "id": "542085cec729496b94a489fd93faec1f",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.244394010864198,
+            "next_elapsed_ms": 61.76594103453681
+          },
+          {
+            "id": "b0d53d2b574c45f299a182f145014472",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.69603803101927,
+            "next_elapsed_ms": 61.74901098711416
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:06:34+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4328.174189024139,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 120,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 85,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 90,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 60,
+        "bank-32": 70,
+        "bank-35": 85,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 50,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "fix_b": {
+      "recipe": {
+        "tag": "fix_b",
+        "version": "fix01",
+        "seed": 6102,
+        "arms": "none",
+        "model": "champion_v3_gen2",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:07:26+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 98.21428571428571,
+        "fast_points": 86.78571428571428,
+        "final_p95_ms": 4123.898574966006,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 51,
+          "WRONG_ANSWER": 136,
+          "TEST_FAILURE": 8,
+          "WRONG_CHOICE": 24
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 44,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.714285714285714,
+          "fast_p50_ms": 251.8966100178659,
+          "fast_p95_ms": 401.9016269594431,
+          "final_p50_ms": 478.2615434960462,
+          "final_p95_ms": 1409.818654996343,
+          "empty": 0,
+          "requests": 267,
+          "token_count": 9085,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 28,
+            "poem_verify_repair": 1,
+            "poem_verify_rerank": 3
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 16,
+          "final_correct": 29,
+          "rescued": 13,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.714285714285714,
+          "final_points": 10.357142857142858,
+          "fast_p50_ms": 96.50625352514908,
+          "fast_p95_ms": 119.63501799618825,
+          "final_p50_ms": 968.3284030179493,
+          "final_p95_ms": 1638.2822780287825,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 16468,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_multi_calc:single_calc:accept_verified_calc": 5,
+            "math_fast": 12,
+            "math_multi_calc:multi_calc_consensus": 8,
+            "math_multi_calc:calc_majority": 13,
+            "math_multi_calc:single_calc:agree_boost": 2
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 21,
+          "rescued": 14,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.5,
+          "fast_p50_ms": 307.3268430016469,
+          "fast_p95_ms": 1016.2075830157846,
+          "final_p50_ms": 2264.188474509865,
+          "final_p95_ms": 4988.041109987535,
+          "empty": 0,
+          "requests": 388,
+          "token_count": 23431,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 12,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 163.53380048531108,
+          "fast_p95_ms": 227.7967789559625,
+          "final_p50_ms": 163.64567200071178,
+          "final_p95_ms": 227.88682696409523,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 46,
+          "final_correct": 48,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 24.642857142857142,
+          "final_points": 25.714285714285715,
+          "fast_p50_ms": 582.9358295013662,
+          "fast_p95_ms": 1690.7370399567299,
+          "final_p50_ms": 1493.5793005279265,
+          "final_p95_ms": 4474.115708027966,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32476,
+          "selected": {
+            "code_fast": 53,
+            "code_codet_C1": 2,
+            "code_codet_C3": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 34,
+          "final_correct": 34,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 22,
+          "fast_points": 12.142857142857142,
+          "final_points": 12.142857142857142,
+          "fast_p50_ms": 122.50935003976338,
+          "fast_p95_ms": 139.76459304103628,
+          "final_p50_ms": 122.55876950803213,
+          "final_p95_ms": 139.7971290280111,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 228,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 42.7264419849962,
+          "fast_p95_ms": 68.6662970110774,
+          "final_p50_ms": 42.75998749653809,
+          "final_p95_ms": 68.70720599545166,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 39.168551334994845,
+        "inference_seconds": 234.85632686701138,
+        "total_seconds": 235.1222895719693,
+        "dev_model_requests": 1853,
+        "peak_observed_gpu_mib": 25712,
+        "cancel_pressure": [
+          {
+            "id": "63c28eba7cd84ad4b3e48eabcc567298",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.308159032836556,
+            "next_elapsed_ms": 58.3611240144819
+          },
+          {
+            "id": "0426d18c21104f7e9d29feb231c5fbe4",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.406386032234877,
+            "next_elapsed_ms": 58.47414501477033
+          },
+          {
+            "id": "4707d47b689d44bf87ed31909d12d2c9",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.684628990944475,
+            "next_elapsed_ms": 60.61310297809541
+          },
+          {
+            "id": "40738d69210b4ee79596920414e0b9c0",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.321238992735744,
+            "next_elapsed_ms": 58.34268999751657
+          },
+          {
+            "id": "ceb69f3e35c64f09a479aaab557fa743",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.59598101489246,
+            "next_elapsed_ms": 58.778753969818354
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:11:34+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4531.198811950162,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 120,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 95,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 100,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 60,
+        "bank-32": 70,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 115,
+        "bank-40": 65,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "gb_full": {
+      "recipe": {
+        "tag": "gb_full",
+        "version": "fix01",
+        "seed": 6101,
+        "arms": "arc",
+        "model": "gb",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:34:09+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_ARC_EXTRA": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 98.21428571428572,
+        "fast_points": 88.75,
+        "final_p95_ms": 3322.0169579726644,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 47,
+          "WRONG_ANSWER": 134,
+          "TEST_FAILURE": 11,
+          "WRONG_CHOICE": 27,
+          "VERIFIER_REGRESSION": 2
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 48,
+          "final_correct": 50,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.857142857142858,
+          "fast_p50_ms": 258.4320105088409,
+          "fast_p95_ms": 404.5062899822369,
+          "final_p50_ms": 446.8459889758378,
+          "final_p95_ms": 1510.7065429911017,
+          "empty": 0,
+          "requests": 264,
+          "token_count": 10807,
+          "selected": {
+            "poem_fast": 28,
+            "verse_title": 28
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 18,
+          "final_correct": 27,
+          "rescued": 10,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 6.428571428571429,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 99.65598050621338,
+          "fast_p95_ms": 118.27326298225671,
+          "final_p50_ms": 1041.31910650176,
+          "final_p95_ms": 1686.0747690079734,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 13339,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_multi_calc:calc_majority": 11,
+            "math_fast": 16,
+            "math_multi_calc:single_calc:accept_verified_calc": 3,
+            "math_multi_calc:single_calc:agree_boost": 3,
+            "math_multi_calc:multi_calc_consensus": 7
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 8,
+          "final_correct": 22,
+          "rescued": 15,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 2.857142857142857,
+          "final_points": 7.857142857142857,
+          "fast_p50_ms": 315.578405483393,
+          "fast_p95_ms": 1028.7629149970599,
+          "final_p50_ms": 2170.775897509884,
+          "final_p95_ms": 5000.356461037882,
+          "empty": 0,
+          "requests": 377,
+          "token_count": 22889,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 20,
+            "arc_d4_vote_2": 3,
+            "arc_d4_vote_8": 12,
+            "arc_d4_vote_4": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 29,
+          "final_correct": 29,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.535714285714286,
+          "final_points": 15.535714285714286,
+          "fast_p50_ms": 167.5655690196436,
+          "fast_p95_ms": 235.0571909919381,
+          "final_p50_ms": 167.67137148417532,
+          "final_p95_ms": 235.1487599662505,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 44,
+          "final_correct": 45,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 23.571428571428573,
+          "final_points": 24.107142857142858,
+          "fast_p50_ms": 589.6172160282731,
+          "fast_p95_ms": 1463.3403599727899,
+          "final_p50_ms": 1578.7312145112082,
+          "final_p95_ms": 3975.6365770008415,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 33278,
+          "selected": {
+            "code_fast": 52,
+            "code_codet_C1": 3,
+            "code_codet_C2": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 36,
+          "final_correct": 36,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 20,
+          "fast_points": 12.857142857142858,
+          "final_points": 12.857142857142858,
+          "fast_p50_ms": 124.53607501811348,
+          "fast_p95_ms": 144.50176898390055,
+          "final_p50_ms": 124.58166849683039,
+          "final_p95_ms": 144.548941985704,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 231,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 29,
+          "final_correct": 29,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 27,
+          "fast_points": 10.357142857142858,
+          "final_points": 10.357142857142858,
+          "fast_p50_ms": 44.10964751150459,
+          "fast_p95_ms": 71.2624000152573,
+          "final_p50_ms": 44.15268951561302,
+          "final_p95_ms": 71.30698300898075,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "76f8e8fe7a8fd014b58001fb2d8e44b766eaf95bc72a8892c552eaaae06c985d",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 92.33838792599272,
+        "inference_seconds": 288.6045384380268,
+        "total_seconds": 288.8787261850084,
+        "dev_model_requests": 1834,
+        "peak_observed_gpu_mib": 25618,
+        "cancel_pressure": [
+          {
+            "id": "cf7a68d2d8b746a09faf2cbe232d07fa",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.19873703829944,
+            "next_elapsed_ms": 60.63540204195306
+          },
+          {
+            "id": "e4ff269f67f04132b96314292ba2600c",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.204085994511843,
+            "next_elapsed_ms": 58.67125996155664
+          },
+          {
+            "id": "ce5a168468cc4cb3a470d86f282f4ba2",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.96793401101604,
+            "next_elapsed_ms": 59.274608036503196
+          },
+          {
+            "id": "08c4481055ab4798a2e976e23fd4b51d",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.190445007756352,
+            "next_elapsed_ms": 60.68957597017288
+          },
+          {
+            "id": "136d007ade844ac7855f8db50e17c2a9",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.941970986314118,
+            "next_elapsed_ms": 61.359655985143036
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:39:10+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4395.7175049581565,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 135,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 70,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 80,
+        "bank-20": 65,
+        "bank-22": 120,
+        "bank-23": 70,
+        "bank-24": 75,
+        "bank-25": 85,
+        "bank-26": 85,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 90,
+        "bank-32": 85,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 65,
+        "bank-42": 85,
+        "bank-43": 125,
+        "bank-45": 65,
+        "bank-46": 100,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "ma_full": {
+      "recipe": {
+        "tag": "ma_full",
+        "version": "fix02",
+        "seed": 6101,
+        "arms": "arc,parallel,picture",
+        "model": "ma",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:45:48+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_ARC_EXTRA": "1",
+          "V7_ARC_BATCH": "1",
+          "V7_PICTURE_ALT": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "6a1ebeed857ffbd6813b38db45676a9a0882b19e891f16e5f0805e3fd79402c8",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "c9b2250b81fbc795052f2c3862a7a6d86b3f862b4aa6901bdf532871d6557de7",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "c4208f9b1fdb6a9754ffa23418b00034dc45f0133a1f30aff17d1e66aab06a21"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 96.96428571428571,
+        "fast_points": 89.82142857142857,
+        "final_p95_ms": 3015.8267929800786,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 51,
+          "WRONG_ANSWER": 137,
+          "TEST_FAILURE": 10,
+          "WRONG_CHOICE": 25,
+          "VERIFIER_REGRESSION": 3
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 51,
+          "rescued": 4,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 16.785714285714285,
+          "final_points": 18.214285714285715,
+          "fast_p50_ms": 257.5497144716792,
+          "fast_p95_ms": 405.79851099755615,
+          "final_p50_ms": 582.1438920102082,
+          "final_p95_ms": 2117.1543619711883,
+          "empty": 0,
+          "requests": 272,
+          "token_count": 12283,
+          "selected": {
+            "poem_fast": 27,
+            "verse_title": 29
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 18,
+          "final_correct": 21,
+          "rescued": 5,
+          "regressed": 2,
+          "review": 0,
+          "fast_points": 6.428571428571429,
+          "final_points": 7.5,
+          "fast_p50_ms": 98.34814551868476,
+          "fast_p95_ms": 122.98052501864731,
+          "final_p50_ms": 452.89564749691635,
+          "final_p95_ms": 1220.744605991058,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 3875,
+          "selected": {
+            "math_multi_calc:single_calc:agree_boost": 7,
+            "math_multi_calc:calc_majority": 8,
+            "math_multi_calc:fast_plus_multi_calc_agree": 6,
+            "math_fast": 31,
+            "math_multi_calc:single_calc:accept_verified_calc": 4
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 10,
+          "final_correct": 23,
+          "rescued": 13,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 3.5714285714285716,
+          "final_points": 8.214285714285714,
+          "fast_p50_ms": 371.3335694919806,
+          "fast_p95_ms": 1066.2572070141323,
+          "final_p50_ms": 1665.2270600025076,
+          "final_p95_ms": 4388.598288001958,
+          "empty": 0,
+          "requests": 452,
+          "token_count": 33270,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 16,
+            "arc_d4_vote_8": 21
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 31,
+          "final_correct": 31,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 16.607142857142858,
+          "final_points": 16.607142857142858,
+          "fast_p50_ms": 164.72293849801645,
+          "fast_p95_ms": 230.17167602665722,
+          "final_p50_ms": 164.83374597737566,
+          "final_p95_ms": 230.28663999866694,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 46,
+          "final_correct": 46,
+          "rescued": 1,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 24.642857142857142,
+          "final_points": 24.642857142857142,
+          "fast_p50_ms": 558.0100040242542,
+          "fast_p95_ms": 1432.3694640188478,
+          "final_p50_ms": 1481.3483455218375,
+          "final_p95_ms": 3931.351476989221,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32851,
+          "selected": {
+            "code_fast": 51,
+            "code_codet_C2": 4,
+            "code_codet_C1": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 34,
+          "final_correct": 34,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 22,
+          "fast_points": 12.142857142857142,
+          "final_points": 12.142857142857142,
+          "fast_p50_ms": 122.547395498259,
+          "fast_p95_ms": 142.0647850027308,
+          "final_p50_ms": 223.90415950212628,
+          "final_p95_ms": 377.79035401763394,
+          "empty": 0,
+          "requests": 124,
+          "token_count": 457,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 43.173450510948896,
+          "fast_p95_ms": 69.6942390059121,
+          "final_p50_ms": 43.215744983172044,
+          "final_p95_ms": 69.73847601329908,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 158,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "9c323ebeacb5e01bab28617ddd266f480f89b18b194bfff4b79f40e6221029d8",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 39.16563471901463,
+        "inference_seconds": 218.7307050039526,
+        "total_seconds": 219.00313549599377,
+        "dev_model_requests": 1968,
+        "peak_observed_gpu_mib": 25588,
+        "cancel_pressure": [
+          {
+            "id": "7af9f6f4debb4dcf8e1749df944d7611",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.281750031746924,
+            "next_elapsed_ms": 58.9687559986487
+          },
+          {
+            "id": "24a400c1e71148728eb125ea108579a7",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.43824696354568,
+            "next_elapsed_ms": 60.32324500847608
+          },
+          {
+            "id": "f407f370c96545908d1634d09e04b18a",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.391592009924352,
+            "next_elapsed_ms": 59.732777008321136
+          },
+          {
+            "id": "02a575982b384cbbb757bcd56d6e3ff3",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.081503989174962,
+            "next_elapsed_ms": 57.699089986272156
+          },
+          {
+            "id": "1799e6cd849a482aab696f1d46a1cd09",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 22.423977963626385,
+            "next_elapsed_ms": 62.91495298501104
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:49:41+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 3205.767769017257,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 140,
+        "bank-06": 130,
+        "bank-08": 130,
+        "bank-11": 65,
+        "bank-12": 150,
+        "bank-18": 125,
+        "bank-19": 80,
+        "bank-20": 65,
+        "bank-22": 110,
+        "bank-23": 85,
+        "bank-24": 105,
+        "bank-25": 85,
+        "bank-26": 85,
+        "bank-27": 70,
+        "bank-30": 85,
+        "bank-31": 90,
+        "bank-32": 65,
+        "bank-35": 95,
+        "bank-37": 90,
+        "bank-38": 115,
+        "bank-40": 65,
+        "bank-42": 85,
+        "bank-43": 135,
+        "bank-45": 65,
+        "bank-46": 90,
+        "bank-47": 100,
+        "bank-49": 70
+      }
+    },
+    "mb_full": {
+      "recipe": {
+        "tag": "mb_full",
+        "version": "fix02",
+        "seed": 6101,
+        "arms": "arc,parallel,picture",
+        "model": "mb",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:48:46+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V7_ARC_EXTRA": "1",
+          "V7_ARC_BATCH": "1",
+          "V7_PICTURE_ALT": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "6a1ebeed857ffbd6813b38db45676a9a0882b19e891f16e5f0805e3fd79402c8",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "c9b2250b81fbc795052f2c3862a7a6d86b3f862b4aa6901bdf532871d6557de7",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "c4208f9b1fdb6a9754ffa23418b00034dc45f0133a1f30aff17d1e66aab06a21"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 100.89285714285714,
+        "fast_points": 89.28571428571428,
+        "final_p95_ms": 2962.551210017409,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 51,
+          "WRONG_ANSWER": 126,
+          "TEST_FAILURE": 7,
+          "WRONG_CHOICE": 26,
+          "VERIFIER_REGRESSION": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 51,
+          "rescued": 4,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 16.785714285714285,
+          "final_points": 18.214285714285715,
+          "fast_p50_ms": 256.49671550490893,
+          "fast_p95_ms": 405.4602449759841,
+          "final_p50_ms": 578.676050005015,
+          "final_p95_ms": 1943.6002389993519,
+          "empty": 0,
+          "requests": 274,
+          "token_count": 11813,
+          "selected": {
+            "poem_fast": 27,
+            "verse_title": 29
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 19,
+          "final_correct": 28,
+          "rescued": 10,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 6.785714285714286,
+          "final_points": 10.0,
+          "fast_p50_ms": 98.39234602986835,
+          "fast_p95_ms": 120.23767194477841,
+          "final_p50_ms": 846.1925224983133,
+          "final_p95_ms": 1666.53031000169,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 13579,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 20,
+            "math_multi_calc:multi_calc_consensus": 9,
+            "math_fast": 12,
+            "math_multi_calc:calc_majority": 12,
+            "math_multi_calc:single_calc:accept_verified_calc": 3
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 9,
+          "final_correct": 24,
+          "rescued": 15,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 3.2142857142857144,
+          "final_points": 8.571428571428571,
+          "fast_p50_ms": 380.28117798967287,
+          "fast_p95_ms": 1061.4044209942222,
+          "final_p50_ms": 1711.6462379926816,
+          "final_p95_ms": 4468.022459011991,
+          "empty": 0,
+          "requests": 452,
+          "token_count": 33164,
+          "selected": {
+            "arc_cpu_solver": 19,
+            "arc_fast_grid": 15,
+            "arc_d4_vote_8": 22
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 30,
+          "final_correct": 30,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 16.071428571428573,
+          "final_points": 16.071428571428573,
+          "fast_p50_ms": 165.09670348023064,
+          "fast_p95_ms": 236.72211996745318,
+          "final_p50_ms": 165.2058934851084,
+          "final_p95_ms": 236.99868196854368,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 46,
+          "final_correct": 49,
+          "rescued": 3,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 24.642857142857142,
+          "final_points": 26.25,
+          "fast_p50_ms": 609.3232604907826,
+          "fast_p95_ms": 1494.41594700329,
+          "final_p50_ms": 1543.549837981118,
+          "final_p95_ms": 3940.103185013868,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32573,
+          "selected": {
+            "code_fast": 53,
+            "code_codet_C1": 1,
+            "code_codet_C0": 2
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 34,
+          "final_correct": 34,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 22,
+          "fast_points": 12.142857142857142,
+          "final_points": 12.142857142857142,
+          "fast_p50_ms": 123.94059996586293,
+          "fast_p95_ms": 145.53189900470898,
+          "final_p50_ms": 223.59741598484106,
+          "final_p95_ms": 369.40035002771765,
+          "empty": 0,
+          "requests": 124,
+          "token_count": 457,
+          "selected": {
+            "picture_alt_review": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 43.61101900576614,
+          "fast_p95_ms": 72.60886597214267,
+          "final_p50_ms": 43.65095301182009,
+          "final_p95_ms": 72.65045895474032,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 159,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 39.17265184497228,
+        "inference_seconds": 216.9201129070134,
+        "total_seconds": 217.10431654797867,
+        "dev_model_requests": 1970,
+        "peak_observed_gpu_mib": 25452,
+        "cancel_pressure": [
+          {
+            "id": "6386e6633df8431899d366748532a167",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 28.637668990995735,
+            "next_elapsed_ms": 68.66480695316568
+          },
+          {
+            "id": "175553499a3b4f8793947b5f004c29b2",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 27.38257695455104,
+            "next_elapsed_ms": 68.38542595505714
+          },
+          {
+            "id": "0d7a3e4ad5c64089986c974a3f23b6a8",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 28.499829990323633,
+            "next_elapsed_ms": 68.33980599185452
+          },
+          {
+            "id": "ccececaf05134e0e83fa8fb89e54177d",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 26.05615695938468,
+            "next_elapsed_ms": 66.3807179662399
+          },
+          {
+            "id": "a76e2ceb753b4f2eb7b6ccd390f0054d",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 25.37623600801453,
+            "next_elapsed_ms": 65.33980503445491
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:52:36+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 3223.9051240030676,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 150,
+        "bank-06": 130,
+        "bank-08": 130,
+        "bank-11": 85,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 80,
+        "bank-20": 65,
+        "bank-22": 120,
+        "bank-23": 85,
+        "bank-24": 80,
+        "bank-25": 85,
+        "bank-26": 85,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 90,
+        "bank-32": 75,
+        "bank-35": 95,
+        "bank-37": 105,
+        "bank-38": 105,
+        "bank-40": 65,
+        "bank-42": 85,
+        "bank-43": 135,
+        "bank-45": 90,
+        "bank-46": 100,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "ref_a": {
+      "recipe": {
+        "tag": "ref_a",
+        "version": "ref01",
+        "seed": 6101,
+        "arms": "none",
+        "model": "champion_v3_gen2",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:02:03+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "3a7ff13a4cc24014461a51e672bfdbef397e28d6846f6fbdf58662e55cc5e0f7",
+          "harness/arc_search.py": "be183ec3117cb1b62026b69dad328b23091b9e1daf8c401f5e5990fb3404c2d5",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "9171d6f1b782738f9500cfffdde75a947bd012070a5fb6e0fe5961594a4259ea",
+          "harness/code_codet.py": "e62618ac72791441f96ac50b3bdc9238dbf456e475fc959f1f99575fb6e6a34e",
+          "harness/math_fusion.py": "8ab8b4a5204170334d8bba66f499e520f5ad5956dba06eb99be250bdb3dbf449",
+          "harness/math_guard.py": "e4eb36c0ebffbb1982fdaec75f78b7aba81dbec2632480079cfcbd30d52340e1",
+          "harness/numeric_vote.py": "b0a9a520c904c55127b70bd8943c02f10d0d7b182d1859813f4c779909a87208",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "39f1456cce1b08b7b5f13e022bb540fd328b9bcdebd188ff61be1f9d70f541bf",
+          "harness/poem_anchor.py": "22c82f6fd2bd7300a65770a1b2180e0670e88d86b58aedce004c2f978bd77581",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f6afb1fe3609d208cad325954d062be38b69a69f09ae447da9f479725edbba45",
+          "harness/solvers.py": "1eb3367d2419bd44704b920d33dd1dd67cf040b0aee7870ecb528d1cf6294d4c",
+          "harness/trace_log.py": "b85dfc4f343f3f874c1307d410d139e7160bec1403281563149eea2c4fbdd949",
+          "harness/verse_recall.py": "4f4709bba28e3919088e320588170e68e84786f011f8a7187ec14f330702d87c",
+          "harness/verse_title.py": "30a8e46a153798d4d68f9bb20b99100e8670534b588ecb8afd055174b2828368",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 98.57142857142857,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 3966.253995022271,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 50,
+          "WRONG_ANSWER": 136,
+          "TEST_FAILURE": 8,
+          "WRONG_CHOICE": 24,
+          "VERIFIER_REGRESSION": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 43,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.357142857142858,
+          "fast_p50_ms": 259.40528500359505,
+          "fast_p95_ms": 410.86355003062636,
+          "final_p50_ms": 516.4904780103825,
+          "final_p95_ms": 1346.785784990061,
+          "empty": 0,
+          "requests": 250,
+          "token_count": 8780,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 30,
+            "poem_verify_repair": 2
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 15,
+          "final_correct": 28,
+          "rescued": 13,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.357142857142857,
+          "final_points": 10.0,
+          "fast_p50_ms": 102.28123047272675,
+          "fast_p95_ms": 134.61155502591282,
+          "final_p50_ms": 1028.7016434886027,
+          "final_p95_ms": 1680.0582080031745,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 17057,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 17,
+            "math_multi_calc:single_calc:accept_verified_calc": 5,
+            "math_multi_calc:calc_majority": 10,
+            "math_multi_calc:multi_calc_consensus": 7,
+            "math_fast": 17
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 23,
+          "rescued": 16,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 8.214285714285714,
+          "fast_p50_ms": 315.41191053111106,
+          "fast_p95_ms": 1028.3178740064614,
+          "final_p50_ms": 2739.393617492169,
+          "final_p95_ms": 9554.755348013714,
+          "empty": 0,
+          "requests": 465,
+          "token_count": 31546,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 15,
+            "arc_d4_vote_7": 3,
+            "arc_d4_vote_4": 7,
+            "arc_d4_vote_2": 6,
+            "arc_fast_grid": 7
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 172.8051690151915,
+          "fast_p95_ms": 242.10433900589123,
+          "final_p50_ms": 172.8663125250023,
+          "final_p95_ms": 242.15050000930205,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 48,
+          "rescued": 2,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 25.714285714285715,
+          "fast_p50_ms": 593.3678350120317,
+          "fast_p95_ms": 1703.1682060332969,
+          "final_p50_ms": 1542.1776704897638,
+          "final_p95_ms": 3966.253995022271,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32177,
+          "selected": {
+            "code_fast": 47,
+            "code_codet_C1": 4,
+            "code_codet_C2": 2,
+            "code_codet_C5": 3
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 35,
+          "final_correct": 35,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 21,
+          "fast_points": 12.5,
+          "final_points": 12.5,
+          "fast_p50_ms": 124.25250498927198,
+          "fast_p95_ms": 152.80935302143916,
+          "final_p50_ms": 124.28531452314928,
+          "final_p95_ms": 152.87943597650155,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 227,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 46.22007597936317,
+          "fast_p95_ms": 79.04572796542197,
+          "final_p50_ms": 85.18796201678924,
+          "final_p95_ms": 148.29295600065961,
+          "empty": 0,
+          "requests": 112,
+          "token_count": 321,
+          "selected": {
+            "riddle_verify_retry": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 60.227202159992885,
+        "inference_seconds": 299.9394645689754,
+        "total_seconds": 300.1542408569949,
+        "dev_model_requests": 1968,
+        "peak_observed_gpu_mib": 25780,
+        "cancel_pressure": [
+          {
+            "id": "09dc1ae657024a52873ad4ff06efcf44",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.092281967867166,
+            "next_elapsed_ms": 61.34796398691833
+          },
+          {
+            "id": "c339e04676c14fa1b2188f7df0c0ac79",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.40463301818818,
+            "next_elapsed_ms": 60.83057797513902
+          },
+          {
+            "id": "ca5348687e4e439c8f21ec1620eac7f0",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 26.36973699554801,
+            "next_elapsed_ms": 67.25399597780779
+          },
+          {
+            "id": "705c154935094ed6834697d3d95779eb",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 25.99129400914535,
+            "next_elapsed_ms": 66.68415700551122
+          },
+          {
+            "id": "995e2c4d35804761b9a8e7c5b6d7a464",
+            "cancelled": true,
+            "generation_token_delta": 10.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 27.946392947342247,
+            "next_elapsed_ms": 67.53455998841673
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:07:19+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4564.342686033342,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 120,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 95,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 105,
+        "bank-27": 95,
+        "bank-30": 95,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 105,
+        "bank-38": 105,
+        "bank-40": 50,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "ref_b": {
+      "recipe": {
+        "tag": "ref_b",
+        "version": "ref01",
+        "seed": 6102,
+        "arms": "none",
+        "model": "champion_v3_gen2",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:07:30+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "3a7ff13a4cc24014461a51e672bfdbef397e28d6846f6fbdf58662e55cc5e0f7",
+          "harness/arc_search.py": "be183ec3117cb1b62026b69dad328b23091b9e1daf8c401f5e5990fb3404c2d5",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "9171d6f1b782738f9500cfffdde75a947bd012070a5fb6e0fe5961594a4259ea",
+          "harness/code_codet.py": "e62618ac72791441f96ac50b3bdc9238dbf456e475fc959f1f99575fb6e6a34e",
+          "harness/math_fusion.py": "8ab8b4a5204170334d8bba66f499e520f5ad5956dba06eb99be250bdb3dbf449",
+          "harness/math_guard.py": "e4eb36c0ebffbb1982fdaec75f78b7aba81dbec2632480079cfcbd30d52340e1",
+          "harness/numeric_vote.py": "b0a9a520c904c55127b70bd8943c02f10d0d7b182d1859813f4c779909a87208",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "39f1456cce1b08b7b5f13e022bb540fd328b9bcdebd188ff61be1f9d70f541bf",
+          "harness/poem_anchor.py": "22c82f6fd2bd7300a65770a1b2180e0670e88d86b58aedce004c2f978bd77581",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f6afb1fe3609d208cad325954d062be38b69a69f09ae447da9f479725edbba45",
+          "harness/solvers.py": "1eb3367d2419bd44704b920d33dd1dd67cf040b0aee7870ecb528d1cf6294d4c",
+          "harness/trace_log.py": "b85dfc4f343f3f874c1307d410d139e7160bec1403281563149eea2c4fbdd949",
+          "harness/verse_recall.py": "4f4709bba28e3919088e320588170e68e84786f011f8a7187ec14f330702d87c",
+          "harness/verse_title.py": "30a8e46a153798d4d68f9bb20b99100e8670534b588ecb8afd055174b2828368",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 99.46428571428571,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 4155.712148989551,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 50,
+          "WRONG_ANSWER": 134,
+          "TEST_FAILURE": 7,
+          "WRONG_CHOICE": 24,
+          "EMPTY_OUTPUT": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 1
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 43,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.357142857142858,
+          "fast_p50_ms": 260.39830449735746,
+          "fast_p95_ms": 412.62668499257416,
+          "final_p50_ms": 498.6780434846878,
+          "final_p95_ms": 1391.597912996076,
+          "empty": 1,
+          "requests": 262,
+          "token_count": 8947,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 28,
+            "poem_fast_length_mismatch": 1,
+            "poem_verify_rerank": 2,
+            "poem_verify_repair": 1
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 16,
+          "final_correct": 29,
+          "rescued": 13,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.714285714285714,
+          "final_points": 10.357142857142858,
+          "fast_p50_ms": 97.13030699640512,
+          "fast_p95_ms": 123.87723900610581,
+          "final_p50_ms": 950.1965650124475,
+          "final_p95_ms": 1655.4566359845921,
+          "empty": 0,
+          "requests": 280,
+          "token_count": 16622,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_fast": 12,
+            "math_multi_calc:multi_calc_consensus": 9,
+            "math_multi_calc:calc_majority": 13,
+            "math_multi_calc:single_calc:agree_boost": 1,
+            "math_multi_calc:single_calc:accept_verified_calc": 5
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 23,
+          "rescued": 16,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 8.214285714285714,
+          "fast_p50_ms": 305.5774889944587,
+          "fast_p95_ms": 1025.8802479947917,
+          "final_p50_ms": 2802.9077209648676,
+          "final_p95_ms": 9555.182207957841,
+          "empty": 0,
+          "requests": 465,
+          "token_count": 31762,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 15,
+            "arc_d4_vote_7": 3,
+            "arc_d4_vote_4": 7,
+            "arc_d4_vote_2": 6,
+            "arc_fast_grid": 7
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 164.55284197581932,
+          "fast_p95_ms": 226.81993403239176,
+          "final_p50_ms": 164.61913398234174,
+          "final_p95_ms": 226.9203970208764,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 49,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 26.25,
+          "fast_p50_ms": 578.7547359941527,
+          "fast_p95_ms": 1705.4319409653544,
+          "final_p50_ms": 1506.8307675246615,
+          "final_p95_ms": 4155.712148989551,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32511,
+          "selected": {
+            "code_fast": 50,
+            "code_codet_C1": 4,
+            "code_codet_C2": 2
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 35,
+          "final_correct": 35,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 21,
+          "fast_points": 12.5,
+          "final_points": 12.5,
+          "fast_p50_ms": 119.58441449678503,
+          "fast_p95_ms": 144.14653304265812,
+          "final_p50_ms": 119.61877599242143,
+          "final_p95_ms": 144.17972502997145,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 229,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 26,
+          "final_correct": 27,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.285714285714286,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 45.09519101702608,
+          "fast_p95_ms": 81.47018298041075,
+          "final_p50_ms": 83.53692651144229,
+          "final_p95_ms": 143.4648059657775,
+          "empty": 0,
+          "requests": 112,
+          "token_count": 321,
+          "selected": {
+            "riddle_verify_retry": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 41.20393898396287,
+        "inference_seconds": 278.7176584000117,
+        "total_seconds": 279.02299153001513,
+        "dev_model_requests": 1982,
+        "peak_observed_gpu_mib": 25850,
+        "cancel_pressure": [
+          {
+            "id": "8844fe4af65c4dd6911295c80b672dda",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.441329979803413,
+            "next_elapsed_ms": 61.14740896737203
+          },
+          {
+            "id": "50a86fee4feb413b9d0830ce6b7e664e",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.37064394587651,
+            "next_elapsed_ms": 60.22465799469501
+          },
+          {
+            "id": "e7835383a8f545d7ba003828af5cf503",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 21.303941030055285,
+            "next_elapsed_ms": 61.79765402339399
+          },
+          {
+            "id": "721ab99f0b024cbf8db19daf02531eb4",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 20.46095603145659,
+            "next_elapsed_ms": 61.351621989160776
+          },
+          {
+            "id": "19aff53b144648ae928b58ea452fb4f0",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.41063499543816,
+            "next_elapsed_ms": 60.11502299224958
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:12:23+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4566.18886301294,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 130,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 95,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 70,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 105,
+        "bank-27": 95,
+        "bank-30": 95,
+        "bank-31": 60,
+        "bank-32": 70,
+        "bank-35": 95,
+        "bank-37": 105,
+        "bank-38": 115,
+        "bank-40": 65,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 90,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "vote_a": {
+      "recipe": {
+        "tag": "vote_a",
+        "version": "fix01",
+        "seed": 6101,
+        "arms": "vote",
+        "model": "champion_v3_gen2",
+        "slot": 4,
+        "uuid": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a",
+        "port": 18824,
+        "start": "2026-12-24T20:15:54+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V6_NUMERIC_VOTE": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "688c086ca519b5073808282239788bfce43812458581310f47ce35076467d56a",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 96.60714285714286,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 3579.581458994653,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 50,
+          "WRONG_ANSWER": 141,
+          "TEST_FAILURE": 9,
+          "WRONG_CHOICE": 24,
+          "VERIFIER_REGRESSION": 1
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 43,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.357142857142858,
+          "fast_p50_ms": 250.61431201174855,
+          "fast_p95_ms": 401.59427997423336,
+          "final_p50_ms": 475.8619660278782,
+          "final_p95_ms": 1417.7109299926087,
+          "empty": 0,
+          "requests": 247,
+          "token_count": 8804,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 30,
+            "poem_verify_rerank": 1,
+            "poem_verify_repair": 1
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 15,
+          "final_correct": 26,
+          "rescued": 11,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.357142857142857,
+          "final_points": 9.285714285714286,
+          "fast_p50_ms": 97.6426524866838,
+          "fast_p95_ms": 118.75564802903682,
+          "final_p50_ms": 1083.3642709767446,
+          "final_p95_ms": 1800.6657750229351,
+          "empty": 0,
+          "requests": 340,
+          "token_count": 17053,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 15,
+            "math_fast": 12,
+            "math_multi_calc:choice_crosscheck": 15,
+            "math_multi_calc:multi_calc_consensus": 7,
+            "math_multi_calc:calc_majority": 4,
+            "math_multi_calc:single_calc:agree_boost": 1,
+            "math_multi_calc:single_calc:accept_verified_calc": 2
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 21,
+          "rescued": 14,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.5,
+          "fast_p50_ms": 318.55673852260225,
+          "fast_p95_ms": 1013.3071810123511,
+          "final_p50_ms": 2291.2505915155634,
+          "final_p95_ms": 4985.037634964101,
+          "empty": 0,
+          "requests": 388,
+          "token_count": 23315,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 12,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 165.0400685321074,
+          "fast_p95_ms": 231.95625800872222,
+          "final_p50_ms": 165.16048452467658,
+          "final_p95_ms": 232.03166102757677,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 47,
+          "rescued": 1,
+          "regressed": 1,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 25.178571428571427,
+          "fast_p50_ms": 580.2943694870919,
+          "fast_p95_ms": 1751.4676559949294,
+          "final_p50_ms": 1534.6853179798927,
+          "final_p95_ms": 3984.33094000211,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32229,
+          "selected": {
+            "code_fast": 51,
+            "code_codet_C1": 1,
+            "code_codet_C2": 2,
+            "code_codet_C5": 2
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 35,
+          "final_correct": 35,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 21,
+          "fast_points": 12.5,
+          "final_points": 12.5,
+          "fast_p50_ms": 122.7580595004838,
+          "fast_p95_ms": 145.80829301849008,
+          "final_p50_ms": 122.79900250723585,
+          "final_p95_ms": 145.83554700948298,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 227,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 44.63361803209409,
+          "fast_p95_ms": 69.87920601386577,
+          "final_p50_ms": 44.66054300428368,
+          "final_p95_ms": 69.92448103846982,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 39.15389487799257,
+        "inference_seconds": 235.9880110869999,
+        "total_seconds": 236.22974442102714,
+        "dev_model_requests": 1890,
+        "peak_observed_gpu_mib": 25612,
+        "cancel_pressure": [
+          {
+            "id": "89a415266b354d4cb11899315c98aa61",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 16.990837990306318,
+            "next_elapsed_ms": 57.79610702302307
+          },
+          {
+            "id": "66df1436ba43432cb852dd94d9633f3a",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.534997001755983,
+            "next_elapsed_ms": 59.833993029315025
+          },
+          {
+            "id": "9f545d6e76d34a39bd3ce53bd3b7ac98",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.556298047769815,
+            "next_elapsed_ms": 59.07934403512627
+          },
+          {
+            "id": "8c1203b1f2014a899b5bdbb80e7cb152",
+            "cancelled": true,
+            "generation_token_delta": 12.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 17.874349025078118,
+            "next_elapsed_ms": 58.70909901568666
+          },
+          {
+            "id": "3fb0f1c78ce346608705ba63f366260c",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.570100004784763,
+            "next_elapsed_ms": 60.01709698466584
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:20:03+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4339.533783029765,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 120,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 85,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 120,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 90,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 105,
+        "bank-40": 50,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    },
+    "vote_b": {
+      "recipe": {
+        "tag": "vote_b",
+        "version": "fix01",
+        "seed": 6102,
+        "arms": "vote",
+        "model": "champion_v3_gen2",
+        "slot": 5,
+        "uuid": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+        "port": 18825,
+        "start": "2026-12-24T20:16:47+08:00",
+        "settings": {
+          "V6_ARC_RULES": "2",
+          "V6_BALANCED_CAST": "1",
+          "V6_POEM_WIDTH": "3",
+          "V6_VERSE_MODE": "title",
+          "V6_POEM_REVERSE": "1",
+          "V6_POEM_EARLY": "0",
+          "V6_MATH_SINGLE": "guard",
+          "V6_MATH_VIEWS": "1",
+          "V6_CODE_TESTS": "1",
+          "V6_NUMERIC_VOTE": "1"
+        },
+        "runtime": {
+          "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+          "contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+          "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+          "eval/eval_dev.py": "1ec444a3f8036b9aec66e655cb39a9c699efc7a702c52cca75f43aecc5949d3f",
+          "evaluate_v6.py": "5f45ecfe2859aacf5cd196654cd8fecce0c0f7c362f7d24cdd8e56032522c5ae",
+          "harness/arc_cpu_solver.py": "6b8218788b1d46f81a792f95482572f0c06fc3075f3a7173b203d28969573524",
+          "harness/arc_more.py": "331bc19962d9ed51cb5d5ff241026b15c4fec4586c64bfd5d4f1b1b7a3514952",
+          "harness/arc_relations.py": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737",
+          "harness/arc_search.py": "3b9bd39a3b41e4bbc7484c51a290ff72667ef2234f9ce2660545778580680d7b",
+          "harness/arc_v6.py": "1ae18402c2f6df54f8e5dc9897e1e57151b32243a123c4f2b033ab9776298524",
+          "harness/calibration.py": "8d478a6b102ebc9ce060d9115fd262146acfb212f0045944a38ba50b0f0d5610",
+          "harness/cast_ensemble.py": "b27874325c786948634fecf705b054293c79219ce3be5098f5c3099c614e406a",
+          "harness/code_codet.py": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+          "harness/math_fusion.py": "5d564166b323a359d52aba79a137d07398fe4dfbc5e708d483aa8a527440dc01",
+          "harness/math_guard.py": "f361478663a1830854e372f1dbe9f93cd693ba99d6e1833575b7479d92f0c818",
+          "harness/numeric_vote.py": "36484a09ed2c5b14f93d4ed1a342924ec9f0e739083eccf990b8ddb81bb0fc31",
+          "harness/object_policy.py": "0cf5c314d0e54af98333e79ddfd0dd4ef12f1999e302c01179fa5d7d01a1c535",
+          "harness/pk_server.py": "915c98658b50c5c6f8571899a644bbe99bbc30797280e2cb9e981f2943d70c30",
+          "harness/poem_anchor.py": "69377d198fc0fbb5597237098129ff3a27937ec411fcad51a5f745be2acc60f8",
+          "harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+          "harness/session.py": "f2ea554340f0a9237fa513283d3b5054948f62f19584341d0b24e8784d285350",
+          "harness/solvers.py": "4c0172a5e8fa297afac0b5ddca37a2a251911aed1e397201c18d3d92f6a0ed57",
+          "harness/trace_log.py": "e5a3decd02d69cbd5bfc1604e9be69797458acebbb3d25e863bb92abcdcbe046",
+          "harness/verse_recall.py": "59d250f0bccdc49af1617b07c4e1819a14a3087e55682ff2357e9accc1285a71",
+          "harness/verse_title.py": "9bec173d82b207bf0b0ec778d9704eebf3ab8c50bc4e7e826f4718ac99bd0418",
+          "serving/backend.py": "cb3cc694c6496f9055cb09ec48ef06010b66d3789cb1b301bf2c1ec498802633",
+          "serving/launch_vllm.py": "45edfcee0ce775edb9c20d84f4a25bcfa1490863ebdc73d60dc8c265710ecd6f",
+          "serving/raw_image_template.jinja": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+          "sprint_eval.py": "fa9c672ceedf2549018224f61231200bdae21f7b3a4449e84a5baa1f3d4b7cb3"
+        }
+      },
+      "summary": {
+        "snapshot": "local_bank_sha256",
+        "total": 448,
+        "independent_total": 392,
+        "final_points": 98.57142857142857,
+        "fast_points": 87.32142857142857,
+        "final_p95_ms": 3970.559755980503,
+        "error_tag_counts": {
+          "NEEDS_REVIEW": 50,
+          "WRONG_ANSWER": 136,
+          "TEST_FAILURE": 8,
+          "WRONG_CHOICE": 24
+        },
+        "output_flags": {
+          "raw_empty": 0,
+          "think_overflow": 0,
+          "clean_empty": 0,
+          "final_empty": 0
+        },
+        "http_400_count": 0,
+        "calib_requests": 0,
+        "locked_holdout_requests": 0
+      },
+      "by_kind": {
+        "poem": {
+          "count": 56,
+          "fast_correct": 42,
+          "final_correct": 44,
+          "rescued": 2,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 15.0,
+          "final_points": 15.714285714285714,
+          "fast_p50_ms": 254.2549250065349,
+          "fast_p95_ms": 402.3101070197299,
+          "final_p50_ms": 483.9824805094395,
+          "final_p95_ms": 1402.1578690153547,
+          "empty": 0,
+          "requests": 266,
+          "token_count": 9011,
+          "selected": {
+            "poem_fast": 24,
+            "verse_title": 28,
+            "poem_verify_repair": 2,
+            "poem_verify_rerank": 2
+          },
+          "errors": {}
+        },
+        "math": {
+          "count": 56,
+          "fast_correct": 15,
+          "final_correct": 29,
+          "rescued": 14,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 5.357142857142857,
+          "final_points": 10.357142857142858,
+          "fast_p50_ms": 99.00348447263241,
+          "fast_p95_ms": 117.50754300737754,
+          "final_p50_ms": 996.0251560260076,
+          "final_p95_ms": 1756.9191150250845,
+          "empty": 0,
+          "requests": 326,
+          "token_count": 16882,
+          "selected": {
+            "math_multi_calc:fast_plus_multi_calc_agree": 16,
+            "math_multi_calc:choice_crosscheck": 10,
+            "math_multi_calc:multi_calc_consensus": 10,
+            "math_multi_calc:single_calc:agree_boost": 1,
+            "math_multi_calc:calc_majority": 5,
+            "math_fast": 9,
+            "math_multi_calc:single_calc:accept_verified_calc": 5
+          },
+          "errors": {}
+        },
+        "arc": {
+          "count": 56,
+          "fast_correct": 7,
+          "final_correct": 21,
+          "rescued": 14,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 2.5,
+          "final_points": 7.5,
+          "fast_p50_ms": 317.50649301102385,
+          "fast_p95_ms": 1018.0324979592115,
+          "final_p50_ms": 2270.359716989333,
+          "final_p95_ms": 4990.304742997978,
+          "empty": 0,
+          "requests": 387,
+          "token_count": 23234,
+          "selected": {
+            "arc_cpu_solver": 18,
+            "arc_d4_vote_8": 12,
+            "arc_fast_grid": 21,
+            "arc_d4_vote_4": 3,
+            "arc_d4_vote_2": 2
+          },
+          "errors": {}
+        },
+        "cast": {
+          "count": 56,
+          "fast_correct": 32,
+          "final_correct": 32,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 17.142857142857142,
+          "final_points": 17.142857142857142,
+          "fast_p50_ms": 164.84574749483727,
+          "fast_p95_ms": 240.03531999187544,
+          "final_p50_ms": 164.96025200467557,
+          "final_p95_ms": 240.1822530082427,
+          "empty": 0,
+          "requests": 168,
+          "token_count": 0,
+          "selected": {
+            "cast_verify_excluded_rerank": 56
+          },
+          "errors": {}
+        },
+        "code": {
+          "count": 56,
+          "fast_correct": 47,
+          "final_correct": 48,
+          "rescued": 1,
+          "regressed": 0,
+          "review": 0,
+          "fast_points": 25.178571428571427,
+          "final_points": 25.714285714285715,
+          "fast_p50_ms": 579.8419174971059,
+          "fast_p95_ms": 1693.4547100099735,
+          "final_p50_ms": 1512.887241493445,
+          "final_p95_ms": 4132.749181007966,
+          "empty": 0,
+          "requests": 560,
+          "token_count": 32446,
+          "selected": {
+            "code_fast": 54,
+            "code_codet_C2": 1,
+            "code_codet_C3": 1
+          },
+          "errors": {}
+        },
+        "picture": {
+          "count": 56,
+          "fast_correct": 35,
+          "final_correct": 35,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 21,
+          "fast_points": 12.5,
+          "final_points": 12.5,
+          "fast_p50_ms": 124.17805750737898,
+          "fast_p95_ms": 148.80466199247167,
+          "final_p50_ms": 124.24931550049223,
+          "final_p95_ms": 148.8895450020209,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 227,
+          "selected": {
+            "picture_fast": 56
+          },
+          "errors": {}
+        },
+        "riddle": {
+          "count": 56,
+          "fast_correct": 27,
+          "final_correct": 27,
+          "rescued": 0,
+          "regressed": 0,
+          "review": 29,
+          "fast_points": 9.642857142857142,
+          "final_points": 9.642857142857142,
+          "fast_p50_ms": 45.12796350172721,
+          "fast_p95_ms": 69.46436502039433,
+          "final_p50_ms": 45.17382549238391,
+          "final_p95_ms": 69.52128699049354,
+          "empty": 0,
+          "requests": 56,
+          "token_count": 161,
+          "selected": {
+            "riddle_fast": 56
+          },
+          "errors": {}
+        }
+      },
+      "metadata": {
+        "model_checkpoint_hash": "95373fdae90d729ffa947efa02c5b9302d53fd492f335c247eeeb26538cdbb73",
+        "vllm_version": "0.35.0",
+        "dtype": "bfloat16",
+        "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+        "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+        "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+        "startup_s": 43.17955922096735,
+        "inference_seconds": 238.90068904095097,
+        "total_seconds": 239.1455205300008,
+        "dev_model_requests": 1897,
+        "peak_observed_gpu_mib": 25840,
+        "cancel_pressure": [
+          {
+            "id": "b86b7410ce1945e5ad57695bfdb3d8d4",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 16.990995034575462,
+            "next_elapsed_ms": 58.756770042236894
+          },
+          {
+            "id": "d3b67d5cbe224009a750159cef12be27",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.92082899576053,
+            "next_elapsed_ms": 59.89939795108512
+          },
+          {
+            "id": "76628b4a42cf46b3a0541108dc81593f",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 19.762770971283317,
+            "next_elapsed_ms": 60.788506001699716
+          },
+          {
+            "id": "77e921408c1744d389f30c3a312817fc",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 18.85893801227212,
+            "next_elapsed_ms": 59.92431001504883
+          },
+          {
+            "id": "3f6cba3e89ed4116acb853c1d198515e",
+            "cancelled": true,
+            "generation_token_delta": 11.0,
+            "running_requests_after": 0.0,
+            "next_ttft_ms": 16.81742601795122,
+            "next_elapsed_ms": 57.874978985637426
+          }
+        ]
+      },
+      "completed": "2026-12-24T20:20:59+08:00",
+      "id_fingerprint": "ceaa4cc85bc2d60a3ec656d849a4abb4ba5e0d01bb53d8504c2e6615e95b6926",
+      "primary_p95": 4540.041697968263,
+      "by_bank": {
+        "bank-01": 140,
+        "bank-03": 120,
+        "bank-06": 140,
+        "bank-08": 130,
+        "bank-11": 95,
+        "bank-12": 150,
+        "bank-18": 135,
+        "bank-19": 70,
+        "bank-20": 75,
+        "bank-22": 130,
+        "bank-23": 85,
+        "bank-24": 95,
+        "bank-25": 75,
+        "bank-26": 100,
+        "bank-27": 95,
+        "bank-30": 85,
+        "bank-31": 60,
+        "bank-32": 80,
+        "bank-35": 95,
+        "bank-37": 95,
+        "bank-38": 115,
+        "bank-40": 65,
+        "bank-42": 75,
+        "bank-43": 125,
+        "bank-45": 75,
+        "bank-46": 75,
+        "bank-47": 100,
+        "bank-49": 80
+      }
+    }
+  },
+  "comparisons": {
+    "all_a_vs_fix_a": {
+      "net": 0.5357142857142857,
+      "paired95": [
+        -1.4285714285714286,
+        2.6785714285714284
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 1
+        },
+        "math": {
+          "gained": 1,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "all_a_vs_gb_full": {
+      "net": -1.4285714285714286,
+      "paired95": [
+        -5.535714285714286,
+        2.5
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 3,
+          "lost": 0
+        },
+        "code": {
+          "gained": 4,
+          "lost": 3
+        },
+        "math": {
+          "gained": 2,
+          "lost": 3
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 8
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "all_a_vs_ref_a": {
+      "net": -1.7857142857142858,
+      "paired95": [
+        -4.107142857142857,
+        0.7142857142857143
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 2
+        },
+        "math": {
+          "gained": 0,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "all_b_vs_fix_b": {
+      "net": -0.7142857142857143,
+      "paired95": [
+        -2.5,
+        1.0714285714285714
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 0,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "all_b_vs_ref_b": {
+      "net": -1.9642857142857142,
+      "paired95": [
+        -4.642857142857143,
+        0.5357142857142857
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 2
+        },
+        "math": {
+          "gained": 0,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "arcprobe_a_vs_all_a": {
+      "net": 0.8928571428571429,
+      "paired95": [
+        -0.5357142857142857,
+        2.5
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 0
+        },
+        "math": {
+          "gained": 3,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "arcprobe_a_vs_fix_a": {
+      "net": 1.4285714285714286,
+      "paired95": [
+        -0.35714285714285715,
+        3.5714285714285716
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 1,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "arcprobe_a_vs_gb_full": {
+      "net": -0.5357142857142857,
+      "paired95": [
+        -4.821428571428571,
+        3.392857142857143
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 3,
+          "lost": 0
+        },
+        "code": {
+          "gained": 4,
+          "lost": 2
+        },
+        "math": {
+          "gained": 4,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 8
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "arcprobe_a_vs_ref_a": {
+      "net": -0.8928571428571429,
+      "paired95": [
+        -3.392857142857143,
+        1.6071428571428572
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 1
+        },
+        "math": {
+          "gained": 1,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "batch_b_vs_all_a": {
+      "net": 1.0714285714285714,
+      "paired95": [
+        -3.392857142857143,
+        5.357142857142857
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 3,
+          "lost": 4
+        },
+        "math": {
+          "gained": 3,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 8,
+          "lost": 2
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "batch_b_vs_fix_a": {
+      "net": 1.6071428571428572,
+      "paired95": [
+        -3.0357142857142856,
+        6.071428571428571
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 2,
+          "lost": 4
+        },
+        "math": {
+          "gained": 4,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 2
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "batch_b_vs_gb_full": {
+      "net": -0.35714285714285715,
+      "paired95": [
+        -1.0714285714285714,
+        0.0
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 0,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "batch_b_vs_ref_a": {
+      "net": -0.7142857142857143,
+      "paired95": [
+        -5.714285714285714,
+        4.285714285714286
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 2,
+          "lost": 5
+        },
+        "math": {
+          "gained": 3,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 8,
+          "lost": 2
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "fix_a_vs_all_a": {
+      "net": -0.5357142857142857,
+      "paired95": [
+        -2.857142857142857,
+        1.4285714285714286
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 0
+        },
+        "math": {
+          "gained": 2,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "fix_a_vs_gb_full": {
+      "net": -1.9642857142857142,
+      "paired95": [
+        -6.25,
+        2.142857142857143
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 3,
+          "lost": 0
+        },
+        "code": {
+          "gained": 4,
+          "lost": 2
+        },
+        "math": {
+          "gained": 4,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 9
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "fix_a_vs_ref_a": {
+      "net": -2.3214285714285716,
+      "paired95": [
+        -4.107142857142857,
+        -0.7142857142857143
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 1
+        },
+        "math": {
+          "gained": 0,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "fix_b_vs_all_b": {
+      "net": 0.7142857142857143,
+      "paired95": [
+        -1.0714285714285714,
+        2.5
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 4,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "fix_b_vs_ref_b": {
+      "net": -1.25,
+      "paired95": [
+        -3.2142857142857144,
+        0.5357142857142857
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 2
+        },
+        "math": {
+          "gained": 0,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "gb_full_vs_all_a": {
+      "net": 1.4285714285714286,
+      "paired95": [
+        -2.5,
+        5.535714285714286
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 3,
+          "lost": 4
+        },
+        "math": {
+          "gained": 3,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 8,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "gb_full_vs_fix_a": {
+      "net": 1.9642857142857142,
+      "paired95": [
+        -2.142857142857143,
+        6.25
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 2,
+          "lost": 4
+        },
+        "math": {
+          "gained": 4,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "gb_full_vs_ref_a": {
+      "net": -0.35714285714285715,
+      "paired95": [
+        -5.0,
+        4.464285714285714
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 3
+        },
+        "code": {
+          "gained": 2,
+          "lost": 5
+        },
+        "math": {
+          "gained": 3,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 8,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 0
+        }
+      }
+    },
+    "ma_full_vs_all_a": {
+      "net": 0.17857142857142858,
+      "paired95": [
+        -4.107142857142857,
+        4.642857142857143
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 1
+        },
+        "code": {
+          "gained": 3,
+          "lost": 3
+        },
+        "math": {
+          "gained": 2,
+          "lost": 7
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "ma_full_vs_fix_a": {
+      "net": 0.7142857142857143,
+      "paired95": [
+        -3.9285714285714284,
+        5.535714285714286
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 1
+        },
+        "code": {
+          "gained": 2,
+          "lost": 3
+        },
+        "math": {
+          "gained": 2,
+          "lost": 8
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 10,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "ma_full_vs_gb_full": {
+      "net": -1.25,
+      "paired95": [
+        -4.821428571428571,
+        2.6785714285714284
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 2,
+          "lost": 0
+        },
+        "code": {
+          "gained": 3,
+          "lost": 2
+        },
+        "math": {
+          "gained": 1,
+          "lost": 7
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "ma_full_vs_ref_a": {
+      "net": -1.6071428571428572,
+      "paired95": [
+        -6.785714285714286,
+        3.75
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 1,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 1
+        },
+        "code": {
+          "gained": 2,
+          "lost": 4
+        },
+        "math": {
+          "gained": 2,
+          "lost": 9
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "mb_full_vs_all_a": {
+      "net": 4.107142857142857,
+      "paired95": [
+        0.17857142857142858,
+        8.214285714285714
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 2
+        },
+        "code": {
+          "gained": 4,
+          "lost": 1
+        },
+        "math": {
+          "gained": 3,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "mb_full_vs_fix_a": {
+      "net": 4.642857142857143,
+      "paired95": [
+        0.7142857142857143,
+        8.928571428571429
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 3,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 2
+        },
+        "code": {
+          "gained": 3,
+          "lost": 1
+        },
+        "math": {
+          "gained": 2,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 2,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 10,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "mb_full_vs_gb_full": {
+      "net": 2.6785714285714284,
+      "paired95": [
+        0.17857142857142858,
+        5.535714285714286
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 1,
+          "lost": 0
+        },
+        "code": {
+          "gained": 4,
+          "lost": 0
+        },
+        "math": {
+          "gained": 3,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "mb_full_vs_ref_a": {
+      "net": 2.3214285714285716,
+      "paired95": [
+        -2.142857142857143,
+        6.964285714285714
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 2
+        },
+        "code": {
+          "gained": 3,
+          "lost": 2
+        },
+        "math": {
+          "gained": 1,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 2
+        },
+        "poem": {
+          "gained": 9,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 2,
+          "lost": 2
+        }
+      }
+    },
+    "ref_a_vs_all_a": {
+      "net": 1.7857142857142858,
+      "paired95": [
+        -0.7142857142857143,
+        4.107142857142857
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 2,
+          "lost": 0
+        },
+        "math": {
+          "gained": 2,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "ref_a_vs_fix_a": {
+      "net": 2.3214285714285716,
+      "paired95": [
+        0.7142857142857143,
+        4.107142857142857
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 0
+        },
+        "math": {
+          "gained": 1,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "ref_a_vs_gb_full": {
+      "net": 0.35714285714285715,
+      "paired95": [
+        -4.464285714285714,
+        5.0
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 3,
+          "lost": 0
+        },
+        "code": {
+          "gained": 5,
+          "lost": 2
+        },
+        "math": {
+          "gained": 4,
+          "lost": 3
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 8
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "ref_b_vs_all_b": {
+      "net": 1.9642857142857142,
+      "paired95": [
+        -0.5357142857142857,
+        4.642857142857143
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 2,
+          "lost": 1
+        },
+        "math": {
+          "gained": 4,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "ref_b_vs_fix_b": {
+      "net": 1.25,
+      "paired95": [
+        -0.5357142857142857,
+        3.2142857142857144
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 2,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 2,
+          "lost": 1
+        },
+        "math": {
+          "gained": 0,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 1
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_a_vs_all_a": {
+      "net": -0.17857142857142858,
+      "paired95": [
+        -2.3214285714285716,
+        1.7857142857142858
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 0
+        },
+        "math": {
+          "gained": 2,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_a_vs_fix_a": {
+      "net": 0.35714285714285715,
+      "paired95": [
+        -0.7142857142857143,
+        1.4285714285714286
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 0,
+          "lost": 1
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_a_vs_gb_full": {
+      "net": -1.6071428571428572,
+      "paired95": [
+        -5.714285714285714,
+        2.3214285714285716
+      ],
+      "same_seed": true,
+      "same_weight": false,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 3,
+          "lost": 0
+        },
+        "code": {
+          "gained": 4,
+          "lost": 2
+        },
+        "math": {
+          "gained": 3,
+          "lost": 4
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 8
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 2
+        }
+      }
+    },
+    "vote_a_vs_ref_a": {
+      "net": -1.9642857142857142,
+      "paired95": [
+        -3.75,
+        -0.35714285714285715
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 1
+        },
+        "math": {
+          "gained": 0,
+          "lost": 2
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_b_vs_all_b": {
+      "net": 1.0714285714285714,
+      "paired95": [
+        -0.35714285714285715,
+        2.5
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 1
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 4,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 0,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_b_vs_fix_b": {
+      "net": 0.35714285714285715,
+      "paired95": [
+        0.0,
+        1.0714285714285714
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 0
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 0,
+          "lost": 0
+        },
+        "math": {
+          "gained": 0,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 0
+        },
+        "poem": {
+          "gained": 0,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "vote_b_vs_ref_b": {
+      "net": -0.8928571428571429,
+      "paired95": [
+        -3.0357142857142856,
+        1.0714285714285714
+      ],
+      "same_seed": true,
+      "same_weight": true,
+      "by_kind": {
+        "arc": {
+          "gained": 0,
+          "lost": 2
+        },
+        "cast": {
+          "gained": 0,
+          "lost": 0
+        },
+        "code": {
+          "gained": 1,
+          "lost": 2
+        },
+        "math": {
+          "gained": 0,
+          "lost": 0
+        },
+        "picture": {
+          "gained": 1,
+          "lost": 1
+        },
+        "poem": {
+          "gained": 1,
+          "lost": 0
+        },
+        "riddle": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "split": "dev",
+  "cast_source_audit": {
+    "cast_images": 56,
+    "uniform_mask_tiles": []
+  },
+  "max_model_len": 8192,
+  "model_checkpoint_hash": "ef729ea200b28ae535e1d4c938f93ecf2d67ed4cb43ece6a1b3bfdcdf03591e0",
+  "tokenizer_hash": "2eb8f7f2a9ead1f6c46cd5d91f3752e2f1c77a4d0191d33faeee731278d3bbd8",
+  "processor_hash": "75a729da085a5f4480c3751f8037251797ac66b5bfd00c452e8ce111f90a5613",
+  "prompt_protocol_version": "4279d331f262c949f4c6ca6bc93289bdcf81e52dd3afde8debd5749cabde8b0d",
+  "chat_template_hash": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+  "vllm_version": "0.35.0",
+  "dtype": "bfloat16",
+  "engine_config_hash": "f757ae52f7a559574d5c893623f040dea3b6269279d0cd43cbc9a927e8a678b4",
+  "engine_command": [
+    "/data/lmfs2026/wzhgjz/final_project/.venv-vllm/bin/python",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18084",
+    "--dtype",
+    "bfloat16",
+    "--max-model-len",
+    "8192",
+    "--gpu-memory-utilization",
+    "0.8",
+    "--no-enable-prefix-caching",
+    "--mm-processor-cache-gb",
+    "0",
+    "--limit-mm-per-prompt",
+    "{\"image\":1,\"video\":0}",
+    "--chat-template",
+    "/data/lmfs2026/wzhgjz/final_project/serving/raw_image_template.jinja",
+    "--chat-template-content-format",
+    "openai"
+  ],
+  "initial_gpu_mib": 2,
+  "concurrency": 4,
+  "use_w7c_guards": false,
+  "calib_requests": 0,
+  "locked_holdout_requests": 0,
+  "startup_s": 38.16501954902196,
+  "warmup_ms": {
+    "text_score": 308.5050859954208,
+    "image_score": 74.80873604072258,
+    "bs4_generate": 113.00187499728054,
+    "continuation": 36.11296298913658,
+    "arc_constraint": 798.1659100041725
+  },
+  "cancel_pressure": [
+    {
+      "id": "4d0d4a03f61d4ebd9a4eef705040875a",
+      "cancelled": true,
+      "generation_token_delta": 11.0,
+      "running_requests_after": 0.0,
+      "next_ttft_ms": 19.42985999630764,
+      "next_elapsed_ms": 59.88647195044905
+    },
+    {
+      "id": "b1643fa4f33041c68ceb31335ec0bbbb",
+      "cancelled": true,
+      "generation_token_delta": 11.0,
+      "running_requests_after": 0.0,
+      "next_ttft_ms": 17.709754989482462,
+      "next_elapsed_ms": 58.55478398734704
+    },
+    {
+      "id": "44db61674b9d40bf914b5568cfe5e28b",
+      "cancelled": true,
+      "generation_token_delta": 11.0,
+      "running_requests_after": 0.0,
+      "next_ttft_ms": 19.304890010971576,
+      "next_elapsed_ms": 59.80274599278346
+    },
+    {
+      "id": "42139810166347a291092e58063ee3aa",
+      "cancelled": true,
+      "generation_token_delta": 11.0,
+      "running_requests_after": 0.0,
+      "next_ttft_ms": 19.539327011443675,
+      "next_elapsed_ms": 59.77545300265774
+    },
+    {
+      "id": "f83bc464fdf940218498524a2f41235d",
+      "cancelled": true,
+      "generation_token_delta": 11.0,
+      "running_requests_after": 0.0,
+      "next_ttft_ms": 17.860374005977064,
+      "next_elapsed_ms": 57.89662600727752
+    }
+  ],
+  "steady_gpu_mib": 24938,
+  "pre_eval_requests": 18,
+  "dev_model_requests": 676,
+  "peak_observed_gpu_mib": 25402,
+  "gpu_sample_count": 204,
+  "final_gpu_mib": 2,
+  "inference_seconds": 149.7110822009854,
+  "total_seconds": 149.993451656017
+}

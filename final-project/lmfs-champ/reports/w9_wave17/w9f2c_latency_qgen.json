@@ -1,0 +1,963 @@
+{
+  "benchmark": "gate4_b1_real_student_96",
+  "elapsed_s": 211.75,
+  "student_model": "team-model",
+  "student_endpoint": "http://127.0.0.1:18085/v1",
+  "qengine_endpoint": "http://127.0.0.1:18080/v1",
+  "unseen_targets": [
+    "剪刀",
+    "加湿器",
+    "考拉",
+    "煎饼果子",
+    "手风琴",
+    "击剑",
+    "自由女神像",
+    "兽医",
+    "含羞草",
+    "热气球",
+    "极光",
+    "修正带"
+  ],
+  "train_overlap_count": 0,
+  "total_games": 12,
+  "valid_games": 12,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 1,
+  "student_concurrency": 8,
+  "turn_budget_s": 2.5,
+  "interleave": true,
+  "summary": {
+    "Candidate-first": {
+      "games": 6,
+      "mean_net_score": 0.0,
+      "mean_self_score": -5.0,
+      "mean_opp_score": -5.0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "avg_turns": 20.0,
+      "avg_first_guess_turn": 18.17,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 12,
+      "no_count": 38,
+      "inappropriate_count": 0,
+      "first_turn_question_diversity": 0.6667,
+      "top8_coverage_rate": 0.3333,
+      "pre_guess_top8_coverage_rate": 0.1667,
+      "avg_first_top8_turn": 16.5,
+      "avg_turn_latency_s": 0.921,
+      "avg_queue_ms": 0.01,
+      "avg_model_ms": 920.41,
+      "avg_turn_wall_ms": 920.81,
+      "p95_turn_wall_ms": 1364.75,
+      "avg_candidate_ms": 392.39,
+      "avg_question_gen_ms": 0.0,
+      "avg_partition_ms": 0.0,
+      "degraded_rate": 0.0,
+      "degraded_reason_counts": {
+        "none": 60
+      },
+      "opp_win_immediately_after_our_ask_rate": 0.0
+    },
+    "Self-IG-Lite": {
+      "games": 6,
+      "mean_net_score": 0.0,
+      "mean_self_score": -5.0,
+      "mean_opp_score": -5.0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "avg_turns": 20.0,
+      "avg_first_guess_turn": 19.5,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 4,
+      "no_count": 47,
+      "inappropriate_count": 3,
+      "first_turn_question_diversity": 1.0,
+      "top8_coverage_rate": 0.0,
+      "pre_guess_top8_coverage_rate": 0.0,
+      "avg_first_top8_turn": null,
+      "avg_turn_latency_s": 1.211,
+      "avg_queue_ms": 0.02,
+      "avg_model_ms": 2574.84,
+      "avg_turn_wall_ms": 1211.29,
+      "p95_turn_wall_ms": 1629.88,
+      "avg_candidate_ms": 396.45,
+      "avg_question_gen_ms": 423.05,
+      "avg_partition_ms": 386.35,
+      "degraded_rate": 0.0333,
+      "degraded_reason_counts": {
+        "none": 58,
+        "no_valid_questions": 1,
+        "single_question": 1
+      },
+      "opp_win_immediately_after_our_ask_rate": 0.0
+    }
+  },
+  "by_opponent": {
+    "Candidate-first": {
+      "asker": {
+        "games": 4,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 18.0,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 5,
+        "no_count": 28,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.25,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": 20.0,
+        "avg_turn_latency_s": 0.884,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 883.72,
+        "avg_turn_wall_ms": 884.12,
+        "p95_turn_wall_ms": 1365.94,
+        "avg_candidate_ms": 398.28,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0,
+        "degraded_reason_counts": {
+          "none": 40
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 2,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 18.5,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 7,
+        "no_count": 10,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.5,
+        "pre_guess_top8_coverage_rate": 0.5,
+        "avg_first_top8_turn": 13.0,
+        "avg_turn_latency_s": 0.994,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 993.79,
+        "avg_turn_wall_ms": 994.19,
+        "p95_turn_wall_ms": 1358.84,
+        "avg_candidate_ms": 380.6,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0,
+        "degraded_reason_counts": {
+          "none": 20
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    },
+    "Self-IG-Lite": {
+      "asker": {
+        "games": 4,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 19.5,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 3,
+        "no_count": 30,
+        "inappropriate_count": 3,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 1.248,
+        "avg_queue_ms": 0.02,
+        "avg_model_ms": 2655.98,
+        "avg_turn_wall_ms": 1248.47,
+        "p95_turn_wall_ms": 1648.54,
+        "avg_candidate_ms": 417.35,
+        "avg_question_gen_ms": 431.94,
+        "avg_partition_ms": 398.88,
+        "degraded_rate": 0.025,
+        "degraded_reason_counts": {
+          "none": 39,
+          "single_question": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 2,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 19.5,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 1,
+        "no_count": 17,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 1.137,
+        "avg_queue_ms": 0.02,
+        "avg_model_ms": 2412.56,
+        "avg_turn_wall_ms": 1136.92,
+        "p95_turn_wall_ms": 1357.77,
+        "avg_candidate_ms": 354.63,
+        "avg_question_gen_ms": 405.28,
+        "avg_partition_ms": 361.3,
+        "degraded_rate": 0.05,
+        "degraded_reason_counts": {
+          "none": 19,
+          "no_valid_questions": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    }
+  },
+  "by_seat": {
+    "Candidate-first": {
+      "first": {
+        "games": 3,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 19.0,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 6,
+        "no_count": 21,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 0.6667,
+        "top8_coverage_rate": 0.3333,
+        "pre_guess_top8_coverage_rate": 0.3333,
+        "avg_first_top8_turn": 13.0,
+        "avg_turn_latency_s": 0.95,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 949.29,
+        "avg_turn_wall_ms": 949.71,
+        "p95_turn_wall_ms": 1362.36,
+        "avg_candidate_ms": 393.09,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0,
+        "degraded_reason_counts": {
+          "none": 30
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "second": {
+        "games": 3,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 17.33,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 6,
+        "no_count": 17,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.3333,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": 20.0,
+        "avg_turn_latency_s": 0.892,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 891.54,
+        "avg_turn_wall_ms": 891.9,
+        "p95_turn_wall_ms": 1360.02,
+        "avg_candidate_ms": 391.68,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0,
+        "degraded_reason_counts": {
+          "none": 30
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    },
+    "Self-IG-Lite": {
+      "first": {
+        "games": 3,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 19.0,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 3,
+        "no_count": 24,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 1.242,
+        "avg_queue_ms": 0.02,
+        "avg_model_ms": 2664.37,
+        "avg_turn_wall_ms": 1242.34,
+        "p95_turn_wall_ms": 1705.63,
+        "avg_candidate_ms": 396.92,
+        "avg_question_gen_ms": 428.79,
+        "avg_partition_ms": 406.07,
+        "degraded_rate": 0.0333,
+        "degraded_reason_counts": {
+          "none": 29,
+          "no_valid_questions": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "second": {
+        "games": 3,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 20.0,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 1,
+        "no_count": 23,
+        "inappropriate_count": 3,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 1.18,
+        "avg_queue_ms": 0.02,
+        "avg_model_ms": 2485.31,
+        "avg_turn_wall_ms": 1180.24,
+        "p95_turn_wall_ms": 1492.01,
+        "avg_candidate_ms": 395.97,
+        "avg_question_gen_ms": 417.31,
+        "avg_partition_ms": 366.64,
+        "degraded_rate": 0.0333,
+        "degraded_reason_counts": {
+          "none": 29,
+          "single_question": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    }
+  },
+  "paired_deltas_clustered_bootstrap_ci95": {
+    "Self-IG-Lite - Candidate-first": {
+      "clusters": 2,
+      "pairs": 6,
+      "mean_net_delta": 0.0,
+      "ci95_low": 0.0,
+      "ci95_high": 0.0,
+      "n_boot": 2000,
+      "seed": 42,
+      "a_better": 0,
+      "b_better": 0,
+      "ties": 6
+    }
+  },
+  "paired_delta_free_ride_minus_entropy": {
+    "pairs": 0,
+    "mean_net_delta": 0.0,
+    "free_ride_better": 0,
+    "entropy_first_better": 0,
+    "ties": 0
+  },
+  "student_stats": {
+    "Candidate-first": {
+      "counts": {
+        "requests": 137,
+        "ask_ok": 30,
+        "ask_fallback": 20,
+        "ask_retry": 27,
+        "guess_ok": 10
+      },
+      "avg_latency_s": 0.403
+    },
+    "Self-IG-Lite": {
+      "counts": {
+        "requests": 370,
+        "ask_ok": 54,
+        "guess_ok": 6
+      },
+      "avg_latency_s": 0.418
+    }
+  },
+  "qengine_stats": {
+    "client_counts": {
+      "judge_requests": 240,
+      "judge_success": 240,
+      "player_requests": 114,
+      "player_success": 114
+    },
+    "judge_counts": {
+      "actions": 240,
+      "semantic": 240
+    },
+    "belief_cache_hits": 6,
+    "avg_judge_latency_s": 0.155,
+    "avg_player_latency_s": 0.409
+  },
+  "sample_replays": [
+    {
+      "game_id": "剪刀__Candidate-first__asker__first",
+      "strategy": "Candidate-first",
+      "opponent": "asker",
+      "seat": "first",
+      "target_name": "剪刀",
+      "outcome": "unresolved",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": 20,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于口腔清洁用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它属于个人护理/清洁用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于头发护理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来清洁身体或皮肤的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是日常生活中常见的物品吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是电子的或需要用电的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它通常在室内使用吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来吃饭或喝水的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有刷毛和手柄用于清洁牙齿”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在卧室里吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它需要电力才能工作吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 12,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在客厅里吗？",
+          "verdict": "inappropriate"
+        },
+        {
+          "turn": 13,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它比一本普通书大吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 14,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在浴室里吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 15,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有柔软织物和背带用于擦身体”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在床上吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 17,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它可以吃或喝吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 18,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来垫在头下面的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 19,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "牙刷",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 20,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "毛巾",
+          "verdict": "wrong"
+        }
+      ]
+    },
+    {
+      "game_id": "剪刀__Self-IG-Lite__asker__first",
+      "strategy": "Self-IG-Lite",
+      "opponent": "asker",
+      "seat": "first",
+      "target_name": "剪刀",
+      "outcome": "unresolved",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": 20,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于家庭清洁用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是电子的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是穿在脚上或戴在脚上的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来遮雨或挡水的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于床上用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是在室外使用的吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它主要在室外或浴室使用吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来携带或装东西的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于头发护理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它属于户外休闲/娱乐用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它通常是成对使用的吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 12,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它戴在手上吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 13,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常以成对形式在小腿或脚上保暖”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 14,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来保护关节或提供支撑的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 15,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常是双人共用的寝具”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常是用在餐桌上的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 17,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常较大且铺在身体下”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 18,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来吃饭的工具吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 19,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "牙刷",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 20,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "筷子",
+          "verdict": "wrong"
+        }
+      ]
+    },
+    {
+      "game_id": "剪刀__Candidate-first__asker__second",
+      "strategy": "Candidate-first",
+      "opponent": "asker",
+      "seat": "second",
+      "target_name": "剪刀",
+      "outcome": "unresolved",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": 20,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是电子产品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于头发护理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来清洁身体或衣物的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于口腔护理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是穿戴在身上或手上的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是日常生活中常见的物品吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是用来写字或办公的吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常成对穿在脚上”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在厨房或餐厅里使用吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有镜子和底座”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在卧室或客厅里使用吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有手柄和刷毛”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 13,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在浴室里使用吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 14,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有可替换的刷毛头”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 15,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在玄关或门边吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常有用于清洁的刷毛”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 17,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在包里或口袋里吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 18,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它通常在室内使用吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 19,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "雨伞",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 20,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "牙刷",
+          "verdict": "wrong"
+        }
+      ]
+    }
+  ]
+}

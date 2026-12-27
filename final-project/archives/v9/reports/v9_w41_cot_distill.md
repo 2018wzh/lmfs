@@ -1,0 +1,18 @@
+# Worker 41 · V9 Track 2 · 2026-12-26 CST
+- L40 preflight 08:45 — 237 GiB available, GPU 0/1 each 17 MiB. Training and Dev gates isolated by GPU.
+- Qwen4-35B-A3B on RTX3090x2, four workers, ECNU spend 0. Only v8ready/train and w18_night/riddle.jsonl supplied riddles.
+- 3,006 unique seed prompts → 2,494 exact-answer responses in training snapshot → 2,342 after ≤25-token and text checks → 1,789 after separate same-teacher review.
+- The teacher saw the training answer. Exact match checks transcription, and model review does not guarantee clue validity.
+- Each final response uses <clue>≤18 characters</clue> then newline and exact target. All token counts include tags and answer.
+- bank52_leakage_hits == 0 on serialized seeds, preliminary and reviewed Riddle sets, and Cast mix.
+- Cast mix 3,701 — 1,301 randomized same-work/gender nearest RGB two-tile views + 2,400 two-tile train views joined to full-image Qwen4 distributions.
+- GPU 1 · 18091 · copied cast_kl_siglip checkpoint, 400 tensors. Cosine 2e-6 × 100, 303 hard + 497 KL samples.
+- Choice CE + 0.4 soft KL where available + 0.2 hardest-rival hinge (margin 0.35) + 0.3 SigLIP 3×3 relation MSE.
+- Cast Dev 6101, identical 56 IDs and masked image hashes. cast_kl_siglip 31/56 vs cast_v9_contrastive 31/56, both 0 empty, 0 gains and 0 losses. No export.
+- GPU 0 · 18090 · discarded preliminary run at step 14. Restarted from frozen P305T on reviewed rows, r32 α64, cosine 5e-6, KL 0.15.
+- Riddle finished 09:18, 200 steps, 1,798 presentations covering all 1,789 reviewed rows.
+- Riddle Dev 6101, identical 56 IDs. p305t_delta_r128 30/56 (0 empty) vs P305T + riddle_cot_v9 21/56 (12 empty), 3 gains and 12 losses.
+- Baseline used normal decoding. Candidate used an isolated V9_RIDDLE_COT runner with strict clue/newline/answer parsing. This compares serving configurations, not weights alone.
+- Neither passed. No SVD extraction or BF16+zst exports, so no winner SHA-256s. Original Cast checkpoint hash unchanged.
+- 09:24 CST both L40s idle at 17 MiB, 0% utilization. No listeners on 18090/18091.
+- Evidence on L40 under /sata/public/zhw/lmfs-v8/{w41,evals/w41,loras}. Local audited datasets in v8/status/w41/.

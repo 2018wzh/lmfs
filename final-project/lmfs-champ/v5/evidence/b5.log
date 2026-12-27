@@ -1,0 +1,9 @@
+b5.tgz: OK
+b5/train.jsonl: OK
+arc_only/checkpoint-epoch-000001/adapter_model.safetensors: OK
+{"n": 1649, "max_length": 1474, "kind": {"code": 704, "math": 222, "picture": 230, "arc": 128, "riddle": 70, "poem": 150, "object": 65, "cast": 80}, "sha256": "9bed8ab86c8a0765d996c265aebc13f391a43d67380d31410c8ab6b883e50928"}
+NVIDIA L40, 17, 0
+train 2026-12-24T01:43:20+08:00
+merge 2026-12-24T01:59:29+08:00
+eval 2026-12-24T02:08:04+08:00
+B5 done exit=0 2026-12-24T02:12:38+08:00

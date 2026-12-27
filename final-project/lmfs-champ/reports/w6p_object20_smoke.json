@@ -1,0 +1,325 @@
+{
+  "seed": 20261221,
+  "scheduled_games": 48,
+  "completed_games": 48,
+  "valid_games": 48,
+  "invalid_games": 0,
+  "scoring_assertion_errors": 0,
+  "leakage_assertion_errors": 0,
+  "max_concurrency": 2,
+  "api_stats": {
+    "player_requests": 500,
+    "player_success": 500,
+    "judge_requests": 960,
+    "judge_success": 960
+  },
+  "judge_stats": {
+    "actions": 960,
+    "semantic": 960
+  },
+  "cache_hits": 460,
+  "mean_http_seconds": {
+    "judge": 0.12822048687594362,
+    "player": 0.5894192173178308
+  },
+  "selected_targets": [
+    {
+      "pair_id": 0,
+      "category": "交通工具"
+    },
+    {
+      "pair_id": 1,
+      "category": "体育项目"
+    },
+    {
+      "pair_id": 2,
+      "category": "电子产品"
+    },
+    {
+      "pair_id": 3,
+      "category": "食品"
+    }
+  ],
+  "strategies": {
+    "Guess-only": {
+      "valid_games": 16,
+      "mean_net_score": 0,
+      "win_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "mean_game_seconds": 5.16948360693641,
+      "mean_player_seconds": 0.13334253559296486
+    },
+    "Entropy-first": {
+      "valid_games": 16,
+      "mean_net_score": 0,
+      "win_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "mean_game_seconds": 9.816192997808685,
+      "mean_player_seconds": 0.35910279079325846
+    },
+    "Free-Ride": {
+      "valid_games": 16,
+      "mean_net_score": 0,
+      "win_rate": 0.0,
+      "unresolved_rate": 1.0,
+      "mean_game_seconds": 11.19981004614965,
+      "mean_player_seconds": 0.4303888534406724
+    }
+  },
+  "elapsed_seconds": 211.63687180681154,
+  "invalid_reasons": {},
+  "sample_replays": [
+    {
+      "game_id": "0-Entropy-first-guesser-B",
+      "strategy": "Entropy-first",
+      "opponent": "guesser",
+      "first": "B",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "B",
+            "turn": 1,
+            "action": {
+              "kind": "answer",
+              "text": "猫"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.13999999999999999,
+            "n_eff": 11.670245541966207,
+            "information_gain_bits": 0.9709505944546686,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.31716032791882753,
+          "judge_seconds": 0.15025844681076705
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 2,
+            "action": {
+              "kind": "ask",
+              "text": "它是哺乳动物吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.175,
+            "n_eff": 12.56873527101336,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.36799609404988587,
+          "judge_seconds": 0.14753799699246883
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 3,
+            "action": {
+              "kind": "answer",
+              "text": "蛇"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.15,
+            "n_eff": 10.452961672473869,
+            "information_gain_bits": 0.2863969571159563,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.5012589590623975,
+          "judge_seconds": 0.14360236888751388
+        }
+      ]
+    },
+    {
+      "game_id": "0-Free-Ride-guesser-A",
+      "strategy": "Free-Ride",
+      "opponent": "guesser",
+      "first": "A",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "A",
+            "turn": 1,
+            "action": {
+              "kind": "ask",
+              "text": "它比一个人大吗？"
+            },
+            "verdict": "yes"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.13999999999999999,
+            "n_eff": 11.670245541966207,
+            "information_gain_bits": 0.9709505944546686,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.31752565898932517,
+          "judge_seconds": 0.15216876403428614
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 2,
+            "action": {
+              "kind": "answer",
+              "text": "长颈鹿"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.15,
+            "n_eff": 9.463722397476344,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.3679632619023323,
+          "judge_seconds": 0.14345877105370164
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 3,
+            "action": {
+              "kind": "answer",
+              "text": "大象"
+            },
+            "verdict": "wrong"
+          },
+          "submitted_as": "answer",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.2076923076923077,
+            "n_eff": 8.299502357255108,
+            "information_gain_bits": 0.9709505944546686,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 0.3711351929232478,
+          "judge_seconds": 0.12953487294726074
+        }
+      ]
+    },
+    {
+      "game_id": "3-Entropy-first-asker-A",
+      "strategy": "Entropy-first",
+      "opponent": "asker",
+      "first": "A",
+      "scores": [
+        -5,
+        -5
+      ],
+      "turns": [
+        {
+          "public": {
+            "team": "A",
+            "turn": 1,
+            "action": {
+              "kind": "ask",
+              "text": "它比一个人大吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.13999999999999999,
+            "n_eff": 11.670245541966207,
+            "information_gain_bits": 0.9709505944546686,
+            "opponent_last_information_gain_bits": 0.0
+          },
+          "player_seconds": 5.49820251762867e-05,
+          "judge_seconds": 0.10109218396246433
+        },
+        {
+          "public": {
+            "team": "B",
+            "turn": 2,
+            "action": {
+              "kind": "ask",
+              "text": "它是昆虫吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.16875,
+            "n_eff": 10.461504931073941,
+            "information_gain_bits": 0.9709505944546686,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.06414993712678552,
+          "judge_seconds": 0.14550087018869817
+        },
+        {
+          "public": {
+            "team": "A",
+            "turn": 3,
+            "action": {
+              "kind": "ask",
+              "text": "它是四足动物吗？"
+            },
+            "verdict": "no"
+          },
+          "submitted_as": "ask",
+          "scores": [
+            0,
+            0
+          ],
+          "belief": {
+            "p_top1": 0.15882352941176472,
+            "n_eff": 9.09300667030247,
+            "information_gain_bits": 1.0,
+            "opponent_last_information_gain_bits": 1.0
+          },
+          "player_seconds": 0.3796081419568509,
+          "judge_seconds": 0.12922982685267925
+        }
+      ]
+    }
+  ]
+}

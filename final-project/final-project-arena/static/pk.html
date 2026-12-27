@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LMFS · 多模态竞技场</title><link rel="stylesheet" href="/style.css?v=net-5">
+<header><div><div class="eyebrow">LMFS / MULTIMODAL ARENA</div><h1>多模态竞技场</h1></div><span class="pill"><span id="bank">正在连接裁判</span>　/　请勿投屏</span></header>
+<main><aside>
+<section class="panel"><h2>本局设置</h2>
+<form id="settings"><fieldset id="fields">
+<label>A 队智能体地址<input required id="portA" value="127.0.0.1:9001"></label>
+<label>B 队智能体地址<input required id="portB" value="127.0.0.1:9002"></label>
+<p class="hint" id="addressHint">请填裁判服务器能访问的 IPv4:端口。跨机器时使用开发机内网地址。</p>
+<h3>计时设置 · 秒</h3>
+<div class="pair">
+<label>读题等待<input id="preview_seconds" type="number" required min="1" max="300" value="5"></label>
+<label>抢答窗口<input id="buzz_seconds" type="number" required min="1" max="300" value="20"></label>
+<label>普通答题<input id="answer_seconds" type="number" required min="1" max="600" value="10"></label>
+<label>代码答题<input id="code_seconds" type="number" required min="1" max="600" value="30"></label>
+<label>求助加时<input id="help_seconds" type="number" required min="0" max="300" value="10"></label>
+<label>回执差上限 · 毫秒<input id="receipt_skew_ms" type="number" required min="1" max="5000" value="250"></label>
+</div>
+<button id="connect" disabled>1　连接双方</button>
+</fieldset></form>
+<p class="hint" id="mid">连接后自动分配对局 ID</p>
+<button id="generate" disabled>2　生成题目</button>
+<button id="start" disabled>3　开始比赛</button>
+<div class="pair"><button class="danger" id="abort" disabled>停止比赛</button><button class="secondary" id="export" disabled>导出对局记录</button></div>
+</section>
+<section class="panel"><h2>判分规则</h2><p class="hint">每局 16 题，结算后自动换题。无人抢答双方各扣 5 分。普通题答错或超时扣 5 分。猜物题每轮不扣分，猜对加 25 分，满 20 轮未猜中双方各扣 5 分。每队前两次求助免费，之后每次扣 5 分。换队按原时限重新计时，继承提示不加时。仅主动求助方在剩余时间上加时。</p></section>
+</aside>
+<div><p id="notice" role="alert"></p>
+<div class="scores"><div class="score" id="A">A 队 · 待连接<strong>0</strong></div><span class="versus">VS</span><div class="score" id="B">B 队 · 待连接<strong>0</strong></div></div>
+<section class="panel question"><div class="questionMeta"><span class="pill" id="phase">待连接</span><span id="meta">0 / 16</span><strong id="timer">—</strong></div>
+<div id="prompt">填写地址与计时，连接两队智能体</div>
+<details id="rawGrid" hidden><summary>查看选手收到的文本矩阵</summary><pre id="matrixText"></pre></details>
+<div id="picture"><img id="pic" hidden alt="题图"><div id="grid"></div></div>
+<p class="hint" id="turn"></p>
+<div id="handoff" hidden></div>
+<details id="reference" hidden><summary>裁判参考 · 仅本席可见</summary><div id="expectedGrid"></div><div id="ref"></div></details>
+<div id="chat" hidden></div>
+<div id="review" hidden><h2 id="label"></h2><div id="submittedGrid"></div><pre id="answer"></pre><button id="copy" class="secondary">复制回答</button></div>
+<section id="checks" hidden><h2>Python 实测 · 供裁判参考</h2><pre id="cases"></pre></section><div class="actions" id="actions"></div></section>
+<section class="panel"><h2>比赛记录</h2><div id="log">暂无事件</div></section>
+</div></main><script src="/pk.js?v=net-5"></script></html>

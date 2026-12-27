@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里，小猴卖桃子，五元一个，十个桃子收五十元；它却把十个桃子只卖了四十五元，为什么？\n只输出最简答案。","target":"打折","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的长颈鹿脖子特别长，可它为什么从来不用低头看手表？\n只输出最简答案。","target":"表在手上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的鹦鹉会学人说话，可它为什么从不说出游客的秘密？\n只输出最简答案。","target":"它不知道","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里大象用鼻子喝水，可它为什么从不拿鼻子当吸管喝饮料？\n只输出最简答案。","target":"没有饮料","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的熊猫一天要吃很多竹子，可它为什么从不担心竹子涨价？\n只输出最简答案。","target":"园里供应","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里猴子爬树最快，可它为什么从不去爬售票处的树？\n只输出最简答案。","target":"没有树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的孔雀开屏最漂亮，可它为什么从不在下雨天开屏？\n只输出最简答案。","target":"怕淋湿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里的河马一直泡在水里，可它为什么从不带换洗衣服？\n只输出最简答案。","target":"不用穿衣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里的老虎天天吃肉，可它为什么从不自己带钱买肉？\n只输出最简答案。","target":"饲养员喂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里的企鹅站在冰上不怕冷，可它为什么从不穿羽绒服？\n只输出最简答案。","target":"有羽毛","meta":{"family":"synthetic"}}

@@ -1,0 +1,27 @@
+{
+  "factory": "synth_v4_riddle",
+  "target_count": 550,
+  "accepted": 550,
+  "candidates_generated": 4548,
+  "verified_calls": 2142,
+  "blind_verify_pass_rate": 0.2568,
+  "bank52_leakage_hits_filtered": 58,
+  "elapsed_s": 301.69,
+  "rows_per_min": 109.39,
+  "category_counts": {
+    "字谜": 134,
+    "成语物谜": 169,
+    "歇后语": 105,
+    "脑筋急转弯": 142
+  },
+  "reject_reasons": {
+    "bad_format": 90,
+    "bank52_leak": 58,
+    "blind_mismatch": 1592,
+    "char_in_question": 90,
+    "duplicate": 2159,
+    "gen_err:JSONDecodeError": 8,
+    "gen_err:ValueError": 1
+  },
+  "output": "v4_riddle.jsonl"
+}

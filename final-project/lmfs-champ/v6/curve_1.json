@@ -1,0 +1,2711 @@
+{
+  "runs": {
+    "p2_anchor": {
+      "total": {
+        "n": 392,
+        "fast_p95": 1679.0,
+        "final_p95": 4402.0,
+        "full_raw": 2695,
+        "points": {
+          "1000": {
+            "correct": 194,
+            "empty": 64,
+            "raw": 2160,
+            "late": 144,
+            "gained_later": 39,
+            "lost_later": 0
+          },
+          "1500": {
+            "correct": 216,
+            "empty": 37,
+            "raw": 2470,
+            "late": 98,
+            "gained_later": 17,
+            "lost_later": 0
+          },
+          "2000": {
+            "correct": 229,
+            "empty": 12,
+            "raw": 2650,
+            "late": 72,
+            "gained_later": 4,
+            "lost_later": 0
+          },
+          "2500": {
+            "correct": 232,
+            "empty": 6,
+            "raw": 2680,
+            "late": 55,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "3000": {
+            "correct": 232,
+            "empty": 5,
+            "raw": 2680,
+            "late": 41,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "3500": {
+            "correct": 233,
+            "empty": 4,
+            "raw": 2695,
+            "late": 29,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4000": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 23,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4300": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 20,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4700": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 17,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "5000": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 15,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "6000": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 2,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "8000": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "15000": {
+            "correct": 233,
+            "empty": 3,
+            "raw": 2695,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          }
+        }
+      },
+      "by_kind": {
+        "arc": {
+          "n": 56,
+          "fast_p95": 2086.8,
+          "final_p95": 5942.0,
+          "full_raw": 210,
+          "points": {
+            "1000": {
+              "correct": 17,
+              "empty": 20,
+              "raw": 170,
+              "late": 43,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 19,
+              "empty": 15,
+              "raw": 190,
+              "late": 42,
+              "gained_later": 2,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 21,
+              "empty": 3,
+              "raw": 210,
+              "late": 40,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 35,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 33,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 27,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 23,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 20,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 17,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 15,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 2,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "cast": {
+          "n": 56,
+          "fast_p95": 398.3,
+          "final_p95": 398.3,
+          "full_raw": 435,
+          "points": {
+            "1000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "code": {
+          "n": 56,
+          "fast_p95": 2897.4,
+          "final_p95": 2897.8,
+          "full_raw": 660,
+          "points": {
+            "1000": {
+              "correct": 15,
+              "empty": 39,
+              "raw": 225,
+              "late": 39,
+              "gained_later": 29,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 33,
+              "empty": 17,
+              "raw": 495,
+              "late": 17,
+              "gained_later": 11,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 43,
+              "empty": 6,
+              "raw": 645,
+              "late": 6,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 43,
+              "empty": 3,
+              "raw": 645,
+              "late": 3,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 43,
+              "empty": 2,
+              "raw": 645,
+              "late": 2,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 44,
+              "empty": 1,
+              "raw": 660,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 44,
+              "empty": 0,
+              "raw": 660,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "math": {
+          "n": 56,
+          "fast_p95": 210.2,
+          "final_p95": 3012.1,
+          "full_raw": 250,
+          "points": {
+            "1000": {
+              "correct": 19,
+              "empty": 0,
+              "raw": 190,
+              "late": 35,
+              "gained_later": 6,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 26,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 23,
+              "gained_later": 3,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 15,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 5,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "picture": {
+          "n": 56,
+          "fast_p95": 301.8,
+          "final_p95": 301.8,
+          "full_raw": 400,
+          "points": {
+            "1000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "poem": {
+          "n": 56,
+          "fast_p95": 796.2,
+          "final_p95": 2121.2,
+          "full_raw": 470,
+          "points": {
+            "1000": {
+              "correct": 47,
+              "empty": 5,
+              "raw": 470,
+              "late": 27,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 47,
+              "empty": 5,
+              "raw": 470,
+              "late": 13,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 3,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 2,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 47,
+              "empty": 3,
+              "raw": 470,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "riddle": {
+          "n": 56,
+          "fast_p95": 153.8,
+          "final_p95": 153.8,
+          "full_raw": 270,
+          "points": {
+            "1000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        }
+      },
+      "model": "a65dc2ff3f59c71173b30ea1bc761800188fbdbbfb102162ee6cfb6833d2d200",
+      "run": "p2_anchor"
+    },
+    "p305_anchor": {
+      "total": {
+        "n": 392,
+        "fast_p95": 1676.6,
+        "final_p95": 3942.8,
+        "full_raw": 2760,
+        "points": {
+          "1000": {
+            "correct": 203,
+            "empty": 61,
+            "raw": 2250,
+            "late": 133,
+            "gained_later": 37,
+            "lost_later": 0
+          },
+          "1500": {
+            "correct": 227,
+            "empty": 31,
+            "raw": 2580,
+            "late": 84,
+            "gained_later": 13,
+            "lost_later": 0
+          },
+          "2000": {
+            "correct": 236,
+            "empty": 9,
+            "raw": 2710,
+            "late": 63,
+            "gained_later": 4,
+            "lost_later": 0
+          },
+          "2500": {
+            "correct": 237,
+            "empty": 4,
+            "raw": 2725,
+            "late": 58,
+            "gained_later": 3,
+            "lost_later": 0
+          },
+          "3000": {
+            "correct": 239,
+            "empty": 3,
+            "raw": 2745,
+            "late": 36,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "3500": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 28,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4000": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 19,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4300": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 19,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "4700": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 13,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "5000": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 10,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "6000": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 2,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "8000": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "15000": {
+            "correct": 240,
+            "empty": 1,
+            "raw": 2760,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          }
+        }
+      },
+      "by_kind": {
+        "arc": {
+          "n": 56,
+          "fast_p95": 2097.4,
+          "final_p95": 5961.3,
+          "full_raw": 220,
+          "points": {
+            "1000": {
+              "correct": 18,
+              "empty": 20,
+              "raw": 180,
+              "late": 42,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 21,
+              "empty": 15,
+              "raw": 210,
+              "late": 41,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 22,
+              "empty": 3,
+              "raw": 220,
+              "late": 39,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 38,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 33,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 28,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 19,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 19,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 13,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 10,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 2,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "cast": {
+          "n": 56,
+          "fast_p95": 391.9,
+          "final_p95": 391.9,
+          "full_raw": 435,
+          "points": {
+            "1000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "code": {
+          "n": 56,
+          "fast_p95": 2830.2,
+          "final_p95": 2830.7,
+          "full_raw": 645,
+          "points": {
+            "1000": {
+              "correct": 15,
+              "empty": 39,
+              "raw": 225,
+              "late": 39,
+              "gained_later": 28,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 33,
+              "empty": 15,
+              "raw": 495,
+              "late": 15,
+              "gained_later": 10,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 41,
+              "empty": 5,
+              "raw": 615,
+              "late": 5,
+              "gained_later": 2,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 42,
+              "empty": 3,
+              "raw": 630,
+              "late": 3,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 42,
+              "empty": 2,
+              "raw": 630,
+              "late": 2,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 43,
+              "empty": 0,
+              "raw": 645,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "math": {
+          "n": 56,
+          "fast_p95": 197.4,
+          "final_p95": 2888.7,
+          "full_raw": 270,
+          "points": {
+            "1000": {
+              "correct": 23,
+              "empty": 0,
+              "raw": 230,
+              "late": 28,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 20,
+              "gained_later": 2,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 18,
+              "gained_later": 2,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 16,
+              "gained_later": 2,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "picture": {
+          "n": 56,
+          "fast_p95": 285.2,
+          "final_p95": 285.2,
+          "full_raw": 400,
+          "points": {
+            "1000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 40,
+              "empty": 0,
+              "raw": 400,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "poem": {
+          "n": 56,
+          "fast_p95": 806.8,
+          "final_p95": 1757.2,
+          "full_raw": 510,
+          "points": {
+            "1000": {
+              "correct": 50,
+              "empty": 2,
+              "raw": 500,
+              "late": 24,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 8,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 1,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "riddle": {
+          "n": 56,
+          "fast_p95": 139.8,
+          "final_p95": 139.8,
+          "full_raw": 280,
+          "points": {
+            "1000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 28,
+              "empty": 0,
+              "raw": 280,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        }
+      },
+      "model": "30b28a55184fb73386bc6131484c51e1cdd9de37b9cba92279dc2f5c690cc602",
+      "run": "p305_anchor"
+    },
+    "p305_multi": {
+      "total": {
+        "n": 392,
+        "fast_p95": 1714.9,
+        "final_p95": 4593.6,
+        "full_raw": 2765,
+        "points": {
+          "1000": {
+            "correct": 198,
+            "empty": 61,
+            "raw": 2200,
+            "late": 150,
+            "gained_later": 42,
+            "lost_later": 1
+          },
+          "1500": {
+            "correct": 220,
+            "empty": 34,
+            "raw": 2505,
+            "late": 124,
+            "gained_later": 20,
+            "lost_later": 1
+          },
+          "2000": {
+            "correct": 234,
+            "empty": 10,
+            "raw": 2695,
+            "late": 108,
+            "gained_later": 6,
+            "lost_later": 1
+          },
+          "2500": {
+            "correct": 235,
+            "empty": 6,
+            "raw": 2705,
+            "late": 94,
+            "gained_later": 5,
+            "lost_later": 1
+          },
+          "3000": {
+            "correct": 236,
+            "empty": 3,
+            "raw": 2720,
+            "late": 66,
+            "gained_later": 4,
+            "lost_later": 1
+          },
+          "3500": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 45,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "4000": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 30,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "4300": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 25,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "4700": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 19,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "5000": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 16,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "6000": {
+            "correct": 238,
+            "empty": 1,
+            "raw": 2750,
+            "late": 6,
+            "gained_later": 1,
+            "lost_later": 0
+          },
+          "8000": {
+            "correct": 239,
+            "empty": 1,
+            "raw": 2765,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          },
+          "15000": {
+            "correct": 239,
+            "empty": 1,
+            "raw": 2765,
+            "late": 0,
+            "gained_later": 0,
+            "lost_later": 0
+          }
+        }
+      },
+      "by_kind": {
+        "arc": {
+          "n": 56,
+          "fast_p95": 2062.2,
+          "final_p95": 5935.6,
+          "full_raw": 220,
+          "points": {
+            "1000": {
+              "correct": 18,
+              "empty": 20,
+              "raw": 180,
+              "late": 40,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 21,
+              "empty": 15,
+              "raw": 210,
+              "late": 39,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 22,
+              "empty": 3,
+              "raw": 220,
+              "late": 36,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 35,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 30,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 25,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 18,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 17,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 12,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 9,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 2,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 22,
+              "empty": 0,
+              "raw": 220,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "cast": {
+          "n": 56,
+          "fast_p95": 409.2,
+          "final_p95": 409.2,
+          "full_raw": 435,
+          "points": {
+            "1000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 29,
+              "empty": 0,
+              "raw": 435,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "code": {
+          "n": 56,
+          "fast_p95": 2895.3,
+          "final_p95": 6237.8,
+          "full_raw": 690,
+          "points": {
+            "1000": {
+              "correct": 15,
+              "empty": 39,
+              "raw": 225,
+              "late": 56,
+              "gained_later": 31,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 32,
+              "empty": 18,
+              "raw": 480,
+              "late": 56,
+              "gained_later": 14,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 42,
+              "empty": 6,
+              "raw": 630,
+              "late": 54,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 42,
+              "empty": 5,
+              "raw": 630,
+              "late": 45,
+              "gained_later": 4,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 43,
+              "empty": 2,
+              "raw": 645,
+              "late": 29,
+              "gained_later": 3,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 20,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 12,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 8,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 7,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 7,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 45,
+              "empty": 0,
+              "raw": 675,
+              "late": 4,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 46,
+              "empty": 0,
+              "raw": 690,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 46,
+              "empty": 0,
+              "raw": 690,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "math": {
+          "n": 56,
+          "fast_p95": 198.7,
+          "final_p95": 3121.0,
+          "full_raw": 250,
+          "points": {
+            "1000": {
+              "correct": 20,
+              "empty": 0,
+              "raw": 200,
+              "late": 30,
+              "gained_later": 6,
+              "lost_later": 1
+            },
+            "1500": {
+              "correct": 21,
+              "empty": 0,
+              "raw": 210,
+              "late": 22,
+              "gained_later": 5,
+              "lost_later": 1
+            },
+            "2000": {
+              "correct": 24,
+              "empty": 0,
+              "raw": 240,
+              "late": 18,
+              "gained_later": 2,
+              "lost_later": 1
+            },
+            "2500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 14,
+              "gained_later": 1,
+              "lost_later": 1
+            },
+            "3000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 7,
+              "gained_later": 1,
+              "lost_later": 1
+            },
+            "3500": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 25,
+              "empty": 0,
+              "raw": 250,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "picture": {
+          "n": 56,
+          "fast_p95": 270.2,
+          "final_p95": 270.3,
+          "full_raw": 390,
+          "points": {
+            "1000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 39,
+              "empty": 0,
+              "raw": 390,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "poem": {
+          "n": 56,
+          "fast_p95": 795.4,
+          "final_p95": 1721.5,
+          "full_raw": 510,
+          "points": {
+            "1000": {
+              "correct": 50,
+              "empty": 2,
+              "raw": 500,
+              "late": 24,
+              "gained_later": 1,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 7,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 51,
+              "empty": 1,
+              "raw": 510,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        },
+        "riddle": {
+          "n": 56,
+          "fast_p95": 135.8,
+          "final_p95": 135.8,
+          "full_raw": 270,
+          "points": {
+            "1000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "1500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "2500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "3500": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4300": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "4700": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "5000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "6000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "8000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            },
+            "15000": {
+              "correct": 27,
+              "empty": 0,
+              "raw": 270,
+              "late": 0,
+              "gained_later": 0,
+              "lost_later": 0
+            }
+          }
+        }
+      },
+      "model": "30b28a55184fb73386bc6131484c51e1cdd9de37b9cba92279dc2f5c690cc602",
+      "run": "p305_multi"
+    }
+  },
+  "scope": "local Dev 28; four questions in flight; use final else first else empty; excludes object, PK, help and judge latency"
+}

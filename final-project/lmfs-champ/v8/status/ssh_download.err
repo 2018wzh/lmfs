@@ -1,0 +1,27 @@
+Exception (client): Error reading SSH protocol banner
+Traceback (most recent call last):
+  File "D:\Python\313\Lib\site-packages\paramiko\transport.py", line 2213, in _check_banner
+    buf = self.packetizer.readline(timeout)
+  File "D:\Python\313\Lib\site-packages\paramiko\packet.py", line 395, in readline
+    buf += self._read_timeout(timeout)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\Python\313\Lib\site-packages\paramiko\packet.py", line 665, in _read_timeout
+    raise EOFError()
+EOFError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\313\Lib\site-packages\paramiko\transport.py", line 2029, in run
+    self._check_banner()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Python\313\Lib\site-packages\paramiko\transport.py", line 2217, in _check_banner
+    raise SSHException(
+        "Error reading SSH protocol banner" + str(e)
+    )
+paramiko.ssh_exception.SSHException: Error reading SSH protocol banner
+
+{
+  "success": false,
+  "error": "Download error: Error reading SSH protocol banner"
+}

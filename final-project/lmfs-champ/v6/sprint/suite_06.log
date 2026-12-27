@@ -1,0 +1,57 @@
+......                                                                   [100%]
+6 passed in 2.26s
+............................................................FF..F..FF... [ 37%]
+..........................................................s............. [ 75%]
+...............................................                          [100%]
+================================== FAILURES ===================================
+___________ TestMathSprint.test_comment_order_matches_clean_script ____________
+tests\test_math_sprint.py:104: in test_comment_order_matches_clean_script
+    self.assertEqual(events, ["valid", "duplicate", "missing", "missing"])
+E   AssertionError: Lists differ: ['valid', 'duplicate', 'duplicate', 'duplicate'] != ['valid', 'duplicate', 'missing', 'missing']
+E   
+E   First differing element 2:
+E   'duplicate'
+E   'missing'
+E   
+E   - ['valid', 'duplicate', 'duplicate', 'duplicate']
+E   + ['valid', 'duplicate', 'missing', 'missing']
+__________ TestMathSprint.test_conflict_is_independent_of_confidence __________
+tests\test_math_sprint.py:134: in test_conflict_is_independent_of_confidence
+    self.assertEqual(best.confidence, confidence)
+E   AssertionError: 0.72 != 0.85
+______ TestMathSprint.test_optional_structured_view_has_no_extra_request ______
+tests\test_math_sprint.py:149: in test_optional_structured_view_has_no_extra_request
+    self.assertEqual([(r.temperature, r.max_tokens) for r in fixture.requests],
+E   AssertionError: Lists differ: [(0.6, 160)] != [(0.0, 160), (0.2, 160), (0.4, 160), (0.6, 160)]
+E   
+E   First differing element 0:
+E   (0.6, 160)
+E   (0.0, 160)
+E   
+E   Second list contains 3 additional elements.
+E   First extra element 1:
+E   (0.2, 160)
+E   
+E   - [(0.6, 160)]
+E   + [(0.0, 160), (0.2, 160), (0.4, 160), (0.6, 160)]
+__________ TestMathSprint.test_tie_labels_preserve_session_priority ___________
+tests\test_math_sprint.py:109: in test_tie_labels_preserve_session_priority
+    self.assertEqual(proposal.meta["verify_decision"], f"split_{size}_{size}_top")
+E   AssertionError: 'single_calc:accept_verified_calc' != 'split_1_1_top'
+E   - single_calc:accept_verified_calc
+E   + split_1_1_top
+______ TestMathSprint.test_vote_can_resolve_tie_without_lifting_all_ties ______
+tests\test_math_sprint.py:167: in test_vote_can_resolve_tie_without_lifting_all_ties
+    self.assertEqual(proposal.meta["pre_vote_decision"], "split_1_1_top")
+E   AssertionError: 'single_calc:accept_verified_calc' != 'split_1_1_top'
+E   - single_calc:accept_verified_calc
+E   + split_1_1_top
+=========================== short test summary info ===========================
+FAILED tests/test_math_sprint.py::TestMathSprint::test_comment_order_matches_clean_script
+FAILED tests/test_math_sprint.py::TestMathSprint::test_conflict_is_independent_of_confidence
+FAILED tests/test_math_sprint.py::TestMathSprint::test_optional_structured_view_has_no_extra_request
+FAILED tests/test_math_sprint.py::TestMathSprint::test_tie_labels_preserve_session_priority
+FAILED tests/test_math_sprint.py::TestMathSprint::test_vote_can_resolve_tie_without_lifting_all_ties
+5 failed, 185 passed, 1 skipped in 50.07s
+
+Complete synthetic connection logs 7 654

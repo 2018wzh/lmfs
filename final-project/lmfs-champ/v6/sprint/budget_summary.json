@@ -1,0 +1,87 @@
+{
+  "n": 48,
+  "scope": "24 training-side generated pairs, 12 images per family; fixed template, not student performance",
+  "arms": {
+    "0": {
+      "correct": 24,
+      "by_type": {
+        "route": 3,
+        "angular": 12,
+        "percent": 1,
+        "stack": 8
+      },
+      "both_in_pair": 8,
+      "change": {
+        "gained": 0,
+        "lost": 0
+      },
+      "finish": {
+        "stop": 48
+      },
+      "avg_output": 3.54,
+      "avg_reasoning": 0,
+      "wall_ms_median": 87.13
+    },
+    "96": {
+      "correct": 16,
+      "by_type": {
+        "route": 0,
+        "angular": 12,
+        "percent": 1,
+        "stack": 3
+      },
+      "both_in_pair": 6,
+      "change": {
+        "gained": 2,
+        "lost": 10
+      },
+      "finish": {
+        "stop": 48
+      },
+      "avg_output": 83.48,
+      "avg_reasoning": 77.98,
+      "wall_ms_median": 264.48
+    },
+    "320": {
+      "correct": 31,
+      "by_type": {
+        "route": 2,
+        "angular": 12,
+        "percent": 5,
+        "stack": 12
+      },
+      "both_in_pair": 14,
+      "change": {
+        "gained": 9,
+        "lost": 2
+      },
+      "finish": {
+        "stop": 46,
+        "length": 2
+      },
+      "avg_output": 234.31,
+      "avg_reasoning": 226.1,
+      "wall_ms_median": 613.5
+    },
+    "-1": {
+      "correct": 1,
+      "by_type": {
+        "route": 0,
+        "angular": 1,
+        "percent": 0,
+        "stack": 0
+      },
+      "both_in_pair": 0,
+      "change": {
+        "gained": 0,
+        "lost": 23
+      },
+      "finish": {
+        "stop": 48
+      },
+      "avg_output": 5.25,
+      "avg_reasoning": 0,
+      "wall_ms_median": 102.52
+    }
+  }
+}

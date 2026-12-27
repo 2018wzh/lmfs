@@ -1,0 +1,310 @@
+{
+  "scope": "Training-only, single teacher. Four independently generated budget settings. Adaptive policy is offline replay, including both passes. Base uses logprobs, later requests do not. Confidence unavailable or truncation uses the 320-token retry.",
+  "sha": "d94ddeeb85677d58669d11a982b75f0c9ebda4c289556832740c438f41c8ca24",
+  "groups": {
+    "picture": {
+      "0": {
+        "n": 284,
+        "hit": 243,
+        "cuts": 1,
+        "gained": 0,
+        "lost": 0,
+        "tokens": 4.415,
+        "mean_ms": 134.98,
+        "budgets": {
+          "0": 284
+        }
+      },
+      "128": {
+        "n": 284,
+        "hit": 271,
+        "cuts": 2,
+        "gained": 33,
+        "lost": 5,
+        "tokens": 109.715,
+        "mean_ms": 486.24,
+        "budgets": {
+          "128": 284
+        }
+      },
+      "320": {
+        "n": 284,
+        "hit": 272,
+        "cuts": 0,
+        "gained": 36,
+        "lost": 7,
+        "tokens": 152.704,
+        "mean_ms": 666.8,
+        "budgets": {
+          "320": 284
+        }
+      },
+      "896": {
+        "n": 284,
+        "hit": 274,
+        "cuts": 2,
+        "gained": 38,
+        "lost": 7,
+        "tokens": 187.56,
+        "mean_ms": 795.01,
+        "budgets": {
+          "896": 284
+        }
+      },
+      "adaptive": {
+        "n": 284,
+        "hit": 258,
+        "cuts": 0,
+        "gained": 16,
+        "lost": 1,
+        "tokens": 26.458,
+        "mean_ms": 230.55,
+        "budgets": {
+          "0": 244,
+          "320": 29,
+          "128": 11
+        }
+      },
+      "retry320": {
+        "n": 284,
+        "hit": 272,
+        "cuts": 0,
+        "gained": 36,
+        "lost": 7,
+        "tokens": 157.12,
+        "mean_ms": 801.78,
+        "budgets": {
+          "320": 284
+        }
+      }
+    },
+    "all": {
+      "0": {
+        "n": 453,
+        "hit": 320,
+        "cuts": 12,
+        "gained": 0,
+        "lost": 0,
+        "tokens": 34.45,
+        "mean_ms": 253.13,
+        "budgets": {
+          "0": 453
+        }
+      },
+      "128": {
+        "n": 453,
+        "hit": 330,
+        "cuts": 14,
+        "gained": 49,
+        "lost": 39,
+        "tokens": 143.85,
+        "mean_ms": 572.47,
+        "budgets": {
+          "128": 453
+        }
+      },
+      "320": {
+        "n": 453,
+        "hit": 342,
+        "cuts": 6,
+        "gained": 58,
+        "lost": 36,
+        "tokens": 218.011,
+        "mean_ms": 835.17,
+        "budgets": {
+          "320": 453
+        }
+      },
+      "896": {
+        "n": 453,
+        "hit": 343,
+        "cuts": 4,
+        "gained": 58,
+        "lost": 35,
+        "tokens": 329.404,
+        "mean_ms": 1165.85,
+        "budgets": {
+          "896": 453
+        }
+      },
+      "adaptive": {
+        "n": 453,
+        "hit": 339,
+        "cuts": 5,
+        "gained": 31,
+        "lost": 12,
+        "tokens": 118.87,
+        "mean_ms": 558.09,
+        "budgets": {
+          "0": 327,
+          "320": 100,
+          "128": 26
+        }
+      },
+      "retry320": {
+        "n": 453,
+        "hit": 343,
+        "cuts": 6,
+        "gained": 58,
+        "lost": 35,
+        "tokens": 252.461,
+        "mean_ms": 1088.29,
+        "budgets": {
+          "320": 453
+        }
+      }
+    },
+    "poem": {
+      "0": {
+        "n": 89,
+        "hit": 19,
+        "cuts": 10,
+        "gained": 0,
+        "lost": 0,
+        "tokens": 157.843,
+        "mean_ms": 794.39,
+        "budgets": {
+          "0": 89
+        }
+      },
+      "128": {
+        "n": 89,
+        "hit": 23,
+        "cuts": 11,
+        "gained": 13,
+        "lost": 9,
+        "tokens": 290.944,
+        "mean_ms": 1039.97,
+        "budgets": {
+          "128": 89
+        }
+      },
+      "320": {
+        "n": 89,
+        "hit": 33,
+        "cuts": 6,
+        "gained": 19,
+        "lost": 5,
+        "tokens": 446.416,
+        "mean_ms": 1521.14,
+        "budgets": {
+          "320": 89
+        }
+      },
+      "896": {
+        "n": 89,
+        "hit": 29,
+        "cuts": 2,
+        "gained": 16,
+        "lost": 6,
+        "tokens": 755.64,
+        "mean_ms": 2338.88,
+        "budgets": {
+          "896": 89
+        }
+      },
+      "adaptive": {
+        "n": 89,
+        "hit": 31,
+        "cuts": 5,
+        "gained": 13,
+        "lost": 1,
+        "tokens": 436.753,
+        "mean_ms": 1775.99,
+        "budgets": {
+          "0": 37,
+          "320": 51,
+          "128": 1
+        }
+      },
+      "retry320": {
+        "n": 89,
+        "hit": 34,
+        "cuts": 6,
+        "gained": 19,
+        "lost": 4,
+        "tokens": 604.258,
+        "mean_ms": 2315.53,
+        "budgets": {
+          "320": 89
+        }
+      }
+    },
+    "riddle": {
+      "0": {
+        "n": 80,
+        "hit": 58,
+        "cuts": 1,
+        "gained": 0,
+        "lost": 0,
+        "tokens": 3.8,
+        "mean_ms": 70.4,
+        "budgets": {
+          "0": 80
+        }
+      },
+      "128": {
+        "n": 80,
+        "hit": 36,
+        "cuts": 1,
+        "gained": 3,
+        "lost": 25,
+        "tokens": 101.388,
+        "mean_ms": 358.47,
+        "budgets": {
+          "128": 80
+        }
+      },
+      "320": {
+        "n": 80,
+        "hit": 37,
+        "cuts": 0,
+        "gained": 3,
+        "lost": 24,
+        "tokens": 195.75,
+        "mean_ms": 669.72,
+        "budgets": {
+          "320": 80
+        }
+      },
+      "896": {
+        "n": 80,
+        "hit": 40,
+        "cuts": 0,
+        "gained": 4,
+        "lost": 22,
+        "tokens": 358.762,
+        "mean_ms": 1177.34,
+        "budgets": {
+          "896": 80
+        }
+      },
+      "adaptive": {
+        "n": 80,
+        "hit": 50,
+        "cuts": 0,
+        "gained": 2,
+        "lost": 10,
+        "tokens": 93.287,
+        "mean_ms": 365.91,
+        "budgets": {
+          "0": 46,
+          "128": 14,
+          "320": 20
+        }
+      },
+      "retry320": {
+        "n": 80,
+        "hit": 37,
+        "cuts": 0,
+        "gained": 3,
+        "lost": 24,
+        "tokens": 199.55,
+        "mean_ms": 740.12,
+        "budgets": {
+          "320": 80
+        }
+      }
+    }
+  }
+}

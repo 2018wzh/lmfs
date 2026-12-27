@@ -1,0 +1,9 @@
+control60.tgz: OK
+control60/train.jsonl: OK
+full2/checkpoint-epoch-000001/adapter_model.safetensors: OK
+{"n": 376, "max_length": 988, "kind": {"code": 54, "arc": 74, "object": 20, "poem": 72, "picture": 38, "math": 54, "riddle": 24, "cast": 40}, "sha256": "f88faa6270d721d6beb4c1caf3b9c76bc7296aee49c4ec961eb06335dab1c1ae"}
+NVIDIA L40, 19, 0
+train 2026-12-24T00:21:18+08:00
+merge 2026-12-24T00:24:49+08:00
+eval 2026-12-24T00:29:34+08:00
+C3 done exit=0 2026-12-24T00:34:58+08:00

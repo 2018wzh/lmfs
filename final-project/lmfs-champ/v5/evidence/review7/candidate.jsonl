@@ -1,0 +1,70 @@
+{"id": "v5_picture_e1d15e9c8899eeda09b6", "kind": "picture", "text": "布棋星罗", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.25634507089853287}
+{"id": "v5_picture_78f4a112f9deb0a0c804", "kind": "picture", "text": "无中生有", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.11791349202394485}
+{"id": "v5_math_1aea764c1ec13d5ac7da", "kind": "math", "text": "1", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.0955425575375557}
+{"id": "v5_arc_1ad78dc7ecb7aaf6c437", "kind": "arc", "text": "280000\n822000\n250000\n850000\n000000\n205000\n000000", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.9014547057449818}
+{"id": "v5_code_c7c46b93f1747dce0a8e", "kind": "code", "text": "def second_multiple_three(xs):\n    v = [x for x in xs if x % 3 == 0]\n    uniq = sorted(set(v), reverse=True)\n    return uniq[1] if len(uniq) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.9840657413005829}
+{"id": "v5_poem_e7e7e36deff0309c8c4c", "kind": "poem", "text": "维南有箕不可以簸扬维北有斗不可以挹酒浆维南有箕载翕其舌维北有斗西柄之揭", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.6275872923433781}
+{"id": "v5_math_4f6c363ceb57cc77685e", "kind": "math", "text": "2", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.24403050541877747}
+{"id": "v5_arc_0317f6d3f9e09b140242", "kind": "arc", "text": "22222222\n22222222\n33333333\n77777777\n33333333\n77777772\n33333333\n22222223", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 1.793048832565546}
+{"id": "v5_cast_e5cc480d5623dc8e51f5", "kind": "cast", "text": "F", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.659013107419014}
+{"id": "v5_cast_2f8795db386b0b8afec0", "kind": "cast", "text": "F", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.6366367973387241}
+{"id": "v4_riddle_00096", "kind": "riddle", "text": "七上八下", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.6671591252088547}
+{"id": "v4_riddle_00403", "kind": "riddle", "text": "炒蛋", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.14664044603705406}
+{"id": "v5_math_446e886753cb9cc2e37e", "kind": "math", "text": "20", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1340295597910881}
+{"id": "v5_math_07e45841bbe80f79ce9f", "kind": "math", "text": "25", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.13392602279782295}
+{"id": "v4_riddle_00005", "kind": "riddle", "text": "内存条", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.0709327757358551}
+{"id": "v5_picture_2bc9aa7953eb347f5336", "kind": "picture", "text": "出奇制胜", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.12117826193571091}
+{"id": "v5_picture_dc2aa4c783843c82fe90", "kind": "picture", "text": "惊蛇入草", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1546560376882553}
+{"id": "v5_math_e04c3ff5dd34dec468b2", "kind": "math", "text": "48", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.10944915935397148}
+{"id": "v5_code_81903e1bf0f494d74b03", "kind": "code", "text": "def second_singleton(xs):\n    v = [x for x in xs if xs.count(x)==1]\n    s = sorted(set(v))\n    return s[-2] if len(s)>=2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.7997416704893112}
+{"id": "v5_math_8122c218633baca4219f", "kind": "math", "text": "33", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.10878841951489449}
+{"id": "v5_cast_5fb4bc3822f58658fef3", "kind": "cast", "text": "I", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.078829575330019}
+{"id": "v5_arc_286a4639459c376f31c5", "kind": "arc", "text": "0000050010\n000077700\n000005750\n000015710\n000005750\n000001500", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 1.04885683208704}
+{"id": "v5_arc_c2a376bbabd1096ecde8", "kind": "arc", "text": "0000037007\n0000733073\n0000000000\n0000800300\n0000000088", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.9586917497217655}
+{"id": "v4_riddle_00020", "kind": "riddle", "text": "墓碑", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.0875152014195919}
+{"id": "v5_poem_d2c79ca20febd7130426", "kind": "poem", "text": "凄零雨霏霏鹑之奔奔鹊之彊彊人之无良我以为兄", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.3996257074177265}
+{"id": "v4_riddle_00439", "kind": "riddle", "text": "厨师", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.11621588841080666}
+{"id": "v5_cast_4623cabde80224d616b3", "kind": "cast", "text": "I", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.12362249568104744}
+{"id": "v5_picture_70c3186bd300319af8af", "kind": "picture", "text": "神机妙算", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1756630651652813}
+{"id": "v5_picture_85c5dff37c88b4926164", "kind": "picture", "text": "闭目养神", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.14120465889573097}
+{"id": "v5_code_91c21e31a9d40471e27e", "kind": "code", "text": "def second_negative(xs):\n    v = [x for x in xs if x < 0]\n    uniq = sorted(set(v))\n    return uniq[-2] if len(uniq) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.8051692098379135}
+{"id": "v5_poem_0f81c279e44bf1247946", "kind": "poem", "text": "子载寝之床载弄之璋其大祥也璋璋大也男子之祥载寝载弄", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.37300102785229683}
+{"id": "v5_math_52f495edde60aed7843e", "kind": "math", "text": "1", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.11183217540383339}
+{"id": "v4_riddle_00210", "kind": "riddle", "text": "海马", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.05744079872965813}
+{"id": "v5_arc_7c2cf6bb9b55eb3d3a71", "kind": "arc", "text": "000000000\n00000000\n00000000\n00000000\n00000000\n00000000", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.9267549328505993}
+{"id": "v5_arc_692ab2a39284f6d502b9", "kind": "arc", "text": "330600330\n673000600\n330303330\n330303330\n330303330\n330303330\n330303330", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 1.1835885532200336}
+{"id": "v5_cast_2b10aa421cb8aab4d748", "kind": "cast", "text": "B", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.19742372632026672}
+{"id": "v5_cast_192eb00b8893041aefd9", "kind": "cast", "text": "D", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1319962628185749}
+{"id": "v4_riddle_00409", "kind": "riddle", "text": "轮船", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.06868340447545052}
+{"id": "v5_poem_f556972779b7a6017da0", "kind": "poem", "text": "何彼襛矣唐棣之华曷不肃雍王姬之车何彼襛矣华如桃李", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.5068328119814396}
+{"id": "v5_picture_78e4fc1993f49f28bd63", "kind": "picture", "text": "见多识广", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.15390056371688843}
+{"id": "v5_cast_54041424cc427a919596", "kind": "cast", "text": "C", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.08181941509246826}
+{"id": "v5_picture_3a013ac8c5948e5b0223", "kind": "picture", "text": "暗投明珠", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.15115002170205116}
+{"id": "v5_code_8b252b7740e9eff56feb", "kind": "code", "text": "def second_repeat(xs):\n    v = [x for x in xs if xs.count(x)>1]\n    c = sorted(set(v))\n    return c[-2] if len(c)>=2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.7454190738499165}
+{"id": "v5_code_9185fa7b159caad543ba", "kind": "code", "text": "def second_nonzero(xs):\n    v = [x for x in xs if x != 0]\n    uniq = sorted(set(v), reverse=True)\n    return uniq[1] if len(uniq) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.85179328545928}
+{"id": "v5_math_3702861fae09b3f079ba", "kind": "math", "text": "17", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.11264821887016296}
+{"id": "v5_poem_df6995d29a94ff04c39e", "kind": "poem", "text": "天于命于后于时逸游于时铺旅于时铺坐于时铺歌于时铺歌于时放歌", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.47222963720560074}
+{"id": "v4_riddle_00309", "kind": "riddle", "text": "一年不如一年", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1022178903222084}
+{"id": "v5_cast_7cb3950c108caf72de61", "kind": "cast", "text": "A", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.09901191666722298}
+{"id": "v4_riddle_00107", "kind": "riddle", "text": "下课铃响时", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.13813942298293114}
+{"id": "v5_poem_186f9a385ead9ed7ae8b", "kind": "poem", "text": "大宾既醉君子万年福禄宜之既醉以酒尔肴既将君子万年", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.35334843024611473}
+{"id": "v5_arc_4c937bf135293d989ec2", "kind": "arc", "text": "0090009500\n9090009500\n9090009500\n9090009500\n9090009500\n9090009500\n9090009500\n9090009500", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 1.4054315872490406}
+{"id": "v5_code_216718f3399a7031b97f", "kind": "code", "text": "def second_even(xs):\n    v = [x for x in xs if x % 2 == 0]\n    s = set(v)\n    if len(s) < 2:\n        return None\n    return sorted(s)[-2]", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.8159967623651028}
+{"id": "v5_code_995a4941b8fb021555a4", "kind": "code", "text": "def second_odd(xs):\n    v = [x for x in xs if x % 2 != 0]\n    s = sorted(set(v), reverse=True)\n    return s[1] if len(s) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.7864312417805195}
+{"id": "v5_picture_6004a8eacc4da96cade8", "kind": "picture", "text": "孤掌难鸣", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.13116956874728203}
+{"id": "v5_math_b8c170e77acebef67956", "kind": "math", "text": "-11", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.12798542901873589}
+{"id": "v5_arc_b21c26e3ae849b5e3785", "kind": "arc", "text": "00000666\n007777777\n999999999\n099999999\n666666666", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.7608115747570992}
+{"id": "v5_poem_e890a7c9b3f1cbf72fda", "kind": "poem", "text": "业业青萍在彼中陆既阻我德无仆四牡有翳", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.3505241572856903}
+{"id": "v5_math_1e46afa3b02f341a17f1", "kind": "math", "text": "4", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1357778161764145}
+{"id": "v5_cast_7f7469db153c3b693b07", "kind": "cast", "text": "E", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.1334759183228016}
+{"id": "v4_riddle_00275", "kind": "riddle", "text": "香皂", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.0863296426832676}
+{"id": "v5_poem_11503d5434cebbabc8e4", "kind": "poem", "text": "四牡騑騑周道倭迟岂不怀归王事靡盬我心伤悲四牡騑騑啴啴骆马岂不怀归王事靡盬不遑启处", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.7598000168800354}
+{"id": "v5_code_ee7b1ddff94192335c05", "kind": "code", "text": "def second_small(xs):\n    v = [x for x in xs if abs(x) < 5]\n    s = sorted(set(v))\n    return s[1] if len(s) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.701612938195467}
+{"id": "v5_code_5af9366174cea283f920", "kind": "code", "text": "def second_square(xs):\n    v = [x for x in xs if x >= 0 and int(x**0.5)**2 == x]\n    uniq = sorted(set(v), reverse=True)\n    return uniq[1] if len(uniq) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.9133254438638687}
+{"id": "v5_picture_df5be1cd0548bde80f9d", "kind": "picture", "text": "惊涛骇浪", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.14131315052509308}
+{"id": "v5_arc_380123eb27c416a2c379", "kind": "arc", "text": "0000000000\n0000000000\n0000000000\n0000000000\n0000000000\n0000000000\n1000000000\n1120222222\n7020000200\n7777777777\n0010100102\n0020100017\n0007007000", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 2.172758799046278}
+{"id": "v5_arc_3fa9d707e96e14250745", "kind": "arc", "text": "2288822\n8888888\n2288222\n2222222\n2220878", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.6289473734796047}
+{"id": "v5_poem_df6778c5fc701a7bea4d", "kind": "poem", "text": "微胡不归微君之躬胡为乎泥中", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.22291293367743492}
+{"id": "v5_cast_ea62776b4fe61a3b760b", "kind": "cast", "text": "A", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.10657224804162979}
+{"id": "v5_poem_20843d4fcef6bdd5a9f3", "kind": "poem", "text": "遵彼汝坟伐其条枚未见君子惄如调饥遵彼汝坟伐其条肄", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.39273780956864357}
+{"id": "v5_code_36c4505e95942bfc1efd", "kind": "code", "text": "def second_positive(xs):\n    v = [x for x in xs if x > 0]\n    uniq = sorted(set(v), reverse=True)\n    return uniq[1] if len(uniq) >= 2 else None", "model": "/sata/public/zhw/lmfs-v5/b4_run/e2/merged", "seconds": 0.6872230693697929}

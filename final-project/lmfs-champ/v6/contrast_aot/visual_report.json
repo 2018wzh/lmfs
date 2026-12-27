@@ -1,0 +1,24 @@
+{
+  "logprob_2_orders": {
+    "both": 440,
+    "none": 1267,
+    "prior_only": 34,
+    "raw_only": 18
+  },
+  "zoom_first_order": {
+    "+append": {
+      "n": 220,
+      "original": 57,
+      "crop": 61,
+      "gained": 22,
+      "lost": 18
+    },
+    "-append": {
+      "n": 220,
+      "original": 57,
+      "crop": 55,
+      "gained": 17,
+      "lost": 19
+    }
+  }
+}

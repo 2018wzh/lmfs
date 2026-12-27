@@ -1,0 +1,94 @@
+qengine_export.py: OK
+teacher_inputs.zip: OK
+new approved images 250 target spans 500 max tokens 249
+input checks passed
+preflight finished 2026-12-25T01:02:08+08:00
+idle 1
+idle 2
+idle 3
+idle 4
+stopping 2026-12-25T01:02:20+08:00
+devices ready 2026-12-25T01:02:26+08:00
+new approved images 250 target spans 500 max tokens 249
+vision capture transparent
+vision 50
+vision 100
+vision 150
+vision 200
+vision 250
+export_complete visual (250, 2, 120) 503172ea36b9c20232b4ffffe9b2ffae00079c341ad4ad5551fda92b2f25053a
+new approved images 250 target spans 500 max tokens 249
+[qflash] CUDA: build archs 86,89,120, module loading LAZY, GPU0 sm_86 native, GPU1 sm_86 native; watchdog budget 20000 ms
+[qflash] CUDA module loading is LAZY (CUDA was started before the engine, e.g. by the vision encoder): 1215 engine kernels loaded on every card now (0.6 s), not at their first launch while serving (FLASH_PRELOAD=0: off)
+[qflash 1s] tensors mapped, embed pinned
+[qflash] NUMA: GPU0 node 0, GPU1 node 1; cold experts on each GPU's node, n-gram table interleaved over the GPUs' nodes
+[comm] NUMA: mbind of 20801.7 MB failed (Operation not permitted), default placement
+[comm] topology: numa 0,1 (2 nodes), PCIe x16,x16, P2P rank 0-1:none
+[comm] decode collectives: pinned host memory (no peer access: every collective)
+[comm] NUMA: mbind of 16.8 MB failed (Operation not permitted), default placement
+[comm] NUMA: mbind of 16.8 MB failed (Operation not permitted), default placement
+[comm] NUMA: mbind of 16.8 MB failed (Operation not permitted), default placement
+[comm] NUMA: mbind of 16.8 MB failed (Operation not permitted), default placement
+[comm] prefill transfers: host-staged (FLASH_COMM=auto, no peer access)
+[flash] host -> card link: 24.7 GB/s (slowest card)
+[qflash] cards: GPU0 NVIDIA GeForce RTX 3090 34.2 TFLOPS fp16-FMA, 874 GB/s, 24.9 / 25.3 GB free; GPU1 NVIDIA GeForce RTX 3090 34.2 TFLOPS fp16-FMA, 877 GB/s, 24.9 / 25.3 GB free; relative prefill/decode speed 1.00/1.00, 1.00/1.00 (even)
+[qflash] parallel mode: tp (forced by FLASH_PAR=tp); probe: 2 cards, peer access no, TP prefill exchanges host-staged, decode collectives pinned host memory (model: +0.075 ms/token, +0.8 ms/step), host link 24.7 GB/s; model per request (8K-token prompt, 512-token reply): prefill TP 1.96 s / B 2.07 s, c=1 TP 4.59 s (195 tok/s) / B 6.35 s (120 tok/s), c=4 TP 3.66 s (302 tok/s) / B 3.84 s (291 tok/s), c=8 TP 3.13 s (439 tok/s) / B 3.63 s (329 tok/s)
+[flash] pinned 20.8 GB of /teacher/ngram_int8.safetensors: 20.8 GB from the page cache, the rest read directly
+[flash] GPU1 KV pool (2+ cards: sized from the VRAM left after full expert residency): 1576 periods = 1613824 tokens (context 8192), 9.80 GB
+[flash] verify head: INT4 screen (0.13 GB) + exact bf16 rescore of the top 16 from 0.51 GB pinned host rows (FLASH_HEAD4R=0: INT8 head)
+[flash] verify head: no INT8 head (0.25 GB free for experts / KV): every head row takes the two-stage head (FLASH_HEAD_INT8=1 keeps it)
+[comm] NUMA: mbind of 169.9 MB failed (Operation not permitted), default placement
+[flash] DFlash2 drafter: none found (/teacher/dflash2/model.safetensors, sibling Qwen4-35B-A3B-DFlash2): MTP drafts; download RadixArk/Qwen4-35B-A3B-Dflash2 into /teacher/dflash2
+[flash] GPU0 KV pool (2+ cards: sized from the VRAM left after full expert residency): 1576 periods = 1613824 tokens (context 8192), 9.80 GB
+[comm] NUMA: mbind of 203.4 MB failed (Operation not permitted), default placement
+[flash] big prefill batches: 10240 rows, rows 6144-10240 on the KV tails (156 of 176 chunks, 16.0 MB per K / V array; used while the pool's KV rows end below 96% of it)
+[flash] no peer access: attention exchanges through pinned host memory (slower than P2P)
+[flash] staged transfers: CUDA module loading LAZY (not EAGER: the first-launch deadlock guard is off)
+[comm] NUMA: mbind of 169.9 MB failed (Operation not permitted), default placement
+[comm] NUMA: mbind of 203.4 MB failed (Operation not permitted), default placement
+[flash] 16 sequence slots: 59 MB of recurrent state per extra slot and card (lent to the expert cache while the slot holds no conversation)
+[flash] GEMM + DeltaNet workspaces reserved at load: 52.0 MB per card
+[flash] expert budget: 112 MB per card kept for the GPU mappings of 56.0 GB of host memory registered after load (archive + pinned prefixes)
+[flash] expert budget: 256 MB per card for the cached CUDA graphs (FLASH_GRAPH_MB), 128 MB of it on top of FLASH_EC_MARGIN_MB
+[flash] GPU0 group load: gather 1.4 s, buffer wait 0.0 s, copy + repack launches 1.1 s
+[flash] GPU0 expert budget: 9.70 GiB free -> 20480 of 20480 routed groups on the device, 0 host-backed (0.00 GB)
+[flash] VRAM pressure: resident expert groups in 287 chunks per card (movable); when other processes take VRAM and a card falls below 128 MB free, the coldest go to host memory (up to what the others took) and come back when they give it up (FLASH_VRAM_LOW_MB / _TARGET_MB)
+[qflash 74s] GPU0: weights 32.0 s, wait for the n-gram table 0.0 s, state + expert groups 40.6 s
+[flash] GPU1 group load: gather 1.4 s, buffer wait 0.0 s, copy + repack launches 1.0 s
+[flash] GPU1 expert budget: 9.70 GiB free -> 20480 of 20480 routed groups on the device, 0 host-backed (0.00 GB)
+[qflash 74s] GPU1: weights 31.8 s, wait for the n-gram table 0.0 s, state + expert groups 40.8 s
+[qflash 74s] model files: page cache of each layer dropped once loaded (20.2 GB of file ranges; QE_LOAD_DROP=0 keeps it)
+[qflash 74s] weights loaded
+[qflash 74s] n-gram table INT8 pinned (20.8 GB, 26.0 s, overlapped with the weight load)
+[qflash] GPU0: 22.44 GB weights+state, 0.00 GB cold experts in host memory, 1.82 GiB free
+[qflash] GPU1: 22.44 GB weights+state, 0.00 GB cold experts in host memory, 1.82 GiB free
+[qflash] host RAM plan: MemTotal 134.8 GB, MemAvailable 122.9 GB, reserve 10.8 GB (OS + desktop), server base 6.0 GB, engine buffers 2.0 GB; experts in host memory 0.0 GB (estimate 0.0 GB), n-gram table 20.8 GB pinned; pinned at start 20.8 GB, free above the margin at start 114.9 GB; KV archive 48.0 GB + pinned prefixes 8.0 GB; reduced: nothing
+[qflash] checkpoints at the last 2 message starts: on (token 248045, not within 16 rows of the prompt end)
+[qflash] 16 sequence slots over a pool of 1576 periods; archive: 48.0 GB host budget (pinning in the background), checkpoints every 8192 tokens, pinned system prefixes 8.0 GB
+[qflash 76s] model files: page-out of 46.1 GB requested in 2.4 s, host page cache 24.3 GB smaller (FLASH_WEIGHTS_COLD=0 keeps it)
+[qflash] parallel mode tp, decode collectives: single sequence pinned host memory, batched pinned host memory
+[qe] host memory pressure monitor: PSI on, swap-in on, MemAvailable 91.3 GB, margin 8.0 GB (QE_MEMP=0: off)
+[qflash 76s] ready, context 8192
+engine ready 8192 tp
+[flash] GPU0 VRAM pressure is judged by other processes' usage (NVML; this process found by its usage: a container)
+[flash] GPU1 VRAM pressure is judged by other processes' usage (NVML; this process found by its usage: a container)
+capture verified, position-sensitive, all 40 layers live
+text 40
+text 80
+text 120
+text 160
+text 200
+text 240
+text 280
+text 320
+text 360
+text 400
+text 440
+text 480
+export_complete language (2, 2, 31125) 099b6552c94a99c4c311331e88d4b2818970bc658529a6101925624b2e6c7377
+new approved images 250 target spans 500 max tokens 249
+DONE 0537df8a32442ff87927adc2d156f53ff32e30f155e00a628d8d86cceb7586a8
+2026-12-25T01:04:22+08:00
+restoring original 3c81c32bc46d2a093cc55a25ae107efce189551cb42a4697fc01d3479c13c021 2026-12-25T01:04:22+08:00
+restored 2026-12-25T01:05:44+08:00
+exit 0 2026-12-25T01:05:44+08:00

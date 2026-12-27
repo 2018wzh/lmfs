@@ -1,0 +1,3906 @@
+[
+  {
+    "id": "v4_pic_0000",
+    "archetype": "city_compass_puzzle",
+    "ans": "合肥",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0000.png",
+    "image_sha256": "76325e527952626aeb2cecb2ea3dd0cb43a0f8a6920c483576c83179776f8310",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "合肥",
+      "dir": "东",
+      "clue": "庐州 · 包公园"
+    }
+  },
+  {
+    "id": "v4_pic_0001",
+    "archetype": "layout_typo_idiom",
+    "ans": "锦上添花",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0001.png",
+    "image_sha256": "6c9c3f555c0a31635fb392574ed219f6e5b9717dbe8d05c4815a64bb92e8e93b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "锦上添花",
+      "mode": "label_card",
+      "text_top": "丝绸  +  ✿ 花",
+      "text_bot": "好上加好"
+    }
+  },
+  {
+    "id": "v4_pic_0002",
+    "archetype": "layout_typo_idiom",
+    "ans": "完璧归赵",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0002.png",
+    "image_sha256": "fdfcc6ac45145f787ccd3313e2be9c618538f6c8ef81ca7bc811413c06981cc0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "完璧归赵",
+      "text_top": "玉璧·秦国",
+      "text_bot": "蔺相如智保和氏",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0003",
+    "archetype": "number_equation_idiom",
+    "ans": "丢三落四",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0003.png",
+    "image_sha256": "03e9e78bf9597e24d0f2e19eb8ab34919a326a52d1b7d31a445b4d2037d8c174",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "丢三落四",
+      "display": "-3 -4",
+      "sub": "丢了三又忘了四"
+    }
+  },
+  {
+    "id": "v4_pic_0004",
+    "archetype": "layout_typo_idiom",
+    "ans": "深入浅出",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0004.png",
+    "image_sha256": "4fd69a891ffe7d0190a2622021d733a0482b8b275ff84dc1c80c2e8e61d77489",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "深入浅出",
+      "mode": "depth_pair",
+      "text_top": "深 ↓",
+      "text_bot": "浅 ↑"
+    }
+  },
+  {
+    "id": "v4_pic_0005",
+    "archetype": "xiehouyu_panel",
+    "ans": "长不了",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0005.png",
+    "image_sha256": "90a5db7f723cf80a80679e454f137d6185f7a14d4925c641b2c372b2901fb251",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "兔子的尾巴",
+      "ans": "长不了"
+    }
+  },
+  {
+    "id": "v4_pic_0006",
+    "archetype": "layout_typo_idiom",
+    "ans": "一盘散沙",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0006.png",
+    "image_sha256": "8c409449d050e88cc70b600fdcb57cb25c13a5acd3cee0bba5ddef42ceabfb8e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "一盘散沙",
+      "mode": "label_card",
+      "text_top": "盘里：· · · · · 沙",
+      "text_bot": "缺乏团结"
+    }
+  },
+  {
+    "id": "v4_pic_0007",
+    "archetype": "layout_typo_idiom",
+    "ans": "如鱼得水",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0007.png",
+    "image_sha256": "38182e0a29fb9b45c99d6c07333d00174ba451afa087943a5fa6177cef147302",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "如鱼得水",
+      "mode": "label_card",
+      "text_top": "鱼  +  〰 水",
+      "text_bot": "非常契合"
+    }
+  },
+  {
+    "id": "v4_pic_0008",
+    "archetype": "xiehouyu_panel",
+    "ans": "急于求成",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0008.png",
+    "image_sha256": "347a4546ac3e792685f7c324b1632fed7f35b03ac78d462d2c0e5b530a739b5e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "拔苗助长",
+      "ans": "急于求成"
+    }
+  },
+  {
+    "id": "v4_pic_0009",
+    "archetype": "number_equation_idiom",
+    "ans": "十全十美",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0009.png",
+    "image_sha256": "d0b0f731d862efdcf794e02ad41de88811c58d83d3e76e3eb7996ba8bc7fd2d0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "十全十美",
+      "display": "10 / 10  ★★★",
+      "sub": "满分评价",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0010",
+    "archetype": "layout_typo_idiom",
+    "ans": "卧薪尝胆",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0010.png",
+    "image_sha256": "051de92c50f9dfbe65ce17fbc31eec79786f0594c42c2a61947edb9df7348d80",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "卧薪尝胆",
+      "text_top": "柴薪·苦胆",
+      "text_bot": "不忘亡国之耻",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0011",
+    "archetype": "xiehouyu_panel",
+    "ans": "嫌疑之地",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0011.png",
+    "image_sha256": "fd044d630738d934f6d07d251144e34e427b5616391c190549dad41c65847b0b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "瓜田李下",
+      "ans": "嫌疑之地"
+    }
+  },
+  {
+    "id": "v4_pic_0012",
+    "archetype": "number_equation_idiom",
+    "ans": "一呼百应",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0012.png",
+    "image_sha256": "7b8d4c5ebe442afb6b283e23a44a93e56208e07f9d3404a1879115ee28132813",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一呼百应",
+      "display": "1 呼  →  100 应",
+      "sub": "响应众多",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0013",
+    "archetype": "city_compass_puzzle",
+    "ans": "深圳",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0013.png",
+    "image_sha256": "143b23ff8b9d0147be38ace57025e20e7db3b73f96330a72b5f014d017b3c6b9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "深圳",
+      "dir": "南",
+      "clue": "鹏城 · 改革开放窗口"
+    }
+  },
+  {
+    "id": "v4_pic_0014",
+    "archetype": "xiehouyu_panel",
+    "ans": "没安好心",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0014.png",
+    "image_sha256": "c6a9bd217ed5691c20ee08b554a26f331c2b893389dffcd956d10389baf7f398",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "黄鼠狼给鸡拜年",
+      "ans": "没安好心"
+    }
+  },
+  {
+    "id": "v4_pic_0015",
+    "archetype": "layout_typo_idiom",
+    "ans": "塞翁失马",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0015.png",
+    "image_sha256": "cae80dffa1aec2af45452fc2a1626a541073adbd89cba4592314371703e29e29",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "塞翁失马",
+      "text_top": "胡马·边翁",
+      "text_bot": "走失祸福谁知道",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0016",
+    "archetype": "city_compass_puzzle",
+    "ans": "珠海",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0016.png",
+    "image_sha256": "a7524bb73d3d0a9108d0b247032f04adf25e93dc5dc529ec1fd7f1948d31d83f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "珠海",
+      "dir": "南",
+      "clue": "情侣路 · 日月贝"
+    }
+  },
+  {
+    "id": "v4_pic_0017",
+    "archetype": "layout_typo_idiom",
+    "ans": "守株待兔",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0017.png",
+    "image_sha256": "ad18b40c02401d3edfd525aaba9dbdb6bc6a354d9ce9d600d08393e9af1850c1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "守株待兔",
+      "mode": "label_card",
+      "text_top": "木桩 + 等兔",
+      "text_bot": "死守不变"
+    }
+  },
+  {
+    "id": "v4_pic_0018",
+    "archetype": "city_compass_puzzle",
+    "ans": "温州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0018.png",
+    "image_sha256": "d39aab98d54cac77c8f0b78a61ccebfd450a9c0185304d7169d2c035b341adef",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "温州",
+      "dir": "东",
+      "clue": "雁荡山 · 瓯江"
+    }
+  },
+  {
+    "id": "v4_pic_0019",
+    "archetype": "city_compass_puzzle",
+    "ans": "乌鲁木齐",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（4个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0019.png",
+    "image_sha256": "8274e37f0ae4f11edc45956e4c5f6efc24922d7f2d1eef0355e0476813008ac9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "乌鲁木齐",
+      "dir": "西北",
+      "clue": "天山脚下 · 亚心之都"
+    }
+  },
+  {
+    "id": "v4_pic_0020",
+    "archetype": "layout_typo_idiom",
+    "ans": "心直口快",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0020.png",
+    "image_sha256": "15bc3d08b516377ad86e45f7e9642cea92c5555868a8d75d5e9774e5a8338419",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "心直口快",
+      "mode": "straight_fast",
+      "text_top": "心 |",
+      "text_bot": "口 >>>"
+    }
+  },
+  {
+    "id": "v4_pic_0021",
+    "archetype": "city_compass_puzzle",
+    "ans": "济南",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0021.png",
+    "image_sha256": "a2bc499b8b79dcdcc9ea66ff8f17ae20317335f819aed7b7c569a85d3e5605fd",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "济南",
+      "dir": "东",
+      "clue": "泉城 · 趵突泉"
+    }
+  },
+  {
+    "id": "v4_pic_0022",
+    "archetype": "xiehouyu_panel",
+    "ans": "人人喊打",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0022.png",
+    "image_sha256": "dbc3d7ebc7cf2ddaf464e415e1457b998eed581b4163c859d5cb54907046699c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "老鼠过街",
+      "ans": "人人喊打"
+    }
+  },
+  {
+    "id": "v4_pic_0023",
+    "archetype": "city_compass_puzzle",
+    "ans": "厦门",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0023.png",
+    "image_sha256": "237a159fb193a8af9b5fd1fe13a006e60a099a2c32aeeef3242d44ca7683fd1e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "厦门",
+      "dir": "南",
+      "clue": "鼓浪屿 · 鹭岛"
+    }
+  },
+  {
+    "id": "v4_pic_0024",
+    "archetype": "city_compass_puzzle",
+    "ans": "昆明",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0024.png",
+    "image_sha256": "f26c2273f4b6afcb90eaeecfac145e7f16b2d68e0d6857e9cda9d7ed647d89c7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "昆明",
+      "dir": "西南",
+      "clue": "春城 · 滇池"
+    }
+  },
+  {
+    "id": "v4_pic_0025",
+    "archetype": "layout_typo_idiom",
+    "ans": "凿壁偷光",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0025.png",
+    "image_sha256": "79b45a347b73147d2f7eb3632dd8efeeca98ba7b23e22b49ef70902a611055aa",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "凿壁偷光",
+      "text_top": "墙壁·邻灯",
+      "text_bot": "匡衡穿洞借读书",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0026",
+    "archetype": "number_equation_idiom",
+    "ans": "推三阻四",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0026.png",
+    "image_sha256": "ba3aa260696563975d262793436f96141cdc9f17711107fabd33cf54b34895af",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "推三阻四",
+      "display": "推3挡4",
+      "sub": "百般推辞阻挡"
+    }
+  },
+  {
+    "id": "v4_pic_0027",
+    "archetype": "xiehouyu_panel",
+    "ans": "五脏俱全",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0027.png",
+    "image_sha256": "6527019d00356d414225b26c77339f3c910c1152dbc3bcba05d5ac254fec2c1e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "麻雀虽小",
+      "ans": "五脏俱全"
+    }
+  },
+  {
+    "id": "v4_pic_0028",
+    "archetype": "xiehouyu_panel",
+    "ans": "好大的掸子",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0028.png",
+    "image_sha256": "2be3f0c4f987e38b5f8326b8787eea875568184c4a591086d1671d19ed79882b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "电线杆上绑鸡毛",
+      "ans": "好大的掸子"
+    }
+  },
+  {
+    "id": "v4_pic_0029",
+    "archetype": "layout_typo_idiom",
+    "ans": "邯郸学步",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0029.png",
+    "image_sha256": "4d3017dbcc0d144c1c4215b2f807cce36b2aef7b3d4efda503aba3bfc00e7cd3",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "邯郸学步",
+      "text_top": "邯郸·走路",
+      "text_bot": "学不成反忘故技",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0030",
+    "archetype": "layout_typo_idiom",
+    "ans": "投笔从戎",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0030.png",
+    "image_sha256": "bd3c75f8ab15cc8f3db35f5628740b14cf7da1905f12f1edb938278936b46ecb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "投笔从戎",
+      "text_top": "毛笔·战场",
+      "text_bot": "班超弃文去报国",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0031",
+    "archetype": "number_equation_idiom",
+    "ans": "一鸣惊人",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0031.png",
+    "image_sha256": "55db2d0d0f6fc1ace28c81ee60e22fdb9cd9a4bc710d20e6e175ae8700929ed1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一鸣惊人",
+      "display": "1 声啼鸣  →  ！",
+      "sub": "突然表现非凡",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0032",
+    "archetype": "number_equation_idiom",
+    "ans": "火冒三丈",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0032.png",
+    "image_sha256": "5ffafcf4fabd789d1713130fd6727e37a07df14d2a826ea7d17e9d1c6474f6cb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "火冒三丈",
+      "display": "🔥×3丈高",
+      "sub": "怒火冲天而起"
+    }
+  },
+  {
+    "id": "v4_pic_0033",
+    "archetype": "city_compass_puzzle",
+    "ans": "武汉",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0033.png",
+    "image_sha256": "94c035c1a8e4ce53fe11335638477f6a51ecf913313f590b69234ecd78c30f9f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "武汉",
+      "dir": "中",
+      "clue": "黄鹤楼 · 长江大桥"
+    }
+  },
+  {
+    "id": "v4_pic_0034",
+    "archetype": "number_equation_idiom",
+    "ans": "一丝不苟",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0034.png",
+    "image_sha256": "4d88e76bae8bf95779df3e897ea0a54391e9d61f3e0c2d3005206c7c2216b148",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一丝不苟",
+      "display": "0.001 误差  ✕",
+      "sub": "极其认真",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0035",
+    "archetype": "layout_typo_idiom",
+    "ans": "大材小用",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0035.png",
+    "image_sha256": "65b30027c9740451572c41e635540342cca12f7a90a7b617b291e31ca731d538",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "大材小用",
+      "mode": "big_small",
+      "text_top": "材",
+      "text_bot": "用"
+    }
+  },
+  {
+    "id": "v4_pic_0036",
+    "archetype": "number_equation_idiom",
+    "ans": "一心一意",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0036.png",
+    "image_sha256": "672a0dcb585ec15aa8fbfe3722c6ac1f3fa8c367f450cedde2de971ddc993e13",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一心一意",
+      "display": "1 心  +  1 意",
+      "sub": "非常专心",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0037",
+    "archetype": "layout_typo_idiom",
+    "ans": "本末倒置",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0037.png",
+    "image_sha256": "740fc6f713190dd3e334606863452fade396d70003d625b6da019e1467d17555",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "本末倒置",
+      "mode": "upside_down",
+      "text_top": "本",
+      "text_bot": "末"
+    }
+  },
+  {
+    "id": "v4_pic_0038",
+    "archetype": "city_compass_puzzle",
+    "ans": "杭州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0038.png",
+    "image_sha256": "7364de3e0ff81dafdba44b73a85cae4e5059a5ce432861f8b459d5cc0cf90ff2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "杭州",
+      "dir": "东",
+      "clue": "西湖 · 断桥 · 龙井茶"
+    }
+  },
+  {
+    "id": "v4_pic_0039",
+    "archetype": "layout_typo_idiom",
+    "ans": "草船借箭",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0039.png",
+    "image_sha256": "e855f9134d7bafd00e8c6fdce9dcd7fc0c7c344a25092e17e7fd792d3092eae0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "草船借箭",
+      "text_top": "草船·大雾",
+      "text_bot": "巧借天时取万箭",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0040",
+    "archetype": "xiehouyu_panel",
+    "ans": "各显神通",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0040.png",
+    "image_sha256": "d85da4fe07f815506ac5c708a5fc546a31b05b2812d791d307c6ea8391dbb58b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "八仙过海",
+      "ans": "各显神通"
+    }
+  },
+  {
+    "id": "v4_pic_0041",
+    "archetype": "xiehouyu_panel",
+    "ans": "高水平",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0041.png",
+    "image_sha256": "6b57c39cc27c67a001d90fb6a39c93f3dbdb47d670c2b8e8e6b4ee3e1e933eb1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "飞机上挂暖瓶",
+      "ans": "高水平"
+    }
+  },
+  {
+    "id": "v4_pic_0042",
+    "archetype": "layout_typo_idiom",
+    "ans": "精卫填海",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0042.png",
+    "image_sha256": "425740f24c65380ef66b2ad16891492efb148be0c34686e66f790770210305d3",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "精卫填海",
+      "text_top": "小鸟·石子",
+      "text_bot": "炎帝女化鸟衔石",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0043",
+    "archetype": "number_equation_idiom",
+    "ans": "一刀两断",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0043.png",
+    "image_sha256": "1eafc5de33e23cbcf5aeb02a5740ac2dcd4697ba4ab36b38a5ecb6808ee30137",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一刀两断",
+      "display": "1 刀  |  左  右",
+      "sub": "彻底决裂",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0044",
+    "archetype": "layout_typo_idiom",
+    "ans": "南辕北辙",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0044.png",
+    "image_sha256": "7cd21796b58666fa7af501be560cf8181832a56b1ead4e8b29e95ce4952ac8b2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "南辕北辙",
+      "mode": "opp_arrows",
+      "text_top": "南 ↑",
+      "text_bot": "北 ↓"
+    }
+  },
+  {
+    "id": "v4_pic_0045",
+    "archetype": "city_compass_puzzle",
+    "ans": "洛阳",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0045.png",
+    "image_sha256": "3ef6772b663a0cddb90a5e625f5251dadbedd1b5a48649a5899999969292fa4c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "洛阳",
+      "dir": "中",
+      "clue": "牡丹花城 · 龙门石窟"
+    }
+  },
+  {
+    "id": "v4_pic_0046",
+    "archetype": "layout_typo_idiom",
+    "ans": "焚书坑儒",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0046.png",
+    "image_sha256": "4f96f8e3d8ebc9cbebe2322e572cfe10e07ae607177224c40be30eeae1a85265",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "焚书坑儒",
+      "text_top": "书籍·坑穴",
+      "text_bot": "秦始皇烧诗百家",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0047",
+    "archetype": "layout_typo_idiom",
+    "ans": "顶天立地",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0047.png",
+    "image_sha256": "8b1aef3b34ed053852eaba50fe6532a42cd0a36a6a18039ca30c44fc1be35362",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "顶天立地",
+      "mode": "stack_tall",
+      "text_top": "天",
+      "text_bot": "地"
+    }
+  },
+  {
+    "id": "v4_pic_0048",
+    "archetype": "number_equation_idiom",
+    "ans": "万无一失",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0048.png",
+    "image_sha256": "44486988a873107397819a968f74116da080beb02ba07ccf27ae029f720863a9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "万无一失",
+      "display": "10000 - 0 = 10000",
+      "sub": "没有一次失败",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0049",
+    "archetype": "number_equation_idiom",
+    "ans": "瓜熟蒂落",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0049.png",
+    "image_sha256": "ea20c905aacb94ca4f6bbded012837a1b3751c1e427a5370cdbf5f0244eec021",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "瓜熟蒂落",
+      "display": "🍈熟→蒂自动落",
+      "sub": "时机成熟"
+    }
+  },
+  {
+    "id": "v4_pic_0050",
+    "archetype": "number_equation_idiom",
+    "ans": "成千上万",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0050.png",
+    "image_sha256": "9c946c303689eee0b149b8ed2f1ac5194b0952d11bedc2a0e225e75517d4b469",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "成千上万",
+      "display": "≥ 1000   →   10000+",
+      "sub": "数量极多",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0051",
+    "archetype": "xiehouyu_panel",
+    "ans": "多此一举",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0051.png",
+    "image_sha256": "6f66d8054429a4c3bb69a573652b9aa6d56439456f327a4bf11de88ebecc75c9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "画蛇添足",
+      "ans": "多此一举"
+    }
+  },
+  {
+    "id": "v4_pic_0052",
+    "archetype": "city_compass_puzzle",
+    "ans": "贵阳",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0052.png",
+    "image_sha256": "e8ea45f04451d968bd07323027c8b0294a14bb9f2a8ff1d4a9dadd5f9076c5f0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "贵阳",
+      "dir": "西南",
+      "clue": "林城 · 甲秀楼"
+    }
+  },
+  {
+    "id": "v4_pic_0053",
+    "archetype": "layout_typo_idiom",
+    "ans": "火中取栗",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0053.png",
+    "image_sha256": "19d32ee2af6f990d5ca71e877114ed1cf8af57eefa0f1a98860834a5c17ea933",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "火中取栗",
+      "text_top": "栗子·猴爪",
+      "text_bot": "猴子骗猫取热果",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0054",
+    "archetype": "layout_typo_idiom",
+    "ans": "韦编三绝",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0054.png",
+    "image_sha256": "a98b4cc5c6d297003008eb08f80dc7d4a63aa8efe33c23e7d70d1cd6a4a3dba0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "韦编三绝",
+      "text_top": "竹简·牛皮绳",
+      "text_bot": "孔子读易断带",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0055",
+    "archetype": "number_equation_idiom",
+    "ans": "陆续不断",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0055.png",
+    "image_sha256": "f52d86b60974a63577c170d39eb0e199f62a21b87673427c575fe383c1b414aa",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "陆续不断",
+      "display": "20 ÷ 3 = 6.6666…",
+      "sub": "循环小数",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0056",
+    "archetype": "layout_typo_idiom",
+    "ans": "叶公好龙",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0056.png",
+    "image_sha256": "e4af015d582338a336883e5de57cd2b70dca774477b855a397bb9225f8d913c0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "叶公好龙",
+      "text_top": "画龙·真龙",
+      "text_bot": "好龙者见龙吓跑",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0057",
+    "archetype": "layout_typo_idiom",
+    "ans": "破釜沉舟",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0057.png",
+    "image_sha256": "4881e504a1248704d77fe4e9df80bb49624e78bb2cbeb31c4e740aaa86e65c89",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "破釜沉舟",
+      "text_top": "铁锅·战船",
+      "text_bot": "项羽渡河示死战",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0058",
+    "archetype": "city_compass_puzzle",
+    "ans": "兰州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0058.png",
+    "image_sha256": "d8a864ec89441c45919ff2f5940f8908c31b8ecba88af7af5fb122541254d134",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "兰州",
+      "dir": "西北",
+      "clue": "牛肉面 · 黄河铁桥"
+    }
+  },
+  {
+    "id": "v4_pic_0059",
+    "archetype": "city_compass_puzzle",
+    "ans": "沈阳",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0059.png",
+    "image_sha256": "764feee485dd440da7cb33055c0dd240a4839abe0e2957ed84e91ed7f4ce0d18",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "沈阳",
+      "dir": "北",
+      "clue": "盛京 · 沈阳故宫"
+    }
+  },
+  {
+    "id": "v4_pic_0060",
+    "archetype": "number_equation_idiom",
+    "ans": "三令五申",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0060.png",
+    "image_sha256": "c2ba922499eae562de3010c4b4b4eef0652dcc81ba11939a9673a5a1b6037e38",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "三令五申",
+      "display": "3 令   +   5 申",
+      "sub": "反复告诫",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0061",
+    "archetype": "number_equation_idiom",
+    "ans": "一气呵成",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0061.png",
+    "image_sha256": "5f2799c22dfc37328a2031f16445a443f7e371335185b61d941d2afb1f6d5645",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一气呵成",
+      "display": "1气→完成✓",
+      "sub": "一口气不间断做完"
+    }
+  },
+  {
+    "id": "v4_pic_0062",
+    "archetype": "layout_typo_idiom",
+    "ans": "东奔西跑",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0062.png",
+    "image_sha256": "0a6813007f4c35e312e8395814f522482b3802db4ac8d53376906116c4233a1b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "东奔西跑",
+      "mode": "lr_arrows",
+      "text_top": "东 ←",
+      "text_bot": "西 →"
+    }
+  },
+  {
+    "id": "v4_pic_0063",
+    "archetype": "xiehouyu_panel",
+    "ans": "摸不得",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0063.png",
+    "image_sha256": "6adb15df00ac975310ab265551c8b2d0140d43785ceac6f0f41ebef7fcfbfef4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "老虎的屁股",
+      "ans": "摸不得"
+    }
+  },
+  {
+    "id": "v4_pic_0064",
+    "archetype": "layout_typo_idiom",
+    "ans": "卧冰求鲤",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0064.png",
+    "image_sha256": "7876277bbe3d4eeb8cf1f90965827bc4d974ddd457fc90ea09bbe136b8957ac8",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "卧冰求鲤",
+      "text_top": "冰面·鲤鱼",
+      "text_bot": "孝子融冰跃鱼出",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0065",
+    "archetype": "xiehouyu_panel",
+    "ans": "巧用天时",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0065.png",
+    "image_sha256": "a38789617fd9fe23787845daa24d94c826f1b0607a82cc1419295c655730c91d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "诸葛亮借东风",
+      "ans": "巧用天时"
+    }
+  },
+  {
+    "id": "v4_pic_0066",
+    "archetype": "xiehouyu_panel",
+    "ans": "为时未晚",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0066.png",
+    "image_sha256": "60b6aba037fe8753c8dd18ab828878a0845295418a5ca1a60c7a4e4351243072",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "亡羊补牢",
+      "ans": "为时未晚"
+    }
+  },
+  {
+    "id": "v4_pic_0067",
+    "archetype": "xiehouyu_panel",
+    "ans": "小菜一碟",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0067.png",
+    "image_sha256": "ce620980d4f3a0835e029130327d131fc7b975e5b0a25e879c57150ddaff2792",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "张飞吃豆芽",
+      "ans": "小菜一碟"
+    }
+  },
+  {
+    "id": "v4_pic_0068",
+    "archetype": "number_equation_idiom",
+    "ans": "一曝十寒",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0068.png",
+    "image_sha256": "f798ab2246c405e300488d6de6a1f3734d4bd5fb9222f93b6961642eca0660b1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一曝十寒",
+      "display": "1 ☀   :   10 ❄",
+      "sub": "冷暖天数比",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0069",
+    "archetype": "layout_typo_idiom",
+    "ans": "夸父逐日",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0069.png",
+    "image_sha256": "19f916f3eb4cf9acf16dae3a20e0145cb886455c5faae52040eb02a775d56949",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "夸父逐日",
+      "text_top": "巨人·太阳",
+      "text_bot": "追赶光明至渴亡",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0070",
+    "archetype": "city_compass_puzzle",
+    "ans": "长沙",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0070.png",
+    "image_sha256": "bc4d9eb8f68085d92d906033545b2dbdfebb2af37c5ea9d1a888b4e7cad43270",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "长沙",
+      "dir": "南",
+      "clue": "岳麓山 · 橘子洲"
+    }
+  },
+  {
+    "id": "v4_pic_0071",
+    "archetype": "number_equation_idiom",
+    "ans": "五颜六色",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0071.png",
+    "image_sha256": "ccbe2938fc9d31a160d3414552dde4e12b660e61e473c3f3bec7dffc1f5c7e87",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "五颜六色",
+      "display": "5颜+6色",
+      "sub": "色彩缤纷"
+    }
+  },
+  {
+    "id": "v4_pic_0072",
+    "archetype": "layout_typo_idiom",
+    "ans": "青黄不接",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0072.png",
+    "image_sha256": "a31b8cc6cd404ccb8d47715805fef7070eb11d5cdff362e3f2b8d398b3f90df9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "青黄不接",
+      "mode": "split_color",
+      "text_top": "青",
+      "text_bot": "黄"
+    }
+  },
+  {
+    "id": "v4_pic_0073",
+    "archetype": "xiehouyu_panel",
+    "ans": "一窍不通",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0073.png",
+    "image_sha256": "163b2eec1257733db829dabd606cb4af4f75ce2449f0704478e96604f759c32d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "擀面杖吹火",
+      "ans": "一窍不通"
+    }
+  },
+  {
+    "id": "v4_pic_0074",
+    "archetype": "xiehouyu_panel",
+    "ans": "不为瓦全",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0074.png",
+    "image_sha256": "936aac82482eace8afca8d51163e69e0b5576b573428bc27a9ed0f16d611b884",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "宁为玉碎",
+      "ans": "不为瓦全"
+    }
+  },
+  {
+    "id": "v4_pic_0075",
+    "archetype": "number_equation_idiom",
+    "ans": "事倍功半",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0075.png",
+    "image_sha256": "a6490fa8f01b58bdeb2ee58e9f47fb3d5a1df5e0325d159c1d0fabc6a0b5a5d0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "事倍功半",
+      "display": "努力 × 2  →  成果 × 0.5",
+      "sub": "效率公式",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0076",
+    "archetype": "number_equation_idiom",
+    "ans": "独一无二",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0076.png",
+    "image_sha256": "fc508a1550b028b672428aa8f94e2ab77ebb39a0d5b23a8d26b2904c67c3f263",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "独一无二",
+      "display": "1 ≠ 2   (仅此一个)",
+      "sub": "数字唯一",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0077",
+    "archetype": "city_compass_puzzle",
+    "ans": "东莞",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0077.png",
+    "image_sha256": "f7e9af0cce8706f6b9d0ccfa089cd9048a1e916b7dc0371a1737e0bf5cbc84f2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "东莞",
+      "dir": "南",
+      "clue": "虎门 · 制造名城"
+    }
+  },
+  {
+    "id": "v4_pic_0078",
+    "archetype": "number_equation_idiom",
+    "ans": "四通八达",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0078.png",
+    "image_sha256": "36f45866dcae427d6871662261bd975c33216fc5c7222676ecaa5227b611c14a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "四通八达",
+      "display": "4 方向  +  8 通路",
+      "sub": "交通便利",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0079",
+    "archetype": "xiehouyu_panel",
+    "ans": "里外不是人",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0079.png",
+    "image_sha256": "531bf4a21027309602413be722cdfdcb1ff0686eb7fb106c05db174919bce41c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "猪八戒照镜子",
+      "ans": "里外不是人"
+    }
+  },
+  {
+    "id": "v4_pic_0080",
+    "archetype": "xiehouyu_panel",
+    "ans": "白费蜡",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0080.png",
+    "image_sha256": "5d01acc979743095aa0a70a7ed2fd2cdf30f4f1ed6e94fc57afd2e36836f8d04",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "瞎子点灯",
+      "ans": "白费蜡"
+    }
+  },
+  {
+    "id": "v4_pic_0081",
+    "archetype": "xiehouyu_panel",
+    "ans": "功到自然成",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0081.png",
+    "image_sha256": "45dbd3ff3bfd2641f1e2dcf9d09b547a36c1edf9fc34246481e262b1e463808b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "铁杵磨成针",
+      "ans": "功到自然成"
+    }
+  },
+  {
+    "id": "v4_pic_0082",
+    "archetype": "number_equation_idiom",
+    "ans": "一穷二白",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0082.png",
+    "image_sha256": "acf22a7769a586fbb1296eb3ad82bc82e50cc6620ea6f90abcecd82b7ae9d5cc",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一穷二白",
+      "display": "1 穷   2 白",
+      "sub": "数字与形容词",
+      "color": "ink"
+    }
+  },
+  {
+    "id": "v4_pic_0083",
+    "archetype": "xiehouyu_panel",
+    "ans": "自作自受",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0083.png",
+    "image_sha256": "4bb14e98fd0d0c678a453e15e691bd83d63646ee1d80ca7014ce01aee9045217",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "搬起石头砸自己的脚",
+      "ans": "自作自受"
+    }
+  },
+  {
+    "id": "v4_pic_0084",
+    "archetype": "xiehouyu_panel",
+    "ans": "根基浅薄",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0084.png",
+    "image_sha256": "9ed745b014f2618a5aba8cfde41912461970b892cdf56ecb0c862bb80d680afc",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "墙上芦苇",
+      "ans": "根基浅薄"
+    }
+  },
+  {
+    "id": "v4_pic_0085",
+    "archetype": "number_equation_idiom",
+    "ans": "一蹴而就",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0085.png",
+    "image_sha256": "280d71873a9fa24ac00800a8827d932e3bfbd12906909ebc2f28b33d27124e06",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一蹴而就",
+      "display": "1 步  →  终点 ✓",
+      "sub": "一次就成功",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0086",
+    "archetype": "number_equation_idiom",
+    "ans": "一叶知秋",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0086.png",
+    "image_sha256": "d2ee76a28ce56d0d92102d9c2b39e8f39fb50ad7bbc9895145b3f1dce991b48f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一叶知秋",
+      "display": "1 片落叶  →  秋",
+      "sub": "见微知著",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0087",
+    "archetype": "city_compass_puzzle",
+    "ans": "扬州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0087.png",
+    "image_sha256": "4678b6378658be5ac76cb9e4b301f9cf2a934c4654c907f6b13ffe197bffd8cb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "扬州",
+      "dir": "东",
+      "clue": "瘦西湖 · 烟花三月"
+    }
+  },
+  {
+    "id": "v4_pic_0088",
+    "archetype": "layout_typo_idiom",
+    "ans": "风和日丽",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0088.png",
+    "image_sha256": "3b12cce78588ac928d650f48eb0c6e4ecc0f189d7522fa827f6cb28a5c5c36e9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "风和日丽",
+      "mode": "label_card",
+      "text_top": "☀ 明媚 + 微风拂面",
+      "text_bot": "天气晴好"
+    }
+  },
+  {
+    "id": "v4_pic_0089",
+    "archetype": "city_compass_puzzle",
+    "ans": "天津",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0089.png",
+    "image_sha256": "617caad7efeca46289904c0aa9c6d53442be103f30310176bc51f1f191d04ca0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "天津",
+      "dir": "北",
+      "clue": "海河 · 狗不理 · 津门"
+    }
+  },
+  {
+    "id": "v4_pic_0090",
+    "archetype": "xiehouyu_panel",
+    "ans": "寸有所长",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0090.png",
+    "image_sha256": "70f6ab547c3c0465484314e58a34d5eb1620268c90f4b66ae662cdadc57e2bc0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "尺有所短",
+      "ans": "寸有所长"
+    }
+  },
+  {
+    "id": "v4_pic_0091",
+    "archetype": "layout_typo_idiom",
+    "ans": "草木皆兵",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0091.png",
+    "image_sha256": "152a9ab82a9ea5aa295328814efb7e6901c6ffd6024c001d7ace34da5a1ceb65",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "草木皆兵",
+      "text_top": "山上·旗帜",
+      "text_bot": "苻坚溃逃疑敌影",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0092",
+    "archetype": "layout_typo_idiom",
+    "ans": "乐不思蜀",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0092.png",
+    "image_sha256": "a0621e20f19d598d503b5b21f55b4a29325427c6b402b9cda28149a4dd2e081e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "乐不思蜀",
+      "text_top": "蜀汉·宴席",
+      "text_bot": "亡国之主无乡愁",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0093",
+    "archetype": "number_equation_idiom",
+    "ans": "五湖四海",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0093.png",
+    "image_sha256": "9b75bd958d5e2f7dccf8d0724cde4401ffecf9de6c18224c21172490b8941260",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "五湖四海",
+      "display": "5 湖  +  4 海",
+      "sub": "全国各地",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0094",
+    "archetype": "number_equation_idiom",
+    "ans": "一帆风顺",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0094.png",
+    "image_sha256": "e052eaef840fdd8ab3f9f5464fedbdbadab2b4209a5d37021b6e030d97d3b249",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一帆风顺",
+      "display": "1 帆  →→→  顺风",
+      "sub": "旅途顺利",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0095",
+    "archetype": "xiehouyu_panel",
+    "ans": "焉知非福",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0095.png",
+    "image_sha256": "112136249bfdb6438fe20773fd956ee4c745e08712af3594565cea470b91531c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "塞翁失马",
+      "ans": "焉知非福"
+    }
+  },
+  {
+    "id": "v4_pic_0096",
+    "archetype": "layout_typo_idiom",
+    "ans": "杞人忧天",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0096.png",
+    "image_sha256": "d4e436cc0e58b9352f6f4f804cc9e37b324d3368bfd12a911fe27f1649542723",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "杞人忧天",
+      "text_top": "天空·崩塌",
+      "text_bot": "杞国人愁天会塌",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0097",
+    "archetype": "layout_typo_idiom",
+    "ans": "胯下之辱",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0097.png",
+    "image_sha256": "eb30463c8123dd9b0128049d30f4eacbaa2b262bc575ca09a14728e802688c45",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "胯下之辱",
+      "text_top": "长街·裤裆",
+      "text_bot": "韩信低头忍一时",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0098",
+    "archetype": "xiehouyu_panel",
+    "ans": "多多益善",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0098.png",
+    "image_sha256": "3d39033434d683373cb6f91a34f71ec1d876ff2c7c9ada22b24c57328be9ff6d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "韩信点兵",
+      "ans": "多多益善"
+    }
+  },
+  {
+    "id": "v4_pic_0099",
+    "archetype": "xiehouyu_panel",
+    "ans": "数不清",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0099.png",
+    "image_sha256": "e4d91bda2abbae91031375917823ccab1b7885559757d31129c933727a2f3fd6",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "卢沟桥的狮子",
+      "ans": "数不清"
+    }
+  },
+  {
+    "id": "v4_pic_0100",
+    "archetype": "layout_typo_idiom",
+    "ans": "铁杵磨针",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0100.png",
+    "image_sha256": "34dc10f87fdf0f14f4d28ea00cb683139f77b033e26c894cb6a515ecc026e3ff",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "铁杵磨针",
+      "mode": "label_card",
+      "text_top": "粗铁棒  →  细绣花针",
+      "text_bot": "苦工成事"
+    }
+  },
+  {
+    "id": "v4_pic_0101",
+    "archetype": "layout_typo_idiom",
+    "ans": "东施效颦",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0101.png",
+    "image_sha256": "60b8f6b3c040fd43280f3064353052d60ef35b9b388fec5d55e822fdbdb8de53",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "东施效颦",
+      "text_top": "皱眉·捧心",
+      "text_bot": "丑女学西施病痛",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0102",
+    "archetype": "number_equation_idiom",
+    "ans": "百思不解",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0102.png",
+    "image_sha256": "432f8b4c5998dee53e2fae16184230ea59d97e71e0907151ceb7ad5b806f175e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "百思不解",
+      "display": "思考 × 100  =  ?",
+      "sub": "始终想不通",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0103",
+    "archetype": "xiehouyu_panel",
+    "ans": "团团转",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0103.png",
+    "image_sha256": "066112182cabfa507d49b88e2271c71afc5d095ba4af2fc904264bff4c867a1a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "热锅上的蚂蚁",
+      "ans": "团团转"
+    }
+  },
+  {
+    "id": "v4_pic_0104",
+    "archetype": "number_equation_idiom",
+    "ans": "千变万化",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0104.png",
+    "image_sha256": "9b9ee881f0a69bc116e45a3c8c9af9c61e557dd887d477a266b6821311c6fc9c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "千变万化",
+      "display": "1000 变  +  10000 化",
+      "sub": "变化极多",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0105",
+    "archetype": "xiehouyu_panel",
+    "ans": "自欺欺人",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0105.png",
+    "image_sha256": "534b3742bdffda472884c3f52e3badc208e1e5d3d30cdc53b2131b8a4e16e48a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "掩耳盗铃",
+      "ans": "自欺欺人"
+    }
+  },
+  {
+    "id": "v4_pic_0106",
+    "archetype": "city_compass_puzzle",
+    "ans": "大连",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0106.png",
+    "image_sha256": "9f48473e52155613c018c59b9f246b4d5e5dadcf8f70f949f0188a0953a70bce",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "大连",
+      "dir": "北",
+      "clue": "星海广场 · 浪漫之都"
+    }
+  },
+  {
+    "id": "v4_pic_0107",
+    "archetype": "xiehouyu_panel",
+    "ans": "一个愿打一个愿挨",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0107.png",
+    "image_sha256": "96af5022ff60a29c7ff618a6f63a08f331904cd27c8b95f54609f32449803866",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "周瑜打黄盖",
+      "ans": "一个愿打一个愿挨"
+    }
+  },
+  {
+    "id": "v4_pic_0108",
+    "archetype": "city_compass_puzzle",
+    "ans": "苏州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0108.png",
+    "image_sha256": "4458a7d37c64e4782b238cecaf771da7af7ecbf0153955bbeeed450b6757a291",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "苏州",
+      "dir": "东",
+      "clue": "古典园林 · 寒山寺"
+    }
+  },
+  {
+    "id": "v4_pic_0109",
+    "archetype": "number_equation_idiom",
+    "ans": "事半功倍",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0109.png",
+    "image_sha256": "b1491c1b6fe314c18d4992495d76bb920a42e15af18086a4c94693a9fe77700f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "事半功倍",
+      "display": "努力 × 0.5  →  成果 × 2",
+      "sub": "效率公式",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0110",
+    "archetype": "layout_typo_idiom",
+    "ans": "郑人买履",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0110.png",
+    "image_sha256": "fa66c154fac4fe83bb541d79530bd67483bc644cb12c5b46f027e792a9ea0c0f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "郑人买履",
+      "text_top": "量尺·集市",
+      "text_bot": "宁信尺码不信脚",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0111",
+    "archetype": "number_equation_idiom",
+    "ans": "日积月累",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0111.png",
+    "image_sha256": "3ba3854162ee16520313708b5f42eb63e5a4d2fa86c6ce4b1f388a3c8e295f99",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "日积月累",
+      "display": "☀️🌙→积累",
+      "sub": "一天天一月月累积"
+    }
+  },
+  {
+    "id": "v4_pic_0112",
+    "archetype": "xiehouyu_panel",
+    "ans": "吹也吹不得，打也打不得",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0112.png",
+    "image_sha256": "3f4b72b7734df28c78315351f3d7757a9b013f07a7dd33f4f7c56a36cf348c7e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "豆腐掉灰堆",
+      "ans": "吹也吹不得，打也打不得"
+    }
+  },
+  {
+    "id": "v4_pic_0113",
+    "archetype": "xiehouyu_panel",
+    "ans": "横行霸道",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0113.png",
+    "image_sha256": "d1d731cc3d8d72ef7958be69fbdea8f5c75de729f5572bda778b74b37068ff78",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "螃蟹过街",
+      "ans": "横行霸道"
+    }
+  },
+  {
+    "id": "v4_pic_0114",
+    "archetype": "layout_typo_idiom",
+    "ans": "轻重倒置",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0114.png",
+    "image_sha256": "b5ad997314aed75b4feb1dc155c398771973260257012f058483faaccf69c5c5",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "轻重倒置",
+      "mode": "tilt",
+      "text_top": "轻",
+      "text_bot": "重"
+    }
+  },
+  {
+    "id": "v4_pic_0115",
+    "archetype": "xiehouyu_panel",
+    "ans": "白费力气",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0115.png",
+    "image_sha256": "a1c6c261d5150d1281ca33eef9b7c2f6a650d9834088b4d78a776ff7cd7632f6",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "水中捞月",
+      "ans": "白费力气"
+    }
+  },
+  {
+    "id": "v4_pic_0116",
+    "archetype": "city_compass_puzzle",
+    "ans": "太原",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0116.png",
+    "image_sha256": "feb11f8de646fc7a412fa8a3b6885eba9325949351be82ccd3c794f4f704f363",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "太原",
+      "dir": "北",
+      "clue": "龙城 · 晋祠"
+    }
+  },
+  {
+    "id": "v4_pic_0117",
+    "archetype": "layout_typo_idiom",
+    "ans": "三顾茅庐",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0117.png",
+    "image_sha256": "6450cb77b1f2e318030e62fcec14795e9ecead008fe8609bd044d59aba417b79",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "三顾茅庐",
+      "text_top": "茅屋·Visit",
+      "text_bot": "刘备诚意请贤才",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0118",
+    "archetype": "number_equation_idiom",
+    "ans": "接三连四",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0118.png",
+    "image_sha256": "6d2da261a2939dfcea2500adfac37d23519017c7ff6b12d318066d887edb5c1b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "接三连四",
+      "display": "接3→连4",
+      "sub": "连接不断的样子"
+    }
+  },
+  {
+    "id": "v4_pic_0119",
+    "archetype": "number_equation_idiom",
+    "ans": "千方百计",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0119.png",
+    "image_sha256": "615e78d7ff8f511f6fc2d859d28d8039842886d1f008e60ec3ec3a40f9dd5466",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "千方百计",
+      "display": "1000² = 100 × 100 × 100",
+      "sub": "数学等式",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0120",
+    "archetype": "layout_typo_idiom",
+    "ans": "鞠躬尽瘁",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0120.png",
+    "image_sha256": "e6fd27d850d2ea7db84c1f7451ff5ffac678f06d785558c1a96b6822ffc055f9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "鞠躬尽瘁",
+      "text_top": "羽扇·北伐",
+      "text_bot": "为国操劳至死方",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0121",
+    "archetype": "layout_typo_idiom",
+    "ans": "望梅止渴",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0121.png",
+    "image_sha256": "64ec98ad7befb1c4d9b2819600da4ccac17ac9c3bf2878d07afdc1cdeaba3fae",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "望梅止渴",
+      "mode": "label_card",
+      "text_top": "眼看 梅子 → 不渴",
+      "text_bot": "空想安慰"
+    }
+  },
+  {
+    "id": "v4_pic_0122",
+    "archetype": "number_equation_idiom",
+    "ans": "接二连三",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0122.png",
+    "image_sha256": "bd2b28433b5a78bd51e628aff3383a9ca719b29d28bf1bf46121b3dcb3e8cd24",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "接二连三",
+      "display": "→ 2 → 3 →",
+      "sub": "连续不断",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0123",
+    "archetype": "layout_typo_idiom",
+    "ans": "字里行间",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0123.png",
+    "image_sha256": "4eaf83fc00cccdb5f21d1ed6d9bb147096a019ab0f6d39a6efdaa516fc1a1163",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "字里行间",
+      "mode": "grid_char",
+      "text_top": "字",
+      "text_bot": "行"
+    }
+  },
+  {
+    "id": "v4_pic_0124",
+    "archetype": "layout_typo_idiom",
+    "ans": "后羿射日",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0124.png",
+    "image_sha256": "8c504c0699fa72050b3943b7d8c576dc0345892eac2cd5f40ac63329c431ca8a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "后羿射日",
+      "text_top": "神弓·金乌",
+      "text_bot": "弯弓连落九 Suns",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0125",
+    "archetype": "number_equation_idiom",
+    "ans": "一举成名",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0125.png",
+    "image_sha256": "29c5ddaf9172b8f2fbd0995bf634a92d99df6273ee09c84a85d01e304d48b2e3",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一举成名",
+      "display": "1 举  →  ★ 名扬天下",
+      "sub": "一次成功",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0126",
+    "archetype": "city_compass_puzzle",
+    "ans": "西安",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0126.png",
+    "image_sha256": "97a04ce3a00cf859842a18b951e2c910acfe4767133276a19efc836ff11c2dd1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "西安",
+      "dir": "西",
+      "clue": "兵马俑 · 古城墙 · 大雁塔"
+    }
+  },
+  {
+    "id": "v4_pic_0127",
+    "archetype": "layout_typo_idiom",
+    "ans": "拔苗助长",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0127.png",
+    "image_sha256": "9630eb32e26e8ae0796984495bb6460f13b4c08e856e18e8a5ad7fde28cfef71",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "拔苗助长",
+      "mode": "label_card",
+      "text_top": "苗 ↑↑ (硬拉)",
+      "text_bot": "急于求成"
+    }
+  },
+  {
+    "id": "v4_pic_0128",
+    "archetype": "number_equation_idiom",
+    "ans": "双管齐下",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0128.png",
+    "image_sha256": "67b590077f66fd2a1703de2f31dbf4cc10f6d5e910f1672d5a4e1e29a1d2d2e8",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "双管齐下",
+      "display": "2 笔管  ↓ ↓",
+      "sub": "同时进行",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0129",
+    "archetype": "city_compass_puzzle",
+    "ans": "呼和浩特",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（4个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0129.png",
+    "image_sha256": "147397c23c6433c3eb18dc943ffcab1376e31fa7d01564c14bdc7c97334b710e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "呼和浩特",
+      "dir": "北",
+      "clue": "青城 · 草原明珠"
+    }
+  },
+  {
+    "id": "v4_pic_0130",
+    "archetype": "number_equation_idiom",
+    "ans": "得寸进尺",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0130.png",
+    "image_sha256": "54883f4f0a50f5f89dc1116453c49df27e07f5685ceae1cd88bd32ed96b0482d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "得寸进尺",
+      "display": "9 寸 + 1 寸 = 1 尺",
+      "sub": "长度单位进位",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0131",
+    "archetype": "layout_typo_idiom",
+    "ans": "内外兼修",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0131.png",
+    "image_sha256": "aeb84164f1ea87c2659f467acb16a7fbe71a82fd38dc84a5eead1cbba9cd8232",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "内外兼修",
+      "mode": "nested_box",
+      "text_top": "内",
+      "text_bot": "外"
+    }
+  },
+  {
+    "id": "v4_pic_0132",
+    "archetype": "xiehouyu_panel",
+    "ans": "问到底",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0132.png",
+    "image_sha256": "e725556837406677299cc5f75b708af0196da8241b216b2fe9ee3fbcd948136a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "打破砂锅",
+      "ans": "问到底"
+    }
+  },
+  {
+    "id": "v4_pic_0133",
+    "archetype": "xiehouyu_panel",
+    "ans": "驷马难追",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0133.png",
+    "image_sha256": "2ed04bbfbb40c9fb3d324c3a90b4d91fbef58eb24c0a73d9574edae1dcfc7644",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "一言既出",
+      "ans": "驷马难追"
+    }
+  },
+  {
+    "id": "v4_pic_0134",
+    "archetype": "xiehouyu_panel",
+    "ans": "一场空",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0134.png",
+    "image_sha256": "7a79cbfaa203193d8024efc2413300d5f28f8fe10b69bef13217e9cc81465b8f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "竹篮打水",
+      "ans": "一场空"
+    }
+  },
+  {
+    "id": "v4_pic_0135",
+    "archetype": "city_compass_puzzle",
+    "ans": "南昌",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0135.png",
+    "image_sha256": "d9b6c654bad51bc7f065deb0f1b9d1ef6fbff764259175d1997d166a1c63ee39",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "南昌",
+      "dir": "南",
+      "clue": "滕王阁 · 英雄城"
+    }
+  },
+  {
+    "id": "v4_pic_0136",
+    "archetype": "number_equation_idiom",
+    "ans": "三番五次",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0136.png",
+    "image_sha256": "b45e37adfdc71ca616c85028c3e989b3de6a00aab388410d97267b5574615666",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "三番五次",
+      "display": "3 番   5 次",
+      "sub": "重复很多次",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0137",
+    "archetype": "layout_typo_idiom",
+    "ans": "东山再起",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0137.png",
+    "image_sha256": "bf674824c964ebe94ced1b690fa92f15958887bd0aeffed6a4b78a8f72a30fd9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "东山再起",
+      "text_top": "高山·隐退",
+      "text_bot": "谢安复出定乾坤",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0138",
+    "archetype": "xiehouyu_panel",
+    "ans": "比手画脚",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0138.png",
+    "image_sha256": "d52bf2dfcc28c2c611df120637c235aa202e6429872bb3a2d6f9777281ebade5",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "哑巴吵架",
+      "ans": "比手画脚"
+    }
+  },
+  {
+    "id": "v4_pic_0139",
+    "archetype": "number_equation_idiom",
+    "ans": "万象更新",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0139.png",
+    "image_sha256": "758e2f4714473ec5c2a74139e559febdb58f5336e27a8564008576165847a2a7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "万象更新",
+      "display": "10000 象  →  NEW",
+      "sub": "新春气象",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0140",
+    "archetype": "xiehouyu_panel",
+    "ans": "礼轻情意重",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0140.png",
+    "image_sha256": "68cc8dd2865a817242f6d425a3077b2db5e17a37d3685b132adcbd08efa7e42d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "千里送鹅毛",
+      "ans": "礼轻情意重"
+    }
+  },
+  {
+    "id": "v4_pic_0141",
+    "archetype": "xiehouyu_panel",
+    "ans": "有去无回",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0141.png",
+    "image_sha256": "41e5534cd790ab13a18c802a5ba708179fc1b4deccd5c67f4ee605c07ff693ed",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "肉包子打狗",
+      "ans": "有去无回"
+    }
+  },
+  {
+    "id": "v4_pic_0142",
+    "archetype": "city_compass_puzzle",
+    "ans": "三亚",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0142.png",
+    "image_sha256": "a1748bc628035ffdc823e7ccff6d9c1d93eefacbdb9a986d945a0470990e1339",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "三亚",
+      "dir": "南",
+      "clue": "天涯海角 · 热带海滨"
+    }
+  },
+  {
+    "id": "v4_pic_0143",
+    "archetype": "xiehouyu_panel",
+    "ans": "非一日之功",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0143.png",
+    "image_sha256": "b1ef01c65c4ed693eaa535eebd9cddf45738d46d2beb4bec635370683b61fa29",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "水滴石穿",
+      "ans": "非一日之功"
+    }
+  },
+  {
+    "id": "v4_pic_0144",
+    "archetype": "xiehouyu_panel",
+    "ans": "自家人不认自家人",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0144.png",
+    "image_sha256": "ee1411ed772b692dc7611c7eec689a1ff696a930dd7ed2d3dc1ef6ae46f21c64",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "大水冲了龙王庙",
+      "ans": "自家人不认自家人"
+    }
+  },
+  {
+    "id": "v4_pic_0145",
+    "archetype": "number_equation_idiom",
+    "ans": "无独有偶",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0145.png",
+    "image_sha256": "c240073a31e4a45cc522e6e15d2dcf28e996db42167bf28b31d9351c6ac351ae",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "无独有偶",
+      "display": "2   4   6   8",
+      "sub": "没有单数，全是……",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0146",
+    "archetype": "xiehouyu_panel",
+    "ans": "越烧越旺",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0146.png",
+    "image_sha256": "53905c9723ec85fddb781930cbf0bd5cbeda83bfe4cd1528d31e7f6e175f68af",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "火上浇油",
+      "ans": "越烧越旺"
+    }
+  },
+  {
+    "id": "v4_pic_0147",
+    "archetype": "xiehouyu_panel",
+    "ans": "净是书",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0147.png",
+    "image_sha256": "dd70daa80199738c32a412ca0981e2dc6a46fd8f4c6e462ab90c351a1998bd39",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "孔夫子搬家",
+      "ans": "净是书"
+    }
+  },
+  {
+    "id": "v4_pic_0148",
+    "archetype": "xiehouyu_panel",
+    "ans": "溃于蚁穴",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0148.png",
+    "image_sha256": "3ae1885c7965c394bb66cba73e14da451dbae91e301db39e10b2e2f5d17b51ff",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "千里之堤",
+      "ans": "溃于蚁穴"
+    }
+  },
+  {
+    "id": "v4_pic_0149",
+    "archetype": "xiehouyu_panel",
+    "ans": "不劳而获",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0149.png",
+    "image_sha256": "73a76c1989a3c9fe838c88cac89865366da3463be681a7faeef1059a8c5215b6",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "守株待兔",
+      "ans": "不劳而获"
+    }
+  },
+  {
+    "id": "v4_pic_0150",
+    "archetype": "number_equation_idiom",
+    "ans": "入木三分",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0150.png",
+    "image_sha256": "64d8e28ba8604a471f396e58957c34091354da2caef4faa43b37492a05832780",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "入木三分",
+      "display": "笔→木×3分",
+      "sub": "书法笔力透木板"
+    }
+  },
+  {
+    "id": "v4_pic_0151",
+    "archetype": "layout_typo_idiom",
+    "ans": "前后矛盾",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0151.png",
+    "image_sha256": "68ef491b39c8e7b5cb3301f6e19a85650dc977b5f450bedbd4bac14d83dbe4e4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "前后矛盾",
+      "mode": "front_back",
+      "text_top": "矛",
+      "text_bot": "盾"
+    }
+  },
+  {
+    "id": "v4_pic_0152",
+    "archetype": "xiehouyu_panel",
+    "ans": "后来居上",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0152.png",
+    "image_sha256": "a2f74d021e98ee27b3052e205cb796640f943ae6aad090ef14598a47baa433cf",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "砌墙的砖",
+      "ans": "后来居上"
+    }
+  },
+  {
+    "id": "v4_pic_0153",
+    "archetype": "layout_typo_idiom",
+    "ans": "女娲补天",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0153.png",
+    "image_sha256": "d2115e42a5c83d7c83a6af920b4153a1da6bed877b95210523f6dd55eaecbbd7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "女娲补天",
+      "text_top": "五色石·苍穹",
+      "text_bot": "炼石修补破裂天",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0154",
+    "archetype": "xiehouyu_panel",
+    "ans": "走着瞧",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0154.png",
+    "image_sha256": "397e85768bebfbed443f223a94594c3e6dbfde09c8b95b6aa0e10cad295da158",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "骑驴看唱本",
+      "ans": "走着瞧"
+    }
+  },
+  {
+    "id": "v4_pic_0155",
+    "archetype": "layout_typo_idiom",
+    "ans": "毛遂自荐",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0155.png",
+    "image_sha256": "356478768534eaa0a86368b9b76a1c455701265b01126b7c8699da33b3d32cc7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "毛遂自荐",
+      "text_top": "口袋·锥尖",
+      "text_bot": "平原君府自请行",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0156",
+    "archetype": "xiehouyu_panel",
+    "ans": "两岔了",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0156.png",
+    "image_sha256": "f4c63ab6af17040f8c6fe266e2859a94c6e98e5f10128a67ce20d80abaf8fe20",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "裤裆里放屁",
+      "ans": "两岔了"
+    }
+  },
+  {
+    "id": "v4_pic_0157",
+    "archetype": "number_equation_idiom",
+    "ans": "千里挑一",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0157.png",
+    "image_sha256": "4f59e4eabc91e38964a993b3939d11ff93716aa2cebc022933d4ee25dba04a64",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "千里挑一",
+      "display": "1000 → 1",
+      "sub": "极难选出",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0158",
+    "archetype": "number_equation_idiom",
+    "ans": "十拿九稳",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0158.png",
+    "image_sha256": "cc94850d45603d94a9186751ca90bd26c0c23ba31e8a443e83b1a5f2abda5ab6",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "十拿九稳",
+      "display": "9 / 10  ≈  90%",
+      "sub": "非常有把握",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0159",
+    "archetype": "city_compass_puzzle",
+    "ans": "银川",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0159.png",
+    "image_sha256": "dd56a0fdcf3e3bb97f14c0e3ed2008c833f6da5c4d715e8c118690508d58fdff",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "银川",
+      "dir": "西北",
+      "clue": "塞上江南 · 贺兰山"
+    }
+  },
+  {
+    "id": "v4_pic_0160",
+    "archetype": "number_equation_idiom",
+    "ans": "五花八门",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0160.png",
+    "image_sha256": "409e465b978fc92edfbc887031f0052aa849b06d483128834add45993a9bc347",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "五花八门",
+      "display": "✿×5   +   门×8",
+      "sub": "种类繁多",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0161",
+    "archetype": "layout_typo_idiom",
+    "ans": "表里如一",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0161.png",
+    "image_sha256": "7bdff0788ef93db539dbc53d181b817e407089980afd327adeccc8adc20ebf3f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "表里如一",
+      "mode": "same_pair",
+      "text_top": "表",
+      "text_bot": "里"
+    }
+  },
+  {
+    "id": "v4_pic_0162",
+    "archetype": "number_equation_idiom",
+    "ans": "东张西望",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0162.png",
+    "image_sha256": "d914a4ea8e30dd709a695b6ab1d5096fcb821fc90059113d202b04725a2391a7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "东张西望",
+      "display": "👀→E+W",
+      "sub": "四处看"
+    }
+  },
+  {
+    "id": "v4_pic_0163",
+    "archetype": "number_equation_idiom",
+    "ans": "横七竖八",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0163.png",
+    "image_sha256": "ff2fa8b5019a315ae6be7d73786abbd759c92597e13b6678090694985ff9e78c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "横七竖八",
+      "display": "—7 ∣8",
+      "sub": "杂乱无章的样子"
+    }
+  },
+  {
+    "id": "v4_pic_0164",
+    "archetype": "number_equation_idiom",
+    "ans": "一分为二",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0164.png",
+    "image_sha256": "6f9540d09d23dec3882b8a55ab6b22890453a6ebfd4c707e00b10d2d8ca00cb8",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一分为二",
+      "display": "1 ÷ 2 = 1/2",
+      "sub": "数字被分成两半",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0165",
+    "archetype": "xiehouyu_panel",
+    "ans": "后人乘凉",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0165.png",
+    "image_sha256": "2da008233ef91b3bf063a50d1dbd2b7c7f8558a1ee612da553c9ee0e987d69c2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "前人栽树",
+      "ans": "后人乘凉"
+    }
+  },
+  {
+    "id": "v4_pic_0166",
+    "archetype": "layout_typo_idiom",
+    "ans": "胸有成竹",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0166.png",
+    "image_sha256": "9de1409244d76bffee39f3d39e08740fd0796ae4a890833f573a7fb0645c9503",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "胸有成竹",
+      "mode": "label_card",
+      "text_top": "胸口  ←  完整竹子",
+      "text_bot": "事前有谱"
+    }
+  },
+  {
+    "id": "v4_pic_0167",
+    "archetype": "city_compass_puzzle",
+    "ans": "拉萨",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0167.png",
+    "image_sha256": "d7e941255ffb1f23f4662d166a0d4bb4b87b0f1a5e4cd64adcf2f32f439bdb17",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "拉萨",
+      "dir": "西",
+      "clue": "日光城 · 布达拉宫"
+    }
+  },
+  {
+    "id": "v4_pic_0168",
+    "archetype": "xiehouyu_panel",
+    "ans": "焉得虎子",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0168.png",
+    "image_sha256": "9486b078d6fe5b18db385b54713fe73ac0a3ccf08d023049ee2509020d04ddbc",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "不入虎穴",
+      "ans": "焉得虎子"
+    }
+  },
+  {
+    "id": "v4_pic_0169",
+    "archetype": "number_equation_idiom",
+    "ans": "水到渠成",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0169.png",
+    "image_sha256": "c0870eac51632411d8efa606de966c2db6762bc88f1f8ef7f53c5ced5bb8fde0",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "水到渠成",
+      "display": "💧→🟫渠→✓",
+      "sub": "自然成功"
+    }
+  },
+  {
+    "id": "v4_pic_0170",
+    "archetype": "city_compass_puzzle",
+    "ans": "佛山",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0170.png",
+    "image_sha256": "fd30f724bae55b043de62ede1e44f66860bb569844c1e2768ee28ead215e2e3a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "佛山",
+      "dir": "南",
+      "clue": "武术之乡 · 祖庙"
+    }
+  },
+  {
+    "id": "v4_pic_0171",
+    "archetype": "xiehouyu_panel",
+    "ans": "目光短浅",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0171.png",
+    "image_sha256": "f8e6f6789569bcc5688037a71e961e693d1a8c2c4e5290c50c39fcfd527cbd82",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "井底之蛙",
+      "ans": "目光短浅"
+    }
+  },
+  {
+    "id": "v4_pic_0172",
+    "archetype": "xiehouyu_panel",
+    "ans": "答非所问",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0172.png",
+    "image_sha256": "d9e55073853fd11cd5155c48bd90c7c5b8375943d111b1ec1ead9bc384b3e07a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "驴唇不对马嘴",
+      "ans": "答非所问"
+    }
+  },
+  {
+    "id": "v4_pic_0173",
+    "archetype": "layout_typo_idiom",
+    "ans": "喜出望外",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0173.png",
+    "image_sha256": "f4693083392b9d96c6db442673296bb9eaf080f9596de5639c7c7c34f602e105",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "喜出望外",
+      "mode": "nested_box",
+      "text_top": "喜",
+      "text_bot": "望"
+    }
+  },
+  {
+    "id": "v4_pic_0174",
+    "archetype": "number_equation_idiom",
+    "ans": "二话不说",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0174.png",
+    "image_sha256": "6250117bee31d93fe3dfc211dd56d2c10059fe81c838a35a38dad03f4195eb49",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "二话不说",
+      "display": "第 2 句  ✕  沉默",
+      "sub": "毫不犹豫",
+      "color": "ink"
+    }
+  },
+  {
+    "id": "v4_pic_0175",
+    "archetype": "city_compass_puzzle",
+    "ans": "福州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0175.png",
+    "image_sha256": "80980e6781bd682ca9569789ebfec895d051d6f9bce1448d7abc6cbd8d761c7d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "福州",
+      "dir": "南",
+      "clue": "榕城 · 三坊七巷"
+    }
+  },
+  {
+    "id": "v4_pic_0176",
+    "archetype": "number_equation_idiom",
+    "ans": "颠三倒四",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0176.png",
+    "image_sha256": "7349e679a61986ca60aaa4448884958600235b7320fd030a01f57b24073708bf",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "颠三倒四",
+      "display": "3↕4↕",
+      "sub": "次序混乱颠倒"
+    }
+  },
+  {
+    "id": "v4_pic_0177",
+    "archetype": "city_compass_puzzle",
+    "ans": "郑州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0177.png",
+    "image_sha256": "7ab5b324033b3e5655df9d1b1ad18556bfd8781db65cbf303b154cec3c03c159",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "郑州",
+      "dir": "中",
+      "clue": "绿城 · 商都"
+    }
+  },
+  {
+    "id": "v4_pic_0178",
+    "archetype": "layout_typo_idiom",
+    "ans": "黑白分明",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0178.png",
+    "image_sha256": "ab5c0293b6be555eb87a0dd1612545c2c95cb87061df8fe46ab824e69227117e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "黑白分明",
+      "mode": "split_bw",
+      "text_top": "黑",
+      "text_bot": "白"
+    }
+  },
+  {
+    "id": "v4_pic_0179",
+    "archetype": "xiehouyu_panel",
+    "ans": "外强中干",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0179.png",
+    "image_sha256": "b0f7e3b9a7f2a81399bf089644cc23d1a650647352bcc95bc32eb507646a6e53",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "纸老虎",
+      "ans": "外强中干"
+    }
+  },
+  {
+    "id": "v4_pic_0180",
+    "archetype": "city_compass_puzzle",
+    "ans": "徐州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0180.png",
+    "image_sha256": "be90d63ed684336aeef84046021efbf7678828c6056756bb6611807ea4272bf9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "徐州",
+      "dir": "东",
+      "clue": "云龙湖 · 彭城"
+    }
+  },
+  {
+    "id": "v4_pic_0181",
+    "archetype": "city_compass_puzzle",
+    "ans": "开封",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0181.png",
+    "image_sha256": "1d0857aadb3351a00fde8cbf5a771e85d24e9aac9678a1bb8422230f573cb0ba",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "开封",
+      "dir": "中",
+      "clue": "清明上河园 · 古汴梁"
+    }
+  },
+  {
+    "id": "v4_pic_0182",
+    "archetype": "city_compass_puzzle",
+    "ans": "西宁",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0182.png",
+    "image_sha256": "b2cde3abfc4007da96914bfea8c22f160c6f46b9297e511b71d9e08753bb58b3",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "西宁",
+      "dir": "西北",
+      "clue": "夏都 · 青海湖门户"
+    }
+  },
+  {
+    "id": "v4_pic_0183",
+    "archetype": "number_equation_idiom",
+    "ans": "说一不二",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0183.png",
+    "image_sha256": "6ac568f8b79a4212b2a31babd4cb18048ba978181a2557f4d694483a64395dd4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "说一不二",
+      "display": "1=1 不≠2",
+      "sub": "说了就不更改"
+    }
+  },
+  {
+    "id": "v4_pic_0184",
+    "archetype": "number_equation_idiom",
+    "ans": "两全其美",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0184.png",
+    "image_sha256": "7a339ba1c66c34ecd0240336598423b4f414d286bfe983c0c4d09df44f607ad2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "两全其美",
+      "display": "A ✓   B ✓",
+      "sub": "双方都圆满",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0185",
+    "archetype": "xiehouyu_panel",
+    "ans": "蹦跶不了几天",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0185.png",
+    "image_sha256": "ee8a53ee6561d8e0f70f24b4a64d9474736bc03e29e1cfaeebdcd890b837403d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "秋后的蚂蚱",
+      "ans": "蹦跶不了几天"
+    }
+  },
+  {
+    "id": "v4_pic_0186",
+    "archetype": "layout_typo_idiom",
+    "ans": "三人成虎",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0186.png",
+    "image_sha256": "a82686b2e75b8f74710133fd4c9e674290f64793ce431533ed19e916df9ab83f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "三人成虎",
+      "text_top": "闹市·猛虎",
+      "text_bot": "街说有虎信成真",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0187",
+    "archetype": "xiehouyu_panel",
+    "ans": "当涌泉相报",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0187.png",
+    "image_sha256": "0b08c10f5ed99bec2ba68446db09ffd93d0fc8235a0f8f2e3a37f61148f843ce",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "滴水之恩",
+      "ans": "当涌泉相报"
+    }
+  },
+  {
+    "id": "v4_pic_0188",
+    "archetype": "xiehouyu_panel",
+    "ans": "自卖自夸",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0188.png",
+    "image_sha256": "f9349f395e192450f5cf9d48cb6317d0c77aece312af989d810d7c85e88e2bb4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "王婆卖瓜",
+      "ans": "自卖自夸"
+    }
+  },
+  {
+    "id": "v4_pic_0189",
+    "archetype": "xiehouyu_panel",
+    "ans": "有借无还",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0189.png",
+    "image_sha256": "3bd605e21465a04704b740eb6eb5f7e34068629b805d84fe981b525d6cc60d80",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "刘备借荆州",
+      "ans": "有借无还"
+    }
+  },
+  {
+    "id": "v4_pic_0190",
+    "archetype": "number_equation_idiom",
+    "ans": "五光十色",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0190.png",
+    "image_sha256": "0d3776396d0b7d1b29632be3a4377aad7f0d24440d53b73241b193fa376d67e1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "五光十色",
+      "display": "5 光  +  10 色",
+      "sub": "色彩绚丽",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0191",
+    "archetype": "layout_typo_idiom",
+    "ans": "水火不容",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0191.png",
+    "image_sha256": "1dbfe4b99c0a1b441cbcf652687e46a8b8f2f43b6a245eff7e0b5fdc6891c239",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "水火不容",
+      "mode": "opp_arrows",
+      "text_top": "水 ✕",
+      "text_bot": "✕ 火"
+    }
+  },
+  {
+    "id": "v4_pic_0192",
+    "archetype": "xiehouyu_panel",
+    "ans": "自不量力",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0192.png",
+    "image_sha256": "59639f2efec58803cf3b20b67da13b909e447aa179461b56e5aea668438ad713",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "关公面前耍大刀",
+      "ans": "自不量力"
+    }
+  },
+  {
+    "id": "v4_pic_0193",
+    "archetype": "xiehouyu_panel",
+    "ans": "装蒜",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0193.png",
+    "image_sha256": "4fb877a514913d7958d613a1a982258deefa83fc4b09cb6a96ce6d5eb5d0d09d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "水仙不开花",
+      "ans": "装蒜"
+    }
+  },
+  {
+    "id": "v4_pic_0194",
+    "archetype": "xiehouyu_panel",
+    "ans": "有始无终",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0194.png",
+    "image_sha256": "08e4c76969019a89da2617f4bce0a278e3733477d8d1ffa8c33f3c81d366880f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "虎头蛇尾",
+      "ans": "有始无终"
+    }
+  },
+  {
+    "id": "v4_pic_0195",
+    "archetype": "number_equation_idiom",
+    "ans": "百里挑一",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0195.png",
+    "image_sha256": "962d15c3f5f59fc59171e316d9a50b979b96e967362125060811d4c981ef9338",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "百里挑一",
+      "display": "100 → 1",
+      "sub": "精选比例",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0196",
+    "archetype": "layout_typo_idiom",
+    "ans": "高山流水",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0196.png",
+    "image_sha256": "bd6ed19ba7663efe08c65f174f662b3f49043128e93ecc8563e10460df231c86",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "高山流水",
+      "text_top": "琴弦·伯牙",
+      "text_bot": "子期听音遇知音",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0197",
+    "archetype": "number_equation_idiom",
+    "ans": "九死一生",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0197.png",
+    "image_sha256": "126a4c6d60b2f8280ee74a145eca02d9518e920234200ed63e3969e4a740378b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "九死一生",
+      "display": "9 死   :   1 生",
+      "sub": "极其危险",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0198",
+    "archetype": "layout_typo_idiom",
+    "ans": "上行下效",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0198.png",
+    "image_sha256": "681c943604b0569400ef7f08f023df36b88f67c0c11b4ddc64741ecbcf924de7",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "上行下效",
+      "mode": "up_down",
+      "text_top": "上 →",
+      "text_bot": "下 →"
+    }
+  },
+  {
+    "id": "v4_pic_0199",
+    "archetype": "layout_typo_idiom",
+    "ans": "伯牙绝弦",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0199.png",
+    "image_sha256": "3aabeca47a66b197d0f8b1f84bdd8b3b21aab7ffc368b4a252beae8fdbdf594c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "伯牙绝弦",
+      "text_top": "断弦·摔琴",
+      "text_bot": "知音已逝不复弹",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0200",
+    "archetype": "layout_typo_idiom",
+    "ans": "围魏救赵",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0200.png",
+    "image_sha256": "12e0dc03ab2067e172f621baa61f3995d60e8d4e14b1a31b8c4ab5cf8d7a03a1",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "围魏救赵",
+      "text_top": "邯郸·大梁",
+      "text_bot": "孙膑攻魏解赵围",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0201",
+    "archetype": "layout_typo_idiom",
+    "ans": "大惊小怪",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0201.png",
+    "image_sha256": "0c07677952490199e47664af8bee4584ff09e406dc0deca59011ec4f8bf23a51",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "大惊小怪",
+      "mode": "big_small",
+      "text_top": "惊",
+      "text_bot": "怪"
+    }
+  },
+  {
+    "id": "v4_pic_0202",
+    "archetype": "city_compass_puzzle",
+    "ans": "南宁",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0202.png",
+    "image_sha256": "fd0c1a865fce6741d8e4ab6e638847b6dc05675109d1fe1d6e3c03644648a051",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "南宁",
+      "dir": "南",
+      "clue": "绿城 · 邕城"
+    }
+  },
+  {
+    "id": "v4_pic_0203",
+    "archetype": "layout_typo_idiom",
+    "ans": "庖丁解牛",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0203.png",
+    "image_sha256": "63a051f8c6840acaa908c96fa8fbb348951a9cc7332ef1d4636fbfa7a10ea9ae",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "庖丁解牛",
+      "text_top": "刀刃·全牛",
+      "text_bot": "技法高超顺天理",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0204",
+    "archetype": "city_compass_puzzle",
+    "ans": "成都",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0204.png",
+    "image_sha256": "f075c723c3614caf7c2a44339f8bd93b48c1ea52428fda725113b79e5b602196",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "成都",
+      "dir": "西",
+      "clue": "大熊猫 · 宽窄巷子"
+    }
+  },
+  {
+    "id": "v4_pic_0205",
+    "archetype": "xiehouyu_panel",
+    "ans": "把人看扁了",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0205.png",
+    "image_sha256": "e804c710e36e78822e2a00ab69ae1c2676ecd9658ed641a42cc8eb376da98f2c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "门缝里看人",
+      "ans": "把人看扁了"
+    }
+  },
+  {
+    "id": "v4_pic_0206",
+    "archetype": "layout_typo_idiom",
+    "ans": "水落石出",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0206.png",
+    "image_sha256": "a336dd9e2e72222a6f514c5b2cc4080f8e90dfe4e9b846569218b2dfb097e4bb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "水落石出",
+      "mode": "fall_out",
+      "text_top": "水 ↓",
+      "text_bot": "石 →"
+    }
+  },
+  {
+    "id": "v4_pic_0207",
+    "archetype": "city_compass_puzzle",
+    "ans": "宁波",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0207.png",
+    "image_sha256": "c4c83633fd0c49da89391060d21a4417a04f1b6d81942b0aa525d3c0d76509ba",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "宁波",
+      "dir": "东",
+      "clue": "天一阁 · 东海港口"
+    }
+  },
+  {
+    "id": "v4_pic_0208",
+    "archetype": "xiehouyu_panel",
+    "ans": "芒刺在背",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0208.png",
+    "image_sha256": "93074fcb67786e95032662a07b95d94af87c5d80a0fdb7e3db67486e9fa3e022",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "如坐针毡",
+      "ans": "芒刺在背"
+    }
+  },
+  {
+    "id": "v4_pic_0209",
+    "archetype": "number_equation_idiom",
+    "ans": "不三不四",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0209.png",
+    "image_sha256": "e5f1fc61c354fd5ec19891b7c2cb0631d983ffadceef03c2833dad14a244c4eb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "不三不四",
+      "display": "7 ÷ 2 = ?",
+      "sub": "除不尽的小数是……",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0210",
+    "archetype": "city_compass_puzzle",
+    "ans": "无锡",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0210.png",
+    "image_sha256": "5d8bebe718efb9337fcb7251fd4d96acba6279acd77c5b3ba094d0a0fe02caab",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "无锡",
+      "dir": "东",
+      "clue": "太湖明珠 · 鼋头渚"
+    }
+  },
+  {
+    "id": "v4_pic_0211",
+    "archetype": "number_equation_idiom",
+    "ans": "万紫千红",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0211.png",
+    "image_sha256": "12b89794657964bdc6375199e96307b3d7dac1a9394bc4b747c5b5a7414f7f22",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "万紫千红",
+      "display": "10⁴紫+10³红",
+      "sub": "百花齐放"
+    }
+  },
+  {
+    "id": "v4_pic_0212",
+    "archetype": "xiehouyu_panel",
+    "ans": "一言不发",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0212.png",
+    "image_sha256": "fc4c11dc6bb43010bd2b785846f807629515999e5be76e6518e1eb861dcb2140",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "徐庶进曹营",
+      "ans": "一言不发"
+    }
+  },
+  {
+    "id": "v4_pic_0213",
+    "archetype": "city_compass_puzzle",
+    "ans": "汕头",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0213.png",
+    "image_sha256": "20e100b6b158b830cad18a5d4219cf0af3d904cd1cb19cafede5192d03d7c01c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "汕头",
+      "dir": "南",
+      "clue": "鮀城 · 潮汕美食"
+    }
+  },
+  {
+    "id": "v4_pic_0214",
+    "archetype": "layout_typo_idiom",
+    "ans": "洛阳纸贵",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0214.png",
+    "image_sha256": "7dac1c3c1b1cfd852ea361d7aced8e73ed18f615c35f971e03699e62f6ec499e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "洛阳纸贵",
+      "text_top": "纸卷·左思",
+      "text_bot": "三都赋出争抄写",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0215",
+    "archetype": "xiehouyu_panel",
+    "ans": "白费劲",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0215.png",
+    "image_sha256": "d865e9f7640ab41f5a4a5f0b0dd0870f06549e6e09aebc1a8fdec879c2c627b2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "对牛弹琴",
+      "ans": "白费劲"
+    }
+  },
+  {
+    "id": "v4_pic_0216",
+    "archetype": "number_equation_idiom",
+    "ans": "一字千金",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0216.png",
+    "image_sha256": "c99d4561f6d2a35976ae931e3803b601a8fbf6223a68fafdadcec41abdf5a9eb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一字千金",
+      "display": "1 字 = 1000 金",
+      "sub": "文章极佳",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0217",
+    "archetype": "number_equation_idiom",
+    "ans": "一刻千金",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0217.png",
+    "image_sha256": "55f7aa3da5370f5d1d02752357fc31189286809e639e504a8658b75f2306643b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一刻千金",
+      "display": "15 分钟 = 1000 两黄金",
+      "sub": "时间与价值",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0218",
+    "archetype": "xiehouyu_panel",
+    "ans": "两面光",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0218.png",
+    "image_sha256": "5f480330cc658f476475e378d44225012a751157e1a667b92a98db2701509cbb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "拨浪鼓",
+      "ans": "两面光"
+    }
+  },
+  {
+    "id": "v4_pic_0219",
+    "archetype": "layout_typo_idiom",
+    "ans": "举棋不定",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0219.png",
+    "image_sha256": "0d2e6a202ab462da9c36006e5be884af08bd68105d81fdc1276c3faa92b8f2eb",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "举棋不定",
+      "mode": "label_card",
+      "text_top": "♟  ?  ♟",
+      "text_bot": "犹豫不决"
+    }
+  },
+  {
+    "id": "v4_pic_0220",
+    "archetype": "city_compass_puzzle",
+    "ans": "桂林",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0220.png",
+    "image_sha256": "a7bac7cb5668cf71651ab9a38833e86763c6f336b1620cd2033f67d8f8fdb6b5",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "桂林",
+      "dir": "南",
+      "clue": "漓江 · 山水甲天下"
+    }
+  },
+  {
+    "id": "v4_pic_0221",
+    "archetype": "number_equation_idiom",
+    "ans": "朝令夕改",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0221.png",
+    "image_sha256": "6200b05d389e4f18c049c7f739a8b38a051624d4bffe70abce341478085ef960",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "朝令夕改",
+      "display": "早令→晚改",
+      "sub": "早上命令傍晚改"
+    }
+  },
+  {
+    "id": "v4_pic_0222",
+    "archetype": "layout_typo_idiom",
+    "ans": "左顾右盼",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0222.png",
+    "image_sha256": "5da1d78fb4793ee11897bbcffe2c6d8bda17d6b1c4b553890e121349811fe6d4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "左顾右盼",
+      "mode": "lr_look",
+      "text_top": "顾 ←",
+      "text_bot": "→ 盼"
+    }
+  },
+  {
+    "id": "v4_pic_0223",
+    "archetype": "number_equation_idiom",
+    "ans": "千军万马",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0223.png",
+    "image_sha256": "6294dea32dbb970576838e689be3e2c1d6d528bc9c8b68fc0895dd2b7a2ef56e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "千军万马",
+      "display": "1000 军  +  10000 马",
+      "sub": "声势浩大",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0224",
+    "archetype": "layout_typo_idiom",
+    "ans": "悬梁刺股",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0224.png",
+    "image_sha256": "1d667a5dc37dfff2d844515f22ab562f49a80e860309db4392e3e445681ae385",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "悬梁刺股",
+      "text_top": "房梁·锥刺",
+      "text_bot": "头系锥扎苦读书",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0225",
+    "archetype": "layout_typo_idiom",
+    "ans": "负荆请罪",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0225.png",
+    "image_sha256": "aa25efbdd93fd950b03dd0b5265f338a6e5921754770f9f55e47e1fa180d4ccf",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "负荆请罪",
+      "text_top": "荆条·廉颇",
+      "text_bot": "背刺认错将相和",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0226",
+    "archetype": "xiehouyu_panel",
+    "ans": "视而不见",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0226.png",
+    "image_sha256": "8bb725adc09d9a13a4275623de234d6269dfd16fef9026cb6e71f530a6a84c5a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "骑驴找驴",
+      "ans": "视而不见"
+    }
+  },
+  {
+    "id": "v4_pic_0227",
+    "archetype": "layout_typo_idiom",
+    "ans": "退避三舍",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0227.png",
+    "image_sha256": "852cb72c9cd0cef4e077268d2f9c16e374ea8b6c9f48f67698fb439236db3fdc",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "退避三舍",
+      "text_top": "战车·九十里",
+      "text_bot": "重耳报恩城濮战",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0228",
+    "archetype": "xiehouyu_panel",
+    "ans": "正当其时",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0228.png",
+    "image_sha256": "939b4842fe09a6450012220a80ba9d0cad215c3a63ce767d80a5a606251ab204",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "雪中送炭",
+      "ans": "正当其时"
+    }
+  },
+  {
+    "id": "v4_pic_0229",
+    "archetype": "layout_typo_idiom",
+    "ans": "红男绿女",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0229.png",
+    "image_sha256": "7c5ca46675f0e64ca923c78b5493db6dc1578be8408d40330b8f3a1f0b965c93",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "红男绿女",
+      "mode": "split_color_rg",
+      "text_top": "男",
+      "text_bot": "女"
+    }
+  },
+  {
+    "id": "v4_pic_0230",
+    "archetype": "number_equation_idiom",
+    "ans": "六神无主",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0230.png",
+    "image_sha256": "f16a7da14e0e82662eb1f984f5d6889214a69d05aa843fcfe604c63fad01d872",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "六神无主",
+      "display": "6神 = ∅主人",
+      "sub": "丢了魂魄"
+    }
+  },
+  {
+    "id": "v4_pic_0231",
+    "archetype": "number_equation_idiom",
+    "ans": "三五成群",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0231.png",
+    "image_sha256": "ab4fb521920e4ad8822d352c141434cdf6b10effb07a436715c2d4be14cf7400",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "三五成群",
+      "display": "3 5   3 5   3 5",
+      "sub": "结伴聚集",
+      "color": "blue"
+    }
+  },
+  {
+    "id": "v4_pic_0232",
+    "archetype": "xiehouyu_panel",
+    "ans": "自取灭亡",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0232.png",
+    "image_sha256": "df412e992c9fb75c5323ea2fbfc052c89a554274484b0129983607619f53458e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "飞蛾扑火",
+      "ans": "自取灭亡"
+    }
+  },
+  {
+    "id": "v4_pic_0233",
+    "archetype": "xiehouyu_panel",
+    "ans": "说亮话",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0233.png",
+    "image_sha256": "d26277a329fef6462457f305db2ff3e1c08139312cdf55881763918362f67cba",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "打开天窗",
+      "ans": "说亮话"
+    }
+  },
+  {
+    "id": "v4_pic_0234",
+    "archetype": "xiehouyu_panel",
+    "ans": "手到擒来",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0234.png",
+    "image_sha256": "6e7049fb64f761a021fb94238b8ec9fae6edbec7fd7f9e5fa77726de7dda90b4",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "瓮中捉鳖",
+      "ans": "手到擒来"
+    }
+  },
+  {
+    "id": "v4_pic_0235",
+    "archetype": "xiehouyu_panel",
+    "ans": "愿者上钩",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0235.png",
+    "image_sha256": "4922ba3755a8c6353e223ff34aa95057142f77522649691c38afd90384886a10",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "姜太公钓鱼",
+      "ans": "愿者上钩"
+    }
+  },
+  {
+    "id": "v4_pic_0236",
+    "archetype": "city_compass_puzzle",
+    "ans": "泉州",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0236.png",
+    "image_sha256": "5d1e0781f8ac2ca2a61241476da25b9ada460d18526e9f89d143e0c74e606cc2",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "泉州",
+      "dir": "南",
+      "clue": "海丝起点 · 东西塔"
+    }
+  },
+  {
+    "id": "v4_pic_0237",
+    "archetype": "xiehouyu_panel",
+    "ans": "不自量力",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0237.png",
+    "image_sha256": "f65583316afb3eb96678e8fe91672b0debaa091df4dc932c01e7b8cb198321b3",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "鸡蛋碰石头",
+      "ans": "不自量力"
+    }
+  },
+  {
+    "id": "v4_pic_0238",
+    "archetype": "number_equation_idiom",
+    "ans": "一诺千金",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0238.png",
+    "image_sha256": "b65707026b855dbc77673c421c208e7ca5f2852d841ea6a787209984e97eda8d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一诺千金",
+      "display": "1 句承诺 = 1000 两金",
+      "sub": "诚信等式",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0239",
+    "archetype": "number_equation_idiom",
+    "ans": "百发百中",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0239.png",
+    "image_sha256": "f66f42298cf41361493cb2841ca57e92d9ac30c0ca828c9adfc3d11e9a7dc091",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "百发百中",
+      "display": "100 / 100  ◎",
+      "sub": "射箭命中率",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0240",
+    "archetype": "xiehouyu_panel",
+    "ans": "有苦说不出",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0240.png",
+    "image_sha256": "a6f5c16352725318c1ea8bbd7bb845a562b1f4badfc639a23484da759004b5b5",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "哑巴吃黄连",
+      "ans": "有苦说不出"
+    }
+  },
+  {
+    "id": "v4_pic_0241",
+    "archetype": "layout_typo_idiom",
+    "ans": "异口同声",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0241.png",
+    "image_sha256": "bf4541ea588ff7dd0d1ae15a198f09ce7979888a9b101c2e47d9472594f4332d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "异口同声",
+      "mode": "label_card",
+      "text_top": "口 口 口 → 同声",
+      "text_bot": "意见一致"
+    }
+  },
+  {
+    "id": "v4_pic_0242",
+    "archetype": "number_equation_idiom",
+    "ans": "唇亡齿寒",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0242.png",
+    "image_sha256": "7fc6be47738175a761dcc21b5a03ff6afd763d36d475b1c545e7200d67156688",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "唇亡齿寒",
+      "display": "👄没了→🦷❄️",
+      "sub": "相依共存"
+    }
+  },
+  {
+    "id": "v4_pic_0243",
+    "archetype": "number_equation_idiom",
+    "ans": "半斤八两",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0243.png",
+    "image_sha256": "c3e5aae2daa8349470e5e85881690c4eba4f4c8db0816ecda286b50ea4c86781",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "半斤八两",
+      "display": "0.5 斤 = 8 两",
+      "sub": "旧制重量换算",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0244",
+    "archetype": "city_compass_puzzle",
+    "ans": "南京",
+    "prompt": "[PICTURE]\n看图猜一个中国城市名（2个汉字）。只输出城市名，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0244.png",
+    "image_sha256": "97cfb04f73e452a2ce84c2ea01c8a0cb9f4591efc58dd1ecefa226c36372c85b",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "city_compass_puzzle",
+      "ans": "南京",
+      "dir": "南",
+      "clue": "六朝古都 · 中山陵"
+    }
+  },
+  {
+    "id": "v4_pic_0245",
+    "archetype": "layout_typo_idiom",
+    "ans": "闻鸡起舞",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0245.png",
+    "image_sha256": "b28e8c70222c5617b0bdc1449e69065893d793c2203e92a817bec0a6a337ef0d",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "闻鸡起舞",
+      "text_top": "雄鸡·长剑",
+      "text_bot": "祖逖半夜练武功",
+      "mode": "label_card"
+    }
+  },
+  {
+    "id": "v4_pic_0246",
+    "archetype": "number_equation_idiom",
+    "ans": "一举两得",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0246.png",
+    "image_sha256": "d50e6874535b097c2c61810cb5d998a7a9d756261016117ea13a9c1d46ff0a9c",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一举两得",
+      "display": "1 → 2",
+      "sub": "做一次，获得两份",
+      "color": "green"
+    }
+  },
+  {
+    "id": "v4_pic_0247",
+    "archetype": "xiehouyu_panel",
+    "ans": "假慈悲",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0247.png",
+    "image_sha256": "85102580cd2f5dfab249beeaea7324327911fd140b87ae11640e031c9d33b44f",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "猫哭耗子",
+      "ans": "假慈悲"
+    }
+  },
+  {
+    "id": "v4_pic_0248",
+    "archetype": "layout_typo_idiom",
+    "ans": "大同小异",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0248.png",
+    "image_sha256": "3e0a134867d53edd2fd5602fe91e64572326b065f253ebef447ad7763e36edb5",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "大同小异",
+      "mode": "big_small",
+      "text_top": "同",
+      "text_bot": "异"
+    }
+  },
+  {
+    "id": "v4_pic_0249",
+    "archetype": "number_equation_idiom",
+    "ans": "开门见山",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0249.png",
+    "image_sha256": "2e74f7192aa27dd5a6eca98446e9f8d1fa2e37b32ab393813694c0d212b5127a",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "开门见山",
+      "display": "🚪开→⛰现",
+      "sub": "一眼看到"
+    }
+  },
+  {
+    "id": "v4_pic_0250",
+    "archetype": "xiehouyu_panel",
+    "ans": "以偏概全",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0250.png",
+    "image_sha256": "9463b316370026bf50ce773ee211e83b46e5ef075c0922a024808999a4baeb79",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "盲人摸象",
+      "ans": "以偏概全"
+    }
+  },
+  {
+    "id": "v4_pic_0251",
+    "archetype": "xiehouyu_panel",
+    "ans": "没水吃",
+    "prompt": "[PICTURE]\n看图猜一个歇后语的后半句。只输出后半句，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0251.png",
+    "image_sha256": "42751acfd6882fb4dbd8c904aad0d06ee53bf577a31675763596d57c277333e9",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "xiehouyu_panel",
+      "front": "三个和尚",
+      "ans": "没水吃"
+    }
+  },
+  {
+    "id": "v4_pic_0252",
+    "archetype": "number_equation_idiom",
+    "ans": "一毛不拔",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0252.png",
+    "image_sha256": "af471b80924d9d6c823fc1b6a9e16c93dbd44ee55296fbf1be97fffb0d2c4420",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一毛不拔",
+      "display": "0.1 元  ✕  绝不给",
+      "sub": "极度吝啬",
+      "color": "amber"
+    }
+  },
+  {
+    "id": "v4_pic_0253",
+    "archetype": "number_equation_idiom",
+    "ans": "半途而废",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0253.png",
+    "image_sha256": "2118f3b58c0b10b74ba9246c8b0ecac0c09fcabc3f6a806e00b7b369476eb037",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "半途而废",
+      "display": "50%  ✕  停止",
+      "sub": "未完成即放弃",
+      "color": "red"
+    }
+  },
+  {
+    "id": "v4_pic_0254",
+    "archetype": "number_equation_idiom",
+    "ans": "一言九鼎",
+    "prompt": "[PICTURE]\n看图猜一个四字成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0254.png",
+    "image_sha256": "5b4eb6f9d69ebf8d2730837aba7984e20bb50955dbd0bd12a82096e3c1a5dd2e",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "一言九鼎",
+      "display": "1 言 = 9 鼎",
+      "sub": "分量极重",
+      "color": "purple"
+    }
+  },
+  {
+    "id": "v4_pic_0255",
+    "archetype": "layout_typo_idiom",
+    "ans": "颠倒黑白",
+    "prompt": "[PICTURE]\n根据图中文字排版、大小或视觉线索猜一个四字中文成语。只输出成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0255.png",
+    "image_sha256": "fb3d6a5f7be65b97a5b7a2f2c4259c9508380247116951e4a3850f611afa3963",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "layout_typo_idiom",
+      "ans": "颠倒黑白",
+      "mode": "invert_bw",
+      "text_top": "黑",
+      "text_bot": "白"
+    }
+  },
+  {
+    "id": "v4_pic_0256",
+    "archetype": "number_equation_idiom",
+    "ans": "屈指可数",
+    "prompt": "[PICTURE]\n根据图片里的符号、数字或文字猜一个四字中文成语。只输出一个成语，不要解释。",
+    "image_rel": "images/v4/picture/v4_pic_0256.png",
+    "image_sha256": "2378cb88eba5c8f2e7d157840cd9a8f6e4764b049df9b8d6618431b1546db758",
+    "seed": 20261223,
+    "raw_spec": {
+      "archetype": "number_equation_idiom",
+      "ans": "屈指可数",
+      "display": "1  2  3  (手指够数)",
+      "sub": "数量很少",
+      "color": "blue"
+    }
+  }
+]

@@ -1,0 +1,270 @@
+{
+  "connections": 6,
+  "events": {
+    "request_ok": 530,
+    "visible_outputs": 451,
+    "explicit_tags": 0,
+    "submissions_with_decision": 168,
+    "connected": 6,
+    "snapshot": 998,
+    "sent": 374,
+    "context": 374,
+    "model_begin": 530,
+    "model_end": 530,
+    "candidate": 308,
+    "arc_budget": 12,
+    "arc_rules": 12,
+    "verification": 220,
+    "buzz_rule": 96,
+    "protocol_notice": 48,
+    "purged": 231,
+    "help_rule": 124,
+    "decision": 168,
+    "picture_check": 34,
+    "excluded": 14,
+    "poem_recall": 9,
+    "check": 88,
+    "math_branch": 48,
+    "math_selection": 12,
+    "superseded": 135,
+    "closed": 6,
+    "sealed": 6,
+    "question_views": 96,
+    "pick_rule": 6,
+    "cast_refresh": 9
+  },
+  "by_kind": {
+    "arc": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 12,
+      "candidate": 24,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "picture": {
+      "sent_received": 12,
+      "context": 35,
+      "model_end": 46,
+      "candidate": 28,
+      "verification": 14,
+      "sent_buzz": 12,
+      "sent_answer": 9,
+      "sent_help": 2,
+      "superseded": 2
+    },
+    "poem": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 54,
+      "candidate": 18,
+      "verification": 15,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "riddle": {
+      "sent_received": 12,
+      "context": 32,
+      "model_end": 14,
+      "candidate": 14,
+      "sent_buzz": 12,
+      "sent_answer": 8
+    },
+    "math": {
+      "sent_received": 12,
+      "context": 34,
+      "model_end": 64,
+      "candidate": 28,
+      "check": 36,
+      "verification": 16,
+      "sent_buzz": 12,
+      "sent_help": 3,
+      "superseded": 4,
+      "sent_answer": 7
+    },
+    "code": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 129,
+      "candidate": 25,
+      "check": 52,
+      "verification": 13,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "cast": {
+      "sent_received": 12,
+      "context": 39,
+      "model_end": 63,
+      "candidate": 39,
+      "verification": 18,
+      "sent_buzz": 12,
+      "sent_pick": 6,
+      "superseded": 9,
+      "sent_help": 3,
+      "sent_answer": 6
+    },
+    "object": {
+      "sent_received": 12,
+      "context": 144,
+      "model_end": 148,
+      "candidate": 132,
+      "verification": 132,
+      "sent_buzz": 12,
+      "superseded": 120,
+      "sent_ask": 108,
+      "sent_answer": 12
+    }
+  },
+  "same_answer": {
+    "picture": 0,
+    "riddle": 0,
+    "math": 0
+  },
+  "second_chance": {
+    "picture": 3,
+    "riddle": 2,
+    "math": 1
+  },
+  "objects": {
+    "cards": 6,
+    "guesses": 12,
+    "asked": 108,
+    "guessed_cards": 6,
+    "last_turn_guesses": 12,
+    "proxy_correct": 0
+  },
+  "match_summary": {
+    "tag": "sprint_mb4",
+    "parent_dev_score": 101.42857142857143,
+    "weights": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+    "cards": 48,
+    "illegal": 0,
+    "timeouts": 0,
+    "no_buzz": 0,
+    "paid": 0,
+    "health": true,
+    "cast_submitted": 6,
+    "ports_closed": true,
+    "stale": 48,
+    "other_protocol_errors": 0,
+    "actions": {
+      "attempts": {
+        "received": 96,
+        "buzz": 96,
+        "answer": 60,
+        "help": 8,
+        "pick": 6,
+        "ask": 108
+      },
+      "stale": {
+        "buzz": 48
+      }
+    },
+    "timings": {
+      "accepted_margin": {
+        "n": 168,
+        "minimum": 9807.004,
+        "median": 9926.418,
+        "p95": 19913.263,
+        "maximum": 29999.057
+      },
+      "ack_skew": {
+        "n": 48,
+        "minimum": 0.02,
+        "median": 0.12,
+        "p95": 0.47,
+        "maximum": 0.64
+      },
+      "arc_accepted_margin": {
+        "n": 6,
+        "minimum": 9998.393,
+        "median": 9998.861,
+        "p95": 9999.181,
+        "maximum": 9999.181
+      },
+      "buzz_open_to_winner": {
+        "n": 48,
+        "minimum": 1.592,
+        "median": 2.255,
+        "p95": 803.63,
+        "maximum": 804.219
+      },
+      "cast_accepted_margin": {
+        "n": 6,
+        "minimum": 9807.004,
+        "median": 9813.769,
+        "p95": 19621.787,
+        "maximum": 19621.787
+      },
+      "code_accepted_margin": {
+        "n": 6,
+        "minimum": 28869.357,
+        "median": 29998.771,
+        "p95": 29999.057,
+        "maximum": 29999.057
+      },
+      "last_view_to_action": {
+        "n": 168,
+        "minimum": 0.815,
+        "median": 74.694,
+        "p95": 167.044,
+        "maximum": 1130.639
+      },
+      "math_accepted_margin": {
+        "n": 7,
+        "minimum": 9933.674,
+        "median": 9998.29,
+        "p95": 19932.719,
+        "maximum": 19932.719
+      },
+      "object_accepted_margin": {
+        "n": 120,
+        "minimum": 9840.2,
+        "median": 9921.521,
+        "p95": 9950.24,
+        "maximum": 9957.336
+      },
+      "picture_accepted_margin": {
+        "n": 9,
+        "minimum": 9828.406,
+        "median": 9997.98,
+        "p95": 19680.181,
+        "maximum": 19680.181
+      },
+      "poem_accepted_margin": {
+        "n": 6,
+        "minimum": 9998.33,
+        "median": 9998.654,
+        "p95": 9998.919,
+        "maximum": 9998.919
+      },
+      "preview_to_ack": {
+        "n": 96,
+        "minimum": 0.377,
+        "median": 1.181,
+        "p95": 3.068,
+        "maximum": 3.806
+      },
+      "riddle_accepted_margin": {
+        "n": 8,
+        "minimum": 9943.284,
+        "median": 9998.439,
+        "p95": 9999.093,
+        "maximum": 9999.093
+      },
+      "send_to_ack": {
+        "n": 96,
+        "minimum": 0.209,
+        "median": 0.635,
+        "p95": 1.218,
+        "maximum": 1.428
+      },
+      "units": "ms",
+      "clock": "judge monotonic",
+      "scope": "3 Dev games. Two agents share a loopback backend. No external network."
+    },
+    "logdir": "agent-20261224-211639"
+  }
+}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中一棵树，树下四点水，水边无人在，独自看天黑。打一字（提示：位于山林中，与植物生长相关）\n只输出最简答案。","target":"杰","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处有一人，倚木而立在树旁，风吹叶落人未动，静看溪水向东流。打一字（提示：人与树相伴）\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间小径石上坐，一人在此歇歇脚，头顶松枝遮烈日，脚下清泉细细流。打一字（提示：人在石上）\n只输出最简答案。","target":"砦","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中飞鸟栖枝头，一声啼叫破山幽，木上无叶只剩鸟，展翅欲飞向天游。打一字（提示：鸟在树上）\n只输出最简答案。","target":"枭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中采药老人来，手持竹杖过溪台，一横一竖十字架，问君何物在胸怀。打一字（提示：与“十”相关的植物）\n只输出最简答案。","target":"叶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山巅一石立如碑，石上苔痕映日辉，石下藏着一粒土，风吹雨打不动移。打一字（提示：石与土组合）\n只输出最简答案。","target":"磊","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中溪水清又清，水边青草绿盈盈，草下藏着一颗心，问君何物最分明。打一字（提示：草与心）\n只输出最简答案。","target":"芯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间伐木声声响，一斧劈开半边桩，木去一半留一半，剩下此物在身旁。打一字（提示：木的一半）\n只输出最简答案。","target":"林","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n溪边垂钓老翁闲，一竿一线入水间，水中无鱼只有钩，钓起山月照人还。打一字（提示：钓钩与水）\n只输出最简答案。","target":"勺","meta":{"family":"synthetic"}}

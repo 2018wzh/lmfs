@@ -1,0 +1,1317 @@
+Counter({('arc', True): 56, ('picture', True): 56, ('poem', False): 56, ('riddle', False): 56, ('math', True): 56, ('code', False): 56, ('cast', True): 56})
+[('ecnu-max', {'input': 0.016, 'output': 0.64, 'cacheRead': 0.016, 'cacheWrite': 0}, ['text', 'image']), ('ecnu-plus', {'input': 0.04, 'output': 2.3, 'cacheRead': 0.0198, 'cacheWrite': 0}, ['text', 'image'])]
+ecnu-max bank-01-04 429
+ecnu-plus bank-01-03 429
+ecnu-plus bank-01-04 low stop 4 81 56
+ecnu-plus bank-01-05 low stop 63 385 246
+ecnu-plus bank-01-01 low stop 100 376 362
+ecnu-max bank-01-04 429
+ecnu-plus bank-01-08 low stop 2 3 7
+ecnu-plus bank-01-07 low stop 3 63 41
+ecnu-plus bank-01-11 429
+ecnu-plus bank-01-10 low stop 2 46 44
+ecnu-plus bank-01-09 low stop 2 127 57
+ecnu-max bank-01-03 on stop 4 104 80
+ecnu-plus bank-01-03 low stop 4 152 109
+ecnu-plus bank-01-13 low stop 4 38 34
+ecnu-plus bank-01-11 429
+ecnu-plus bank-01-06 low stop 43 996 437
+ecnu-plus bank-01-12 low stop 443 219 170
+ecnu-plus bank-01-14 low stop 7 89 70
+ecnu-max bank-01-01 on stop 71 349 328
+ecnu-max bank-01-04 429
+ecnu-plus bank-03-04 low stop 4 113 92
+ecnu-plus bank-01-11 429
+ecnu-plus bank-03-01 low stop 114 2244 992
+ecnu-max bank-01-05 on stop 63 487 428
+ecnu-plus bank-03-06 low stop 47 240 137
+ecnu-plus bank-03-03 low stop 4 495 391
+ecnu-plus bank-03-02 low stop 100 593 578
+ecnu-max bank-01-07 on stop 2 111 79
+ecnu-max bank-01-06 on stop 43 341 318
+ecnu-plus bank-03-08 low stop 2 254 84
+ecnu-plus bank-03-07 low stop 5 38 30
+ecnu-max bank-01-08 on stop 2 59 46
+ecnu-plus bank-03-09 low stop 2 189 69
+ecnu-max bank-01-09 on stop 2 66 47
+ecnu-plus bank-03-05 low stop 77 987 455
+ecnu-plus bank-03-10 low stop 2 244 76
+ecnu-plus bank-03-13 low stop 2 101 66
+ecnu-plus bank-03-14 low stop 4 79 56
+ecnu-max bank-01-10 429
+ecnu-plus bank-03-12 low stop 161 215 90
+ecnu-plus bank-03-11 low stop 231 16 72
+ecnu-plus bank-01-11 429
+ecnu-plus bank-01-02 low stop 102 3536 1883
+ecnu-max bank-01-10 429
+ecnu-plus bank-06-05 low stop 31 99 111
+ecnu-max bank-01-02 on stop 73 1876 1520
+ecnu-max bank-01-10 429
+ecnu-plus bank-06-03 low stop 4 250 183
+ecnu-max bank-01-04 on stop 4 91 69
+ecnu-max bank-01-12 on stop 348 755 279
+ecnu-max bank-01-11 on stop 181 950 255
+ecnu-plus bank-06-07 low stop 2 423 94
+ecnu-plus bank-06-06 low stop 93 696 435
+ecnu-max bank-01-13 on stop 4 79 56
+ecnu-plus bank-06-08 low stop 2 17 12
+ecnu-max bank-01-14 on stop 7 368 231
+ecnu-max bank-01-10 429
+ecnu-plus bank-06-01 low stop 100 1106 495
+ecnu-plus bank-06-10 low stop 2 126 95
+ecnu-plus bank-06-09 low stop 1 221 194
+ecnu-max bank-03-01 on stop 79 499 300
+ecnu-plus bank-06-13 low stop 3 68 51
+ecnu-plus bank-06-12 low stop 144 70 55
+ecnu-max bank-03-03 on stop 4 149 120
+ecnu-plus bank-01-11 429
+ecnu-plus bank-06-14 low stop 5 108 73
+ecnu-plus bank-06-11 low stop 83 439 150
+ecnu-max bank-03-02 on stop 71 491 443
+ecnu-max bank-03-04 on stop 4 124 98
+ecnu-plus bank-08-03 low stop 4 169 144
+ecnu-plus bank-08-04 low stop 4 116 95
+ecnu-plus bank-08-05 low stop 41 292 247
+ecnu-max bank-03-07 on stop 5 146 94
+ecnu-max bank-03-05 on stop 77 322 347
+ecnu-max bank-03-08 on stop 2 88 67
+ecnu-max bank-03-06 on stop 47 314 275
+ecnu-plus bank-08-06 low stop 41 270 185
+ecnu-max bank-03-09 on stop 2 140 40
+ecnu-max bank-01-10 429
+ecnu-plus bank-08-07 low stop 8 21 16
+ecnu-max bank-03-10 on stop 2 456 106
+ecnu-max bank-03-12 on stop 158 377 121
+ecnu-max bank-03-13 on stop 2 262 62
+ecnu-max bank-03-14 on stop 4 115 82
+ecnu-plus bank-06-02 low stop 102 5336 2714
+ecnu-max bank-06-01 on stop 100 261 281
+ecnu-max bank-03-11 on stop 322 1450 392
+ecnu-plus bank-08-08 low stop 2 521 162
+ecnu-max bank-06-03 on stop 4 170 128
+ecnu-max bank-06-04 on stop 4 296 203
+ecnu-plus bank-08-10 low stop 4 243 100
+ecnu-plus bank-06-04 low stop 4 2499 1913
+ecnu-plus bank-08-11 low stop 591 160 203
+ecnu-plus bank-08-12 low stop 483 358 246
+ecnu-max bank-06-05 on stop 47 381 354
+ecnu-plus bank-08-14 low stop 3 128 91
+ecnu-plus bank-08-13 low stop 3 73 50
+ecnu-plus bank-01-11 429
+ecnu-plus bank-08-09 low stop 2 2429 935
+ecnu-max bank-06-07 on stop 3 411 280
+ecnu-plus bank-11-03 low stop 4 85 63
+ecnu-max bank-06-08 on stop 4 78 53
+ecnu-max bank-06-06 on stop 89 568 623
+ecnu-plus bank-11-04 low stop 2 138 102
+ecnu-plus bank-08-02 low stop 102 6523 3074
+ecnu-max bank-06-09 on stop 1 438 305
+ecnu-plus bank-11-05 low stop 94 336 267
+ecnu-plus bank-08-01 low stop 100 3650 2985
+ecnu-plus bank-11-06 low stop 61 154 168
+ecnu-max bank-06-11 on stop 83 225 85
+ecnu-plus bank-11-07 low stop 4 288 101
+ecnu-max bank-06-12 on stop 79 349 110
+ecnu-max bank-06-10 on stop 2 1985 424
+ecnu-max bank-01-10 429
+ecnu-plus bank-11-08 low stop 29 774 305
+ecnu-max bank-06-13 on stop 3 134 95
+ecnu-plus bank-11-11 low stop 416 60 182
+ecnu-max bank-06-14 on stop 5 797 248
+ecnu-plus bank-11-09 low stop 3 762 224
+ecnu-plus bank-11-13 low stop 8 259 177
+ecnu-max bank-06-02 on stop 73 3156 2433
+ecnu-plus bank-11-14 low stop 5 254 188
+ecnu-max bank-08-01 on stop 71 1770 962
+ecnu-max bank-08-03 on stop 4 557 341
+ecnu-max bank-08-04 on stop 4 42 39
+ecnu-plus bank-11-10 low stop 2 3579 1018
+ecnu-plus bank-12-01 low stop 100 914 449
+ecnu-plus bank-12-03 low stop 4 92 75
+ecnu-plus bank-12-02 low stop 100 520 328
+ecnu-max bank-08-06 on stop 62 305 291
+ecnu-plus bank-11-12 low stop 796 2287 1064
+ecnu-max bank-08-05 on stop 62 607 590
+ecnu-max bank-08-07 on stop 3 101 75
+ecnu-max bank-08-02 on stop 73 2991 1481
+ecnu-plus bank-12-06 low stop 86 444 275
+ecnu-plus bank-12-07 low stop 7 17 18
+ecnu-plus bank-12-05 low stop 39 472 289
+ecnu-max bank-08-08 on stop 2 165 126
+ecnu-plus bank-12-08 low stop 10 27 27
+ecnu-plus bank-12-09 low stop 1 87 51
+ecnu-plus bank-11-02 low stop 100 5233 3271
+ecnu-plus bank-12-10 low stop 2 589 169
+ecnu-max bank-08-11 on stop 222 541 168
+ecnu-plus bank-12-13 low stop 3 90 64
+ecnu-plus bank-12-14 low stop 3 69 49
+ecnu-plus bank-12-11 low stop 100 115 55
+ecnu-max bank-08-10 on stop 4 288 193
+ecnu-plus bank-12-12 low stop 863 303 328
+ecnu-plus bank-18-03 low stop 4 59 47
+ecnu-max bank-08-09 on stop 2 777 646
+ecnu-plus bank-18-04 low stop 4 75 62
+ecnu-max bank-08-12 on stop 307 764 250
+ecnu-plus bank-11-01 low length 0 9994 4096
+ecnu-max bank-08-13 on stop 3 382 226
+ecnu-max bank-08-14 on stop 3 471 271
+ecnu-plus bank-01-11 429
+ecnu-max bank-11-03 on stop 4 123 90
+ecnu-plus bank-18-01 low stop 33 3817 1735
+ecnu-max bank-11-04 on stop 2 230 173
+ecnu-plus bank-18-05 low stop 41 419 272
+ecnu-plus bank-18-06 low stop 107 1443 714
+ecnu-plus bank-18-02 low stop 456 4769 2336
+ecnu-max bank-01-10 429
+ecnu-plus bank-18-10 low stop 4 98 47
+ecnu-max bank-11-05 on stop 91 319 359
+ecnu-plus bank-18-11 low stop 49 493 256
+ecnu-plus bank-18-09 low stop 2 1023 352
+ecnu-plus bank-18-12 low stop 69 171 68
+ecnu-plus bank-18-14 low stop 2 88 58
+ecnu-plus bank-18-13 low stop 2 168 118
+ecnu-plus bank-18-08 low stop 7 3631 918
+ecnu-plus bank-19-03 low stop 4 102 77
+ecnu-max bank-11-06 on stop 92 472 463
+ecnu-max bank-11-07 on stop 4 500 149
+ecnu-plus bank-19-04 low stop 4 111 89
+ecnu-plus bank-12-04 low stop 4 4157 3391
+ecnu-plus bank-19-05 low stop 56 234 215
+ecnu-max bank-11-02 on stop 71 4311 2497
+ecnu-plus bank-19-06 low stop 41 201 158
+ecnu-plus bank-19-07 low stop 2 483 129
+ecnu-plus bank-19-02 low stop 84 1526 1335
+ecnu-plus bank-19-09 low stop 3 189 68
+ecnu-plus bank-19-10 low stop 2 222 70
+ecnu-max bank-11-08 on stop 3 909 291
+ecnu-plus bank-19-11 low stop 79 40 37
+ecnu-plus bank-19-13 low stop 3 46 35
+ecnu-plus bank-19-08 low stop 27 585 200
+ecnu-plus bank-19-14 low stop 2 50 38
+ecnu-plus bank-19-01 low stop 385 3528 1884
+ecnu-plus bank-20-03 low stop 4 79 57
+ecnu-max bank-11-09 on stop 3 388 263
+ecnu-plus bank-20-04 low stop 2 80 66
+ecnu-max bank-11-11 on stop 523 1005 443
+ecnu-plus bank-20-06 429
+ecnu-plus bank-20-06 429
+ecnu-plus bank-20-05 low stop 98 766 437
+ecnu-plus bank-20-07 low stop 8 15 17
+ecnu-plus bank-20-01 low stop 37 1898 1539
+ecnu-plus bank-20-06 429
+ecnu-plus bank-20-09 low stop 1 842 284
+ecnu-plus bank-20-08 low stop 24 711 320
+ecnu-max bank-11-01 on length 0 5335 4096
+ecnu-plus bank-20-11 low stop 236 22 79
+ecnu-plus bank-20-10 low stop 1 171 81
+ecnu-max bank-11-14 429
+ecnu-plus bank-20-13 low stop 2 109 85
+ecnu-plus bank-20-06 429
+ecnu-max bank-11-14 429
+ecnu-plus bank-20-14 low stop 4 66 49
+ecnu-max bank-11-12 on stop 927 3425 1282
+ecnu-max bank-11-13 on stop 8 469 352
+ecnu-max bank-11-14 429
+ecnu-plus bank-18-07 low length 0 9439 4096
+ecnu-max bank-11-10 on stop 2 7980 2097
+ecnu-max bank-12-02 on stop 100 174 214
+ecnu-max bank-12-03 on stop 4 58 51
+ecnu-max bank-12-01 on stop 100 454 447
+ecnu-plus bank-20-12 low stop 158 1684 855
+ecnu-max bank-11-14 429
+ecnu-max bank-12-05 on stop 59 297 322
+ecnu-plus bank-22-03 low stop 4 220 170
+ecnu-max bank-12-07 on stop 7 63 49
+ecnu-max bank-12-06 on stop 83 385 392
+ecnu-plus bank-20-06 429
+ecnu-plus bank-22-04 low stop 4 108 79
+ecnu-max bank-12-08 on stop 6 125 92
+ecnu-max bank-12-09 on stop 1 146 48
+ecnu-plus bank-22-05 low stop 92 715 423
+ecnu-plus bank-22-06 low stop 62 189 192
+ecnu-plus bank-22-07 low stop 7 166 78
+ecnu-max bank-12-11 on stop 81 545 163
+ecnu-plus bank-22-08 low stop 1 39 33
+ecnu-max bank-12-10 on stop 2 595 308
+ecnu-max bank-11-14 429
+ecnu-max bank-12-04 on stop 4 1333 1024
+ecnu-max bank-12-12 on stop 165 427 142
+ecnu-max bank-12-13 on stop 3 357 120
+ecnu-max bank-12-14 on stop 3 110 78
+ecnu-max bank-18-03 on stop 4 302 97
+ecnu-plus bank-22-09 low stop 2 1884 769
+ecnu-max bank-18-04 on stop 4 165 49
+ecnu-plus bank-20-02 low length 0 5592 4096
+ecnu-plus bank-22-11 low stop 170 110 105
+ecnu-plus bank-19-12 low length 0 14790 4096
+ecnu-plus bank-22-12 low stop 84 44 33
+ecnu-plus bank-22-14 low stop 2 54 39
+ecnu-plus bank-22-10 low stop 3 709 268
+ecnu-plus bank-22-13 low stop 3 145 107
+ecnu-max bank-18-05 on stop 62 345 370
+ecnu-plus bank-23-03 low stop 4 126 90
+ecnu-plus bank-23-04 low stop 4 127 95
+ecnu-plus bank-20-06 429
+ecnu-max bank-18-01 on stop 33 1613 1311
+ecnu-max bank-18-07 on stop 2 181 144
+ecnu-plus bank-22-02 low stop 120 8900 4088
+ecnu-plus bank-23-01 low stop 234 2022 1210
+ecnu-plus bank-23-07 low stop 19 688 238
+ecnu-max bank-18-02 on stop 313 1867 1770
+ecnu-max bank-18-08 on stop 3 497 301
+ecnu-plus bank-23-05 low stop 83 1548 766
+ecnu-plus bank-23-06 low stop 55 519 363
+ecnu-max bank-18-06 on stop 107 739 748
+ecnu-plus bank-23-08 low stop 2 245 53
+ecnu-max bank-11-14 429
+ecnu-plus bank-23-11 low stop 82 190 80
+ecnu-max bank-18-10 on stop 4 1386 339
+ecnu-plus bank-23-10 low stop 2 1318 480
+ecnu-max bank-18-12 on stop 67 270 87
+ecnu-max bank-18-13 on stop 2 79 59
+ecnu-plus bank-23-13 low stop 2 105 65
+ecnu-max bank-18-14 on stop 2 129 91
+ecnu-plus bank-23-09 low stop 2 1995 889
+ecnu-plus bank-23-14 low stop 3 71 55
+ecnu-plus bank-23-12 low stop 585 1869 552
+ecnu-max bank-18-09 on stop 2 3419 833
+ecnu-plus bank-24-03 low stop 4 178 128
+ecnu-plus bank-22-01 low length 0 4953 4096
+ecnu-plus bank-23-02 low stop 33 3079 1369
+ecnu-max bank-19-02 on stop 61 653 540
+ecnu-max bank-18-11 on stop 131 4765 1354
+ecnu-max bank-19-03 on stop 4 80 56
+ecnu-plus bank-24-04 low stop 2 340 257
+ecnu-max bank-19-01 on stop 265 749 816
+ecnu-plus bank-24-06 low stop 62 353 265
+ecnu-max bank-19-04 on stop 4 169 136
+ecnu-plus bank-24-05 low stop 41 181 171
+ecnu-plus bank-24-08 low stop 3 37 16
+ecnu-plus bank-24-07 low stop 4 223 190
+ecnu-plus bank-24-11 low stop 231 48 68
+ecnu-plus bank-24-10 low stop 2 874 268
+ecnu-plus bank-24-09 low stop 2 734 367
+ecnu-plus bank-24-12 low stop 316 195 143
+ecnu-plus bank-24-14 low stop 1 51 34
+ecnu-max bank-19-07 on stop 2 212 163
+ecnu-max bank-19-05 on stop 83 593 589
+ecnu-plus bank-24-13 low stop 2 654 475
+ecnu-max bank-19-09 on stop 3 282 82
+ecnu-plus bank-25-03 low stop 4 140 90
+ecnu-max bank-19-06 on stop 62 608 571
+ecnu-plus bank-25-04 low stop 2 92 66
+ecnu-max bank-19-11 on stop 79 266 85
+ecnu-max bank-19-08 on stop 8 702 523
+ecnu-plus bank-25-05 low stop 92 1010 461
+ecnu-max bank-19-10 on stop 2 524 344
+ecnu-max bank-19-13 on stop 3 287 194
+ecnu-plus bank-24-01 low stop 320 2590 2494
+ecnu-max bank-19-14 on stop 2 117 91
+ecnu-plus bank-25-06 low stop 62 444 265
+ecnu-plus bank-25-07 low stop 6 622 224
+ecnu-plus bank-20-06 429
+ecnu-plus bank-25-09 low stop 2 324 118
+ecnu-plus bank-25-10 low stop 4 190 112
+ecnu-plus bank-25-11 low stop 269 481 330
+ecnu-max bank-11-14 429
+ecnu-max bank-20-01 on stop 37 1653 1203
+ecnu-max bank-20-03 on stop 4 106 79
+ecnu-max bank-20-04 on stop 2 158 128
+ecnu-plus bank-24-02 low stop 320 8799 3978
+ecnu-plus bank-25-12 low stop 204 446 218
+ecnu-plus bank-25-14 low stop 2 78 57
+ecnu-plus bank-25-13 low stop 3 481 357
+ecnu-plus bank-25-02 low length 0 10148 4096
+ecnu-max bank-20-05 on stop 98 769 723
+ecnu-plus bank-26-03 low stop 4 128 103
+ecnu-plus bank-26-04 low stop 4 60 52
+ecnu-plus bank-25-08 low stop 6 7057 1994
+ecnu-plus bank-26-06 low stop 83 678 483
+ecnu-plus bank-26-05 low stop 88 502 388
+ecnu-plus bank-25-01 low length 0 11730 4096
+ecnu-plus bank-26-07 low stop 19 481 165
+ecnu-plus bank-26-10 low stop 2 67 62
+ecnu-plus bank-26-08 low stop 52 732 263
+ecnu-max bank-20-06 on stop 62 1086 594
+ecnu-plus bank-26-12 low stop 446 212 149
+ecnu-plus bank-26-11 low stop 215 126 103
+ecnu-plus bank-26-14 low stop 4 163 122
+ecnu-max bank-20-07 on stop 3 725 256
+ecnu-plus bank-26-01 low stop 33 4338 1720
+ecnu-plus bank-27-03 429
+ecnu-max bank-20-08 on stop 2 343 250
+ecnu-plus bank-26-13 low stop 2 1066 746
+ecnu-plus bank-27-03 429
+ecnu-plus bank-27-04 low stop 4 152 111
+ecnu-plus bank-27-01 low stop 60 2590 1263
+ecnu-max bank-20-09 on stop 1 1022 297
+ecnu-plus bank-27-03 429
+ecnu-max bank-20-10 on stop 1 138 94
+ecnu-max bank-20-11 on stop 61 199 67
+ecnu-plus bank-27-06 low stop 83 471 280
+ecnu-plus bank-27-07 low stop 10 482 134
+ecnu-plus bank-27-05 low stop 41 1105 653
+ecnu-max bank-20-02 on length 0 12229 4096
+ecnu-max bank-20-14 429
+ecnu-plus bank-27-09 low stop 1 131 66
+ecnu-plus bank-27-03 429
+ecnu-plus bank-27-10 low stop 4 365 202
+ecnu-plus bank-27-08 low stop 14 619 247
+ecnu-max bank-20-14 429
+ecnu-max bank-19-12 on length 0 14888 4096
+ecnu-plus bank-27-12 low stop 111 330 123
+ecnu-plus bank-27-13 low stop 3 146 99
+ecnu-plus bank-27-11 low stop 209 25 89
+ecnu-max bank-20-13 on stop 2 438 342
+ecnu-max bank-20-14 429
+ecnu-plus bank-27-14 low stop 2 86 61
+ecnu-max bank-20-12 on stop 398 1972 746
+ecnu-plus bank-26-02 low length 0 9283 4096
+ecnu-max bank-22-03 on stop 4 176 140
+ecnu-plus bank-30-03 low stop 4 82 61
+ecnu-max bank-20-14 429
+ecnu-plus bank-30-04 low stop 4 115 91
+ecnu-max bank-22-04 on stop 4 184 127
+ecnu-plus bank-27-03 429
+ecnu-plus bank-30-05 low stop 41 362 239
+ecnu-plus bank-26-09 low stop 2 8256 2425
+ecnu-plus bank-30-07 low stop 2 205 70
+ecnu-plus bank-30-08 low stop 3 138 47
+ecnu-plus bank-30-06 low stop 61 771 418
+ecnu-plus bank-30-01 low stop 16 1919 1409
+ecnu-plus bank-30-10 low stop 1 171 76
+ecnu-plus bank-30-09 low stop 2 431 158
+ecnu-plus bank-30-12 low stop 193 144 119
+ecnu-max bank-22-05 on stop 92 781 757
+ecnu-plus bank-27-02 low length 0 4972 4096
+ecnu-plus bank-30-14 low stop 3 100 68
+ecnu-plus bank-30-11 low stop 906 145 294
+ecnu-max bank-20-14 429
+ecnu-plus bank-30-13 low stop 2 213 161
+ecnu-plus bank-31-03 low stop 4 88 65
+ecnu-plus bank-31-04 low stop 4 125 89
+ecnu-max bank-22-06 on stop 62 454 450
+ecnu-plus bank-31-06 low stop 41 938 434
+ecnu-plus bank-31-05 low stop 43 424 272
+ecnu-max bank-22-07 on stop 3 126 91
+ecnu-plus bank-31-07 low stop 14 151 80
+ecnu-plus bank-31-08 low stop 3 333 118
+ecnu-max bank-22-08 on stop 2 378 103
+ecnu-plus bank-31-10 low stop 2 151 59
+ecnu-plus bank-31-11 low stop 82 466 139
+ecnu-plus bank-31-09 low stop 2 975 321
+ecnu-plus bank-31-12 low stop 166 7 50
+ecnu-plus bank-31-14 low stop 3 130 89
+ecnu-plus bank-27-03 429
+ecnu-plus bank-31-13 low stop 2 272 196
+ecnu-plus bank-31-01 low stop 320 4531 2292
+ecnu-plus bank-32-02 low stop 420 349 571
+ecnu-max bank-22-02 on stop 85 4974 3725
+ecnu-plus bank-32-03 low stop 4 62 45
+ecnu-plus bank-32-04 low stop 4 68 51
+ecnu-max bank-22-01 on length 0 10004 4096
+ecnu-max bank-20-14 429
+ecnu-plus bank-32-01 low stop 204 1840 974
+ecnu-max bank-22-10 on stop 3 351 241
+ecnu-max bank-22-11 on stop 186 442 156
+ecnu-max bank-22-13 on stop 3 90 70
+ecnu-max bank-22-14 on stop 2 70 51
+ecnu-plus bank-32-05 low stop 103 770 496
+ecnu-plus bank-32-06 low stop 65 431 357
+ecnu-plus bank-32-07 low stop 2 135 82
+ecnu-plus bank-30-02 low length 0 4768 4096
+ecnu-max bank-22-12 on stop 249 1576 407
+ecnu-plus bank-32-08 low stop 36 481 172
+ecnu-plus bank-32-09 low stop 2 716 197
+ecnu-plus bank-32-12 low stop 428 143 154
+ecnu-plus bank-32-10 low stop 2 591 274
+ecnu-plus bank-32-11 low stop 112 431 142
+ecnu-plus bank-32-13 low stop 2 128 91
+ecnu-max bank-23-01 on stop 234 1059 651
+ecnu-plus bank-35-03 low stop 4 80 56
+ecnu-max bank-23-03 on stop 4 180 133
+ecnu-plus bank-35-04 low stop 2 172 124
+ecnu-max bank-23-04 on stop 4 224 76
+ecnu-max bank-23-02 on stop 33 928 721
+ecnu-plus bank-31-02 low length 110 8783 4096
+ecnu-max bank-23-05 on stop 83 926 549
+ecnu-max bank-23-07 on stop 2 292 97
+ecnu-plus bank-35-06 low stop 61 349 278
+ecnu-max bank-22-09 on stop 2 3169 2374
+ecnu-max bank-23-08 on stop 3 116 79
+ecnu-max bank-23-06 on stop 83 760 720
+ecnu-max bank-23-11 on stop 85 770 198
+ecnu-plus bank-35-05 low stop 65 622 364
+ecnu-plus bank-35-07 low stop 8 1443 426
+ecnu-plus bank-35-08 low stop 4 60 57
+ecnu-plus bank-35-10 low stop 2 903 336
+ecnu-plus bank-35-11 low stop 119 7 46
+ecnu-plus bank-35-09 low stop 2 945 557
+ecnu-plus bank-27-03 429
+ecnu-plus bank-35-13 low stop 2 71 53
+ecnu-plus bank-35-14 low stop 4 130 89
+ecnu-max bank-23-10 on stop 2 2442 735
+ecnu-plus bank-35-12 low stop 808 1483 492
+ecnu-max bank-23-09 on stop 2 3488 1075
+ecnu-max bank-23-13 on stop 2 212 152
+ecnu-max bank-23-14 on stop 3 71 51
+ecnu-plus bank-35-02 low stop 350 3864 2089
+ecnu-plus bank-37-02 low stop 16 1301 579
+ecnu-max bank-20-14 429
+ecnu-plus bank-37-03 low stop 4 240 168
+ecnu-max bank-23-12 on stop 220 5271 1214
+ecnu-max bank-24-03 on stop 4 93 72
+ecnu-plus bank-37-05 low stop 92 1065 591
+ecnu-plus bank-35-01 low stop 320 4180 3173
+ecnu-max bank-24-04 on stop 2 271 172
+ecnu-plus bank-37-01 low stop 245 2637 1211
+ecnu-plus bank-37-07 low stop 5 154 57
+ecnu-plus bank-37-04 low stop 4 1159 894
+ecnu-plus bank-37-08 low stop 2 480 154
+ecnu-plus bank-37-10 low stop 2 498 185
+ecnu-plus bank-37-12 low stop 67 16 27
+ecnu-plus bank-37-11 low stop 652 209 233
+ecnu-plus bank-37-13 low stop 2 144 110
+ecnu-plus bank-37-06 low stop 83 646 402
+ecnu-plus bank-37-14 low stop 2 195 141
+ecnu-plus bank-38-03 low stop 4 97 76
+ecnu-plus bank-38-04 low stop 2 333 232
+ecnu-max bank-24-05 on stop 62 735 680
+ecnu-max bank-24-02 on stop 221 3573 1924
+ecnu-plus bank-38-05 low stop 43 408 274
+ecnu-max bank-24-07 on stop 4 99 87
+ecnu-max bank-24-08 on stop 3 71 54
+ecnu-max bank-24-06 on stop 62 444 461
+ecnu-plus bank-38-06 low stop 83 433 323
+ecnu-max bank-24-01 on stop 221 5782 2522
+ecnu-plus bank-38-08 429
+ecnu-plus bank-32-14 low length 0 5690 4096
+ecnu-max bank-24-09 on stop 2 365 250
+ecnu-plus bank-38-07 low stop 12 728 202
+ecnu-plus bank-38-09 low stop 1 284 99
+ecnu-plus bank-38-08 429
+ecnu-max bank-24-10 on stop 2 849 250
+ecnu-max bank-24-11 on stop 174 770 231
+ecnu-plus bank-38-11 low stop 82 335 148
+ecnu-plus bank-38-02 low stop 120 2325 1954
+ecnu-plus bank-38-13 429
+ecnu-plus bank-38-08 low stop 9 44 33
+ecnu-max bank-24-13 on stop 2 174 129
+ecnu-max bank-24-14 on stop 1 334 99
+ecnu-plus bank-38-12 low stop 140 42 56
+ecnu-plus bank-38-13 429
+ecnu-plus bank-38-14 low stop 2 137 102
+ecnu-plus bank-38-01 low stop 156 3956 2150
+ecnu-plus bank-38-10 low stop 1 1082 516
+ecnu-max bank-24-12 on stop 382 2151 571
+ecnu-plus bank-38-13 429
+ecnu-plus bank-40-03 low stop 4 88 63
+ecnu-plus bank-40-04 low stop 4 105 85
+ecnu-plus bank-37-09 low stop 1 5660 2691
+ecnu-max bank-25-04 429
+ecnu-plus bank-40-07 low stop 4 48 23
+ecnu-plus bank-40-05 low stop 41 148 143
+ecnu-max bank-25-04 429
+ecnu-max bank-25-04 429
+ecnu-plus bank-40-06 low stop 83 327 246
+ecnu-plus bank-38-13 429
+ecnu-plus bank-40-08 low stop 3 748 246
+ecnu-plus bank-40-10 low stop 1 239 145
+ecnu-max bank-25-03 on stop 4 95 72
+ecnu-plus bank-40-12 low stop 277 371 187
+ecnu-plus bank-40-11 low stop 468 400 211
+ecnu-plus bank-40-13 low stop 2 67 50
+ecnu-plus bank-40-14 low stop 2 130 81
+ecnu-max bank-25-04 429
+ecnu-plus bank-40-01 low stop 320 929 1041
+ecnu-plus bank-42-03 low stop 4 75 61
+ecnu-plus bank-40-09 low stop 2 3029 1326
+ecnu-plus bank-42-05 low stop 41 140 134
+ecnu-plus bank-42-04 low stop 4 134 101
+ecnu-plus bank-38-13 429
+ecnu-plus bank-42-06 low stop 62 298 251
+ecnu-plus bank-42-08 low stop 3 266 85
+ecnu-max bank-25-02 on stop 221 4961 2085
+ecnu-plus bank-42-07 low stop 2 1038 323
+ecnu-max bank-25-04 429
+ecnu-plus bank-42-10 low stop 2 230 132
+ecnu-max bank-25-05 on stop 92 1261 1102
+ecnu-plus bank-42-09 low stop 2 1554 527
+ecnu-max bank-25-07 on stop 2 158 117
+ecnu-plus bank-42-12 low stop 160 217 146
+ecnu-plus bank-42-11 low stop 291 768 387
+ecnu-plus bank-42-13 low stop 3 170 125
+ecnu-max bank-25-01 on stop 44 3501 2709
+ecnu-max bank-25-06 on stop 62 1043 931
+ecnu-max bank-25-09 on stop 2 127 80
+ecnu-plus bank-42-14 low stop 2 688 502
+ecnu-plus bank-40-02 low length 0 10441 4096
+ecnu-max bank-25-10 on stop 4 238 90
+ecnu-max bank-25-11 on stop 181 753 346
+ecnu-plus bank-43-03 low stop 4 121 92
+ecnu-plus bank-43-04 low stop 2 47 37
+ecnu-plus bank-38-13 429
+ecnu-max bank-25-12 on stop 57 483 130
+ecnu-max bank-25-13 on stop 3 232 176
+ecnu-max bank-25-14 on stop 2 122 87
+ecnu-max bank-26-01 on stop 33 453 231
+ecnu-plus bank-43-05 low stop 39 338 222
+ecnu-max bank-25-08 on stop 6 5014 1343
+ecnu-plus bank-43-06 low stop 89 161 198
+ecnu-max bank-25-04 429
+ecnu-max bank-26-03 on stop 4 146 114
+ecnu-max bank-26-04 on stop 4 133 102
+ecnu-plus bank-42-02 low length 0 5270 4096
+ecnu-plus bank-43-07 low stop 11 361 147
+ecnu-plus bank-42-01 low length 0 5165 4096
+ecnu-plus bank-43-10 low stop 1 88 42
+ecnu-plus bank-43-09 low stop 1 1059 339
+ecnu-plus bank-43-11 low stop 173 122 100
+ecnu-plus bank-43-12 low stop 136 119 71
+ecnu-plus bank-43-08 low stop 2 664 300
+ecnu-plus bank-43-13 low stop 3 107 80
+ecnu-max bank-26-05 on stop 77 1023 501
+ecnu-plus bank-43-14 low stop 4 116 81
+ecnu-plus bank-45-03 low stop 4 58 41
+ecnu-plus bank-45-04 low stop 2 148 119
+ecnu-plus bank-43-02 low stop 261 4272 2056
+ecnu-max bank-26-07 on stop 1 173 124
+ecnu-max bank-26-08 on stop 13 973 248
+ecnu-max bank-26-06 on stop 83 2638 1405
+ecnu-plus bank-45-06 low stop 61 993 573
+ecnu-plus bank-45-02 low stop 80 2271 1265
+ecnu-plus bank-45-05 low stop 81 915 572
+ecnu-max bank-26-10 on stop 2 301 91
+ecnu-plus bank-45-08 low stop 6 65 46
+ecnu-plus bank-43-01 low length 0 4735 4096
+ecnu-plus bank-45-10 low stop 3 277 121
+ecnu-plus bank-45-09 low stop 1 459 165
+ecnu-max bank-26-09 on stop 2 422 314
+ecnu-plus bank-45-13 low stop 2 102 70
+ecnu-max bank-26-11 on stop 197 715 241
+ecnu-plus bank-45-11 low stop 388 143 194
+ecnu-plus bank-45-12 low stop 270 333 173
+ecnu-plus bank-45-14 low stop 4 167 123
+ecnu-max bank-26-12 on stop 209 839 231
+ecnu-plus bank-45-01 low stop 15 1974 1503
+ecnu-plus bank-46-04 low stop 3 299 204
+ecnu-plus bank-45-07 low stop 1 1197 638
+ecnu-plus bank-46-03 low stop 4 243 185
+ecnu-plus bank-46-05 low stop 61 298 233
+ecnu-plus bank-46-08 low stop 2 20 14
+ecnu-plus bank-46-09 low stop 1 192 94
+ecnu-plus bank-46-10 low stop 2 156 85
+ecnu-plus bank-46-06 low stop 60 342 242
+ecnu-plus bank-46-11 low stop 466 183 194
+ecnu-plus bank-46-13 low stop 3 46 36
+ecnu-plus bank-46-12 low stop 132 662 244
+ecnu-max bank-26-14 on stop 4 180 147
+ecnu-plus bank-46-14 low stop 4 84 60
+ecnu-plus bank-38-13 429
+ecnu-max bank-26-02 on length 0 7312 4096
+ecnu-max bank-26-13 on stop 2 821 592
+ecnu-plus bank-47-02 low stop 99 488 437
+ecnu-plus bank-47-03 low stop 4 98 81
+ecnu-plus bank-47-04 low stop 3 84 54
+ecnu-max bank-27-03 on stop 4 303 221
+ecnu-max bank-25-04 429
+ecnu-plus bank-47-05 low stop 41 248 202
+ecnu-plus bank-47-06 low stop 29 99 101
+ecnu-plus bank-47-07 low stop 25 8 28
+ecnu-plus bank-46-07 low stop 6 2262 1748
+ecnu-plus bank-47-09 low stop 2 395 130
+ecnu-plus bank-47-08 low stop 1 919 332
+ecnu-plus bank-46-02 low stop 33 6208 3339
+ecnu-plus bank-47-10 low stop 2 926 313
+ecnu-plus bank-47-11 low stop 303 285 138
+ecnu-plus bank-47-12 low stop 436 75 136
+ecnu-max bank-27-04 on stop 4 309 225
+ecnu-max bank-27-01 on stop 43 1177 989
+ecnu-plus bank-47-13 low stop 4 167 115
+ecnu-plus bank-47-01 low stop 286 7476 3307
+ecnu-plus bank-47-14 low stop 3 932 692
+ecnu-plus bank-49-04 low stop 5 57 45
+ecnu-max bank-27-06 on stop 83 657 621
+ecnu-max bank-27-05 on stop 62 1495 723
+ecnu-plus bank-49-05 low stop 61 621 439
+ecnu-plus bank-49-06 low stop 65 229 205
+ecnu-plus bank-49-07 low stop 3 257 102
+ecnu-max bank-27-07 on stop 11 294 213
+ecnu-plus bank-49-03 low stop 4 516 386
+ecnu-plus bank-46-01 low length 0 13954 4096
+ecnu-plus bank-49-08 low stop 6 394 141
+ecnu-plus bank-49-10 low stop 2 135 55
+ecnu-plus bank-49-11 low stop 323 10 99
+ecnu-plus bank-49-09 low stop 1 244 205
+ecnu-plus bank-49-13 low stop 4 125 89
+ecnu-max bank-27-09 on stop 1 117 76
+ecnu-plus bank-49-14 low stop 2 137 101
+ecnu-plus bank-49-12 low stop 464 642 302
+ecnu-max bank-27-08 on stop 3 422 284
+ecnu-plus bank-49-01 low stop 34 7458 2919
+ecnu-max bank-27-02 on stop 25 6974 3602
+ecnu-max bank-27-10 on stop 4 423 286
+ecnu-max bank-27-11 on stop 56 523 136
+ecnu-max bank-27-13 on stop 3 153 40
+ecnu-max bank-27-12 on stop 105 680 192
+ecnu-max bank-27-14 on stop 3 152 115
+ecnu-max bank-30-04 429
+ecnu-max bank-30-03 on stop 4 102 74
+ecnu-max bank-30-04 429
+ecnu-max bank-30-01 on stop 16 956 711
+ecnu-plus bank-49-02 low length 0 10559 4096
+ecnu-plus bank-27-03 low stop 4 203 145
+ecnu-max bank-30-04 429
+ecnu-plus bank-01-11 low stop 173 7 51
+ecnu-plus bank-38-13 low stop 2 86 58
+ecnu-max bank-30-04 429
+ecnu-max bank-30-05 on stop 63 610 521
+ecnu-max bank-30-07 on stop 2 85 56
+ecnu-max bank-30-06 on stop 92 543 564
+ecnu-plus bank-20-06 low stop 62 2883 1660
+ecnu-plus bank-01-06 429
+ecnu-plus bank-01-03 high stop 4 112 79
+ecnu-plus bank-01-04 high stop 4 88 59
+ecnu-plus bank-01-07 high stop 3 7 9
+ecnu-max bank-30-09 on stop 2 195 134
+ecnu-plus bank-01-06 429
+ecnu-plus bank-01-05 high stop 63 426 261
+ecnu-plus bank-01-09 high stop 2 100 69
+ecnu-plus bank-01-08 high stop 2 137 40
+ecnu-max bank-30-10 on stop 1 144 112
+ecnu-plus bank-01-10 high stop 2 63 54
+ecnu-max bank-30-08 on stop 4 301 239
+ecnu-plus bank-01-11 high stop 177 140 73
+ecnu-plus bank-01-13 high stop 4 78 60
+ecnu-max bank-30-04 429
+ecnu-plus bank-01-12 high stop 442 213 164
+ecnu-plus bank-01-06 429
+ecnu-plus bank-01-14 high stop 7 220 162
+ecnu-plus bank-01-01 high stop 100 813 697
+ecnu-max bank-30-12 on stop 65 304 92
+ecnu-plus bank-03-04 high stop 4 187 139
+ecnu-plus bank-03-01 high stop 114 601 583
+ecnu-max bank-30-11 on stop 605 925 386
+ecnu-plus bank-03-06 high stop 47 97 100
+ecnu-plus bank-03-07 high stop 5 52 36
+ecnu-plus bank-03-08 high stop 2 55 39
+ecnu-plus bank-03-03 high stop 4 629 461
+ecnu-plus bank-03-10 429
+ecnu-max bank-30-14 on stop 3 238 171
+ecnu-plus bank-03-09 high stop 2 100 73
+ecnu-max bank-30-13 on stop 2 173 128
+ecnu-plus bank-03-10 429
+ecnu-plus bank-03-10 429
+ecnu-plus bank-03-11 high stop 268 1284 379
+ecnu-plus bank-03-05 high stop 77 480 286
+ecnu-plus bank-03-12 high stop 190 432 151
+ecnu-plus bank-03-14 high stop 4 101 67
+ecnu-plus bank-03-13 high stop 2 101 66
+ecnu-plus bank-03-02 high stop 100 1014 916
+ecnu-plus bank-01-06 high stop 43 2171 760
+ecnu-plus bank-06-03 high stop 4 268 188
+ecnu-plus bank-01-02 high stop 102 5342 2758
+ecnu-plus bank-03-10 429
+ecnu-plus bank-06-05 high stop 47 387 310
+ecnu-plus bank-06-07 high stop 3 904 243
+ecnu-plus bank-06-01 high stop 100 687 585
+ecnu-plus bank-06-06 high stop 89 760 525
+ecnu-plus bank-06-04 high stop 4 810 571
+ecnu-plus bank-06-10 high stop 2 195 143
+ecnu-plus bank-06-08 high stop 2 275 173
+ecnu-plus bank-06-11 high stop 107 314 115
+ecnu-plus bank-06-12 high stop 70 71 45
+ecnu-max bank-30-02 on length 0 9943 4096
+ecnu-plus bank-06-13 high stop 3 87 61
+ecnu-plus bank-06-14 high stop 5 89 61
+ecnu-max bank-30-04 429
+ecnu-max bank-31-03 on stop 4 122 90
+ecnu-plus bank-06-09 high stop 1 609 492
+ecnu-plus bank-08-03 high stop 4 241 190
+ecnu-plus bank-08-04 high stop 4 76 65
+ecnu-max bank-31-04 on stop 4 141 105
+ecnu-plus bank-08-06 high stop 62 696 355
+ecnu-plus bank-03-10 429
+ecnu-max bank-31-01 on stop 221 4877 2198
+ecnu-plus bank-08-05 high stop 41 742 424
+ecnu-plus bank-08-07 high stop 8 614 189
+ecnu-plus bank-08-08 high stop 2 534 160
+ecnu-plus bank-08-01 high stop 100 1662 1406
+ecnu-plus bank-08-11 high stop 255 246 119
+ecnu-max bank-31-05 on stop 65 583 514
+ecnu-plus bank-08-10 high stop 4 105 88
+ecnu-plus bank-08-13 high stop 3 112 72
+ecnu-plus bank-08-14 high stop 3 143 98
+ecnu-max bank-31-07 on stop 2 175 136
+ecnu-plus bank-08-12 high stop 585 1229 515
+ecnu-max bank-31-06 on stop 62 599 541
+ecnu-max bank-31-09 on stop 2 535 146
+ecnu-max bank-31-02 on stop 85 4403 3555
+ecnu-max bank-31-10 on stop 2 211 114
+ecnu-max bank-31-08 on stop 3 619 444
+ecnu-max bank-31-12 on stop 152 317 110
+ecnu-max bank-31-14 on stop 3 121 95
+ecnu-plus bank-06-02 high length 0 10548 4096
+ecnu-plus bank-11-03 high stop 4 154 106
+ecnu-max bank-31-11 on stop 91 2028 472
+ecnu-max bank-31-13 on stop 1 364 268
+ecnu-plus bank-03-10 429
+ecnu-max bank-32-01 on stop 145 793 400
+ecnu-plus bank-11-04 high stop 43 398 327
+ecnu-plus bank-08-09 high stop 2 4955 2124
+ecnu-max bank-32-03 on stop 4 93 66
+ecnu-max bank-32-04 on stop 4 73 57
+ecnu-plus bank-08-02 high stop 102 7097 3103
+ecnu-plus bank-11-07 high stop 4 352 112
+ecnu-plus bank-11-05 high stop 45 488 349
+ecnu-plus bank-11-06 high stop 92 1170 616
+ecnu-max bank-32-06 on stop 65 600 580
+ecnu-max bank-32-07 on stop 2 97 70
+ecnu-plus bank-11-09 high stop 3 442 313
+ecnu-plus bank-11-08 high stop 32 1503 557
+ecnu-max bank-32-05 on stop 103 496 487
+ecnu-plus bank-11-02 high stop 100 5836 3578
+ecnu-plus bank-11-10 high stop 2 1211 826
+ecnu-max bank-32-09 429
+ecnu-max bank-32-02 on stop 420 3648 1751
+ecnu-max bank-30-04 on stop 4 148 112
+ecnu-max bank-32-08 on stop 18 415 110
+ecnu-max bank-32-12 429
+ecnu-max bank-32-11 on stop 111 442 141
+ecnu-max bank-32-09 on stop 2 234 157
+ecnu-plus bank-11-11 high stop 600 36 220
+ecnu-max bank-32-13 429
+ecnu-max bank-32-10 on stop 2 401 278
+ecnu-plus bank-11-13 high stop 8 302 196
+ecnu-max bank-32-14 on stop 4 204 138
+ecnu-max bank-32-13 429
+ecnu-plus bank-11-01 high length 0 4956 4096
+ecnu-max bank-32-12 on stop 489 710 279
+ecnu-plus bank-12-03 high stop 4 112 83
+ecnu-max bank-35-03 on stop 4 51 43
+ecnu-max bank-32-13 429
+ecnu-plus bank-12-01 high stop 100 478 474
+ecnu-plus bank-12-02 high stop 100 485 479
+ecnu-max bank-35-04 on stop 2 145 99
+ecnu-max bank-32-13 429
+ecnu-max bank-35-05 on stop 98 503 501
+ecnu-plus bank-11-12 high stop 978 4148 1633
+ecnu-plus bank-12-07 high stop 7 93 69
+ecnu-plus bank-12-05 high stop 84 1066 482
+ecnu-plus bank-12-09 high stop 1 119 80
+ecnu-plus bank-12-08 high stop 11 433 156
+ecnu-max bank-35-06 on stop 61 519 501
+ecnu-plus bank-12-10 high stop 2 300 213
+ecnu-plus bank-11-14 high stop 2 1005 711
+ecnu-plus bank-12-13 high stop 3 90 67
+ecnu-plus bank-12-11 high stop 162 822 246
+ecnu-plus bank-12-06 high stop 83 2368 1062
+ecnu-plus bank-12-12 high stop 227 468 189
+ecnu-max bank-35-07 on stop 2 254 193
+ecnu-plus bank-03-10 429
+ecnu-plus bank-12-14 high stop 3 70 51
+ecnu-plus bank-18-03 high stop 4 117 85
+ecnu-max bank-35-08 on stop 4 114 98
+ecnu-plus bank-18-04 high stop 4 97 83
+ecnu-max bank-32-13 429
+ecnu-max bank-35-02 on stop 241 5713 2615
+ecnu-plus bank-18-06 high stop 71 813 517
+ecnu-max bank-35-09 on stop 2 812 451
+ecnu-max bank-35-11 on stop 63 127 54
+ecnu-plus bank-18-05 high stop 62 940 491
+ecnu-plus bank-18-07 high stop 2 582 243
+ecnu-max bank-35-01 on stop 221 7272 3037
+ecnu-plus bank-18-01 high stop 33 2753 1717
+ecnu-max bank-35-10 on stop 2 861 283
+ecnu-max bank-35-12 on stop 758 636 281
+ecnu-max bank-35-14 on stop 4 117 88
+ecnu-max bank-35-13 on stop 2 159 122
+ecnu-plus bank-18-10 high stop 4 1256 347
+ecnu-max bank-37-03 on stop 4 96 61
+ecnu-plus bank-18-09 high stop 2 509 393
+ecnu-plus bank-18-08 high stop 3 1489 391
+ecnu-plus bank-18-12 high stop 153 132 68
+ecnu-plus bank-18-11 high stop 49 445 209
+ecnu-plus bank-18-14 high stop 2 115 83
+ecnu-max bank-37-04 on stop 4 103 82
+ecnu-plus bank-18-13 high stop 2 235 173
+ecnu-max bank-37-02 on stop 16 861 667
+ecnu-max bank-37-01 on stop 169 1272 701
+ecnu-plus bank-19-03 high stop 4 105 82
+ecnu-max bank-37-07 on stop 7 408 112
+ecnu-max bank-32-13 429
+ecnu-max bank-37-08 on stop 2 164 124
+ecnu-max bank-37-05 on stop 92 422 492
+ecnu-plus bank-19-02 high stop 84 1395 1225
+ecnu-plus bank-12-04 high stop 4 2386 1956
+ecnu-max bank-37-06 on stop 83 367 423
+ecnu-max bank-37-10 on stop 2 203 154
+ecnu-plus bank-19-04 high stop 4 1093 783
+ecnu-plus bank-19-06 high stop 41 129 136
+ecnu-plus bank-19-01 high stop 385 1630 1658
+ecnu-plus bank-19-07 high stop 6 241 80
+ecnu-plus bank-19-09 high stop 3 116 87
+ecnu-plus bank-19-11 high stop 79 52 40
+ecnu-plus bank-19-10 high stop 2 289 166
+ecnu-plus bank-18-02 high stop 456 3865 3107
+ecnu-plus bank-19-12 high stop 205 616 198
+ecnu-plus bank-19-13 high stop 3 152 89
+ecnu-max bank-37-12 on stop 67 424 127
+ecnu-plus bank-19-14 high stop 2 224 158
+ecnu-max bank-37-11 on stop 600 367 246
+ecnu-plus bank-19-05 high stop 55 998 467
+ecnu-plus bank-20-05 429
+ecnu-max bank-37-13 on stop 2 79 58
+ecnu-max bank-37-14 on stop 2 138 93
+ecnu-plus bank-20-03 high stop 4 196 136
+ecnu-plus bank-20-05 429
+ecnu-plus bank-20-04 high stop 2 316 248
+ecnu-plus bank-19-08 high stop 31 1957 691
+ecnu-plus bank-20-05 429
+ecnu-plus bank-20-07 high stop 12 739 291
+ecnu-plus bank-20-08 high stop 26 367 161
+ecnu-plus bank-20-05 429
+ecnu-plus bank-20-10 high stop 1 401 246
+ecnu-plus bank-20-09 high stop 1 539 404
+ecnu-plus bank-20-11 high stop 520 896 400
+ecnu-plus bank-20-05 429
+ecnu-plus bank-20-13 high stop 2 208 158
+ecnu-max bank-38-01 on stop 109 1782 1493
+ecnu-plus bank-20-14 high stop 4 115 78
+ecnu-max bank-32-13 429
+ecnu-max bank-38-03 on stop 4 90 66
+ecnu-max bank-37-09 on stop 1 6385 2472
+ecnu-max bank-38-04 on stop 2 140 99
+ecnu-plus bank-20-01 high stop 51 4717 3490
+ecnu-max bank-38-05 on stop 65 465 422
+ecnu-max bank-38-07 on stop 2 215 145
+ecnu-max bank-38-08 on stop 4 322 77
+ecnu-max bank-38-06 on stop 83 539 517
+ecnu-max bank-38-09 on stop 1 252 90
+ecnu-plus bank-20-06 high stop 62 7292 3392
+ecnu-max bank-38-11 on stop 132 519 200
+ecnu-plus bank-20-12 high stop 353 5504 2084
+ecnu-plus bank-20-05 429
+ecnu-plus bank-22-04 high stop 4 313 224
+ecnu-max bank-38-12 on stop 131 1209 338
+ecnu-max bank-38-13 on stop 2 129 93
+ecnu-max bank-38-10 on stop 1 1148 743
+ecnu-max bank-38-14 on stop 2 707 207
+ecnu-plus bank-22-03 high stop 4 998 745
+ecnu-plus bank-22-05 high stop 61 588 423
+ecnu-plus bank-22-06 high stop 41 412 311
+ecnu-plus bank-22-08 high stop 1 56 41
+ecnu-max bank-38-02 on stop 85 4701 3580
+ecnu-max bank-40-03 on stop 4 130 94
+ecnu-plus bank-22-07 high stop 7 720 274
+ecnu-max bank-40-04 on stop 4 80 57
+ecnu-plus bank-20-02 high length 0 5501 4096
+ecnu-max bank-40-01 on stop 221 2377 1065
+ecnu-max bank-40-05 on stop 83 535 291
+ecnu-plus bank-22-11 high stop 243 198 143
+ecnu-max bank-40-07 on stop 4 88 67
+ecnu-max bank-40-08 on stop 3 273 189
+ecnu-plus bank-22-12 high stop 134 413 130
+ecnu-max bank-40-06 on stop 83 595 574
+ecnu-plus bank-22-10 high stop 3 1044 425
+ecnu-plus bank-22-13 high stop 3 229 174
+ecnu-max bank-40-10 on stop 1 521 179
+ecnu-max bank-40-12 429
+ecnu-plus bank-22-14 high stop 2 133 90
+ecnu-plus bank-22-01 high length 0 10455 4096
+ecnu-max bank-40-12 429
+ecnu-plus bank-22-09 high stop 2 1664 1320
+ecnu-plus bank-23-04 high stop 4 71 55
+ecnu-max bank-40-12 429
+ecnu-max bank-40-11 on stop 255 1201 336
+ecnu-plus bank-23-03 high stop 4 429 304
+ecnu-plus bank-23-01 high stop 234 1142 1197
+ecnu-max bank-40-12 429
+ecnu-max bank-40-13 on stop 2 325 238
+ecnu-plus bank-23-07 high stop 2 504 171
+ecnu-max bank-40-14 on stop 2 152 100
+ecnu-plus bank-23-06 high stop 83 847 536
+ecnu-plus bank-23-08 high stop 5 405 105
+ecnu-plus bank-22-02 high length 0 5423 4096
+ecnu-max bank-40-02 on stop 17 4100 3292
+ecnu-plus bank-20-05 429
+ecnu-plus bank-23-10 high stop 2 923 717
+ecnu-plus bank-23-11 high stop 85 161 66
+ecnu-max bank-40-12 429
+ecnu-plus bank-23-13 high stop 2 181 112
+ecnu-plus bank-23-14 high stop 3 115 81
+ecnu-plus bank-23-05 high stop 41 3713 1814
+ecnu-plus bank-23-02 high stop 33 3070 2356
+ecnu-plus bank-24-03 high stop 4 172 124
+ecnu-plus bank-23-12 high stop 453 4049 1041
+ecnu-plus bank-23-09 high stop 2 2947 2120
+ecnu-plus bank-24-05 high stop 41 136 150
+ecnu-plus bank-24-07 high stop 3 215 179
+ecnu-plus bank-24-08 high stop 7 153 48
+ecnu-plus bank-24-04 high stop 2 900 647
+ecnu-max bank-40-12 429
+ecnu-plus bank-24-06 high stop 71 851 608
+ecnu-plus bank-24-10 high stop 2 501 370
+ecnu-plus bank-24-09 high stop 2 580 425
+ecnu-plus bank-24-13 high stop 1 256 174
+ecnu-plus bank-24-11 high stop 598 1022 390
+ecnu-plus bank-24-12 high stop 459 1143 422
+ecnu-plus bank-24-14 high stop 1 244 182
+ecnu-max bank-40-09 on length 0 14300 4096
+ecnu-max bank-42-03 on stop 4 81 65
+ecnu-plus bank-25-03 high stop 4 327 218
+ecnu-max bank-42-04 on stop 4 109 78
+ecnu-plus bank-25-04 high stop 2 178 115
+ecnu-plus bank-25-06 429
+ecnu-max bank-42-05 on stop 62 365 369
+ecnu-plus bank-25-05 high stop 61 203 219
+ecnu-plus bank-25-06 429
+ecnu-max bank-42-01 on length 0 11513 4096
+ecnu-plus bank-25-06 429
+ecnu-plus bank-24-02 high stop 320 3583 2968
+ecnu-max bank-42-07 on stop 2 709 217
+ecnu-max bank-42-02 on length 0 10676 4096
+ecnu-max bank-42-06 on stop 62 511 532
+ecnu-plus bank-24-01 high stop 320 4144 3730
+ecnu-max bank-42-08 on stop 3 115 80
+ecnu-plus bank-25-07 high stop 26 814 278
+ecnu-max bank-42-10 on stop 2 558 176
+ecnu-plus bank-25-06 429
+ecnu-max bank-42-09 on stop 2 438 275
+ecnu-plus bank-25-09 high stop 2 194 141
+ecnu-plus bank-25-10 high stop 4 264 243
+ecnu-max bank-42-11 on stop 369 764 424
+ecnu-max bank-42-12 on stop 168 696 244
+ecnu-max bank-42-13 on stop 3 110 72
+ecnu-plus bank-25-12 high stop 689 254 272
+ecnu-plus bank-25-11 high stop 301 989 609
+ecnu-plus bank-25-14 high stop 2 162 111
+ecnu-max bank-42-14 on stop 2 502 163
+ecnu-max bank-43-03 on stop 4 167 119
+ecnu-plus bank-25-06 429
+ecnu-max bank-43-04 on stop 2 107 68
+ecnu-plus bank-25-08 high stop 10 4410 1462
+ecnu-max bank-43-05 on stop 59 562 546
+ecnu-max bank-40-12 429
+ecnu-max bank-43-06 on stop 89 566 536
+ecnu-plus bank-25-13 high stop 3 798 572
+ecnu-max bank-43-07 on stop 2 235 189
+ecnu-plus bank-26-03 high stop 4 149 113
+ecnu-max bank-43-08 on stop 2 309 255
+ecnu-plus bank-26-04 high stop 4 113 89
+ecnu-max bank-43-09 on stop 1 356 235
+ecnu-max bank-43-10 on stop 1 83 66
+ecnu-max bank-43-01 on stop 33 6389 2505
+ecnu-plus bank-26-05 high stop 77 688 377
+ecnu-plus bank-26-01 high stop 33 1415 1054
+ecnu-plus bank-25-02 high length 269 10112 4096
+ecnu-max bank-43-11 on stop 219 528 213
+ecnu-max bank-43-12 on stop 77 478 140
+ecnu-plus bank-26-06 high stop 83 1152 748
+ecnu-max bank-43-14 on stop 4 133 41
+ecnu-plus bank-26-08 high stop 67 1356 457
+ecnu-plus bank-26-10 high stop 2 198 124
+ecnu-max bank-43-13 on stop 3 301 197
+ecnu-plus bank-25-06 429
+ecnu-plus bank-26-11 high stop 301 734 298
+ecnu-plus bank-26-12 high stop 446 785 285
+ecnu-max bank-43-02 on stop 181 9160 3766
+ecnu-plus bank-26-09 high stop 2 1186 780
+ecnu-max bank-45-02 on stop 80 1748 909
+ecnu-plus bank-26-13 high stop 3 417 298
+ecnu-max bank-45-03 on stop 4 79 56
+ecnu-plus bank-26-14 high stop 4 460 324
+ecnu-max bank-45-01 on stop 15 3064 1450
+ecnu-plus bank-26-02 high length 0 5088 4096
+ecnu-max bank-45-04 on stop 2 230 173
+ecnu-plus bank-26-07 high stop 19 2169 787
+ecnu-plus bank-27-04 high stop 4 226 167
+ecnu-plus bank-27-03 high stop 4 405 262
+ecnu-max bank-45-07 on stop 1 275 212
+ecnu-plus bank-27-05 high stop 41 690 425
+ecnu-max bank-45-09 429
+ecnu-plus bank-25-01 high length 0 5222 4096
+ecnu-max bank-45-09 429
+ecnu-plus bank-27-07 high stop 15 789 209
+ecnu-max bank-45-08 on stop 2 88 62
+ecnu-plus bank-27-09 high stop 1 195 149
+ecnu-max bank-45-06 on stop 92 943 831
+ecnu-plus bank-27-08 high stop 3 822 284
+ecnu-max bank-45-09 429
+ecnu-plus bank-27-06 high stop 83 868 453
+ecnu-max bank-45-10 on stop 3 190 150
+ecnu-plus bank-27-11 high stop 344 293 163
+ecnu-plus bank-27-12 high stop 272 430 165
+ecnu-plus bank-27-10 high stop 4 449 353
+ecnu-plus bank-27-01 high stop 78 2671 2070
+ecnu-max bank-45-12 on stop 299 908 291
+ecnu-plus bank-27-13 high stop 3 218 166
+ecnu-max bank-45-09 429
+ecnu-plus bank-30-03 high stop 4 93 65
+ecnu-max bank-45-13 on stop 2 118 88
+ecnu-max bank-45-11 on stop 189 1576 580
+ecnu-plus bank-30-04 high stop 4 200 138
+ecnu-max bank-45-14 on stop 3 94 74
+ecnu-plus bank-30-05 high stop 63 525 317
+ecnu-plus bank-25-06 429
+ecnu-max bank-45-09 429
+ecnu-plus bank-30-06 high stop 92 1360 661
+ecnu-plus bank-30-01 high stop 16 2718 2116
+ecnu-plus bank-30-07 high stop 2 678 208
+ecnu-plus bank-27-02 high length 0 5297 4096
+ecnu-plus bank-30-09 high stop 2 401 286
+ecnu-plus bank-30-08 high stop 16 100 56
+ecnu-plus bank-30-10 high stop 1 357 244
+ecnu-plus bank-30-12 high stop 294 846 321
+ecnu-plus bank-30-11 high stop 1247 1895 895
+ecnu-plus bank-30-14 high stop 3 151 97
+ecnu-max bank-46-01 on stop 221 4712 1776
+ecnu-plus bank-30-13 high stop 2 475 374
+ecnu-plus bank-27-14 high stop 2 723 517
+ecnu-plus bank-31-03 high stop 4 142 101
+ecnu-plus bank-31-04 high stop 4 139 97
+ecnu-plus bank-31-05 high stop 43 131 126
+ecnu-plus bank-31-06 high stop 41 506 372
+ecnu-plus bank-31-07 high stop 33 149 96
+ecnu-plus bank-31-08 high stop 3 222 76
+ecnu-max bank-45-05 on stop 122 9657 3750
+ecnu-max bank-46-03 on stop 4 143 112
+ecnu-plus bank-31-09 high stop 2 429 307
+ecnu-plus bank-31-10 high stop 2 371 206
+ecnu-max bank-45-09 429
+ecnu-plus bank-31-12 high stop 160 22 46
+ecnu-plus bank-31-11 high stop 483 794 334
+ecnu-plus bank-31-13 high stop 2 326 209
+ecnu-max bank-46-04 on stop 3 281 210
+ecnu-plus bank-31-14 high stop 3 115 86
+ecnu-plus bank-31-01 high length 0 8732 4096
+ecnu-max bank-46-05 on stop 92 617 574
+ecnu-plus bank-32-03 high stop 4 161 109
+ecnu-plus bank-32-04 high stop 4 55 44
+ecnu-plus bank-31-02 high length 0 5229 4096
+ecnu-max bank-46-07 on stop 6 375 267
+ecnu-max bank-46-06 on stop 60 454 451
+ecnu-plus bank-32-05 high stop 103 490 395
+ecnu-max bank-46-08 on stop 2 105 72
+ecnu-plus bank-32-01 high stop 204 947 974
+ecnu-max bank-46-09 on stop 1 224 96
+ecnu-max bank-46-02 on length 0 5037 4096
+ecnu-plus bank-32-06 high stop 65 446 373
+ecnu-max bank-46-10 on stop 2 194 129
+ecnu-max bank-46-12 on stop 49 814 198
+ecnu-max bank-46-13 on stop 3 82 57
+ecnu-max bank-46-14 on stop 4 135 102
+ecnu-plus bank-32-09 high stop 2 250 181
+ecnu-plus bank-32-11 429
+ecnu-plus bank-32-07 high stop 2 366 117
+ecnu-plus bank-30-02 high length 0 5057 4096
+ecnu-plus bank-32-08 high stop 35 1422 504
+ecnu-plus bank-32-14 429
+ecnu-plus bank-32-12 high stop 487 250 182
+ecnu-plus bank-32-14 429
+ecnu-plus bank-32-11 high stop 112 393 131
+ecnu-max bank-46-11 on stop 372 1694 530
+ecnu-plus bank-32-14 429
+ecnu-max bank-47-03 on stop 4 153 127
+ecnu-plus bank-32-13 high stop 2 169 125
+ecnu-plus bank-32-10 high stop 2 459 327
+ecnu-plus bank-35-03 high stop 4 124 89
+ecnu-max bank-47-04 on stop 3 792 421
+ecnu-max bank-47-01 on stop 199 2500 1322
+ecnu-plus bank-32-14 429
+ecnu-max bank-47-02 on stop 73 1996 1439
+ecnu-max bank-47-06 on stop 44 415 382
+ecnu-max bank-47-07 on stop 9 133 107
+ecnu-max bank-47-08 on stop 2 310 86
+ecnu-max bank-47-09 on stop 2 100 61
+ecnu-max bank-47-05 on stop 83 355 383
+ecnu-plus bank-35-05 high stop 65 976 600
+ecnu-max bank-47-11 on stop 213 369 121
+ecnu-max bank-47-10 on stop 2 245 137
+ecnu-max bank-47-12 on stop 318 259 150
+ecnu-max bank-47-13 on stop 4 491 156
+ecnu-plus bank-35-06 high stop 61 906 560
+ecnu-max bank-47-14 on stop 2 512 354
+ecnu-plus bank-32-14 429
+ecnu-max bank-45-09 429
+ecnu-plus bank-35-07 high stop 13 805 248
+ecnu-max bank-49-03 on stop 4 115 85
+ecnu-plus bank-35-04 high stop 2 826 580
+ecnu-max bank-49-04 on stop 4 122 88
+ecnu-plus bank-35-08 high stop 4 126 67
+ecnu-plus bank-35-01 high stop 320 3165 2405
+ecnu-plus bank-35-11 high stop 142 82 70
+ecnu-plus bank-35-10 high stop 2 416 318
+ecnu-max bank-49-05 on stop 92 881 508
+ecnu-plus bank-35-13 high stop 2 142 99
+ecnu-plus bank-35-12 high stop 513 952 355
+ecnu-plus bank-35-09 high stop 2 1036 767
+ecnu-plus bank-32-02 high stop 420 3879 3697
+ecnu-plus bank-35-14 high stop 4 279 191
+ecnu-plus bank-37-04 high stop 4 195 153
+ecnu-max bank-49-06 on stop 65 711 613
+ecnu-plus bank-37-03 high stop 4 271 180
+ecnu-plus bank-37-01 high stop 245 938 973
+ecnu-plus bank-32-14 429
+ecnu-plus bank-37-05 high stop 94 1027 573
+ecnu-plus bank-37-08 high stop 2 65 52
+ecnu-plus bank-37-07 high stop 18 91 90
+ecnu-plus bank-37-06 high stop 83 2134 978
+ecnu-max bank-49-07 on stop 3 638 456
+ecnu-plus bank-37-02 high stop 16 1520 1191
+ecnu-plus bank-37-12 high stop 67 16 27
+ecnu-plus bank-37-10 high stop 2 433 285
+ecnu-max bank-49-08 on stop 6 816 238
+ecnu-plus bank-37-14 high stop 2 102 72
+ecnu-plus bank-37-11 high stop 774 776 426
+ecnu-plus bank-37-13 high stop 2 289 218
+ecnu-max bank-49-01 on stop 31 7599 3155
+ecnu-max bank-49-02 on stop 232 7090 2907
+ecnu-max bank-49-10 on stop 2 56 38
+ecnu-max bank-49-09 on stop 1 571 185
+ecnu-max bank-49-11 on stop 429 645 287
+ecnu-plus bank-35-02 high stop 350 4725 4058
+ecnu-max bank-49-14 on stop 2 99 72
+ecnu-max bank-49-12 on stop 313 1336 399
+ecnu-max bank-49-13 on stop 4 53 43
+ecnu-plus bank-38-04 high stop 2 297 203
+ecnu-plus bank-38-03 high stop 4 322 243
+ecnu-max bank-25-04 429
+ecnu-plus bank-38-06 high stop 83 558 364
+ecnu-max bank-01-10 on stop 2 59 40
+ecnu-plus bank-38-05 high stop 65 464 318
+ecnu-max bank-25-04 429
+ecnu-plus bank-38-08 high stop 9 47 35
+ecnu-plus bank-38-01 high stop 156 1701 1576
+ecnu-max bank-32-13 on stop 2 193 154
+ecnu-max bank-25-04 429
+ecnu-plus bank-38-09 high stop 1 189 131
+ecnu-max bank-20-14 on stop 4 684 455
+ecnu-max bank-40-12 on stop 323 1012 325
+ecnu-plus bank-38-11 high stop 154 551 251
+ecnu-plus bank-38-10 high stop 1 978 818
+ecnu-max bank-25-04 on stop 2 274 78
+ecnu-plus bank-38-07 high stop 14 3725 1131
+ecnu-plus bank-38-14 high stop 2 345 247
+ecnu-plus bank-38-13 high stop 2 411 309
+ecnu-plus bank-32-14 429
+ecnu-plus bank-38-12 high stop 763 1276 532
+ecnu-plus bank-38-02 high stop 120 7596 3169
+ecnu-plus bank-40-04 high stop 4 130 96
+ecnu-plus bank-40-05 high stop 41 295 227
+ecnu-plus bank-40-06 high stop 41 700 354
+ecnu-plus bank-40-07 high stop 4 150 49
+ecnu-plus bank-40-03 high stop 4 242 174
+ecnu-plus bank-40-08 high stop 3 769 238
+ecnu-plus bank-37-09 high stop 1 6753 3956
+ecnu-plus bank-40-01 high stop 320 2556 1529
+ecnu-plus bank-40-10 high stop 1 368 236
+ecnu-plus bank-40-12 high stop 286 1349 529
+ecnu-max bank-45-09 on stop 1 11220 2718
+ecnu-plus bank-40-14 high stop 2 199 122
+ecnu-plus bank-40-13 high stop 2 227 160
+ecnu-plus bank-40-11 high stop 430 3241 1098
+ecnu-plus bank-42-03 high stop 4 124 90
+ecnu-plus bank-42-05 429
+ecnu-plus bank-40-09 high stop 2 2071 1643
+ecnu-plus bank-42-05 429
+ecnu-plus bank-42-04 high stop 4 163 123
+ecnu-plus bank-42-05 429
+ecnu-plus bank-42-06 high stop 62 686 321
+ecnu-plus bank-42-08 high stop 3 277 92
+ecnu-plus bank-42-07 high stop 6 968 338
+ecnu-plus bank-42-05 429
+ecnu-plus bank-42-10 high stop 2 269 212
+ecnu-max bank-11-14 on length 0 5385 4096
+ecnu-plus bank-42-09 high stop 2 589 426
+ecnu-plus bank-42-05 429
+ecnu-plus bank-42-12 high stop 275 251 163
+ecnu-plus bank-42-02 high stop 56 5573 3123
+ecnu-plus bank-42-13 high stop 3 112 79
+ecnu-plus bank-42-14 high stop 2 379 280
+ecnu-plus bank-42-11 high stop 924 1404 876
+ecnu-plus bank-43-03 high stop 4 116 87
+ecnu-plus bank-43-04 high stop 2 132 90
+ecnu-plus bank-40-02 high length 0 5375 4096
+ecnu-plus bank-42-05 429
+ecnu-plus bank-42-01 high length 0 10307 4096
+ecnu-plus bank-43-06 high stop 89 788 484
+ecnu-plus bank-43-07 high stop 16 701 252
+ecnu-plus bank-43-05 high stop 59 1187 618
+ecnu-plus bank-43-08 high stop 2 334 143
+ecnu-plus bank-43-11 high stop 198 231 158
+ecnu-plus bank-43-09 high stop 1 473 314
+ecnu-plus bank-43-10 high stop 1 321 223
+ecnu-plus bank-43-12 high stop 325 305 161
+ecnu-plus bank-43-13 high stop 3 299 222
+ecnu-plus bank-43-14 high stop 4 140 91
+ecnu-plus bank-45-03 high stop 4 253 173
+ecnu-plus bank-45-04 high stop 2 153 113
+ecnu-plus bank-45-05 high stop 122 1794 942
+ecnu-plus bank-45-02 high stop 80 1254 1124
+ecnu-plus bank-45-06 high stop 92 570 426
+ecnu-plus bank-42-05 429
+ecnu-plus bank-45-08 high stop 6 304 82
+ecnu-plus bank-45-07 high stop 5 339 178
+ecnu-plus bank-45-09 high stop 1 353 250
+ecnu-plus bank-45-10 high stop 3 346 274
+ecnu-plus bank-45-12 high stop 349 477 237
+ecnu-plus bank-45-01 high stop 15 3363 2760
+ecnu-plus bank-45-14 high stop 4 99 68
+ecnu-plus bank-45-13 high stop 2 213 151
+ecnu-plus bank-43-01 high length 0 5313 4096
+ecnu-plus bank-43-02 high length 0 4695 4096
+ecnu-plus bank-46-03 high stop 4 100 70
+ecnu-plus bank-45-11 high stop 1162 1910 992
+ecnu-plus bank-46-04 high stop 3 349 242
+ecnu-plus bank-46-06 high stop 60 814 439
+ecnu-plus bank-46-05 high stop 92 1051 509
+ecnu-plus bank-46-08 high stop 2 262 86
+ecnu-plus bank-46-09 high stop 1 799 287
+ecnu-plus bank-46-10 high stop 2 257 174
+ecnu-plus bank-46-13 429
+ecnu-plus bank-46-13 429
+ecnu-plus bank-46-12 high stop 621 1597 611
+ecnu-plus bank-46-11 high stop 872 856 515
+ecnu-plus bank-46-14 high stop 4 124 81
+ecnu-plus bank-46-13 429
+ecnu-plus bank-46-13 429
+ecnu-plus bank-46-01 high length 0 9578 4096
+ecnu-plus bank-47-03 high stop 4 116 92
+ecnu-plus bank-46-07 high stop 10 2611 2053
+ecnu-plus bank-47-04 high stop 3 253 163
+ecnu-plus bank-47-05 high stop 95 335 351
+ecnu-plus bank-47-06 high stop 44 616 246
+ecnu-plus bank-47-07 high stop 15 32 39
+ecnu-plus bank-46-13 429
+ecnu-plus bank-47-09 high stop 2 270 171
+ecnu-plus bank-46-02 high length 0 7707 4096
+ecnu-plus bank-47-10 high stop 2 372 247
+ecnu-plus bank-47-08 high stop 3 2475 793
+ecnu-plus bank-47-11 high stop 213 1424 383
+ecnu-plus bank-47-12 high stop 309 580 258
+ecnu-plus bank-47-13 high stop 4 255 168
+ecnu-plus bank-47-01 high stop 286 6830 3629
+ecnu-plus bank-46-13 429
+ecnu-plus bank-47-14 high stop 3 1562 1109
+ecnu-plus bank-47-02 high length 0 5307 4096
+ecnu-plus bank-49-05 high stop 61 683 457
+ecnu-plus bank-49-04 high stop 4 381 269
+ecnu-plus bank-49-06 high stop 65 614 400
+ecnu-plus bank-49-08 high stop 10 606 193
+ecnu-plus bank-49-09 high stop 1 446 333
+ecnu-plus bank-49-07 high stop 7 1791 538
+ecnu-plus bank-49-10 high stop 2 174 135
+ecnu-plus bank-49-11 high stop 436 670 318
+ecnu-plus bank-49-13 high stop 4 288 197
+ecnu-plus bank-49-12 high stop 701 830 395
+ecnu-plus bank-49-14 high stop 2 185 136
+ecnu-plus bank-46-13 high stop 3 211 143
+ecnu-plus bank-49-02 high length 0 10070 4096
+ecnu-plus bank-49-03 high stop 4 2313 1790
+ecnu-plus bank-49-01 high length 0 5805 4096
+ecnu-plus bank-03-10 high stop 2 74 60
+ecnu-plus bank-32-14 high stop 4 209 143
+ecnu-plus bank-42-05 high stop 62 768 389
+ecnu-plus bank-25-06 high stop 62 560 400
+ecnu-plus bank-20-05 high stop 100 953 523

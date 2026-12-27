@@ -1,0 +1,65 @@
+{
+  "job": "W7-D",
+  "status": "PASSED",
+  "gpu_touched": false,
+  "deliverables": {
+    "dataset_cleaner": {
+      "script": "d:\\Workspace\\lmfs\\lmfs-champ\\train\\clean_v1_dataset.py",
+      "tests": "d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_clean_v1_dataset.py",
+      "remote_dryrun_report": "d:\\Workspace\\lmfs\\lmfs-champ\\reports\\w7d_v1_clean_dryrun.json",
+      "remote_v1_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v1",
+      "remote_v1_modified": false,
+      "dryrun_summary": {
+        "total_input": 12000,
+        "total_kept": 11851,
+        "total_dropped": 149,
+        "dropped_rule_counts": {
+          "code_hits_set_pos_template": 126,
+          "math_blind_int_truncation": 23
+        },
+        "validation_error_count": 0,
+        "leakage_error_count": 0
+      },
+      "per_task": {
+        "arc": {"input": 1700, "kept": 1700, "dropped": 0},
+        "cast": {"input": 2600, "kept": 2600, "dropped": 0},
+        "code": {"input": 900, "kept": 774, "dropped": 126, "rules": {"code_hits_set_pos_template": 126}},
+        "math": {"input": 1500, "kept": 1477, "dropped": 23, "rules": {"math_blind_int_truncation": 23}},
+        "object": {"input": 900, "kept": 900, "dropped": 0},
+        "picture": {"input": 1000, "kept": 1000, "dropped": 0},
+        "poem": {"input": 1800, "kept": 1800, "dropped": 0},
+        "riddle": {"input": 1600, "kept": 1600, "dropped": 0}
+      }
+    },
+    "eval_dev_w7c_guards": {
+      "file": "d:\\Workspace\\lmfs\\lmfs-champ\\eval\\eval_dev.py",
+      "tests": "d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_eval_dev_w7c_guards.py",
+      "flag": "--use-w7c-guards",
+      "default": false,
+      "legacy_default_preserved": true,
+      "guards_enabled_when_true": [
+        "Code: extract_code_submission_with_meta (no body truncation, repair on raw_ast_valid=False)",
+        "Math: _suspicious_precision_loss and conflict guard (never blindly overwrite valid Fast with int()-truncated CALC)"
+      ]
+    },
+    "official_pk_integration": {
+      "test_file": "d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_official_pk_integration.py",
+      "pk_source": "d:\\Workspace\\lmfs\\final-project-arena\\practice\\pk.py",
+      "server_under_test": "d:\\Workspace\\lmfs\\lmfs-champ\\harness\\pk_server.py",
+      "cards_covered": 16,
+      "tasks_covered": ["arc", "picture", "poem", "riddle", "math", "code", "cast", "object"],
+      "abi_bug_caught_and_fixed": {
+        "file": "d:\\Workspace\\lmfs\\lmfs-champ\\harness\\pk_server.py",
+        "issue": "On math cards, cached numeric [MATH] candidate from preview/buzz was not invalidated when state['hint'] arrived after sending action='help'. Official pk.py rejects non-A-D answers after math help with ValueError.",
+        "fix": "When kind=='math' transitions from no-hint to hint present, filter session.candidates to retain only mode=='choice' candidates so MathSolver re-evaluates in A-D choice mode."
+      }
+    }
+  },
+  "pytest": {
+    "command": "python -m pytest -q D:\\Workspace\\lmfs\\lmfs-champ\\tests",
+    "passed": 941,
+    "skipped": 1,
+    "failed": 0,
+    "duration_s": 58.74
+  }
+}

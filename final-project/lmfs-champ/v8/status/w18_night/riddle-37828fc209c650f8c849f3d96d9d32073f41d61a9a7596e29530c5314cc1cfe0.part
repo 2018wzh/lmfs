@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处一物生，灰白身躯圆又平，樵夫脚下常相见，踩来踏去不吭声\n只输出最简答案。","target":"石头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间小径边，生来嘴尖尖，春来吐新绿，秋风落叶眠\n只输出最简答案。","target":"竹笋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山坡之上层层叠，远看如梯近看阶，农夫种茶栽果树，一层一层往上排\n只输出最简答案。","target":"梯田","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中一棵树，皮厚心却空，敲之声咚咚，砍倒做木桶\n只输出最简答案。","target":"空心树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山涧石上生，细细又长长，风吹弯又弯，雨落绿更旺\n只输出最简答案。","target":"青苔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间小屋一间间，木头搭成尖顶尖，远看像伞近看房，住人不如下蛋\n只输出最简答案。","target":"鸟巢","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中一物黑又亮，白日躲藏夜发光，孩童捉来装瓶中，一闪一闪像星芒\n只输出最简答案。","target":"萤火虫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林下草丛中，红伞白点生，模样虽好看，采来要小心\n只输出最简答案。","target":"毒蘑菇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林高处一杆立，风吹叶片转不停，日头一照影子长，夜里无声等天明\n只输出最简答案。","target":"风车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间路上一条龙，弯弯曲曲通山顶，行人踩它上山去，石级层层数不清\n只输出最简答案。","target":"山路","meta":{"family":"synthetic"}}

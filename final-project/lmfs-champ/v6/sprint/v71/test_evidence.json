@@ -1,0 +1,19 @@
+{
+  "hidden": {
+    "test_tail": "....\r\n----------------------------------------------------------------------\r\nRan 4 tests in 4.575s\r\n\r\nOK\r\n",
+    "exit": 0
+  },
+  "adaptive": {
+    "test_tail": "..............                                                           [100%]\r\n14 passed in 1.49s\r\n",
+    "exit": 0
+  },
+  "device": {
+    "test_tail": "----------------------------------------------------------------------\r\nRan 6 tests in 0.009s\r\n\r\nOK\r\n",
+    "exit": 0
+  },
+  "suite": {
+    "sha256": "392fbb6ecdcc39b2b21dc5a9e8e0fa107eab506eacaca4ab7fe9c7affd529799",
+    "assertion": true,
+    "includes_adaptive": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "rejected": {
+    "poem/frozen_match": 10
+  },
+  "accepted_checks_hits": 0,
+  "source_index_sizes": [
+    2941,
+    1308,
+    2867
+  ],
+  "train": {
+    "n": 2230,
+    "kinds": {
+      "poem": 2230
+    },
+    "groups": 228,
+    "sha256": "b8dd43e8a13606fadcdc843b31a4d7bece50406d2bb74b13cbaf3efd3aebfeaa"
+  },
+  "dev": {
+    "n": 154,
+    "kinds": {
+      "poem": 154
+    },
+    "groups": 23,
+    "sha256": "8cbc72b8dc2e1049982bc1c23998d4d86328227f48a7c8dee1a31fc485cdd6a5"
+  },
+  "check": {
+    "n": 308,
+    "kinds": {
+      "poem": 308
+    },
+    "groups": 27,
+    "sha256": "24744ec900dfdddf7e08458c62441a9c468b8173079868bbe8dccf0ad9cdca98"
+  }
+}

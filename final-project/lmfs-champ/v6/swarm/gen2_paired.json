@@ -1,0 +1,78 @@
+{
+  "gen2_base": {
+    "by_kind": {
+      "arc": {
+        "extra": 0,
+        "lost": 7
+      },
+      "cast": {
+        "extra": 7,
+        "lost": 2
+      },
+      "code": {
+        "extra": 3,
+        "lost": 3
+      },
+      "math": {
+        "extra": 6,
+        "lost": 4
+      },
+      "picture": {
+        "extra": 4,
+        "lost": 9
+      },
+      "poem": {
+        "extra": 2,
+        "lost": 12
+      },
+      "riddle": {
+        "extra": 6,
+        "lost": 7
+      }
+    },
+    "mean_v6_minus_gen2": 4.464285714285714,
+    "interval": [
+      -2.767857142857143,
+      11.964285714285714
+    ],
+    "n_banks": 28
+  },
+  "gen2_policy08": {
+    "by_kind": {
+      "arc": {
+        "extra": 0,
+        "lost": 3
+      },
+      "cast": {
+        "extra": 7,
+        "lost": 3
+      },
+      "code": {
+        "extra": 4,
+        "lost": 1
+      },
+      "math": {
+        "extra": 6,
+        "lost": 4
+      },
+      "picture": {
+        "extra": 4,
+        "lost": 9
+      },
+      "poem": {
+        "extra": 2,
+        "lost": 12
+      },
+      "riddle": {
+        "extra": 6,
+        "lost": 7
+      }
+    },
+    "mean_v6_minus_gen2": 2.857142857142857,
+    "interval": [
+      -5.446428571428571,
+      11.696428571428571
+    ],
+    "n_banks": 28
+  }
+}

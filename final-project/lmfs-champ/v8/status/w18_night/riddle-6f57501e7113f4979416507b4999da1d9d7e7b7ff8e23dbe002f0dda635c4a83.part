@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冰箱里明明有鸡蛋，妈妈却说一个都没有，为什么？\n只输出最简答案。","target":"那是玩具冰箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爸爸把家里的钟摔到地上，钟却走得更准了，为什么？\n只输出最简答案。","target":"原来钟停了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈买了十个苹果，分给三个孩子后自己还剩一个，为什么？\n只输出最简答案。","target":"苹果是玩具","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里的镜子照不出任何人的脸，为什么？\n只输出最简答案。","target":"镜子背面朝外","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爸爸在客厅里说“水开了”，可水壶根本没在烧水，为什么？\n只输出最简答案。","target":"他说的是玩笑话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里的灯坏了，弟弟按下开关灯却亮了，为什么？\n只输出最简答案。","target":"他按的是台灯开关","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里的扫帚越用越短，却没人剪过它，为什么？\n只输出最简答案。","target":"扫帚在磨损","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈把菜放进锅里，锅却没热，菜却熟了，为什么？\n只输出最简答案。","target":"那是电饭锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里有张桌子，放满东西反而更轻，为什么？\n只输出最简答案。","target":"那是跷跷板","meta":{"family":"synthetic"}}

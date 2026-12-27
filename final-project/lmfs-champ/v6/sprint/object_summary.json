@@ -1,0 +1,41 @@
+{
+  "scope": "48 synthetic targets. Aggressive proxy opponent only, both seats. Independent asynchronous draws. No course evaluation.",
+  "student": "P305T",
+  "policy_sha256": "2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40",
+  "games": 192,
+  "attempts": 192,
+  "teacher_peak": 2,
+  "session_seconds": 963,
+  "games_sha256": "9ded2d1f80dae6ec4eab1f88d1669ba23a907198e25201d21bbf2872b8fcfb5f",
+  "by_arm": {
+    "current": {
+      "outcomes": {
+        "loss": 35,
+        "unresolved": 49,
+        "win": 12
+      },
+      "mean_net": -5.9896,
+      "no_guess": 16,
+      "repeat": 0,
+      "median_first": 9.0,
+      "triggered": 0
+    },
+    "early": {
+      "outcomes": {
+        "loss": 25,
+        "unresolved": 56,
+        "win": 15
+      },
+      "mean_net": -2.6042,
+      "no_guess": 7,
+      "repeat": 0,
+      "median_first": 5,
+      "triggered": 89
+    }
+  },
+  "mean_paired_net": 3.3854166666666665,
+  "clustered95": [
+    1.0416666666666667,
+    5.729166666666667
+  ]
+}

@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架最上层摆着一排面包，包装上写着“法式长棍”，顾客说这名字真洋气——打一超市用语，谐音“保证新鲜”的说法\n只输出最简答案。","target":"保质期","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n在超市生鲜区，有人拿起一条鱼看了看又放下，嘟囔“这鱼不便宜啊”——打一四字常用语，谐音“鱼贵”，常形容人不厚道\n只输出最简答案。","target":"余贵","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市收银台前，顾客把购物车里的东西一件件往外拿，收银员一边扫码一边说“这个先过”——打一超市动作，谐音“称重”\n只输出最简答案。","target":"承重","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市日用品区，顾客挑了半天牙刷没买，同伴问“你到底要不要”——打一超市商品，谐音“要刷”\n只输出最简答案。","target":"牙膏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市收银员找零钱时，顾客说“不用找了，就当小费”——打一超市行为，谐音“小费”\n只输出最简答案。","target":"消费","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市门口保安拦住一位顾客说“请把包存一下”——打一超市设施，谐音“存包”\n只输出最简答案。","target":"存包处","meta":{"family":"synthetic"}}

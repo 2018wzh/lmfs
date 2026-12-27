@@ -1,0 +1,29 @@
+{
+  "math": {
+    "total": 307,
+    "executed": 246,
+    "matched": 230,
+    "truncated": 2
+  },
+  "picture": {
+    "total": 181,
+    "strict_visual": 144,
+    "text_only": 0,
+    "swap_keeps_original": 0,
+    "grounded": 144
+  },
+  "cast_9": {
+    "total": 65,
+    "correct": 10,
+    "stable": 22,
+    "complete_pair": 65,
+    "usable": 5
+  },
+  "cast_2": {
+    "total": 130,
+    "correct": 21,
+    "stable": 49,
+    "complete_pair": 130,
+    "usable": 8
+  }
+}

@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林小屋里，一根竹管架在灶上，水在管里流得急，灶下火苗舔着管底，屋里渐渐暖起来。打一取暖设备。\n只输出最简答案。","target":"水管暖气","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山道旁的木桩上拴着一根绳子，绳子另一头系着铃，风吹铃响，路过的人靠它知道有客来。打一装置（谐音）。\n只输出最简答案。","target":"门铃","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间空地上摆着两把竹椅，中间一张矮桌，桌上放着一壶茶，走累了的人坐下歇脚。打一场所（谐音）。\n只输出最简答案。","target":"茶座","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山泉从石缝里滴下来，一滴一滴落进下面的石窝，日积月累，石窝里积了一小汪清水。打一现象（谐音）。\n只输出最简答案。","target":"水滴石穿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山路上有人挑着两只竹筐，筐里装着刚摘的野果，扁担一颤一颤，果子在筐里滚来滚去。打一物（谐音）。\n只输出最简答案。","target":"担子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林子里一棵老树上挂着一面铜锣，守林人巡查时敲一下，声音传遍山坡，提醒大家注意火烛。打一行为（谐音）。\n只输出最简答案。","target":"敲锣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山腰的茶棚里，伙计把茶叶放进壶中，冲上滚水，盖上壶盖，等一会儿才倒出来待客。打一动作（谐音）。\n只输出最简答案。","target":"泡茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处有一间小屋，屋顶铺着茅草，墙上挂着一把镰刀，门口晒着几捆柴。打一建筑（谐音）。\n只输出最简答案。","target":"茅屋","meta":{"family":"synthetic"}}

@@ -1,0 +1,3 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茶馆门前竹竿上晾着一排布，风吹布动，掌柜说这布「随风起舞」；打一物。\n只输出最简答案。","target":"旗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n庙会糖摊上摆着一只泥猴，泥猴手里举着糖葫芦；算命先生说这是「糖衣炮弹」的小兄弟；打一物。\n只输出最简答案。","target":"泥人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n染坊后院晾着一匹布，蓝得发亮，老板娘说这布「一染再染」才成色；打一物。\n只输出最简答案。","target":"染缸","meta":{"family":"synthetic"}}

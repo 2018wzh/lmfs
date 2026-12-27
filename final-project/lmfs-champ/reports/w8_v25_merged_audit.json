@@ -1,0 +1,303 @@
+{
+  "mode": "write",
+  "v1_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate",
+  "v2_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix",
+  "out_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/w8_v25_full",
+  "leakage_index": "/data/lmfs2026/wzhgjz/final_project/contracts/leakage_index.json",
+  "summary": {
+    "total_input": 19985,
+    "total_kept": 19985,
+    "total_dropped": 0,
+    "v2_kept_added": 8000,
+    "dropped_rule_counts": {},
+    "validation_error_count": 0,
+    "leakage_error_count": 0,
+    "images_copied": 8150,
+    "image_reference_count": 8750,
+    "unique_image_sha256_count": 8150
+  },
+  "tasks": {
+    "arc": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/arc.jsonl",
+        "input_count": 1685,
+        "kept_count": 1685,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 2785,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/arc.jsonl",
+        "input_count": 1100,
+        "kept_count": 1100,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 2785,
+        "sha256": "0cb28c308ac2ccb9ae1260f32b4208b4c7e0c5fa9bd99db6e7bcf8e5616ef420"
+      }
+    },
+    "cast": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/cast.jsonl",
+        "input_count": 2600,
+        "kept_count": 2600,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 4000,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/cast.jsonl",
+        "input_count": 1400,
+        "kept_count": 1400,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 4000,
+        "sha256": "98e68e218b846e10e8797fd32b5fd309b8f2d4a2dcaaa255225dddd65431d992"
+      }
+    },
+    "code": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/code.jsonl",
+        "input_count": 900,
+        "kept_count": 900,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 3100,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/code.jsonl",
+        "input_count": 2200,
+        "kept_count": 2200,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 3100,
+        "sha256": "cea4be666c2d9f7e70988c72b831e12821f4bcf41f362836db6890760777f04c"
+      }
+    },
+    "math": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/math.jsonl",
+        "input_count": 1500,
+        "kept_count": 1500,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 3100,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/math.jsonl",
+        "input_count": 1600,
+        "kept_count": 1600,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 3100,
+        "sha256": "17e18dc1d8cb71f2de4d9af6c8c86fcf580bddd22d39e820e88a8e777e281675"
+      }
+    },
+    "object": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/object.jsonl",
+        "input_count": 900,
+        "kept_count": 900,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 1200,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/object.jsonl",
+        "input_count": 300,
+        "kept_count": 300,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 1200,
+        "sha256": "d981291c776730fa2b30e7183239961928e87a19533947e5c32fb3da3ff7e0c6"
+      }
+    },
+    "picture": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/picture.jsonl",
+        "input_count": 1000,
+        "kept_count": 1000,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 1650,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/picture.jsonl",
+        "input_count": 650,
+        "kept_count": 650,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 1650,
+        "sha256": "3b78126359c89f955daabdc3ad1b27693a99428e1e3d323b9d39da6858ae8692"
+      }
+    },
+    "poem": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/poem.jsonl",
+        "input_count": 1800,
+        "kept_count": 1800,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 2100,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/poem.jsonl",
+        "input_count": 300,
+        "kept_count": 300,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 2100,
+        "sha256": "017bade453f0979d8bf6f1a625d84f0e5ab852324428aae8502314383c0f08ec"
+      }
+    },
+    "riddle": {
+      "present_in_v1": true,
+      "present_in_v2": true,
+      "v1": {
+        "source": "v1",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/riddle.jsonl",
+        "input_count": 1600,
+        "kept_count": 1600,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "kept_total": 2050,
+      "v2": {
+        "source": "v2",
+        "input_file": "/data/lmfs2026/wzhgjz/final_project/datasets/v2_error_fix/riddle.jsonl",
+        "input_count": 450,
+        "kept_count": 450,
+        "dropped_count": 0,
+        "dropped_rule_counts": {},
+        "dropped_ids_by_rule": {},
+        "validation_errors": [],
+        "leakage_errors": []
+      },
+      "output": {
+        "count": 2050,
+        "sha256": "a0213acd743cfc590f6574d26aee9fc0c30cc55b9d865299028bee60193f22b5"
+      }
+    }
+  },
+  "output_files": {
+    "arc.jsonl": {
+      "count": 2785,
+      "sha256": "0cb28c308ac2ccb9ae1260f32b4208b4c7e0c5fa9bd99db6e7bcf8e5616ef420"
+    },
+    "cast.jsonl": {
+      "count": 4000,
+      "sha256": "98e68e218b846e10e8797fd32b5fd309b8f2d4a2dcaaa255225dddd65431d992"
+    },
+    "code.jsonl": {
+      "count": 3100,
+      "sha256": "cea4be666c2d9f7e70988c72b831e12821f4bcf41f362836db6890760777f04c"
+    },
+    "math.jsonl": {
+      "count": 3100,
+      "sha256": "17e18dc1d8cb71f2de4d9af6c8c86fcf580bddd22d39e820e88a8e777e281675"
+    },
+    "object.jsonl": {
+      "count": 1200,
+      "sha256": "d981291c776730fa2b30e7183239961928e87a19533947e5c32fb3da3ff7e0c6"
+    },
+    "picture.jsonl": {
+      "count": 1650,
+      "sha256": "3b78126359c89f955daabdc3ad1b27693a99428e1e3d323b9d39da6858ae8692"
+    },
+    "poem.jsonl": {
+      "count": 2100,
+      "sha256": "017bade453f0979d8bf6f1a625d84f0e5ab852324428aae8502314383c0f08ec"
+    },
+    "riddle.jsonl": {
+      "count": 2050,
+      "sha256": "a0213acd743cfc590f6574d26aee9fc0c30cc55b9d865299028bee60193f22b5"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站广播说“列车即将进站”，可站台显示屏却显示“零站台”。为什么？\n只输出最简答案。","target":"显示屏故障","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车室里一位旅客不停看表，却说“我的表是准的”。他为什么着急？\n只输出最简答案。","target":"赶车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n检票口提示“请出示二维码”，一位老人递上一张白纸。为什么？\n只输出最简答案。","target":"没带手机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上有人喊“车来了”，大家却都往反方向跑。为什么？\n只输出最简答案。","target":"那是反方向的站台","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n自动售货机里饮料都卖完了，只剩一瓶水，一位旅客却说“我不喝”。为什么？\n只输出最简答案。","target":"水太贵","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车大厅的钟慢了十分钟，却没有乘客去调。为什么？\n只输出最简答案。","target":"不是自己的钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一位旅客在站台上吃泡面，被工作人员制止。为什么？\n只输出最简答案。","target":"站台禁食","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站厕所门口排长队，一位旅客却径直走进去。为什么？\n只输出最简答案。","target":"他刚从里面出来","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车晚点一小时，广播却说“正点”。为什么？\n只输出最简答案。","target":"广播播错了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一位旅客把行李放在座位上，自己站着。为什么？\n只输出最简答案。","target":"座位太脏","meta":{"family":"synthetic"}}

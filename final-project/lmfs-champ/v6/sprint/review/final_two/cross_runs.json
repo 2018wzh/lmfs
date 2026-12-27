@@ -1,0 +1,969 @@
+{
+  "common4": {
+    "by_kind": {
+      "arc": 24,
+      "cast": 30,
+      "code": 47,
+      "math": 29,
+      "picture": 34,
+      "poem": 50,
+      "riddle": 27
+    },
+    "n": 241,
+    "points": 99.82142857142857
+  },
+  "coverage": {
+    "all35": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 0,
+          "picture": 0,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 0,
+        "points": 0.0
+      },
+      "n": 35,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 35,
+          "code": 51,
+          "math": 37,
+          "picture": 44,
+          "poem": 55,
+          "riddle": 36
+        },
+        "n": 283,
+        "points": 116.42857142857143
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 0,
+          "picture": 0,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 0,
+        "points": 0.0
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 5,
+          "code": 2,
+          "math": 7,
+          "picture": 10,
+          "poem": 3,
+          "riddle": 7
+        },
+        "n": 34,
+        "points": 13.392857142857142
+      }
+    },
+    "gb": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 2,
+          "cast": 1,
+          "code": 0,
+          "math": 3,
+          "picture": 0,
+          "poem": 1,
+          "riddle": 0
+        },
+        "n": 7,
+        "points": 2.6785714285714284
+      },
+      "n": 2,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 30,
+          "code": 49,
+          "math": 32,
+          "picture": 36,
+          "poem": 52,
+          "riddle": 29
+        },
+        "n": 253,
+        "points": 104.46428571428571
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 1,
+          "picture": 2,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 3,
+        "points": 1.0714285714285714
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 2,
+          "picture": 2,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 4,
+        "points": 1.4285714285714286
+      }
+    },
+    "gen2": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 3,
+          "cast": 0,
+          "code": 1,
+          "math": 3,
+          "picture": 2,
+          "poem": 8,
+          "riddle": 2
+        },
+        "n": 19,
+        "points": 6.964285714285714
+      },
+      "n": 2,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 32,
+          "code": 50,
+          "math": 32,
+          "picture": 36,
+          "poem": 52,
+          "riddle": 29
+        },
+        "n": 256,
+        "points": 106.07142857142857
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 2,
+          "code": 1,
+          "math": 1,
+          "picture": 2,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 6,
+        "points": 2.6785714285714284
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 2,
+          "code": 1,
+          "math": 2,
+          "picture": 2,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 7,
+        "points": 3.0357142857142856
+      }
+    },
+    "mb_all": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 0,
+          "picture": 0,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 0,
+        "points": 0.0
+      },
+      "n": 10,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 31,
+          "code": 49,
+          "math": 31,
+          "picture": 34,
+          "poem": 52,
+          "riddle": 29
+        },
+        "n": 251,
+        "points": 103.92857142857143
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 0,
+          "code": 0,
+          "math": 0,
+          "picture": 0,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 0,
+        "points": 0.0
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 1,
+          "code": 0,
+          "math": 1,
+          "picture": 0,
+          "poem": 0,
+          "riddle": 0
+        },
+        "n": 2,
+        "points": 0.8928571428571429
+      }
+    },
+    "p305t_4q": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 1,
+          "cast": 6,
+          "code": 5,
+          "math": 4,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 5
+        },
+        "n": 24,
+        "points": 10.535714285714286
+      },
+      "n": 2,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 50,
+          "math": 35,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 35
+        },
+        "n": 277,
+        "points": 113.92857142857143
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 3,
+          "picture": 9,
+          "poem": 3,
+          "riddle": 6
+        },
+        "n": 26,
+        "points": 10.178571428571429
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 5,
+          "picture": 9,
+          "poem": 3,
+          "riddle": 6
+        },
+        "n": 28,
+        "points": 10.892857142857142
+      }
+    },
+    "p305t_all": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 1,
+          "cast": 4,
+          "code": 4,
+          "math": 4,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 3
+        },
+        "n": 19,
+        "points": 8.214285714285714
+      },
+      "n": 8,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 50,
+          "math": 36,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 36
+        },
+        "n": 279,
+        "points": 114.64285714285714
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 2,
+          "picture": 8,
+          "poem": 3,
+          "riddle": 6
+        },
+        "n": 24,
+        "points": 9.464285714285714
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 6,
+          "picture": 9,
+          "poem": 3,
+          "riddle": 7
+        },
+        "n": 30,
+        "points": 11.607142857142858
+      }
+    },
+    "p305t_shared": {
+      "lost_always": {
+        "by_kind": {
+          "arc": 4,
+          "cast": 5,
+          "code": 7,
+          "math": 6,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 5
+        },
+        "n": 30,
+        "points": 12.857142857142858
+      },
+      "n": 2,
+      "union_with_four": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 50,
+          "math": 35,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 35
+        },
+        "n": 277,
+        "points": 113.92857142857143
+      },
+      "unique_always": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 3,
+          "picture": 9,
+          "poem": 3,
+          "riddle": 6
+        },
+        "n": 26,
+        "points": 10.178571428571429
+      },
+      "unique_ever": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 1,
+          "math": 5,
+          "picture": 9,
+          "poem": 3,
+          "riddle": 6
+        },
+        "n": 28,
+        "points": 10.892857142857142
+      }
+    }
+  },
+  "hypothetical_subject_max": {
+    "hits": {
+      "arc": 25,
+      "cast": 32,
+      "code": 49,
+      "math": 31,
+      "picture": 42,
+      "poem": 53,
+      "riddle": 30
+    },
+    "points": 108.03571428571429
+  },
+  "illustrations": [
+    {
+      "banks_negative": 1,
+      "banks_positive": 9,
+      "cluster95": [
+        1.0714285714285714,
+        5.0
+      ],
+      "paired_mean": 2.857142857142857,
+      "pairs": [
+        {
+          "composite": 103.75,
+          "donor": "L-fast_arc",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 9,
+            "points": 3.2142857142857144
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 1,
+            "points": 0.35714285714285715
+          },
+          "recipient": "mb_full",
+          "start": 100.89285714285714
+        },
+        {
+          "composite": 103.57142857142857,
+          "donor": "L-fast_arc_rep",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 9,
+            "points": 3.2142857142857144
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 1,
+            "points": 0.35714285714285715
+          },
+          "recipient": "mb_repeat",
+          "start": 100.71428571428571
+        },
+        {
+          "composite": 104.28571428571429,
+          "donor": "L-shared_p305",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 9,
+            "points": 3.2142857142857144
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 1,
+            "points": 0.35714285714285715
+          },
+          "recipient": "mb_shared_4",
+          "start": 101.42857142857143
+        },
+        {
+          "composite": 103.75,
+          "donor": "L-shared_p305_2",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 9,
+            "points": 3.2142857142857144
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 0,
+              "riddle": 0
+            },
+            "n": 1,
+            "points": 0.35714285714285715
+          },
+          "recipient": "mb_shared_2",
+          "start": 100.89285714285714
+        }
+      ],
+      "targets": [
+        "picture"
+      ]
+    },
+    {
+      "banks_negative": 2,
+      "banks_positive": 11,
+      "cluster95": [
+        1.0714285714285712,
+        6.071428571428571
+      ],
+      "paired_mean": 3.5714285714285716,
+      "pairs": [
+        {
+          "composite": 104.46428571428571,
+          "donor": "L-fast_arc",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 4,
+              "riddle": 0
+            },
+            "n": 13,
+            "points": 4.642857142857143
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 2,
+              "riddle": 0
+            },
+            "n": 3,
+            "points": 1.0714285714285714
+          },
+          "recipient": "mb_full",
+          "start": 100.89285714285714
+        },
+        {
+          "composite": 104.28571428571429,
+          "donor": "L-fast_arc_rep",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 4,
+              "riddle": 0
+            },
+            "n": 13,
+            "points": 4.642857142857143
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 2,
+              "riddle": 0
+            },
+            "n": 3,
+            "points": 1.0714285714285714
+          },
+          "recipient": "mb_repeat",
+          "start": 100.71428571428571
+        },
+        {
+          "composite": 105.0,
+          "donor": "L-shared_p305",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 4,
+              "riddle": 0
+            },
+            "n": 13,
+            "points": 4.642857142857143
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 2,
+              "riddle": 0
+            },
+            "n": 3,
+            "points": 1.0714285714285714
+          },
+          "recipient": "mb_shared_4",
+          "start": 101.42857142857143
+        },
+        {
+          "composite": 104.46428571428571,
+          "donor": "L-shared_p305_2",
+          "gain": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 9,
+              "poem": 4,
+              "riddle": 0
+            },
+            "n": 13,
+            "points": 4.642857142857143
+          },
+          "loss": {
+            "by_kind": {
+              "arc": 0,
+              "cast": 0,
+              "code": 0,
+              "math": 0,
+              "picture": 1,
+              "poem": 2,
+              "riddle": 0
+            },
+            "n": 3,
+            "points": 1.0714285714285714
+          },
+          "recipient": "mb_shared_2",
+          "start": 100.89285714285714
+        }
+      ],
+      "targets": [
+        "picture",
+        "poem"
+      ]
+    }
+  ],
+  "never4": {
+    "by_kind": {
+      "arc": 31,
+      "cast": 26,
+      "code": 7,
+      "math": 26,
+      "picture": 22,
+      "poem": 4,
+      "riddle": 27
+    },
+    "n": 143,
+    "points": 56.964285714285715
+  },
+  "official_score_claim": false,
+  "p305t_minus_mb": [
+    {
+      "arms_match": true,
+      "gain": {
+        "by_kind": {
+          "arc": 1,
+          "cast": 4,
+          "code": 1,
+          "math": 3,
+          "picture": 9,
+          "poem": 4,
+          "riddle": 6
+        },
+        "n": 28,
+        "points": 10.892857142857142
+      },
+      "loss": {
+        "by_kind": {
+          "arc": 1,
+          "cast": 6,
+          "code": 6,
+          "math": 7,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 5
+        },
+        "n": 28,
+        "points": 12.142857142857142
+      },
+      "names": [
+        "mb_full",
+        "L-fast_arc"
+      ],
+      "questions": [
+        4,
+        4
+      ],
+      "score_delta": -1.25,
+      "seed": 6101,
+      "union": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 50,
+          "math": 31,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 33
+        },
+        "n": 271,
+        "points": 111.78571428571429
+      },
+      "versions": [
+        "fix02",
+        "fix02"
+      ]
+    },
+    {
+      "arms_match": true,
+      "gain": {
+        "by_kind": {
+          "arc": 1,
+          "cast": 3,
+          "code": 2,
+          "math": 6,
+          "picture": 9,
+          "poem": 4,
+          "riddle": 6
+        },
+        "n": 31,
+        "points": 11.964285714285714
+      },
+      "loss": {
+        "by_kind": {
+          "arc": 2,
+          "cast": 6,
+          "code": 5,
+          "math": 3,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 6
+        },
+        "n": 25,
+        "points": 10.892857142857142
+      },
+      "names": [
+        "mb_repeat",
+        "L-fast_arc_rep"
+      ],
+      "questions": [
+        4,
+        4
+      ],
+      "score_delta": 1.0714285714285836,
+      "seed": 6102,
+      "union": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 49,
+          "math": 34,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 34
+        },
+        "n": 274,
+        "points": 112.67857142857143
+      },
+      "versions": [
+        "fix04",
+        "fix02"
+      ]
+    },
+    {
+      "arms_match": true,
+      "gain": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 2,
+          "math": 3,
+          "picture": 9,
+          "poem": 4,
+          "riddle": 6
+        },
+        "n": 28,
+        "points": 11.071428571428571
+      },
+      "loss": {
+        "by_kind": {
+          "arc": 4,
+          "cast": 5,
+          "code": 8,
+          "math": 7,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 6
+        },
+        "n": 33,
+        "points": 14.107142857142858
+      },
+      "names": [
+        "mb_shared_4",
+        "L-shared_p305"
+      ],
+      "questions": [
+        2,
+        2
+      ],
+      "score_delta": -3.035714285714292,
+      "seed": 6102,
+      "union": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 50,
+          "math": 32,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 34
+        },
+        "n": 273,
+        "points": 112.5
+      },
+      "versions": [
+        "fix04",
+        "fix04"
+      ]
+    },
+    {
+      "arms_match": true,
+      "gain": {
+        "by_kind": {
+          "arc": 0,
+          "cast": 4,
+          "code": 2,
+          "math": 4,
+          "picture": 9,
+          "poem": 4,
+          "riddle": 6
+        },
+        "n": 29,
+        "points": 11.428571428571429
+      },
+      "loss": {
+        "by_kind": {
+          "arc": 4,
+          "cast": 5,
+          "code": 7,
+          "math": 7,
+          "picture": 1,
+          "poem": 2,
+          "riddle": 5
+        },
+        "n": 31,
+        "points": 13.214285714285714
+      },
+      "names": [
+        "mb_shared_2",
+        "L-shared_p305_2"
+      ],
+      "questions": [
+        2,
+        2
+      ],
+      "score_delta": -1.7857142857142776,
+      "seed": 6102,
+      "union": {
+        "by_kind": {
+          "arc": 25,
+          "cast": 34,
+          "code": 49,
+          "math": 34,
+          "picture": 43,
+          "poem": 55,
+          "riddle": 33
+        },
+        "n": 273,
+        "points": 112.32142857142857
+      },
+      "versions": [
+        "fix04",
+        "fix04"
+      ]
+    }
+  ],
+  "release4": {
+    "by_kind": {
+      "arc": 25,
+      "cast": 30,
+      "code": 49,
+      "math": 30,
+      "picture": 34,
+      "poem": 52,
+      "riddle": 29
+    },
+    "n": 249,
+    "points": 103.03571428571429
+  },
+  "runs": 35,
+  "scope": "Exploratory, reused Dev 28, different hardware. Post-hoc unions and composites are not a deployment.",
+  "unhit_all35": {
+    "by_kind": {
+      "arc": 31,
+      "cast": 21,
+      "code": 5,
+      "math": 19,
+      "picture": 12,
+      "poem": 1,
+      "riddle": 20
+    },
+    "n": 109,
+    "points": 43.57142857142857
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "scope": "Training images, strict single reference. The membership flags only describe the three final-stage pools and cannot certify a holdout. Visible clues are not automatically certified.",
+  "hashes": {
+    "q4": "23124fb8a8cd83df6c7a2fc0a7896957db6ef5f40c5b48fc5067827b4969455b"
+  },
+  "stats": {
+    "all": {
+      "q4_direct": {
+        "n": 284,
+        "answered": 284,
+        "exact": 243,
+        "cut": 0,
+        "mean_tokens": 4.29,
+        "paired_evidence": 0
+      },
+      "q4_compute": {
+        "n": 284,
+        "answered": 284,
+        "exact": 272,
+        "cut": 0,
+        "mean_tokens": 152.7,
+        "paired_evidence": 0
+      },
+      "q4_evidence": {
+        "n": 284,
+        "answered": 282,
+        "exact": 240,
+        "cut": 1,
+        "mean_tokens": 70.17,
+        "paired_evidence": 240
+      }
+    },
+    "outside_named_pools": {
+      "q4_direct": {
+        "n": 190,
+        "answered": 190,
+        "exact": 161,
+        "cut": 0,
+        "mean_tokens": 4.26,
+        "paired_evidence": 0
+      },
+      "q4_compute": {
+        "n": 190,
+        "answered": 190,
+        "exact": 182,
+        "cut": 0,
+        "mean_tokens": 154.64,
+        "paired_evidence": 0
+      },
+      "q4_evidence": {
+        "n": 190,
+        "answered": 189,
+        "exact": 162,
+        "cut": 0,
+        "mean_tokens": 68.01,
+        "paired_evidence": 162
+      }
+    },
+    "v4_picture_rebus": {
+      "q4_direct": {
+        "n": 103,
+        "answered": 103,
+        "exact": 98,
+        "cut": 0,
+        "mean_tokens": 3.97,
+        "paired_evidence": 0
+      },
+      "q4_compute": {
+        "n": 103,
+        "answered": 103,
+        "exact": 93,
+        "cut": 0,
+        "mean_tokens": 183.53,
+        "paired_evidence": 0
+      },
+      "q4_evidence": {
+        "n": 103,
+        "answered": 102,
+        "exact": 90,
+        "cut": 1,
+        "mean_tokens": 80.69,
+        "paired_evidence": 90
+      }
+    },
+    "v5_original": {
+      "q4_direct": {
+        "n": 181,
+        "answered": 181,
+        "exact": 145,
+        "cut": 0,
+        "mean_tokens": 4.47,
+        "paired_evidence": 0
+      },
+      "q4_compute": {
+        "n": 181,
+        "answered": 181,
+        "exact": 179,
+        "cut": 0,
+        "mean_tokens": 135.16,
+        "paired_evidence": 0
+      },
+      "q4_evidence": {
+        "n": 181,
+        "answered": 180,
+        "exact": 150,
+        "cut": 0,
+        "mean_tokens": 64.19,
+        "paired_evidence": 150
+      }
+    }
+  },
+  "comparisons": {
+    "all": {
+      "q4_compute__q4_direct": {
+        "n": 284,
+        "left_only": 36,
+        "right_only": 7,
+        "both": 236
+      },
+      "q4_compute__q4_evidence": {
+        "n": 284,
+        "left_only": 37,
+        "right_only": 5,
+        "both": 235
+      },
+      "q4_direct__q4_evidence": {
+        "n": 284,
+        "left_only": 24,
+        "right_only": 21,
+        "both": 219
+      }
+    },
+    "outside_named_pools": {
+      "q4_compute__q4_direct": {
+        "n": 190,
+        "left_only": 26,
+        "right_only": 5,
+        "both": 156
+      },
+      "q4_compute__q4_evidence": {
+        "n": 190,
+        "left_only": 23,
+        "right_only": 3,
+        "both": 159
+      },
+      "q4_direct__q4_evidence": {
+        "n": 190,
+        "left_only": 13,
+        "right_only": 14,
+        "both": 148
+      }
+    },
+    "v4_picture_rebus": {
+      "q4_compute__q4_direct": {
+        "n": 103,
+        "left_only": 2,
+        "right_only": 7,
+        "both": 91
+      },
+      "q4_compute__q4_evidence": {
+        "n": 103,
+        "left_only": 8,
+        "right_only": 5,
+        "both": 85
+      },
+      "q4_direct__q4_evidence": {
+        "n": 103,
+        "left_only": 9,
+        "right_only": 1,
+        "both": 89
+      }
+    },
+    "v5_original": {
+      "q4_compute__q4_direct": {
+        "n": 181,
+        "left_only": 34,
+        "right_only": 0,
+        "both": 145
+      },
+      "q4_compute__q4_evidence": {
+        "n": 181,
+        "left_only": 29,
+        "right_only": 0,
+        "both": 150
+      },
+      "q4_direct__q4_evidence": {
+        "n": 181,
+        "left_only": 15,
+        "right_only": 20,
+        "both": 130
+      }
+    }
+  }
+}

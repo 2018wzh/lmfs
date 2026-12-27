@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种商品，买的人知道它快过期了还抢着买，卖的人希望它越晚卖出去越好，是什么？\n只输出最简答案。","target":"彩票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种车，推着走的时候轮子不转，停下来的时候轮子反而在转，是什么车？\n只输出最简答案。","target":"购物车传送带","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架上有一排饮料，从左数第三瓶和从右数第三瓶是同一瓶，这排饮料最少有几瓶？\n只输出最简答案。","target":"5瓶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种秤，称什么东西都会显示同样的重量，是什么秤？\n只输出最简答案。","target":"公平秤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市广播里说“请到三号通道”，可三号通道并没有人需要帮助，广播为什么要说？\n只输出最简答案。","target":"找人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种门，人走近它会自动打开，人走远它自动关闭，可它从来不让人通过，是什么门？\n只输出最简答案。","target":"自动门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种票，不要钱却能换东西，丢了还不心疼，是什么票？\n只输出最简答案。","target":"小票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里有一种灯，开着的时候大家看不见它，关掉的时候大家才发现它，是什么灯？\n只输出最简答案。","target":"应急灯","meta":{"family":"synthetic"}}

@@ -1,0 +1,274 @@
+{
+  "connections": 6,
+  "events": {
+    "request_ok": 538,
+    "visible_outputs": 454,
+    "explicit_tags": 0,
+    "submissions_with_decision": 169,
+    "connected": 6,
+    "snapshot": 1002,
+    "sent": 375,
+    "context": 375,
+    "model_begin": 538,
+    "model_end": 538,
+    "candidate": 320,
+    "arc_budget": 12,
+    "arc_rules": 12,
+    "verification": 231,
+    "buzz_rule": 96,
+    "help_rule": 108,
+    "decision": 169,
+    "purged": 232,
+    "picture_check": 34,
+    "poem_recall": 9,
+    "protocol_notice": 48,
+    "check": 90,
+    "math_branch": 48,
+    "math_facts": 12,
+    "math_selection": 12,
+    "superseded": 136,
+    "excluded": 16,
+    "closed": 6,
+    "sealed": 6,
+    "question_views": 96,
+    "pick_rule": 7,
+    "cast_refresh": 10
+  },
+  "by_kind": {
+    "arc": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 12,
+      "candidate": 24,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "picture": {
+      "sent_received": 12,
+      "context": 35,
+      "model_end": 46,
+      "candidate": 28,
+      "verification": 14,
+      "sent_buzz": 12,
+      "sent_answer": 9,
+      "sent_help": 2,
+      "superseded": 2
+    },
+    "poem": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 54,
+      "candidate": 18,
+      "verification": 15,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "riddle": {
+      "sent_received": 12,
+      "context": 32,
+      "model_end": 26,
+      "candidate": 26,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 8
+    },
+    "math": {
+      "sent_received": 12,
+      "context": 33,
+      "model_end": 63,
+      "candidate": 27,
+      "check": 36,
+      "verification": 15,
+      "sent_buzz": 12,
+      "superseded": 3,
+      "sent_answer": 7,
+      "sent_help": 2
+    },
+    "code": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 120,
+      "candidate": 24,
+      "check": 54,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "cast": {
+      "sent_received": 12,
+      "context": 41,
+      "model_end": 69,
+      "candidate": 41,
+      "verification": 19,
+      "sent_buzz": 12,
+      "sent_pick": 7,
+      "superseded": 11,
+      "sent_help": 3,
+      "sent_answer": 7
+    },
+    "object": {
+      "sent_received": 12,
+      "context": 144,
+      "model_end": 148,
+      "candidate": 132,
+      "verification": 132,
+      "sent_buzz": 12,
+      "superseded": 120,
+      "sent_ask": 108,
+      "sent_answer": 12
+    }
+  },
+  "same_answer": {
+    "picture": 0,
+    "riddle": 0,
+    "math": 0,
+    "cast": 0
+  },
+  "second_chance": {
+    "picture": 3,
+    "riddle": 2,
+    "math": 1,
+    "cast": 1
+  },
+  "objects": {
+    "cards": 6,
+    "guesses": 12,
+    "asked": 108,
+    "guessed_cards": 6,
+    "last_turn_guesses": 12,
+    "proxy_correct": 0
+  },
+  "match_summary": {
+    "tag": "sprint_best",
+    "parent_dev_score": 101.96428571428572,
+    "weights": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+    "cards": 48,
+    "illegal": 0,
+    "timeouts": 0,
+    "no_buzz": 0,
+    "paid": 0,
+    "health": true,
+    "cast_submitted": 6,
+    "ports_closed": true,
+    "stale": 48,
+    "other_protocol_errors": 0,
+    "actions": {
+      "attempts": {
+        "received": 96,
+        "buzz": 96,
+        "answer": 61,
+        "help": 7,
+        "pick": 7,
+        "ask": 108
+      },
+      "stale": {
+        "buzz": 48
+      }
+    },
+    "timings": {
+      "accepted_margin": {
+        "n": 169,
+        "minimum": 9804.353,
+        "median": 9928.356,
+        "p95": 19626.032,
+        "maximum": 29998.832
+      },
+      "ack_skew": {
+        "n": 48,
+        "minimum": 0.03,
+        "median": 0.11,
+        "p95": 0.58,
+        "maximum": 0.9
+      },
+      "arc_accepted_margin": {
+        "n": 6,
+        "minimum": 9997.715,
+        "median": 9998.426,
+        "p95": 9999.153,
+        "maximum": 9999.153
+      },
+      "buzz_open_to_winner": {
+        "n": 48,
+        "minimum": 1.727,
+        "median": 2.426,
+        "p95": 803.161,
+        "maximum": 803.863
+      },
+      "cast_accepted_margin": {
+        "n": 7,
+        "minimum": 9804.353,
+        "median": 9815.434,
+        "p95": 19626.032,
+        "maximum": 19626.032
+      },
+      "code_accepted_margin": {
+        "n": 6,
+        "minimum": 29997.825,
+        "median": 29998.52,
+        "p95": 29998.832,
+        "maximum": 29998.832
+      },
+      "last_view_to_action": {
+        "n": 169,
+        "minimum": 0.842,
+        "median": 72.31,
+        "p95": 167.167,
+        "maximum": 437.548
+      },
+      "math_accepted_margin": {
+        "n": 7,
+        "minimum": 9932.168,
+        "median": 9998.591,
+        "p95": 19935.009,
+        "maximum": 19935.009
+      },
+      "object_accepted_margin": {
+        "n": 120,
+        "minimum": 9838.865,
+        "median": 9924.926,
+        "p95": 9953.293,
+        "maximum": 9964.353
+      },
+      "picture_accepted_margin": {
+        "n": 9,
+        "minimum": 9832.818,
+        "median": 9998.468,
+        "p95": 19618.821,
+        "maximum": 19618.821
+      },
+      "poem_accepted_margin": {
+        "n": 6,
+        "minimum": 9997.639,
+        "median": 9998.17,
+        "p95": 9999.082,
+        "maximum": 9999.082
+      },
+      "preview_to_ack": {
+        "n": 96,
+        "minimum": 0.377,
+        "median": 1.2,
+        "p95": 2.48,
+        "maximum": 4.04
+      },
+      "riddle_accepted_margin": {
+        "n": 8,
+        "minimum": 9942.101,
+        "median": 9998.417,
+        "p95": 9998.974,
+        "maximum": 9998.974
+      },
+      "send_to_ack": {
+        "n": 96,
+        "minimum": 0.208,
+        "median": 0.615,
+        "p95": 1.301,
+        "maximum": 1.524
+      },
+      "units": "ms",
+      "clock": "judge monotonic",
+      "scope": "3 Dev games. Two agents share a loopback backend. No external network."
+    },
+    "logdir": "agent-20261224-214644"
+  }
+}

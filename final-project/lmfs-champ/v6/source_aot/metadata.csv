@@ -1,0 +1,16 @@
+class_id,character_name,no_of_images,file_name_convention
+1,Annie Leonhart,138,"001_001.png, 001_002.png,…….."
+2,Armin Arlert,504,"002_001.png, 002_002.png,…….."
+3,Erwin Smith,211,"003_001.png, 003_002.png,…….."
+4,Conney Springer,166,"004_001.png, 004_002.png,…….."
+5,Eren Yeager,712,"005_001.png, 005_002.png,…….."
+6,Gabi ,164,"006_001.png, 006_002.png,…….."
+7,Hange Zoe,217,"007_001.png, 007_002.png,…….."
+8,Historia Reiss,214,"008_001.png, 008_002.png,…….."
+9,Jean Kirstein,235,"009_001.png, 009_002.png,…….."
+10,Levi ,386,"010_001.png, 010_002.png,…….."
+11,Mikasa Ackerman,521,"011_001.png, 011_002.png,…….."
+12,Reiner Braun,207,"012_001.png, 012_002.png,…….."
+13,Sasha Braus,187,"013_001.png, 013_002.png,…….."
+14,Titan Eren,179,"014_001.png, 014_002.png,…….."
+,,,

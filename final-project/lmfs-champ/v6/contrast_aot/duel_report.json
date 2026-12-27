@@ -1,0 +1,18 @@
+{
+  "scope": "training images, single work, two different first-tile views each, not independent",
+  "model": "qwen4-35b-a3b",
+  "orders": 2,
+  "required_margin": 0.8,
+  "observations": {
+    "n": 219,
+    "initial": 59,
+    "top_two": 97,
+    "invalid": 0,
+    "both_same": 125,
+    "changed": 0,
+    "gain": 0,
+    "loss": 0,
+    "after": 59
+  },
+  "continue_to_student": false
+}

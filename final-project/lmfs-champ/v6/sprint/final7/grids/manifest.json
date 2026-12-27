@@ -1,0 +1,16 @@
+{
+  "train": 256,
+  "n_pairs": 128,
+  "checked": 256,
+  "max_tokens": 118,
+  "by_kind": {
+    "border": 64,
+    "rows": 64,
+    "path": 64,
+    "surface": 64
+  },
+  "sha": "d59455dfb472006b3519cf806a60ea6aae5e98168f528c2e84f95f50aed2b8ed",
+  "input": "a52c407743c056b0e4ff2de8a3fee50e3af6022e57f42e74a8ccce54cd4a7de7",
+  "eligible": "fbebb7719d52b25927b0d778ddbcf71714e3e28bb526adbb3f44aacb913f048e",
+  "truth": "b625860ab74cc4e93c78ea75c51b6527d4d8b84d3d081e8eabdb29d697b264e8"
+}

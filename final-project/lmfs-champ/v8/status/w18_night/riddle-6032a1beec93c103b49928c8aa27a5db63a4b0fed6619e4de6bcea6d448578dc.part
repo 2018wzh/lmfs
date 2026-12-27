@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间标语“安全生产”，打一四字成语谐音。提示：标语挂在墙上，人人都要看，第三字是“产”的谐音。\n只输出最简答案。","target":"墙上安产","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂食堂免费加饭，打一三字俗语谐音。提示：加饭不要钱，与“白吃”有关。\n只输出最简答案。","target":"白饭堂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n流水线上工人戴的手套，打一食品名谐音。提示：手套护手，食品是早点里常见的。\n只输出最简答案。","target":"手抓饼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间主任开会强调纪律，打一四字词语谐音。提示：纪律要严，与“规矩”有关。\n只输出最简答案。","target":"规局","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂门口的打卡机，打一三字物品谐音。提示：上下班都要打，与“准时”有关。\n只输出最简答案。","target":"钟表机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n仓库里堆放的纸箱子，打一三字日用品谐音。提示：纸箱装东西，日用品与“盒”有关。\n只输出最简答案。","target":"纸箱盒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n夜班工人吃的泡面，打一四字成语谐音。提示：加班到深夜，泡面充饥，与“面”有关。\n只输出最简答案。","target":"夜以继面","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂区里运送物料的叉车，打一三字交通工具谐音。提示：叉车搬运，交通工具与“车”有关。\n只输出最简答案。","target":"货叉车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工人下班后洗澡，打一三字词语谐音。提示：身上有油污，洗澡去污，与“净”有关。\n只输出最简答案。","target":"下班净","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂宣传栏贴的通知，打一三字词语谐音。提示：通知贴在栏上，与“告示”有关。\n只输出最简答案。","target":"告示栏","meta":{"family":"synthetic"}}

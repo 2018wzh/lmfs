@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台，演员卸妆前先“卸”什么？谐音一种厨房用品。\n只输出最简答案。","target":"锅盖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里导演喊“卡”，演员却跑去拿碗，他在等什么？谐音一种主食。\n只输出最简答案。","target":"等饭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场演出失败，观众纷纷离场，台上只剩一把椅子，这叫“散场”还是“三场”？谐音一种水果。\n只输出最简答案。","target":"散场梨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里放音乐的师傅最怕停电，因为没有电他就成了什么？谐音一种乐器。\n只输出最简答案。","target":"无弦琴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口的检票员最擅长什么？谐音一种调味品。\n只输出最简答案。","target":"验票盐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里演哭戏，演员眼泪哗哗流，导演说“再来一遍”，这是什么？谐音一种饮品。\n只输出最简答案。","target":"重演茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场的幕布每次拉开都“唰”一声，这声音像什么？谐音一种蔬菜。\n只输出最简答案。","target":"拉幕萝卜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里演皇帝的人总坐在最高的椅子上，他最怕什么？谐音一种家具。\n只输出最简答案。","target":"下龙椅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场散场后观众都饿了，门口小摊卖什么最合适？谐音一种小吃。\n只输出最简答案。","target":"剧终粽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里演魔术的人把兔子变没了，观众说他是什么？谐音一种动物。\n只输出最简答案。","target":"无兔","meta":{"family":"synthetic"}}

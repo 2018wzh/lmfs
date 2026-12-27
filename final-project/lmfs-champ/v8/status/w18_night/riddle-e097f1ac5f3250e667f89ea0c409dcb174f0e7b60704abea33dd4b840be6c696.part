@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一进街口就看见它蹲在路边，名字像“警察”，其实只管分垃圾——打一物\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n红黄绿三色排排站，谁停谁行它说了算，谐音“灯”却不发光——打一设施\n只输出最简答案。","target":"信号灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四个轮子街上跑，停下就上人，名字像“工交”却不上工——打一交通工具\n只输出最简答案。","target":"公交车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两个轮子脚踩转，街上穿梭不费油，名字像“自行”却不由你——打一交通工具\n只输出最简答案。","target":"自行车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n屋顶下摆满货，门口招牌亮，进去就掏钱，谐音“商”却不商量——打一场所\n只输出最简答案。","target":"商店","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路边一间小屋，玻璃后面排排坐，名字像“药”却治不了病——打一场所\n只输出最简答案。","target":"药店","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街角一扇门，进去存钱取钱，名字像“很行”其实很行——打一场所\n只输出最简答案。","target":"银行","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一根杆子顶上亮，天黑它就上班，名字像“路”却不走路——打一物\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边小亭子，风吹日晒它不管，里面等人来，谐音“邮”却不寄信——打一设施\n只输出最简答案。","target":"邮亭","meta":{"family":"synthetic"}}

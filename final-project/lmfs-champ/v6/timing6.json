@@ -1,0 +1,452 @@
+{
+  "p2_anchor": {
+    "total": {
+      "n": 392,
+      "fast_p95": 1679.0,
+      "final_p95": 4402.0,
+      "p99": 5742.0,
+      "maximum": 7134.66,
+      "late_final": 17,
+      "late_first": 0,
+      "usable_first": 387,
+      "usable_final": 372,
+      "net_corrections_after_4700": 0,
+      "hypothetical_late_final_ms": {
+        "0.8": 3,
+        "1.0": 17,
+        "1.2": 26,
+        "1.5": 34
+      }
+    },
+    "subjects": {
+      "arc": {
+        "n": 56,
+        "fast_p95": 2086.8,
+        "final_p95": 5942.0,
+        "p99": 7134.7,
+        "maximum": 7134.66,
+        "late_final": 17,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 39,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 3,
+          "1.0": 17,
+          "1.2": 26,
+          "1.5": 31
+        }
+      },
+      "cast": {
+        "n": 56,
+        "fast_p95": 398.3,
+        "final_p95": 398.3,
+        "p99": 448.8,
+        "maximum": 448.84,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "code": {
+        "n": 56,
+        "fast_p95": 2897.4,
+        "final_p95": 2897.8,
+        "p99": 3596.5,
+        "maximum": 3596.5,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 2
+        }
+      },
+      "math": {
+        "n": 56,
+        "fast_p95": 210.2,
+        "final_p95": 3012.1,
+        "p99": 3100.2,
+        "maximum": 3100.19,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "picture": {
+        "n": 56,
+        "fast_p95": 301.8,
+        "final_p95": 301.8,
+        "p99": 323.2,
+        "maximum": 323.21,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "poem": {
+        "n": 56,
+        "fast_p95": 796.2,
+        "final_p95": 2121.2,
+        "p99": 3523.4,
+        "maximum": 3523.44,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 51,
+        "usable_final": 53,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 1
+        }
+      },
+      "riddle": {
+        "n": 56,
+        "fast_p95": 153.8,
+        "final_p95": 153.8,
+        "p99": 164.2,
+        "maximum": 164.21,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      }
+    },
+    "harness": "frozen local Dev28 4 questions in flight; no PK; timings exclude network to judge",
+    "startup": 51.32364148274064
+  },
+  "b4_guard": {
+    "total": {
+      "n": 392,
+      "fast_p95": 1490.5,
+      "final_p95": 3678.6,
+      "p99": 5695.1,
+      "maximum": 7251.77,
+      "late_final": 11,
+      "late_first": 0,
+      "usable_first": 383,
+      "usable_final": 376,
+      "net_corrections_after_4700": 0,
+      "hypothetical_late_final_ms": {
+        "0.8": 3,
+        "1.0": 11,
+        "1.2": 17,
+        "1.5": 25
+      }
+    },
+    "subjects": {
+      "arc": {
+        "n": 56,
+        "fast_p95": 1856.0,
+        "final_p95": 5893.6,
+        "p99": 7251.8,
+        "maximum": 7251.77,
+        "late_final": 11,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 45,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 3,
+          "1.0": 11,
+          "1.2": 17,
+          "1.5": 25
+        }
+      },
+      "cast": {
+        "n": 56,
+        "fast_p95": 388.3,
+        "final_p95": 388.3,
+        "p99": 451.4,
+        "maximum": 451.43,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "code": {
+        "n": 56,
+        "fast_p95": 2327.6,
+        "final_p95": 2328.0,
+        "p99": 2482.9,
+        "maximum": 2482.92,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "math": {
+        "n": 56,
+        "fast_p95": 192.9,
+        "final_p95": 2628.8,
+        "p99": 2689.2,
+        "maximum": 2689.2,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "picture": {
+        "n": 56,
+        "fast_p95": 260.0,
+        "final_p95": 260.0,
+        "p99": 288.3,
+        "maximum": 288.28,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "poem": {
+        "n": 56,
+        "fast_p95": 689.0,
+        "final_p95": 1502.6,
+        "p99": 2498.5,
+        "maximum": 2498.49,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 47,
+        "usable_final": 51,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "riddle": {
+        "n": 56,
+        "fast_p95": 130.2,
+        "final_p95": 130.2,
+        "p99": 382.4,
+        "maximum": 382.42,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      }
+    },
+    "harness": "frozen local Dev28 4 questions in flight; no PK; timings exclude network to judge",
+    "startup": 53.34715377166867
+  },
+  "b4_alt": {
+    "total": {
+      "n": 392,
+      "fast_p95": 1538.4,
+      "final_p95": 4382.2,
+      "p99": 5786.5,
+      "maximum": 6403.41,
+      "late_final": 14,
+      "late_first": 0,
+      "usable_first": 383,
+      "usable_final": 373,
+      "net_corrections_after_4700": 0,
+      "hypothetical_late_final_ms": {
+        "0.8": 3,
+        "1.0": 14,
+        "1.2": 25,
+        "1.5": 44
+      }
+    },
+    "subjects": {
+      "arc": {
+        "n": 56,
+        "fast_p95": 1860.8,
+        "final_p95": 5688.6,
+        "p99": 5984.3,
+        "maximum": 5984.32,
+        "late_final": 10,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 46,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 2,
+          "1.0": 10,
+          "1.2": 16,
+          "1.5": 25
+        }
+      },
+      "cast": {
+        "n": 56,
+        "fast_p95": 723.3,
+        "final_p95": 723.4,
+        "p99": 881.5,
+        "maximum": 881.54,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "code": {
+        "n": 56,
+        "fast_p95": 2517.8,
+        "final_p95": 5584.3,
+        "p99": 6403.4,
+        "maximum": 6403.41,
+        "late_final": 4,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 52,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 1,
+          "1.0": 4,
+          "1.2": 9,
+          "1.5": 19
+        }
+      },
+      "math": {
+        "n": 56,
+        "fast_p95": 199.0,
+        "final_p95": 2941.9,
+        "p99": 3002.8,
+        "maximum": 3002.75,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "picture": {
+        "n": 56,
+        "fast_p95": 266.6,
+        "final_p95": 266.6,
+        "p99": 271.5,
+        "maximum": 271.47,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "poem": {
+        "n": 56,
+        "fast_p95": 697.0,
+        "final_p95": 1489.9,
+        "p99": 2116.3,
+        "maximum": 2116.26,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 47,
+        "usable_final": 51,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      },
+      "riddle": {
+        "n": 56,
+        "fast_p95": 117.4,
+        "final_p95": 117.4,
+        "p99": 376.2,
+        "maximum": 376.24,
+        "late_final": 0,
+        "late_first": 0,
+        "usable_first": 56,
+        "usable_final": 56,
+        "net_corrections_after_4700": 0,
+        "hypothetical_late_final_ms": {
+          "0.8": 0,
+          "1.0": 0,
+          "1.2": 0,
+          "1.5": 0
+        }
+      }
+    },
+    "harness": "frozen local Dev28 4 questions in flight; no PK; timings exclude network to judge",
+    "startup": 50.31796733662486
+  }
+}

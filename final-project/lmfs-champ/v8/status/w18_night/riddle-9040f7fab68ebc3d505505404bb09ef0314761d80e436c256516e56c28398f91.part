@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂食堂每天中午排长队，可有一道菜从来没人点，是什么菜？\n只输出最简答案。","target":"菜单","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂仓库里堆满了货，却有一件东西越堆越少，是什么？\n只输出最简答案。","target":"空间","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里发了安全帽，人人戴上后个头都变高了，为什么？\n只输出最简答案。","target":"站着戴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n流水线上的工人手不停，可有一台机器整天躺着不动，是什么机器？\n只输出最简答案。","target":"缝纫机针","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂大门口挂着块牌子，工人进出都要看它一眼，它自己却从不眨眼，是什么？\n只输出最简答案。","target":"门牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂停电了，全厂一片漆黑，可有个人还在'加班'，他在加什么？\n只输出最简答案。","target":"加班费","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里组织体检，有个工人量身高时特意踮起脚，医生却说没用，为什么？\n只输出最简答案。","target":"量身高的尺子坏了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂生产的灯泡个个都亮，唯独有一个从来不亮，它是什么灯泡？\n只输出最简答案。","target":"坏灯泡","meta":{"family":"synthetic"}}

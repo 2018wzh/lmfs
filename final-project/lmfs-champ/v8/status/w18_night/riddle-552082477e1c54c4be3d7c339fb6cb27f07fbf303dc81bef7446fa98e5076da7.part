@@ -1,0 +1,4 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书桌旁，人依木而立，是哪个字？\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗边，一笔横穿三竖，像栅栏又像日，猜一字。\n只输出最简答案。","target":"册","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房门后，一门内藏日，日光透门，是什么字？\n只输出最简答案。","target":"间","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房墙角，土上生草，草下藏土，是哪个字？\n只输出最简答案。","target":"尘","meta":{"family":"synthetic"}}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车厅里卖的热饮，杯身印着“小心烫口”，这饮品谐音哪两个字？\n只输出最简答案。","target":"咖啡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车时手机快没电了，车站借的充电宝谐音哪两个字？\n只输出最简答案。","target":"宝安","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上有人拖着大箱子赶车，箱子谐音哪两个字？\n只输出最简答案。","target":"香子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n检票口广播说“请出示证件”，证件谐音哪两个字？\n只输出最简答案。","target":"政见","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站小卖部的雨伞卖得贵，雨伞谐音哪两个字？\n只输出最简答案。","target":"语散","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车长椅上有人打瞌睡，瞌睡谐音哪两个字？\n只输出最简答案。","target":"客税","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站自动售货机里的矿泉水，矿泉水谐音哪三个字？\n只输出最简答案。","target":"框泉水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站前广场上有人在发传单，传单谐音哪两个字？\n只输出最简答案。","target":"船单","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车晚点，旅客在站台等得心急，等车谐音哪两个字？\n只输出最简答案。","target":"登车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站卫生间门口排队，卫生间谐音哪三个字？\n只输出最简答案。","target":"卫生煎","meta":{"family":"synthetic"}}

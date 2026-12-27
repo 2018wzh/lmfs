@@ -1,0 +1,135 @@
+{
+  "v1_path": "/data/lmfs2026/wzhgjz/final_project/datasets/v1/arc.jsonl",
+  "clean_path": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean_teammate/arc.jsonl",
+  "v1_count": 1700,
+  "clean_count": 1685,
+  "removed_count": 15,
+  "added_count": 0,
+  "removed_prefix_counts": {
+    "[GRID]": 12,
+    "[PROGRAM]": 3
+  },
+  "removed_rows": [
+    {
+      "id": "arc_00049",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "544379afbffb5a38cbd8837f408ac6f4b55c71172de3fb01989cfb2131599237",
+      "prompt_chars": 863
+    },
+    {
+      "id": "arc_00130",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "706ab70ac03d7000a62d19b832c42292cb3d10bea43c83c01b09795bbd48c169",
+      "prompt_chars": 952
+    },
+    {
+      "id": "arc_00187",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "4c62c0a0ed3191d48604869de32a86f35dea2ac4f18d4b010c6180fbf762ebb9",
+      "prompt_chars": 905
+    },
+    {
+      "id": "arc_00197",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "7dde4d412bdffe1855526320d977c008b13d413511564fd1ad0cf3f9b1ad0fde",
+      "prompt_chars": 691
+    },
+    {
+      "id": "arc_00258",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "4a0cc67bec2938b1479884c7cbee7f5ab517ce998a7d51a6ff88fd2cd3dc9f68",
+      "prompt_chars": 577
+    },
+    {
+      "id": "arc_00281",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "65b9f71afcb9f583b51f4ac81f176ced754e89c85790523159908789e9151ee7",
+      "prompt_chars": 691
+    },
+    {
+      "id": "arc_00789",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "4be4cfee6795a7b61bc9004bb5159814be073df1f648ff8171cb5abccfa038ff",
+      "prompt_chars": 568
+    },
+    {
+      "id": "arc_00793",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "1dc1d76ad4397459cf314748f9747fb9b53dbee96d3cb21b61cb3243e50e4af1",
+      "prompt_chars": 533
+    },
+    {
+      "id": "arc_01015",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "d733ff734daeec68e0014bb8fcb428387bf6ffca5217bcfde821d589ac043286",
+      "prompt_chars": 857
+    },
+    {
+      "id": "arc_01163",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "2f7ffc2e4930f1322aa6a82a15551e3a0126664cabe3f2972291637be5fdf502",
+      "prompt_chars": 985
+    },
+    {
+      "id": "arc_01278",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "ecb4b98dd24a02ff2c522ce49a8e00699d49eef71921141eb331a91072335aa2",
+      "prompt_chars": 681
+    },
+    {
+      "id": "arc_01436",
+      "kind": "arc",
+      "prefix": "[PROGRAM]",
+      "source": null,
+      "prompt_sha256": "70f3a336794fe4e1b09c8e6638d474c0b494361f36c98235377b91cca5cc7f27",
+      "prompt_chars": 746
+    },
+    {
+      "id": "arc_01538",
+      "kind": "arc",
+      "prefix": "[PROGRAM]",
+      "source": null,
+      "prompt_sha256": "8a3478fccdca98376d9ad1816dc1afaf3e66e1e35fad503466c6d06287354f58",
+      "prompt_chars": 716
+    },
+    {
+      "id": "arc_01674",
+      "kind": "arc",
+      "prefix": "[GRID]",
+      "source": null,
+      "prompt_sha256": "16dd62b3eab55a80b6c9e3e565ae0f31b606210aa9dcac09a96a052dc9742355",
+      "prompt_chars": 985
+    },
+    {
+      "id": "arc_01680",
+      "kind": "arc",
+      "prefix": "[PROGRAM]",
+      "source": null,
+      "prompt_sha256": "7b15542558064882b321513308a6aafb727d254d232aee4bae9651c07adc1825",
+      "prompt_chars": 606
+    }
+  ],
+  "note": "Read-only diff between datasets/v1/arc.jsonl and datasets/v1_clean_teammate/arc.jsonl. No Calib or Holdout files were accessed."
+}

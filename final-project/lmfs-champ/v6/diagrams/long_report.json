@@ -1,0 +1,39 @@
+{
+  "outcomes": {
+    "angular": {
+      "n": 84,
+      "direct": 79,
+      "program_under_160": 66,
+      "over_160": 0,
+      "facts_plus_calc": 59,
+      "union": 83
+    },
+    "percent": {
+      "n": 48,
+      "direct": 10,
+      "program_under_160": 16,
+      "over_160": 32,
+      "facts_plus_calc": 42,
+      "union": 42
+    },
+    "route": {
+      "n": 88,
+      "direct": 8,
+      "program_under_160": 0,
+      "over_160": 88,
+      "facts_plus_calc": 84,
+      "union": 86
+    },
+    "stack": {
+      "n": 88,
+      "direct": 41,
+      "program_under_160": 32,
+      "over_160": 0,
+      "facts_plus_calc": 86,
+      "union": 88
+    }
+  },
+  "source": "teacher_train_only",
+  "direct_stop": 308,
+  "program_stop": 308
+}

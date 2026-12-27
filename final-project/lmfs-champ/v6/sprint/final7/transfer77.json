@@ -1,0 +1,29 @@
+{
+  "scope": "Eligible training rows only. Two-teacher agreement with original labels, plus six MB retentions. V4 artwork specs and exact V5 glyphs, no teacher explanations.",
+  "rows": 256,
+  "images": 122,
+  "pictures": 64,
+  "selection": {
+    "pt_gain": 36,
+    "protect_mb": 6,
+    "agreement": 22
+  },
+  "facts": {
+    "exact_rendered_glyphs": 39,
+    "verified_artwork_spec": 25
+  },
+  "object_index": true,
+  "excluded_pairs": {
+    "pt_gain": 1
+  },
+  "hash": "b988f7a91a6da70ea63b18bc7b188ff01318f60195a53a4b32f932cc9aafc11f",
+  "dataset": "441dc61f3f30b5e7ee3d5339a587bc19d1f0a5e97cfc5c86a2c2b33c26ad0996",
+  "pins": {
+    "pic_p305t.jsonl": "109d58aeace420d20c328831ea5522befdc67056e6c4c6321d45184b1d946448",
+    "pic_mb.jsonl": "231b2eb423b8307a45535fc53b51af1c11bc039c304ea16b3575672504784607",
+    "picture_evidence.json": "35834294fcb6547abaeb4db6066543f87a466542eb62e3c76050c084c79544da",
+    "picture_refs.jsonl": "d699ba64edb3052c7d14d5b3d331a75a3701e7073e63ca3a3f102e4695a5085f",
+    "picture_train.zip": "ece56d0f731e098f5f0ad6935ff44fa07317896cf349db6969fbe94b725f52e1",
+    "picture_teacher.jsonl": "23124fb8a8cd83df6c7a2fc0a7896957db6ef5f40c5b48fc5067827b4969455b"
+  }
+}

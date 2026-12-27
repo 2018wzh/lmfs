@@ -1,0 +1,711 @@
+{
+  "benchmark": "gate4_b1_real_student_96",
+  "elapsed_s": 718.95,
+  "student_model": "team-model",
+  "student_endpoint": "http://127.0.0.1:25181/v1",
+  "qengine_endpoint": "http://127.0.0.1:25180/v1",
+  "unseen_targets": [
+    "企鹅",
+    "海豚",
+    "袋鼠",
+    "变色龙",
+    "仙人掌",
+    "向日葵",
+    "竹子",
+    "猪笼草",
+    "寿司",
+    "披萨",
+    "臭豆腐",
+    "冰淇淋",
+    "雨伞",
+    "指甲刀",
+    "保温杯",
+    "手电筒",
+    "电风扇",
+    "空气净化器",
+    "闹钟",
+    "衣架",
+    "订书机",
+    "圆规",
+    "橡皮擦",
+    "量角器",
+    "钢琴",
+    "萨克斯",
+    "口琴",
+    "琵琶",
+    "游泳",
+    "射箭",
+    "拳击",
+    "跳水",
+    "自行车",
+    "救护车",
+    "游轮",
+    "缆车",
+    "长城",
+    "悉尼歌剧院",
+    "泰姬陵",
+    "布达拉宫",
+    "消防员",
+    "厨师",
+    "飞行员",
+    "律师",
+    "太阳",
+    "土星",
+    "台风",
+    "彗星"
+  ],
+  "train_overlap_count": 0,
+  "total_games": 192,
+  "valid_games": 127,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 2,
+  "student_concurrency": 8,
+  "turn_budget_s": 2.5,
+  "interleave": true,
+  "summary": {
+    "Adaptive-EF": {
+      "games": 127,
+      "mean_net_score": 1.969,
+      "mean_self_score": 2.874,
+      "mean_opp_score": 0.906,
+      "win_rate": 0.2362,
+      "loss_rate": 0.1575,
+      "unresolved_rate": 0.6063,
+      "loss_with_zero_guesses": 5,
+      "avg_turns": 17.68,
+      "avg_first_guess_turn": 11.6,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 163,
+      "no_count": 549,
+      "inappropriate_count": 6,
+      "first_turn_question_diversity": 0.0625,
+      "top8_coverage_rate": 0.0,
+      "pre_guess_top8_coverage_rate": 0.0,
+      "avg_first_top8_turn": null,
+      "avg_turn_latency_s": 0.388,
+      "avg_queue_ms": 0.01,
+      "avg_model_ms": 389.25,
+      "avg_turn_wall_ms": 389.53,
+      "p95_turn_wall_ms": 716.6,
+      "avg_candidate_ms": 0.0,
+      "avg_question_gen_ms": 0.0,
+      "avg_partition_ms": 0.0,
+      "degraded_rate": 0.0027,
+      "degraded_reason_counts": {
+        "none": 1122,
+        "outer_timeout_or_error": 3
+      },
+      "opp_win_immediately_after_our_ask_rate": 0.0787
+    }
+  },
+  "by_opponent": {
+    "Adaptive-EF": {
+      "asker": {
+        "games": 64,
+        "mean_net_score": 9.375,
+        "mean_self_score": 6.797,
+        "mean_opp_score": -2.578,
+        "win_rate": 0.3906,
+        "loss_rate": 0.0156,
+        "unresolved_rate": 0.5938,
+        "loss_with_zero_guesses": 0,
+        "avg_turns": 18.22,
+        "avg_first_guess_turn": 13.78,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 113,
+        "no_count": 273,
+        "inappropriate_count": 6,
+        "first_turn_question_diversity": 0.125,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.399,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 399.41,
+        "avg_turn_wall_ms": 399.68,
+        "p95_turn_wall_ms": 748.12,
+        "avg_candidate_ms": 0.0,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0034,
+        "degraded_reason_counts": {
+          "none": 588,
+          "outer_timeout_or_error": 2
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 63,
+        "mean_net_score": -5.556,
+        "mean_self_score": -1.111,
+        "mean_opp_score": 4.444,
+        "win_rate": 0.0794,
+        "loss_rate": 0.3016,
+        "unresolved_rate": 0.619,
+        "loss_with_zero_guesses": 5,
+        "avg_turns": 17.13,
+        "avg_first_guess_turn": 9.19,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 50,
+        "no_count": 276,
+        "inappropriate_count": 0,
+        "first_turn_question_diversity": 0.125,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.376,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 378.06,
+        "avg_turn_wall_ms": 378.33,
+        "p95_turn_wall_ms": 675.06,
+        "avg_candidate_ms": 0.0,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0019,
+        "degraded_reason_counts": {
+          "none": 534,
+          "outer_timeout_or_error": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.1587
+      }
+    }
+  },
+  "by_seat": {
+    "Adaptive-EF": {
+      "first": {
+        "games": 64,
+        "mean_net_score": 1.953,
+        "mean_self_score": 2.812,
+        "mean_opp_score": 0.859,
+        "win_rate": 0.2344,
+        "loss_rate": 0.1562,
+        "unresolved_rate": 0.6094,
+        "loss_with_zero_guesses": 3,
+        "avg_turns": 17.55,
+        "avg_first_guess_turn": 11.26,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 87,
+        "no_count": 274,
+        "inappropriate_count": 2,
+        "first_turn_question_diversity": 0.0625,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.374,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 378.37,
+        "avg_turn_wall_ms": 378.64,
+        "p95_turn_wall_ms": 678.26,
+        "avg_candidate_ms": 0.0,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0018,
+        "degraded_reason_counts": {
+          "none": 568,
+          "outer_timeout_or_error": 1
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.0469
+      },
+      "second": {
+        "games": 63,
+        "mean_net_score": 1.984,
+        "mean_self_score": 2.937,
+        "mean_opp_score": 0.952,
+        "win_rate": 0.2381,
+        "loss_rate": 0.1587,
+        "unresolved_rate": 0.6032,
+        "loss_with_zero_guesses": 2,
+        "avg_turns": 17.81,
+        "avg_first_guess_turn": 11.93,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 76,
+        "no_count": 275,
+        "inappropriate_count": 4,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.0,
+        "pre_guess_top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.401,
+        "avg_queue_ms": 0.01,
+        "avg_model_ms": 400.39,
+        "avg_turn_wall_ms": 400.67,
+        "p95_turn_wall_ms": 741.94,
+        "avg_candidate_ms": 0.0,
+        "avg_question_gen_ms": 0.0,
+        "avg_partition_ms": 0.0,
+        "degraded_rate": 0.0036,
+        "degraded_reason_counts": {
+          "none": 554,
+          "outer_timeout_or_error": 2
+        },
+        "opp_win_immediately_after_our_ask_rate": 0.1111
+      }
+    }
+  },
+  "paired_deltas_clustered_bootstrap_ci95": {},
+  "paired_delta_free_ride_minus_entropy": {
+    "pairs": 0,
+    "mean_net_delta": 0.0,
+    "free_ride_better": 0,
+    "entropy_first_better": 0,
+    "ties": 0
+  },
+  "student_stats": {
+    "Adaptive-EF": {
+      "counts": {
+        "requests": 1356,
+        "ask_ok": 686,
+        "guess_ok": 371,
+        "guess_retry": 99,
+        "ask_fallback": 71,
+        "ask_retry": 91,
+        "guess_fallback": 38
+      },
+      "avg_latency_s": 0.326
+    }
+  },
+  "qengine_stats": {
+    "client_counts": {
+      "player_requests": 605,
+      "judge_requests": 2344,
+      "player_success": 585,
+      "judge_success": 2214,
+      "player_failed_attempts": 20,
+      "player_retries": 11,
+      "player_invalid": 9,
+      "judge_failed_attempts": 130,
+      "judge_retries": 65,
+      "judge_invalid": 65
+    },
+    "judge_counts": {
+      "actions": 2329,
+      "semantic": 2279,
+      "exact_name": 50,
+      "invalid": 65
+    },
+    "belief_cache_hits": 574,
+    "avg_judge_latency_s": 0.375,
+    "avg_player_latency_s": 0.822
+  },
+  "sample_replays": [
+    {
+      "game_id": "袋鼠__Adaptive-EF__asker__second",
+      "strategy": "Adaptive-EF",
+      "opponent": "asker",
+      "seat": "second",
+      "target_name": "袋鼠",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 12,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是哺乳动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是食肉动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是草食动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是家养动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是农场常见动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是野生非洲动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是亚洲动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是美洲动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是欧洲动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是澳大利亚的原生动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "袋鼠",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "袋鼠__Adaptive-EF__guesser__second",
+      "strategy": "Adaptive-EF",
+      "opponent": "guesser",
+      "seat": "second",
+      "target_name": "袋鼠",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 16,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "老虎",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是哺乳动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "狮子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是猫科动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "大象",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是食草动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "牛",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "长颈鹿",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "斑马",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "羚羊",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "马",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "桌子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 13,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "狗",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 14,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "熊猫",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 15,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "羊",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 16,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "袋鼠",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "变色龙__Adaptive-EF__asker__second",
+      "strategy": "Adaptive-EF",
+      "opponent": "asker",
+      "seat": "second",
+      "target_name": "变色龙",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 18,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是哺乳动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是变温动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是鸟类吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是爬行动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是蛇吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是两栖动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是蜥蜴吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是常见的宠物蜥蜴吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "壁虎",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是蜥蜴吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "鬣蜥",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 13,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是无毒的蜥蜴吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 14,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "石龙子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 15,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是常见的宠物蜥蜴吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "守宫",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 17,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是无毒的蜥蜴吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 18,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "变色龙",
+          "verdict": "correct"
+        }
+      ]
+    }
+  ]
+}

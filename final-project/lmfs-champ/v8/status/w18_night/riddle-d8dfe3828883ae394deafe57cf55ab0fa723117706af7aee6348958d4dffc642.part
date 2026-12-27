@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中一木，其下有一点，是什么字？\n只输出最简答案。","target":"术","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林边有一人，倚木而立，是什么字？\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间有石，石上一口，是什么字？\n只输出最简答案。","target":"岩","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有木，木旁有目，是什么字？\n只输出最简答案。","target":"相","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上加山，两山相叠，是什么字？\n只输出最简答案。","target":"出","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林下有水，水流长长，是什么字？\n只输出最简答案。","target":"森","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n木旁有斤，砍柴之具，是什么字？\n只输出最简答案。","target":"析","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山口有风，风吹入内，是什么字？\n只输出最简答案。","target":"岚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中有谷，谷中生草，是什么字？\n只输出最简答案。","target":"峪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林上日光，照林而明，是什么字？\n只输出最简答案。","target":"杲","meta":{"family":"synthetic"}}

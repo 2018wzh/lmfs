@@ -1,0 +1,32 @@
+--- a/runtime/harness/solvers.py
++++ b/runtime/harness/solvers.py
+@@ -799,6 +799,8 @@
+             has_valid_fast = fast_cand is not None and fast_cand.valid and fast_cand.meta.get("mode") == "numeric"
+             fast_val = fast_cand.answer if has_valid_fast else ""
+             budget_s = min(4.0, max(0.0, session.safe_remaining_ms() / 1000.0))
++            tail = {} if os.getenv("V7_MATH_TAIL") == "1" else None
++            tail_deadline = time.monotonic() + budget_s if tail is not None else None
+ 
+             async def _gen_many(specs: list[dict[str, Any]]) -> list[str | None]:
+                 reqs = [
+@@ -810,7 +812,11 @@
+                     )
+                     for s in specs
+                 ]
+-                results = await session.call_generate_many(reqs, timeout_s=budget_s)
++                if tail is not None:
++                    from harness.math_tail import collect
++                    results = await collect(session, reqs, tail_deadline, tail)
++                else:
++                    results = await session.call_generate_many(reqs, timeout_s=budget_s)
+                 return [r.text if r is not None else None for r in results]
+ 
+             async def _eval_calc(code: str, timeout_s: float) -> dict[str, Any]:
+@@ -861,6 +867,7 @@
+                     "retryable": not res.get("clusters") and not res.get("facts_verified"),
+                     "clusters": list(res.get("clusters") or []),
+                     "numeric_evidence_count": len(evidence),
++                    **({"math_tail": tail} if tail is not None else {}),
+                 },
+             )
+             # This is a proposal, not a submission. Mirror the current session

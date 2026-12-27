@@ -1,0 +1,17 @@
+{
+  "teacher_only": true,
+  "split": "public305_train_cues",
+  "by_cue": {
+    "n": 2135,
+    "exact_title": 1025,
+    "exact_first6": 0,
+    "both": 0,
+    "incomplete_title": 215,
+    "incomplete_first": 1681
+  },
+  "groups_with_one_success": {
+    "title": 279,
+    "first": 0,
+    "both": 0
+  }
+}

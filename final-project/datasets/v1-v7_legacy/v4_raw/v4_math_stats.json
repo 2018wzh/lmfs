@@ -1,0 +1,77 @@
+{
+  "factory": "synth_v4_visual_math",
+  "tried": 500,
+  "exec_ok": 418,
+  "matched_diagrams": 388,
+  "emitted_rows": 1164,
+  "calc_match_rate": 0.776,
+  "exec_ok_rate": 0.836,
+  "elapsed_s": 253.19,
+  "archetype_rates": {
+    "right_triangle_pythagoras": {
+      "tried": 42,
+      "matched": 35,
+      "rate": 0.8333
+    },
+    "triangle_angle": {
+      "tried": 42,
+      "matched": 9,
+      "rate": 0.2143
+    },
+    "lines_angles": {
+      "tried": 42,
+      "matched": 19,
+      "rate": 0.4524
+    },
+    "nested_rect_shaded": {
+      "tried": 42,
+      "matched": 42,
+      "rate": 1.0
+    },
+    "concentric_ring_area": {
+      "tried": 42,
+      "matched": 42,
+      "rate": 1.0
+    },
+    "circle_angles": {
+      "tried": 42,
+      "matched": 22,
+      "rate": 0.5238
+    },
+    "polyomino_grid": {
+      "tried": 42,
+      "matched": 21,
+      "rate": 0.5
+    },
+    "colored_arrows_count": {
+      "tried": 42,
+      "matched": 37,
+      "rate": 0.881
+    },
+    "coord_plane": {
+      "tried": 41,
+      "matched": 40,
+      "rate": 0.9756
+    },
+    "open_box_volume": {
+      "tried": 41,
+      "matched": 41,
+      "rate": 1.0
+    },
+    "clock_angle": {
+      "tried": 41,
+      "matched": 40,
+      "rate": 0.9756
+    },
+    "shaded_inside_rect": {
+      "tried": 41,
+      "matched": 40,
+      "rate": 0.9756
+    }
+  },
+  "fail_reasons": {
+    "sandbox_fail": 82,
+    "value_mismatch": 30
+  },
+  "output": "v4_math_diagrams.jsonl"
+}

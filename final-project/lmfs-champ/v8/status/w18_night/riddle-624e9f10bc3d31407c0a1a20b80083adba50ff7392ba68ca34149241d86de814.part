@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 上课铃响了，小明却还在操场上跑步，老师不但没批评他，还表扬了他，为什么？\n只输出最简答案。","target":"他在比赛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 考试时同桌不停地看我的试卷，我却不能阻止他，为什么？\n只输出最简答案。","target":"他是老师","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 学校图书馆的书从来没有丢过，却经常少几本，为什么？\n只输出最简答案。","target":"被借走了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 黑板擦天天擦黑板，为什么黑板上的字反而越来越多？\n只输出最简答案。","target":"每节课都写新的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 食堂的汤勺明明很大，同学们却都说它小，为什么？\n只输出最简答案。","target":"一口就喝完了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 上学路上雨下得很大，小红没带伞却没淋湿，为什么？\n只输出最简答案。","target":"她坐车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 班里的钟一天走得比别的钟慢，却没人说它坏了，为什么？\n只输出最简答案。","target":"它本来就这样","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 课间十分钟，小明趴在桌上睡着了，上课时老师却没叫醒他，为什么？\n只输出最简答案。","target":"他坐着睡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 教室的窗户关得紧紧的，同学们却都说风很大，为什么？\n只输出最简答案。","target":"空调开着","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n248. 体育课上大家跑得满头大汗，老师却让大家再跑一圈，为什么？\n只输出最简答案。","target":"在热身","meta":{"family":"synthetic"}}

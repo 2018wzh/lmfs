@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道两旁立，夜晚放光明，行人靠它走，车辆看它行。\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边一排站，投币才开动，载你到各处，到站就停步。\n只输出最简答案。","target":"公交车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n十字路口立，红黄绿三色，指令人人听，平安过街行。\n只输出最简答案。","target":"红绿灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边小窗口，日夜卖东西，瓶罐与零食，随手可取走。\n只输出最简答案。","target":"售货机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街角一顶棚，四面无墙壁，等车在此站，遮阳又挡雨。\n只输出最简答案。","target":"公交站","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路边铁箱子，张口吞垃圾，分类要记清，城市靠它净。\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边竖长牌，上面写地名，寻路问它准，抬头便分明。\n只输出最简答案。","target":"路牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n门面朝大街，货架摆满堂，进门买东西，出门手提箱。\n只输出最简答案。","target":"商店","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路边停一排，两轮加脚踏，扫码骑就走，停放要规范。\n只输出最简答案。","target":"共享单车","meta":{"family":"synthetic"}}

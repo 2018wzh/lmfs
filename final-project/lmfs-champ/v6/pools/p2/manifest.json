@@ -1,0 +1,25 @@
+{
+  "tag": "p2",
+  "kinds": {
+    "poem": 1910,
+    "arc": 100,
+    "object": 50,
+    "code": 100,
+    "math": 110,
+    "picture": 100,
+    "riddle": 80,
+    "cast": 110
+  },
+  "modes": {
+    "anchor": 1440,
+    "context": 470
+  },
+  "admitted_groups": 212,
+  "used_groups": 212,
+  "dropped": {
+    "size": 16,
+    "ambiguous": 99
+  },
+  "sha256": "49699a2ca8f1577395a280b660abd806cf1e280379064b9e1efca8acb1547475",
+  "n": 2560
+}

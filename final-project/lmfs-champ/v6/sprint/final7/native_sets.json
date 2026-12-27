@@ -1,0 +1,36 @@
+{
+  "native": 512,
+  "replay": 256,
+  "held": 45,
+  "object_index": true,
+  "rejected_before_sampling": {
+    "border": 9
+  },
+  "ineligible_for_training": 45,
+  "zip_sha": "d3c9c5de39b178497ecc5b6b3b6d195101b5764fb23026b1a08f018010d7d7a6",
+  "test_sha": "eec0d690f003d14f0b63efc26995c889e60e43de5e0a4dacad55b8498bedbede",
+  "order": "e8b065cbc07de7267bea2551434042accb642548a331a425e9e498218c378a8c",
+  "by_kind": {
+    "stack": 50,
+    "relocated": 180,
+    "angular": 38,
+    "border": 45,
+    "picture": 64,
+    "path": 45,
+    "rows": 45,
+    "surface": 45
+  },
+  "actions": {
+    "plain": 193,
+    "H": 28,
+    "I": 23,
+    "X": 50,
+    "A": 31,
+    "E": 48,
+    "G": 34,
+    "C": 24,
+    "D": 33,
+    "B": 24,
+    "F": 24
+  }
+}

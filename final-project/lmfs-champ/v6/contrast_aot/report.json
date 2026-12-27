@@ -1,0 +1,22 @@
+{
+  "source": {
+    "n": 110,
+    "blank_correct": 15,
+    "blank_stable": 6,
+    "one_correct": 24,
+    "one_stable": 17,
+    "full_correct": 52,
+    "full_stable": 35,
+    "center_correct": 29,
+    "center_stable": 20,
+    "has_stable_pair": 41,
+    "total_stable_pairs": 146,
+    "pairs_with_both_logits": 879,
+    "pairs": 880
+  },
+  "accepted": {
+    "[CAST]": 90,
+    "[PICK]": 4
+  },
+  "names": 10
+}

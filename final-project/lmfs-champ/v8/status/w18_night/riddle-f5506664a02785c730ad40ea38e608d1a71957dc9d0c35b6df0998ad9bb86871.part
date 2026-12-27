@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一本厚厚的书，小明翻了一页又一页，却始终一页都没读到，为什么？\n只输出最简答案。","target":"他在翻一本空白笔记本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一张桌子，桌上有四支蜡烛，风吹灭了一支，还剩几支？\n只输出最简答案。","target":"四支，灭的那支还在","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一盏台灯，白天关着晚上开着，它每天工作时长是多久？\n只输出最简答案。","target":"一夜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一把剪刀，能剪纸张却不能剪布，为什么？\n只输出最简答案。","target":"因为布不在书房里","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一个书架，摆了五本书，小明拿走两本，书架上还有几本？\n只输出最简答案。","target":"三本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一个闹钟，每天早上六点响，可小明从没被吵醒，为什么？\n只输出最简答案。","target":"他六点前就起床了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一支钢笔，写了一天却一个字没写出来，为什么？\n只输出最简答案。","target":"因为它没蘸墨水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一扇窗，白天看是亮的，晚上看是黑的，为什么？\n只输出最简答案。","target":"因为外面天黑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一把椅子，小明坐了三个小时站起来，椅子变矮了吗？\n只输出最简答案。","target":"没有，椅子没变","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一本日历，小明撕了一页又一页，最后只剩一张，为什么？\n只输出最简答案。","target":"他把日历从头撕到尾了","meta":{"family":"synthetic"}}

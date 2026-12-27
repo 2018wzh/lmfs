@@ -1,0 +1,28 @@
+{
+  "total_games": 192,
+  "valid_games": 192,
+  "elapsed_s": 1020.6,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 2,
+  "scope": "Only technically invalid games retried. Elapsed time includes invalidated attempts.",
+  "batches": [
+    {
+      "batch": "obj_title",
+      "raw_sha256": "f33bf09a6dfde04af6ddd2515fea8159cc6b7292695ee8ff790eb1304efd747f",
+      "total": 192,
+      "retained": 127,
+      "elapsed": 718.95,
+      "max_qengine_concurrency": 2
+    },
+    {
+      "batch": "obj_title_resume1",
+      "raw_sha256": "f00f96779bb62ce7354014bf9e8916d860244e332b8874c4ce325752bb9fdff7",
+      "total": 65,
+      "retained": 65,
+      "elapsed": 301.65,
+      "max_qengine_concurrency": 2
+    }
+  ],
+  "with_degradation": 3
+}

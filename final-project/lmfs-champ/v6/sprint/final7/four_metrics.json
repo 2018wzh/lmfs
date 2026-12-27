@@ -1,0 +1,226 @@
+{
+  "vh71": {
+    "arm": "vh71",
+    "init": "a7ff126d3e23e1604c91c6f8156b71ce8ec7cc9f4e1f4a2aceab24f51f2d13e5",
+    "after": "74747320f6e327b6244663596ade6b0a33de21ddb0d5e0c96bef7f8aa84bcc94",
+    "steps": 96,
+    "ordered_stream": "72b51017c72ec41421657ee58e060ff438d9701c02a383176c3db69fa0fd5235",
+    "raw_sums": {
+      "ce": 115.51488932760867,
+      "language": 16.922913938760757,
+      "visual": 185.29436883330345
+    },
+    "coefficients": {
+      "visual": 0.15,
+      "language": 0.12
+    },
+    "contributions": {
+      "visual": 27.79415532499552,
+      "language": 2.030749672651291
+    },
+    "probe_gradient_raw": {
+      "language": 0.03545822203159332,
+      "visual": 0.3701575696468353
+    },
+    "probe_gradient_scaled": {
+      "language": 0.004254986643791199,
+      "visual": 0.0555236354470253
+    },
+    "objective": 145.33979552937672,
+    "residual": 1.2041212364977127e-06,
+    "supervised": 29860,
+    "avg_grad_norm": 3.0673619642232857,
+    "peak_held": 17660116992,
+    "teacher": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd",
+    "train_probe": {
+      "before": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4935253635048866
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.04569260527690252
+        }
+      },
+      "after": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4868634454905987
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.0452896219988664
+        }
+      }
+    }
+  },
+  "z7ce": {
+    "arm": "z7ce",
+    "init": "a7ff126d3e23e1604c91c6f8156b71ce8ec7cc9f4e1f4a2aceab24f51f2d13e5",
+    "after": "d3b6544256a849a588684629d32970b0b7fddf817b569a45a12c3611462c89f4",
+    "steps": 96,
+    "ordered_stream": "72b51017c72ec41421657ee58e060ff438d9701c02a383176c3db69fa0fd5235",
+    "raw_sums": {
+      "ce": 115.47794617214686,
+      "language": 17.012488394975662,
+      "visual": 186.4699266552925
+    },
+    "coefficients": {
+      "visual": 0.0,
+      "language": 0.0
+    },
+    "contributions": {
+      "visual": 0.0,
+      "language": 0.0
+    },
+    "probe_gradient_raw": {
+      "language": 0.03545127063989639,
+      "visual": 0.3702533543109894
+    },
+    "probe_gradient_scaled": {
+      "language": 0.0,
+      "visual": 0.0
+    },
+    "objective": 115.47794617214686,
+    "residual": 0.0,
+    "supervised": 29860,
+    "avg_grad_norm": 3.062075339102497,
+    "peak_held": 17660116992,
+    "teacher": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd",
+    "train_probe": {
+      "before": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4935253635048866
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.04569260527690252
+        }
+      },
+      "after": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4936523735523224
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.045541856437921524
+        }
+      }
+    }
+  },
+  "z7lang": {
+    "arm": "z7lang",
+    "init": "a7ff126d3e23e1604c91c6f8156b71ce8ec7cc9f4e1f4a2aceab24f51f2d13e5",
+    "after": "e703b2087b097139d834f614c8e71e89f60a9b27d85e2df0fb1e5869d0429c22",
+    "steps": 96,
+    "ordered_stream": "72b51017c72ec41421657ee58e060ff438d9701c02a383176c3db69fa0fd5235",
+    "raw_sums": {
+      "ce": 115.82509339435683,
+      "language": 16.91947692632675,
+      "visual": 186.46548229455948
+    },
+    "coefficients": {
+      "visual": 0.0,
+      "language": 0.12
+    },
+    "contributions": {
+      "visual": 0.0,
+      "language": 2.0303372311592103
+    },
+    "probe_gradient_raw": {
+      "language": 0.0354611910879612,
+      "visual": 0.37031230330467224
+    },
+    "probe_gradient_scaled": {
+      "language": 0.004255342930555343,
+      "visual": 0.0
+    },
+    "objective": 117.85543055426388,
+    "residual": -7.125216150427605e-08,
+    "supervised": 29860,
+    "avg_grad_norm": 3.0940076930758855,
+    "peak_held": 17660116992,
+    "teacher": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd",
+    "train_probe": {
+      "before": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4935253635048866
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.04569260527690252
+        }
+      },
+      "after": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4937438741326332
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.045200215031703316
+        }
+      }
+    }
+  },
+  "z7vis": {
+    "arm": "z7vis",
+    "init": "a7ff126d3e23e1604c91c6f8156b71ce8ec7cc9f4e1f4a2aceab24f51f2d13e5",
+    "after": "5ec3b71a8b3e608921fc45448c6b7e7de5e9752bae1f49defcd9444fc91e9a36",
+    "steps": 96,
+    "ordered_stream": "72b51017c72ec41421657ee58e060ff438d9701c02a383176c3db69fa0fd5235",
+    "raw_sums": {
+      "ce": 115.56692046221087,
+      "language": 17.01249921321869,
+      "visual": 185.2967826128006
+    },
+    "coefficients": {
+      "visual": 0.15,
+      "language": 0.0
+    },
+    "contributions": {
+      "visual": 27.79451739192009,
+      "language": 0.0
+    },
+    "probe_gradient_raw": {
+      "language": 0.03544817119836807,
+      "visual": 0.3703419864177704
+    },
+    "probe_gradient_scaled": {
+      "language": 0.0,
+      "visual": 0.05555129796266556
+    },
+    "objective": 143.3614393340622,
+    "residual": 1.4799312353375171e-06,
+    "supervised": 29860,
+    "avg_grad_norm": 3.0865683405039213,
+    "peak_held": 17660116992,
+    "teacher": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd",
+    "train_probe": {
+      "before": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4935253635048866
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.04569260527690252
+        }
+      },
+      "after": {
+        "visual": {
+          "n": 24,
+          "mean": 0.4868951390186946
+        },
+        "language": {
+          "n": 24,
+          "mean": 0.045590873807668686
+        }
+      }
+    }
+  }
+}

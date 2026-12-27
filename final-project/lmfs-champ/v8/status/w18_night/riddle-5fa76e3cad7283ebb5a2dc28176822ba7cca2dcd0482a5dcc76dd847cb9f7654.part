@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，一位老人每天都把拐杖倒着拿走路，为什么？\n只输出最简答案。","target":"拐杖坏了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，小明在红灯时停下来等，绿灯亮了却故意不走，他在等什么？\n只输出最简答案。","target":"等黄灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，一辆自行车停在路边，没人锁它，为什么没人偷？\n只输出最简答案。","target":"车锁在树上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，环卫工扫了一整天，地面反而更脏了，为什么？\n只输出最简答案。","target":"刮大风","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，快递员把包裹放在门口就走了，收件人却说他送对了，为什么？\n只输出最简答案。","target":"门口是驿站","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，一个小孩站在斑马线上不走，也没人等红灯，他在干什么？\n只输出最简答案。","target":"当路灯的影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，商店门口挂着的牌子写着“今日休息”，店门却开着，为什么？\n只输出最简答案。","target":"在装修","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，有人掉了钱包，路人捡起来却没还，也没走，他在干什么？\n只输出最简答案。","target":"看有没有人回来找","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，下雨天路人都往商店门口跑，店主不但不赶还笑了，为什么？\n只输出最简答案。","target":"下雨了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号244的街道上，一辆出租车空着停在路边，司机坐在车里却不载客，为什么？\n只输出最简答案。","target":"在等预约的客人","meta":{"family":"synthetic"}}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场清晨，公鸡打鸣叫醒大家，这声音像在说哪个数字？\n只输出最简答案。","target":"幺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n母鸡抱窝孵蛋，农夫说这是“鸡抱窝”，谐音哪种水果？\n只输出最简答案。","target":"橘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n牛在田里拉犁走了半圈，农夫喊“牛回头”，谐音哪种食物？\n只输出最简答案。","target":"馒头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n羊群出圈时“咩咩”叫，牧羊人说的“羊出门”谐音哪个地名？\n只输出最简答案。","target":"扬州","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n猪吃食时“哼哼”响，农夫说“猪在哼”，谐音哪种乐器？\n只输出最简答案。","target":"竹笛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n马跑过田埂“哒哒”响，农夫说“马踏田”，谐音哪种茶？\n只输出最简答案。","target":"马黛茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n鸭子下河扑通一声，农夫说“鸭下水”，谐音哪种蔬菜？\n只输出最简答案。","target":"压岁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n鹅伸长脖子叫，农夫说“鹅叫唤”，谐音哪种厨房用品？\n只输出最简答案。","target":"饿坏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n蜜蜂在花丛嗡嗡飞，农夫说“蜂采蜜”，谐音哪种饮料？\n只输出最简答案。","target":"风彩蜜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n驴拉磨转圈，农夫说“驴磨面”，谐音哪种日用品？\n只输出最简答案。","target":"铝膜","meta":{"family":"synthetic"}}

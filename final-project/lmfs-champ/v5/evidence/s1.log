@@ -1,0 +1,11 @@
+s1.tgz: OK
+s1/train.jsonl: OK
+{"n": 5408, "max_length": 1545, "kind": {"math": 1552, "object": 440, "poem": 1120, "code": 129, "arc": 1043, "riddle": 426, "cast": 384, "picture": 314}, "sha256": "fdd25d2bbd96da0e63737b289740716697a864e7f5f81bd2b6e8e8364c1c2a17"}
+NVIDIA L40, 19, 0
+NVIDIA L40, 17, 0
+training 2026-12-23T22:17:04+08:00
+merge2 2026-12-23T23:09:42+08:00
+eval2 2026-12-23T23:15:49+08:00
+merge1 2026-12-23T23:21:47+08:00
+eval1 2026-12-23T23:25:26+08:00
+S1 done exit=0 2026-12-23T23:30:40+08:00

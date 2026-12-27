@@ -1,0 +1,232 @@
+{
+  "scope": "Training items only. Program demonstrations and local test labels from validated training solutions. Exact string comparisons for short answers. Cast training images are Wesnoth with two exposed tiles.",
+  "results": {
+    "CAST_guide": {
+      "n": 32,
+      "checked": 32,
+      "hit": 5,
+      "counts": {
+        "mismatch": 27,
+        "hit": 5
+      },
+      "mean_tokens": 2,
+      "mean_reported": 0,
+      "mean_ms": 125.8
+    },
+    "CAST_plain": {
+      "n": 32,
+      "checked": 32,
+      "hit": 4,
+      "counts": {
+        "mismatch": 28,
+        "hit": 4
+      },
+      "mean_tokens": 2,
+      "mean_reported": 0,
+      "mean_ms": 115.72
+    },
+    "CAST_think": {
+      "n": 32,
+      "checked": 32,
+      "hit": 4,
+      "counts": {
+        "mismatch": 28,
+        "hit": 4
+      },
+      "mean_tokens": 289.97,
+      "mean_reported": 285.97,
+      "mean_ms": 1268.24
+    },
+    "CODE_guide": {
+      "n": 89,
+      "checked": 89,
+      "hit": 82,
+      "counts": {
+        "hit": 82,
+        "tests_failed": 7
+      },
+      "mean_tokens": 53.16,
+      "mean_reported": 0,
+      "mean_ms": 194.34
+    },
+    "CODE_plain": {
+      "n": 89,
+      "checked": 89,
+      "hit": 81,
+      "counts": {
+        "hit": 81,
+        "static_reject": 5,
+        "length": 3
+      },
+      "mean_tokens": 56.43,
+      "mean_reported": 0,
+      "mean_ms": 194.3
+    },
+    "CODE_think": {
+      "n": 89,
+      "checked": 89,
+      "hit": 73,
+      "counts": {
+        "hit": 73,
+        "static_reject": 12,
+        "length": 3,
+        "tests_failed": 1
+      },
+      "mean_tokens": 271.83,
+      "mean_reported": 165.76,
+      "mean_ms": 698.2
+    },
+    "GRID_guide": {
+      "n": 29,
+      "checked": 29,
+      "hit": 0,
+      "counts": {
+        "mismatch": 22,
+        "length": 7
+      },
+      "mean_tokens": 94.45,
+      "mean_reported": 0,
+      "mean_ms": 304.49
+    },
+    "GRID_plain": {
+      "n": 29,
+      "checked": 29,
+      "hit": 0,
+      "counts": {
+        "mismatch": 27,
+        "length": 2
+      },
+      "mean_tokens": 57.97,
+      "mean_reported": 0,
+      "mean_ms": 208.25
+    },
+    "GRID_think": {
+      "n": 29,
+      "checked": 29,
+      "hit": 0,
+      "counts": {
+        "malformed": 22,
+        "mismatch": 7
+      },
+      "mean_tokens": 394.62,
+      "mean_reported": 345.97,
+      "mean_ms": 891.56
+    },
+    "POEM_guide": {
+      "n": 89,
+      "checked": 89,
+      "hit": 5,
+      "counts": {
+        "mismatch": 57,
+        "hit": 5,
+        "length": 27
+      },
+      "mean_tokens": 329.31,
+      "mean_reported": 0,
+      "mean_ms": 1226.38
+    },
+    "POEM_plain": {
+      "n": 89,
+      "checked": 89,
+      "hit": 21,
+      "counts": {
+        "mismatch": 55,
+        "hit": 21,
+        "length": 13
+      },
+      "mean_tokens": 171.31,
+      "mean_reported": 0,
+      "mean_ms": 738.3
+    },
+    "POEM_think": {
+      "n": 89,
+      "checked": 89,
+      "hit": 33,
+      "counts": {
+        "hit": 33,
+        "mismatch": 50,
+        "length": 6
+      },
+      "mean_tokens": 446.42,
+      "mean_reported": 330.6,
+      "mean_ms": 1530.77
+    },
+    "PROGRAM_guide": {
+      "n": 60,
+      "checked": 60,
+      "hit": 0,
+      "counts": {
+        "length": 53,
+        "static_reject": 5,
+        "examples_failed": 2
+      },
+      "mean_tokens": 493.27,
+      "mean_reported": 0,
+      "mean_ms": 1314.83
+    },
+    "PROGRAM_plain": {
+      "n": 60,
+      "checked": 60,
+      "hit": 0,
+      "counts": {
+        "length": 42,
+        "static_reject": 18
+      },
+      "mean_tokens": 470.35,
+      "mean_reported": 0,
+      "mean_ms": 1238.54
+    },
+    "PROGRAM_think": {
+      "n": 60,
+      "checked": 60,
+      "hit": 4,
+      "counts": {
+        "examples_failed": 53,
+        "hit": 4,
+        "unseen_failed": 1,
+        "length": 2
+      },
+      "mean_tokens": 516.23,
+      "mean_reported": 345.97,
+      "mean_ms": 1187.1
+    },
+    "RIDDLE_guide": {
+      "n": 80,
+      "checked": 80,
+      "hit": 53,
+      "counts": {
+        "hit": 53,
+        "mismatch": 26,
+        "length": 1
+      },
+      "mean_tokens": 3.52,
+      "mean_reported": 0,
+      "mean_ms": 73.39
+    },
+    "RIDDLE_plain": {
+      "n": 80,
+      "checked": 80,
+      "hit": 58,
+      "counts": {
+        "hit": 58,
+        "mismatch": 22
+      },
+      "mean_tokens": 3.49,
+      "mean_reported": 0,
+      "mean_ms": 67.68
+    },
+    "RIDDLE_think": {
+      "n": 80,
+      "checked": 80,
+      "hit": 37,
+      "counts": {
+        "hit": 37,
+        "mismatch": 43
+      },
+      "mean_tokens": 195.75,
+      "mean_reported": 189.06,
+      "mean_ms": 672.02
+    }
+  },
+  "sha": "774c82cee17cfdd40874de4e69023f5ce03b7560f45f7e846810648e2fd00ce1"
+}

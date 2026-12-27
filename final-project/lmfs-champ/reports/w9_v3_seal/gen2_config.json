@@ -1,0 +1,74 @@
+{
+  "generation": "gen2",
+  "release_name": "champion_v3_gen2",
+  "model_path": "/data/lmfs2026/wzhgjz/final_project/runs/w9_v3_incremental_lr2e5/merged_ep1_s080",
+  "model_symlink": "../runs/w9_v3_incremental_lr2e5/merged_ep1_s080",
+  "model_safetensors_sha256": "75488277eca1221350439ef588647e12b62850965e15fb22bf3c19f23b0fbef1",
+  "base_model": "Qwen3.5-4B-Base",
+  "training_run": "w9_v3_incremental_lr2e5/merged_ep1_s080",
+  "training_dataset_sha256": "80332bfca679ba69e9c674a14f62a4d8b1683e9e90078d619c382beac7f8fcac",
+  "gen1_reference": "/data/lmfs2026/wzhgjz/final_project/champion_v25_final",
+  "compliance": {
+    "zero_rag_runtime": true,
+    "calib_used_for_refit": false,
+    "locked_holdout_accessed": false,
+    "t_star_source": "inherited_from_gen1_calib12_no_refit"
+  },
+  "locked_flags": {
+    "cast_temperature": 2.394996992501495,
+    "arc_search_budget_s": 4.0,
+    "submit_margin_ms": 300,
+    "arc_cpu_solver": true,
+    "code_codet": true,
+    "cast_ensemble": true,
+    "object_policy": "adaptive_ef",
+    "smart_help": true,
+    "help_if_free": true,
+    "math_multi_calc": true
+  },
+  "h1_math_e3": {
+    "split": "dev",
+    "total": 56,
+    "fast_correct": 17,
+    "A_k1_math_guard": {"correct": 28, "acc": 0.5, "p50_ms": 515.74, "p95_ms": 1078.25},
+    "B_k1_help_budgeted": {"fused_correct": 29, "raw_correct": 29, "acc": 0.517857, "help_used": 38, "p50_ms": 550.12, "p95_ms": 1144.71},
+    "C_k4_help_budgeted": {"no_help_correct": 27, "fused_correct": 32, "raw_correct": 32, "acc": 0.571429, "help_used": 23, "p50_ms": 737.0, "p95_ms": 1307.92},
+    "errors": 0,
+    "r13_4part_gate": {
+      "a_C_fused_ge_B_fused_plus_1_and_help_le_B": true,
+      "b_C_no_help_ge_A_minus_1": true,
+      "c_p95_lt_3000ms": true,
+      "d_errors_eq_0": true,
+      "all_pass": true,
+      "decision": "ENABLE_MATH_MULTI_CALC=true"
+    }
+  },
+  "h1_cast_controls_dev56": {
+    "split": "dev",
+    "total": 56,
+    "original_2tile": {"correct": 22, "accuracy": 0.3929, "mean_top1_prob_t1": 0.7235},
+    "control1_option_shuffle": {"correct": 25, "accuracy": 0.4464, "character_consistency_count": 48, "character_consistency_rate": 0.8571},
+    "control2_all_blank": {"correct": 6, "accuracy": 0.1071, "mean_top1_prob_t1": 0.2432},
+    "control3_swapped_wrong_image": {"correct": 5, "accuracy": 0.0893, "mean_top1_prob_t1": 0.63},
+    "calibration_T_1_0": {"nll": 2.182594, "brier": 0.847684, "ece": 0.339528, "hiconf_08_err": 0.4231, "hiconf_08_count": 26},
+    "calibration_T_inherited_2_395": {"nll": 1.64605, "brier": 0.704157, "ece": 0.119303, "hiconf_08_err": 0.125, "hiconf_08_count": 8},
+    "gates": {"orig_acc_ge_18_56": true, "all_blank_acc_le_0_25": true, "swapped_image_acc_le_0_25": true, "all_pass": true}
+  },
+  "h3_live_rehearsal": {
+    "banks": ["01", "03", "06"],
+    "matches_completed": 3,
+    "total_cards_completed": 48,
+    "all_health_transitions_ok": true,
+    "total_crashes": 0,
+    "total_illegal_actions": 0,
+    "total_timeouts": 0,
+    "total_paid_helps": 0,
+    "used_help_by_match": [{"bank": "01", "A": 0, "B": 0}, {"bank": "03", "A": 0, "B": 1}, {"bank": "06", "A": 2, "B": 0}],
+    "wasted_free_helps_non_math": 0,
+    "total_opponent_buzz_cancels": 357,
+    "scores_by_match": [{"bank": "01", "A": 30, "B": 0}, {"bank": "03", "A": -5, "B": 35}, {"bank": "06", "A": 10, "B": 20}],
+    "live_kind_correct": {"code": "6/6", "poem": "6/6", "math": "5/6", "arc": "4/6", "riddle": "4/6", "picture": "2/6", "cast": "0/6_unresolved", "object": "0/6_unresolved"},
+    "vllm_startup_s": 39.19,
+    "gpu4_mib_after_cleanup": 2
+  }
+}

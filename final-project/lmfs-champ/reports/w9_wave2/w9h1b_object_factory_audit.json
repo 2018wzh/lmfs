@@ -1,0 +1,80 @@
+{
+  "task": "W9-H1b_object_factory_final_audit",
+  "model": "qwen4-35b-a3b",
+  "entities_pool_count": 1150,
+  "entities_pool_forbidden_overlap": 0,
+  "forbidden_sizes": {
+    "train_336_all": 336,
+    "unseen_12_primary": 12,
+    "unseen_12_all": 17,
+    "unseen_48_primary": 48,
+    "unseen_48_all": 70,
+    "total_forbidden": 423
+  },
+  "distinct_all_targets": 1062,
+  "ask": {
+    "count": 1600,
+    "distinct_targets": 1044,
+    "overlap_train_336": 0,
+    "overlap_unseen_12": 0,
+    "overlap_unseen_48": 0,
+    "prompt_leak_target": 0,
+    "prompt_leak_definition": 0,
+    "duplicate_prompt_target_pairs": 0,
+    "inappropriate_verdicts": 0,
+    "sub_buckets": {
+      "guesser_battle": 498,
+      "multi_no_pivot": 704,
+      "opening": 240,
+      "midgame": 158
+    },
+    "categories": {
+      "日常用品": 131,
+      "建筑与地标": 165,
+      "植物": 113,
+      "食品": 129,
+      "体育项目": 133,
+      "职业": 116,
+      "家居用品": 156,
+      "天体与气象": 157,
+      "文教用品": 137,
+      "乐器": 111,
+      "交通工具": 144,
+      "动物": 108
+    }
+  },
+  "guess": {
+    "count": 1400,
+    "distinct_targets": 704,
+    "overlap_train_336": 0,
+    "overlap_unseen_12": 0,
+    "overlap_unseen_48": 0,
+    "prompt_leak_target": 0,
+    "prompt_leak_definition": 0,
+    "duplicate_prompt_target_pairs": 0,
+    "inappropriate_verdicts": 0,
+    "sub_buckets": {
+      "guesser_battle": 695,
+      "standard_narrowed": 705
+    },
+    "categories": {
+      "日常用品": 111,
+      "建筑与地标": 127,
+      "植物": 116,
+      "食品": 122,
+      "体育项目": 115,
+      "职业": 112,
+      "家居用品": 127,
+      "天体与气象": 117,
+      "文教用品": 118,
+      "乐器": 96,
+      "交通工具": 119,
+      "动物": 120
+    }
+  },
+  "max_ask_per_game": 2,
+  "max_guess_per_game": 2,
+  "completed_games": 1092,
+  "total_rows": 3000,
+  "all_checks_passed": true
+}

@@ -1,0 +1,168 @@
+[bench_r5_probes] vLLM ready in 40.2s on GPU 4 (24938 MiB)
+[W7-B ARC] 8/56 | C=3 D=3 pass_q=3
+[W7-B ARC] 16/56 | C=6 D=6 pass_q=3
+[W7-B ARC] 24/56 | C=7 D=7 pass_q=3
+[W7-B ARC] 32/56 | C=8 D=9 pass_q=3
+[W7-B ARC] 40/56 | C=9 D=11 pass_q=3
+[W7-B ARC] 48/56 | C=10 D=12 pass_q=4
+[W7-B ARC] 56/56 | C=10 D=12 pass_q=4
+[Cast Controls] 14/56 | orig=4 shuf=5 consist=13 blank=1 swap=1
+[Cast Controls] 28/56 | orig=10 shuf=13 consist=24 blank=1 swap=1
+[Cast Controls] 42/56 | orig=17 shuf=20 consist=34 blank=3 swap=1
+[Cast Controls] 56/56 | orig=22 shuf=25 consist=47 blank=4 swap=4
+=== W7-B ARC SUMMARY ===
+{
+  "split": "dev",
+  "total_questions": 56,
+  "arms": {
+    "A_ep2_fast": {
+      "correct": 8,
+      "accuracy": 0.14285714285714285
+    },
+    "B_ep2_final": {
+      "correct": 9,
+      "accuracy": 0.16071428571428573
+    },
+    "C_3way_diverse_search": {
+      "correct": 10,
+      "accuracy": 0.17857142857142858,
+      "pure_search_correct": 4,
+      "vs_ep2_fast": {
+        "rescues": 2,
+        "regressions": 0,
+        "net": 2
+      },
+      "vs_ep2_final": {
+        "rescues": 1,
+        "regressions": 0,
+        "net": 1
+      },
+      "p50_ms": 1038.69,
+      "p95_ms": 1721.21
+    },
+    "D_C_plus_progressive_d4": {
+      "correct": 12,
+      "accuracy": 0.21428571428571427,
+      "pure_d_correct": 12,
+      "vs_ep2_fast": {
+        "rescues": 4,
+        "regressions": 0,
+        "net": 4
+      },
+      "vs_ep2_final": {
+        "rescues": 3,
+        "regressions": 0,
+        "net": 3
+      },
+      "vs_C": {
+        "rescues": 2,
+        "regressions": 0,
+        "net": 2
+      },
+      "p50_ms": 2646.44,
+      "p95_ms": 12673.11,
+      "d4_invoked_count": 52
+    }
+  },
+  "diversity_and_verification": {
+    "r5_baseline_dup_rate": 0.6923,
+    "raw_program_count": 168,
+    "raw_unique_program_count_sum": 153,
+    "raw_dup_rate_token_slot": 0.0893,
+    "raw_pairwise_dup_rate": 0.1012,
+    "questions_with_any_raw_dup": 13,
+    "questions_with_any_raw_dup_rate": 0.2321,
+    "mean_unique_ast_per_question": 2.6786,
+    "valid_ast_program_rate": 0.9821,
+    "program_full_train_pass_count": 9,
+    "program_full_train_pass_rate": 0.0536,
+    "question_any_pass_count": 4,
+    "question_any_pass_rate": 0.0714,
+    "mean_test_output_clusters_when_passing": 1,
+    "multi_cluster_questions": 0
+  },
+  "model": "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "server_startup_s": 40.19,
+  "total_requests": 740,
+  "bench_elapsed_s": 288.78,
+  "final_gpu_mib": 2
+}
+=== CAST CONTROLS SUMMARY ===
+{
+  "split": "dev",
+  "seed": 20261222,
+  "total_questions": 56,
+  "random_baseline_accuracy": 0.1111,
+  "conditions": {
+    "original_2tile": {
+      "correct": 22,
+      "accuracy": 0.3929,
+      "mean_top1_prob": 0.6811,
+      "letter_hist": {
+        "A": 8,
+        "B": 4,
+        "C": 10,
+        "D": 5,
+        "E": 6,
+        "F": 7,
+        "G": 3,
+        "H": 3,
+        "I": 10
+      }
+    },
+    "control1_option_shuffle": {
+      "correct": 25,
+      "accuracy": 0.4464,
+      "mean_top1_prob": 0.6895,
+      "character_consistency_count": 47,
+      "character_consistency_rate": 0.8393,
+      "letter_hist": {
+        "A": 2,
+        "B": 6,
+        "C": 3,
+        "D": 11,
+        "E": 9,
+        "F": 6,
+        "G": 6,
+        "H": 7,
+        "I": 6
+      }
+    },
+    "control2_all_blank": {
+      "correct": 4,
+      "accuracy": 0.0714,
+      "mean_top1_prob": 0.221,
+      "letter_hist": {
+        "A": 11,
+        "B": 6,
+        "C": 14,
+        "D": 4,
+        "E": 3,
+        "F": 2,
+        "G": 6,
+        "H": 9,
+        "I": 1
+      }
+    },
+    "control3_swapped_wrong_image": {
+      "correct": 4,
+      "accuracy": 0.0714,
+      "mean_top1_prob": 0.5908,
+      "letter_hist": {
+        "A": 3,
+        "B": 5,
+        "C": 7,
+        "D": 8,
+        "E": 5,
+        "F": 9,
+        "G": 4,
+        "H": 8,
+        "I": 7
+      }
+    }
+  },
+  "model": "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "total_requests": 740,
+  "bench_elapsed_s": 288.78,
+  "final_gpu_mib": 2
+}

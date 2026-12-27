@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，竹管一根腹中空，尖头蘸墨走龙蛇，写尽人间千般事，自己从来不开口。\n只输出最简答案。","target":"毛笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，身如小舟腹中墨，一盖一拧写文章，写完便把它收好，免得干涸误了工。\n只输出最简答案。","target":"钢笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，腹中藏墨可擦去，写错不怕从头来，轻轻一抹了无痕，再见又是白纸面。\n只输出最简答案。","target":"橡皮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，一条长尺画直线，量长量短不离它，刻度分明不差分，数学家来也靠它。\n只输出最简答案。","target":"直尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，圆圆一圈中间空，画圆画弧它当家，转上一圈便成圆，不转不成半个圈。\n只输出最简答案。","target":"圆规","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，一方软布轻拭去，桌上灰尘统统走，擦完桌椅擦书柜，书房洁净它有功。\n只输出最简答案。","target":"抹布","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，一扇玻璃两面看，外面世界看得清，推开才见风和雨，关上便隔噪与尘。\n只输出最简答案。","target":"窗户","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号43，墙上挂着一方框，天阴天晴问它知，指针一转报时辰，滴答声声催人勤。\n只输出最简答案。","target":"挂钟","meta":{"family":"synthetic"}}

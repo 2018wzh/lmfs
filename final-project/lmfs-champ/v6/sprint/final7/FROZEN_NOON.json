@@ -1,0 +1,78 @@
+{
+  "frozen_at": "2026-12-25T11:49:30+08:00",
+  "scope": "V7 internal release. No official submission. Frozen local Dev28 only.",
+  "primary": "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/candidate_v6_v7finalnoon",
+  "weight": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+  "manifest": "1400bc0bff2be6feccc2406fc83b3b47ea9c0d7ad53d251efb1fd05ba6c8eb5f",
+  "source": "z7ymbpick_a",
+  "results": {
+    "mean": 104.464286,
+    "scores": [
+      103.9286,
+      105.0
+    ],
+    "lost": 0,
+    "retained": 244,
+    "vs_mb": {
+      "delta": 2.58929,
+      "lo": 0.71429,
+      "hi": 4.73214,
+      "improved": 7,
+      "worse": 1,
+      "unchanged": 20
+    },
+    "beats_both": true,
+    "candidate_gate": true,
+    "subject_avg": {
+      "poem": 51.0,
+      "math": 33.5,
+      "arc": 27.5,
+      "cast": 30.0,
+      "code": 49.0,
+      "picture": 34.0,
+      "riddle": 28.0
+    }
+  },
+  "crossed_slots": false,
+  "practice_trace_sha256": "904123ad7f870641f1bc37df938d7f67a27d9f5959dcb7dd6292e0b0b82a5e13",
+  "objects_excluded": {
+    "z7ymbpick_a": {
+      "count": 56,
+      "grade": {
+        "wrong": 54,
+        "correct": 2
+      },
+      "nonempty": 56
+    },
+    "z7ymbpick_b": {
+      "count": 56,
+      "grade": {
+        "wrong": 54,
+        "correct": 2
+      },
+      "nonempty": 56
+    }
+  },
+  "lab": "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/candidate_v6_v7labfree",
+  "lab_manifest": "a7aabac4297ba8834a17074d954951d470fe490e98347e24321816f8bd0d5a76",
+  "rehearsal_dir": "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/protocol_v7finalnoon",
+  "audit_dir": "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/sprint7/final7",
+  "files": {
+    "selected_noon.json": "e0ffe46e9b0591fc1cc7fda4d9b87b247cb16cbe2087f80ff27aac89e2d78994",
+    "v7finalnoon_result.json": "16633d5ec3fd3e9df96c94e2dcfce25bcba2b2114c7de8eae7202065daa888b3",
+    "v7finalnoon_runtime.zip": "375a436f422936c1af2f75a2b8cb7ba05f40b4827c393c628cf70a0c27c4754a",
+    "practice_native.json": "e46db48bb24110944a1f5cb1074b9dbb26691e1127b49c88f11b61f28fdf14d0",
+    "v7labfree.json": "f8d963e58ec47524cd320dbf860f2432d91253790329135bd89d982cf868c142",
+    "v7labfree.zip": "76af4f7f91edf04ed3167f4580d5f9ca3207a8dec774cda0830561b6e33caf57",
+    "models_noon.json": "08991ad92ed0484a8e643044e4508d609a31e4f6c66eae26de44c4a86e23eaa3",
+    "roundnoon.json": "5ede1f2979fbae222b85e7cbea42c41d6d33144e00facb67d61db5a360ff789f",
+    "roundnoon_runs.json": "9838aed83e2ef1935da4ef5c8db1894b5f0159ba6435e42ab20b7c1a5e42572e",
+    "nativeroundnoon.json": "891b628eb1e7f1d92c67447bad34aceb55e0a19f1b97e794e79974a078dbf608",
+    "atlas1.jsonl.gz": "b19ecda8e5fdd96f568988198365c3ed8ab1004076fbbb766fadbee93e9f3e90",
+    "atlas2.jsonl.gz": "be04df041f335656a0898ff6264aedb21b1874c1e7b863fe8f580dd2cf39a307",
+    "atlas3.jsonl.gz": "ef8069bbc78925ec441e495b1ccbc64bc747fd13d2f9345c99244e55b42693f8",
+    "live_evidence.py": "4436a3da1f7574b8bddc2fe3ab0d25f4f8e84f71d8e5ba45777c53a15efd8900",
+    "noon_select.py": "a80079c12e70935fc71b093ab8c0d271249e882849cc1f6209115559fb8949a3",
+    "live2.py": "3feaebc9125d91bcd56e5872c4c2b1e7fb8a9c0a3446be0a402ca5c939780880"
+  }
+}

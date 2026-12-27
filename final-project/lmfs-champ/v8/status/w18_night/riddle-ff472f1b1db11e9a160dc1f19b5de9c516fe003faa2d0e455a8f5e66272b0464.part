@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里看熊猫，游客说这黑眼圈像是熬夜熬出来的，请问哪种日常用品最像熊猫的黑眼圈？\n只输出最简答案。","target":"墨镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长颈鹿伸长脖子看报纸，说字太小看不清，请问它最需要什么日常用品？\n只输出最简答案。","target":"眼镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n猴子在树上吃桃子，吃完把核随手一扔，请问它最像家里的哪个电器？\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n大象用鼻子吸水喷水玩，游客说这水量真大，请问它最像家里的哪个设备？\n只输出最简答案。","target":"淋浴头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n孔雀开屏展示美丽羽毛，请问它最像家里哪个用来装饰的物品？\n只输出最简答案。","target":"屏风","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n河马张大嘴打哈欠，请问它最像家里的哪个 Furniture 物品？\n只输出最简答案。","target":"沙发","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n袋鼠妈妈把宝宝装在育儿袋里，请问它最像哪个日常随身物品？\n只输出最简答案。","target":"背包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n蝙蝠倒挂在树上睡觉，请问它最像家里哪个悬挂的物品？\n只输出最简答案。","target":"吊灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n乌龟慢悠悠爬行，背着壳，请问它最像哪个日常出行用品？\n只输出最简答案。","target":"行李箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n鹦鹉学人说话，请问它最像家里的哪个电子设备？\n只输出最简答案。","target":"录音机","meta":{"family":"synthetic"}}

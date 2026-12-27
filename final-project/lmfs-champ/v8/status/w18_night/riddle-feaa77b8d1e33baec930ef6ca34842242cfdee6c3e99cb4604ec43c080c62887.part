@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的人行横道线为什么总是白色的？\n只输出最简答案。","target":"为了让人看清","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的井盖为什么大多是圆的？\n只输出最简答案。","target":"不会掉下去","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的红绿灯为什么用红黄绿三色？\n只输出最简答案。","target":"交通规则定的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的垃圾桶为什么常分两个？\n只输出最简答案。","target":"分类回收","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的路灯为什么晚上才亮？\n只输出最简答案。","target":"白天不需要","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的公交站牌为什么写着站名？\n只输出最简答案。","target":"方便乘客认站","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的斑马线为什么画成条纹？\n只输出最简答案。","target":"让人看清过街","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的消防栓为什么涂成红色？\n只输出最简答案。","target":"醒目易找","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的邮筒为什么有个投递口？\n只输出最简答案。","target":"方便投信","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上的盲道为什么铺成凸起条纹？\n只输出最简答案。","target":"让盲人感知","meta":{"family":"synthetic"}}

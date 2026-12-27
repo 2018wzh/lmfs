@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家中顶梁柱，日日起得早，出门去工作，回家最辛劳（打一家庭成员）\n只输出最简答案。","target":"爸爸","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n肚里能装饭，桌上它最忙，一日三餐用，家家都离不了（打一餐具）\n只输出最简答案。","target":"碗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两根小辫长又长，吃饭夹菜它最忙，家家桌上都有它（打一餐具）\n只输出最简答案。","target":"筷子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方正正墙上挂，一年四季不说话，指针走动报时光（打一家中物品）\n只输出最简答案。","target":"钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n屋里长个白胖子，肚子空空能装水，冷水热水它都容（打一家中物品）\n只输出最简答案。","target":"热水瓶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有门不开窗，肚里藏衣裳，四季讲卫生，天天要洗澡（打一家用电器）\n只输出最简答案。","target":"洗衣机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一张大嘴墙上开，吞进冷气吐出凉，夏天家家都爱它（打一家用电器）\n只输出最简答案。","target":"空调","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁肚皮，火心肠，肚里烧水嘶嘶响，水开就喊主人来（打一厨房用具）\n只输出最简答案。","target":"水壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n进门迈一步，软软如云朵，脚底踩一踩，回家先脱鞋（打一生活用品）\n只输出最简答案。","target":"拖鞋","meta":{"family":"synthetic"}}

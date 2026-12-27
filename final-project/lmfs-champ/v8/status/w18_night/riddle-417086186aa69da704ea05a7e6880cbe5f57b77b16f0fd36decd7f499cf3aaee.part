@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站编号97的站台上，旅客听见“咕咕”声，抬头却不见鸽子，原来是有人在排队时肚子叫，请问是什么在响？\n只输出最简答案。","target":"肚鸣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n97号站台广播说“车要开了”，乘客却纷纷摸口袋找车钥匙，原来他们把“车要开”听成了什么？\n只输出最简答案。","target":"卡要开","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号97的候车厅里，有人说“别挤了”，旁人却低头看鞋，因为“别挤”听起来像在说什么？\n只输出最简答案。","target":"别急","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n97号站台边，一位旅客说“我等的车来了”，同伴却回答“我没带纸”，原来“车来了”被听成了什么？\n只输出最简答案。","target":"厕来了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站97号检票口，工作人员喊“排队”，有乘客却开始捶背，因为“排队”谐音像什么动作？\n只输出最简答案。","target":"拍背","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号97的站台长椅上，广播说“注意脚下”，一位乘客却开始数硬币，原来“脚下”听成了什么？\n只输出最简答案。","target":"角下","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n97号站台的时钟指向九点，旅客说“九点了”，旁边人却问“酒呢”，因为“九点”谐音像什么？\n只输出最简答案。","target":"酒点","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站97号出口，有人喊“快走”，一位旅客却开始系鞋带，因为“快走”听起来像在说什么？\n只输出最简答案。","target":"快绉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号97的候车室里，广播说“列车晚点”，乘客却拿出碗筷，因为“晚点”谐音像什么？\n只输出最简答案。","target":"碗点","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n97号站台边，旅客说“我买的是站票”，朋友却问“蘸什么酱”，因为“站票”谐音像什么？\n只输出最简答案。","target":"蘸票","meta":{"family":"synthetic"}}

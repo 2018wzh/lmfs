@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，肚里装水不装米，肚皮朝下嘴朝上，天天喝水不长个\n只输出最简答案。","target":"杯子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，铁嘴木把，切菜切肉不切瓜，问它叫什么\n只输出最简答案。","target":"菜刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，圆脸带柄，盛饭菜不盛水，一顿一洗\n只输出最简答案。","target":"碗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，四面透风，专装碗筷，不进厨房不行\n只输出最简答案。","target":"碗柜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，肚大颈细，装油装醋，一滴不漏\n只输出最简答案。","target":"瓶子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，两片嘴一张一合，专切葱花，越切越短\n只输出最简答案。","target":"剪刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，铁身带柄，专舀汤水，不舀米\n只输出最简答案。","target":"勺子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，方方正正，切菜在它身上，从不喊疼\n只输出最简答案。","target":"砧板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，扇叶飞转，抽走油烟，不伤人\n只输出最简答案。","target":"抽油烟机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一物，铁胆开口，盛水烧火，水开嗓门响\n只输出最简答案。","target":"水壶","meta":{"family":"synthetic"}}

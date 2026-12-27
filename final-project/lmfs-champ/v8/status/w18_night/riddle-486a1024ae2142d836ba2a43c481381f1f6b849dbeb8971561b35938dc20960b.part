@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n三十一号摊位卖油纸伞，撑开是半圆，收拢是一根骨。谜面说：油纸伞下藏一仁，仁字去掉半边人，剩下什么字？\n只输出最简答案。","target":"二","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n三十一号摊位旁有茶肆，小二端来一壶茶。壶中水尽茶叶留，谜面说：茶字去掉草头木，还剩什么字？\n只输出最简答案。","target":"人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集东头有铁匠铺，打铁需用风箱。风箱一拉一推，谜面说：风字去掉外框，里面藏着什么？\n只输出最简答案。","target":"乂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集中央有布庄，伙计量布用尺。尺子一横一竖，谜面说：尺字加一点，变成什么字？\n只输出最简答案。","target":"尽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集南边有药铺，郎中抓药包纸。纸上写一“甘”字，甘字加一横，是什么字？\n只输出最简答案。","target":"廿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集北边有酒肆，酒坛封口用布。坛口一掀布飞走，谜面说：坛字去掉土旁，右边是什么字？\n只输出最简答案。","target":"云","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集中有卖扇子的，扇面画着山水。扇面一折山水合，谜面说：山字下面加一横，是什么字？\n只输出最简答案。","target":"岳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集角落有卖糖葫芦的，竹签串着红果。签子一抽果散落，谜面说：串字去掉中竖，剩下什么字？\n只输出最简答案。","target":"吕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集门口有灯笼铺，灯笼挂着一根绳。绳断灯落火熄灭，谜面说：灯字去掉火旁，右边是什么字？\n只输出最简答案。","target":"丁","meta":{"family":"synthetic"}}

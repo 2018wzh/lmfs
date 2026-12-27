@@ -1,0 +1,652 @@
+{
+  "scope": "The 45 held-aside synthetic placement images move a printed expression. 48 additional drawings come from two diagnostic suites. Partial closure is a failure. A two-image continuation must preserve the emitted prefix, have an actual second image and return non-empty student steps followed by a generated closing token and a non-empty answer.",
+  "initial": {
+    "npmb2": {
+      "raw_image": {
+        "n": 16,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 5
+      },
+      "raw_text": {
+        "n": 8,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 8
+      },
+      "template_off_image": {
+        "n": 16,
+        "closed": 0,
+        "truncated": 6,
+        "hit": 1
+      },
+      "template_off_text": {
+        "n": 8,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 8
+      },
+      "template_on_image": {
+        "n": 16,
+        "closed": 4,
+        "truncated": 12,
+        "hit": 4
+      },
+      "template_on_text": {
+        "n": 8,
+        "closed": 8,
+        "truncated": 0,
+        "hit": 8
+      }
+    },
+    "npvh2": {
+      "raw_image": {
+        "n": 16,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 5
+      },
+      "raw_text": {
+        "n": 8,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 8
+      },
+      "template_off_image": {
+        "n": 16,
+        "closed": 0,
+        "truncated": 6,
+        "hit": 1
+      },
+      "template_off_text": {
+        "n": 8,
+        "closed": 0,
+        "truncated": 0,
+        "hit": 8
+      },
+      "template_on_image": {
+        "n": 16,
+        "closed": 3,
+        "truncated": 13,
+        "hit": 3
+      },
+      "template_on_text": {
+        "n": 8,
+        "closed": 8,
+        "truncated": 0,
+        "hit": 8
+      }
+    }
+  },
+  "paired": {
+    "probe85_mb": {
+      "model": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+      "sha": "c5ac6078da853099ba9dfd9f1d6df190b4be5966587f5d7e0932306810e79b11",
+      "counts": {
+        "all_raw": {
+          "n": 93,
+          "hit": 67,
+          "numeric": 93,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "direct": 93
+          },
+          "mean_ms": 812.854
+        },
+        "placement_raw": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "direct": 45
+          },
+          "mean_ms": 731.798
+        },
+        "all_chat_off": {
+          "n": 93,
+          "hit": 12,
+          "numeric": 12,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "direct": 77,
+            "limit": 16
+          },
+          "mean_ms": 1444.142
+        },
+        "placement_chat_off": {
+          "n": 45,
+          "hit": 3,
+          "numeric": 3,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "direct": 45
+          },
+          "mean_ms": 1255.395
+        },
+        "all_plain": {
+          "n": 93,
+          "hit": 61,
+          "numeric": 62,
+          "closed": 62,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "closed": 62,
+            "no_unique_close": 28,
+            "empty_answer": 2,
+            "truncated": 1
+          },
+          "mean_ms": 1774.068
+        },
+        "placement_plain": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 45,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "closed": 45
+          },
+          "mean_ms": 1643.793
+        },
+        "all_free": {
+          "n": 93,
+          "hit": 57,
+          "numeric": 57,
+          "closed": 57,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "closed": 57,
+            "no_unique_close": 35,
+            "truncated": 1
+          },
+          "mean_ms": 1748.019
+        },
+        "placement_free": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 45,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "closed": 45
+          },
+          "mean_ms": 1527.027
+        },
+        "simple_chat_off": {
+          "n": 24,
+          "hit": 9,
+          "numeric": 9,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 1200.145
+        },
+        "simple_plain": {
+          "n": 24,
+          "hit": 13,
+          "numeric": 14,
+          "closed": 14,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "closed": 14,
+            "no_unique_close": 7,
+            "empty_answer": 2,
+            "truncated": 1
+          },
+          "mean_ms": 1857.376
+        },
+        "simple_free": {
+          "n": 24,
+          "hit": 12,
+          "numeric": 12,
+          "closed": 12,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "no_unique_close": 11,
+            "closed": 12,
+            "truncated": 1
+          },
+          "mean_ms": 1724.842
+        },
+        "simple_raw": {
+          "n": 24,
+          "hit": 19,
+          "numeric": 24,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 809.581
+        },
+        "diagrams_chat_off": {
+          "n": 24,
+          "hit": 0,
+          "numeric": 0,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "limit": 16,
+            "direct": 8
+          },
+          "mean_ms": 2042.038
+        },
+        "diagrams_plain": {
+          "n": 24,
+          "hit": 3,
+          "numeric": 3,
+          "closed": 3,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "no_unique_close": 21,
+            "closed": 3
+          },
+          "mean_ms": 1935.026
+        },
+        "diagrams_free": {
+          "n": 24,
+          "hit": 0,
+          "numeric": 0,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "no_unique_close": 24
+          },
+          "mean_ms": 2185.557
+        },
+        "diagrams_raw": {
+          "n": 24,
+          "hit": 3,
+          "numeric": 24,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 968.105
+        },
+        "paired": {
+          "won": 3,
+          "lost": 7,
+          "both": 54,
+          "on_requested": 0
+        }
+      }
+    },
+    "probe85_z7native": {
+      "model": "373c301182cafd93d467ff5a2d0e6b5d66e7a38beaae2ea478599b9b1e16db84",
+      "sha": "c3131ee345b7ab3f2d12f0af320dd94774405ed3dc1ec968d337ceab6186600f",
+      "counts": {
+        "all_raw": {
+          "n": 93,
+          "hit": 67,
+          "numeric": 93,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "direct": 93
+          },
+          "mean_ms": 219.358
+        },
+        "placement_raw": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "direct": 45
+          },
+          "mean_ms": 210.331
+        },
+        "all_chat_off": {
+          "n": 93,
+          "hit": 49,
+          "numeric": 71,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "direct": 93
+          },
+          "mean_ms": 302.169
+        },
+        "placement_chat_off": {
+          "n": 45,
+          "hit": 27,
+          "numeric": 27,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "direct": 45
+          },
+          "mean_ms": 316.172
+        },
+        "all_plain": {
+          "n": 93,
+          "hit": 69,
+          "numeric": 91,
+          "closed": 93,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 93
+          },
+          "state": {
+            "closed": 93
+          },
+          "mean_ms": 532.647
+        },
+        "placement_plain": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 45,
+          "dual_closed": 0,
+          "correctly_located": 0,
+          "skipped": 0,
+          "actions": {
+            "no_action": 45
+          },
+          "state": {
+            "closed": 45
+          },
+          "mean_ms": 465.806
+        },
+        "all_free": {
+          "n": 93,
+          "hit": 70,
+          "numeric": 93,
+          "closed": 93,
+          "dual_closed": 71,
+          "correctly_located": null,
+          "skipped": 22,
+          "actions": {
+            "A": 7,
+            "B": 5,
+            "C": 5,
+            "D": 5,
+            "E": 29,
+            "F": 5,
+            "G": 5,
+            "H": 5,
+            "I": 5,
+            "X": 22
+          },
+          "state": {
+            "closed": 93
+          },
+          "mean_ms": 827.939
+        },
+        "placement_free": {
+          "n": 45,
+          "hit": 45,
+          "numeric": 45,
+          "closed": 45,
+          "dual_closed": 45,
+          "correctly_located": 45,
+          "skipped": 0,
+          "actions": {
+            "A": 5,
+            "B": 5,
+            "C": 5,
+            "D": 5,
+            "E": 5,
+            "F": 5,
+            "G": 5,
+            "H": 5,
+            "I": 5
+          },
+          "state": {
+            "closed": 45
+          },
+          "mean_ms": 761.559
+        },
+        "simple_chat_off": {
+          "n": 24,
+          "hit": 20,
+          "numeric": 21,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 310.738
+        },
+        "simple_plain": {
+          "n": 24,
+          "hit": 21,
+          "numeric": 24,
+          "closed": 24,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "closed": 24
+          },
+          "mean_ms": 610.633
+        },
+        "simple_free": {
+          "n": 24,
+          "hit": 21,
+          "numeric": 24,
+          "closed": 24,
+          "dual_closed": 21,
+          "correctly_located": null,
+          "skipped": 3,
+          "actions": {
+            "X": 3,
+            "E": 21
+          },
+          "state": {
+            "closed": 24
+          },
+          "mean_ms": 909.735
+        },
+        "simple_raw": {
+          "n": 24,
+          "hit": 19,
+          "numeric": 24,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 214.675
+        },
+        "diagrams_chat_off": {
+          "n": 24,
+          "hit": 2,
+          "numeric": 23,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 267.344
+        },
+        "diagrams_plain": {
+          "n": 24,
+          "hit": 3,
+          "numeric": 22,
+          "closed": 24,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "closed": 24
+          },
+          "mean_ms": 579.989
+        },
+        "diagrams_free": {
+          "n": 24,
+          "hit": 4,
+          "numeric": 24,
+          "closed": 24,
+          "dual_closed": 5,
+          "correctly_located": null,
+          "skipped": 19,
+          "actions": {
+            "X": 19,
+            "E": 3,
+            "A": 2
+          },
+          "state": {
+            "closed": 24
+          },
+          "mean_ms": 870.605
+        },
+        "diagrams_raw": {
+          "n": 24,
+          "hit": 3,
+          "numeric": 24,
+          "closed": 0,
+          "dual_closed": 0,
+          "correctly_located": null,
+          "skipped": 0,
+          "actions": {
+            "no_action": 24
+          },
+          "state": {
+            "direct": 24
+          },
+          "mean_ms": 240.968
+        },
+        "paired": {
+          "won": 2,
+          "lost": 1,
+          "both": 68,
+          "on_requested": 71
+        }
+      }
+    }
+  }
+}

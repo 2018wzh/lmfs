@@ -1,0 +1,3251 @@
+{
+  "tag": "h1_v3_s080_cast_controls_dev56",
+  "split": "dev",
+  "calib_requests": 0,
+  "locked_holdout_requests": 0,
+  "model": "team-model",
+  "seed": 20261222,
+  "total_questions": 56,
+  "random_baseline_accuracy": 0.1111,
+  "inherited_t_star": 2.394996992501495,
+  "t_star_refit": false,
+  "conditions": {
+    "original_2tile": {
+      "correct": 28,
+      "accuracy": 0.5,
+      "mean_top1_prob": 0.4796,
+      "letter_hist": {
+        "A": 6,
+        "B": 7,
+        "C": 5,
+        "D": 9,
+        "E": 4,
+        "F": 9,
+        "G": 5,
+        "H": 9,
+        "I": 2
+      }
+    },
+    "control1_option_shuffle": {
+      "correct": 30,
+      "accuracy": 0.5357,
+      "mean_top1_prob": 0.4709,
+      "character_consistency_count": 43,
+      "character_consistency_rate": 0.7679,
+      "letter_hist": {
+        "A": 6,
+        "B": 9,
+        "C": 7,
+        "D": 8,
+        "E": 3,
+        "F": 6,
+        "G": 8,
+        "H": 8,
+        "I": 1
+      }
+    },
+    "control2_all_blank": {
+      "correct": 7,
+      "accuracy": 0.125,
+      "mean_top1_prob": 0.1832,
+      "letter_hist": {
+        "A": 11,
+        "B": 5,
+        "C": 7,
+        "D": 17,
+        "E": 5,
+        "F": 6,
+        "H": 5
+      }
+    },
+    "control3_swapped_wrong_image": {
+      "correct": 7,
+      "accuracy": 0.125,
+      "mean_top1_prob": 0.3652,
+      "letter_hist": {
+        "A": 4,
+        "B": 4,
+        "C": 4,
+        "D": 12,
+        "E": 6,
+        "F": 13,
+        "G": 5,
+        "H": 4,
+        "I": 4
+      }
+    }
+  },
+  "calibration_dev56_no_refit": {
+    "T_1_0": {
+      "temperature": 1.0,
+      "n_samples": 56,
+      "correct": 28,
+      "accuracy": 0.5,
+      "nll": 1.41476,
+      "brier": 0.599876,
+      "ece": 0.110588,
+      "mean_top1_prob": 0.4796,
+      "hiconf_08_count": 9,
+      "hiconf_08_err_count": 0,
+      "hiconf_08_err": 0.0
+    },
+    "T_inherited": {
+      "temperature": 2.394996992501495,
+      "n_samples": 56,
+      "correct": 28,
+      "accuracy": 0.5,
+      "nll": 1.633929,
+      "brier": 0.698755,
+      "ece": 0.228925,
+      "mean_top1_prob": 0.2711,
+      "hiconf_08_count": 0,
+      "hiconf_08_err_count": 0,
+      "hiconf_08_err": 0.0
+    }
+  },
+  "gates": {
+    "orig_acc_ge_18_56": true,
+    "all_blank_acc_le_0_25": true,
+    "swapped_image_acc_le_0_25": true,
+    "all_pass": true
+  },
+  "elapsed_s": 16.72,
+  "per_question": [
+    {
+      "id": "bank-01-13",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 3,
+      "original": {
+        "letter": "D",
+        "answer": "哆啦A梦",
+        "top1_prob_t1": 0.9802,
+        "grade": "correct",
+        "logprobs": [
+          -5.270402,
+          -6.895402,
+          -8.145402,
+          -0.020402,
+          -7.957902,
+          -8.207902,
+          -5.645402,
+          -4.895402,
+          -6.395402
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          5,
+          6,
+          2,
+          8,
+          1,
+          4,
+          0,
+          3,
+          7
+        ],
+        "letter": "H",
+        "answer": "哆啦A梦",
+        "top1_prob_t1": 0.9797,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "哆啦A梦",
+        "top1_prob_t1": 0.2015,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-01-14",
+        "letter": "H",
+        "answer": "蓝精灵",
+        "top1_prob_t1": 0.3235,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-01-14",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "A",
+        "answer": "蒙奇·D·路飞",
+        "top1_prob_t1": 0.5816,
+        "grade": "correct",
+        "logprobs": [
+          -0.543654,
+          -2.168653,
+          -4.793653,
+          -3.543653,
+          -2.168653,
+          -4.043653,
+          -2.043653,
+          -5.543653,
+          -7.106153
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          0,
+          3,
+          2,
+          7,
+          5,
+          8,
+          1,
+          6
+        ],
+        "letter": "B",
+        "answer": "蒙奇·D·路飞",
+        "top1_prob_t1": 0.531,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "凯蒂猫",
+        "top1_prob_t1": 0.1682,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-03-13",
+        "letter": "B",
+        "answer": "灰太狼",
+        "top1_prob_t1": 0.475,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-03-13",
+      "visible_tiles": [
+        3,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "B",
+        "answer": "龙猫",
+        "top1_prob_t1": 0.5374,
+        "grade": "correct",
+        "logprobs": [
+          -3.997888,
+          -0.622888,
+          -2.622888,
+          -2.622888,
+          -3.372888,
+          -4.372888,
+          -1.622888,
+          -2.997888,
+          -5.497888
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          1,
+          2,
+          4,
+          8,
+          6,
+          0,
+          5,
+          3,
+          7
+        ],
+        "letter": "A",
+        "answer": "龙猫",
+        "top1_prob_t1": 0.6001,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "卡卡西",
+        "top1_prob_t1": 0.1899,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-03-14",
+        "letter": "I",
+        "answer": "漩涡鸣人",
+        "top1_prob_t1": 0.4967,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-03-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "F",
+        "answer": "漩涡鸣人",
+        "top1_prob_t1": 0.7302,
+        "grade": "correct",
+        "logprobs": [
+          -3.94084,
+          -3.69084,
+          -1.81584,
+          -3.94084,
+          -4.06584,
+          -0.31584,
+          -4.06584,
+          -5.81584,
+          -5.19084
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          0,
+          6,
+          8,
+          3,
+          7,
+          5,
+          1,
+          2
+        ],
+        "letter": "G",
+        "answer": "漩涡鸣人",
+        "top1_prob_t1": 0.5921,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "海绵宝宝",
+        "top1_prob_t1": 0.2734,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-06-13",
+        "letter": "C",
+        "answer": "海绵宝宝",
+        "top1_prob_t1": 0.4107,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-06-13",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 4,
+      "original": {
+        "letter": "E",
+        "answer": "史努比",
+        "top1_prob_t1": 0.3596,
+        "grade": "correct",
+        "logprobs": [
+          -2.649721,
+          -2.024721,
+          -2.649721,
+          -1.899721,
+          -1.024721,
+          -3.149721,
+          -2.899721,
+          -2.149721,
+          -6.337221
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          3,
+          2,
+          6,
+          5,
+          7,
+          4,
+          0,
+          1
+        ],
+        "letter": "G",
+        "answer": "史努比",
+        "top1_prob_t1": 0.3375,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "H",
+        "answer": "小熊维尼",
+        "top1_prob_t1": 0.1596,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-06-14",
+        "letter": "D",
+        "answer": "凯蒂猫",
+        "top1_prob_t1": 0.4914,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-06-14",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 8,
+      "original": {
+        "letter": "I",
+        "answer": "樱桃小丸子",
+        "top1_prob_t1": 0.9257,
+        "grade": "correct",
+        "logprobs": [
+          -4.703619,
+          -4.203619,
+          -4.453619,
+          -4.078619,
+          -5.953619,
+          -6.203619,
+          -5.578619,
+          -4.328619,
+          -0.078619
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          7,
+          0,
+          2,
+          5,
+          3,
+          6,
+          4,
+          8,
+          1
+        ],
+        "letter": "H",
+        "answer": "樱桃小丸子",
+        "top1_prob_t1": 0.9384,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "B",
+        "answer": "艾莎",
+        "top1_prob_t1": 0.2302,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-08-13",
+        "letter": "C",
+        "answer": "史努比",
+        "top1_prob_t1": 0.5267,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-08-13",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "A",
+        "answer": "凯蒂猫",
+        "top1_prob_t1": 0.9528,
+        "grade": "correct",
+        "logprobs": [
+          -0.049038,
+          -7.299037,
+          -7.174037,
+          -5.924037,
+          -7.924037,
+          -4.424037,
+          -7.799037,
+          -4.549037,
+          -3.924038
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          1,
+          2,
+          8,
+          0,
+          4,
+          7,
+          5,
+          3,
+          6
+        ],
+        "letter": "D",
+        "answer": "凯蒂猫",
+        "top1_prob_t1": 0.975,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "艾莎",
+        "top1_prob_t1": 0.1788,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-08-14",
+        "letter": "D",
+        "answer": "艾莎",
+        "top1_prob_t1": 0.4652,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-08-14",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "H",
+        "answer": "水冰月",
+        "top1_prob_t1": 0.8398,
+        "grade": "correct",
+        "logprobs": [
+          -4.426357,
+          -3.676357,
+          -5.176357,
+          -3.676357,
+          -3.551357,
+          -5.051357,
+          -2.926357,
+          -0.176357,
+          -5.801357
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          1,
+          6,
+          8,
+          4,
+          5,
+          7,
+          0,
+          2
+        ],
+        "letter": "G",
+        "answer": "水冰月",
+        "top1_prob_t1": 0.7095,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "小熊维尼",
+        "top1_prob_t1": 0.1799,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-11-13",
+        "letter": "I",
+        "answer": "哈利·波特",
+        "top1_prob_t1": 0.6815,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-11-13",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "F",
+        "answer": "爱德华·艾尔利克",
+        "top1_prob_t1": 0.4213,
+        "grade": "correct",
+        "logprobs": [
+          -2.491396,
+          -3.241396,
+          -2.491396,
+          -2.366396,
+          -1.741396,
+          -0.866396,
+          -3.241396,
+          -2.866396,
+          -4.866396
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          2,
+          3,
+          8,
+          4,
+          6,
+          0,
+          5,
+          1,
+          7
+        ],
+        "letter": "G",
+        "answer": "爱德华·艾尔利克",
+        "top1_prob_t1": 0.3334,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "爱德华·艾尔利克",
+        "top1_prob_t1": 0.353,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-11-14",
+        "letter": "F",
+        "answer": "爱德华·艾尔利克",
+        "top1_prob_t1": 0.2034,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-11-14",
+      "visible_tiles": [
+        3,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "A",
+        "answer": "胡蝶忍",
+        "top1_prob_t1": 0.2537,
+        "grade": "correct",
+        "logprobs": [
+          -1.37361,
+          -2.99861,
+          -3.12361,
+          -2.24861,
+          -1.87361,
+          -2.99861,
+          -1.37361,
+          -2.62361,
+          -4.12361
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          5,
+          2,
+          6,
+          0,
+          1,
+          3,
+          8,
+          7
+        ],
+        "letter": "D",
+        "answer": "时透无一郎",
+        "top1_prob_t1": 0.3375,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "富冈义勇",
+        "top1_prob_t1": 0.1743,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-12-13",
+        "letter": "D",
+        "answer": "富冈义勇",
+        "top1_prob_t1": 0.2072,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-12-13",
+      "visible_tiles": [
+        5,
+        2
+      ],
+      "target_index": 3,
+      "original": {
+        "letter": "D",
+        "answer": "唐老鸭",
+        "top1_prob_t1": 0.9883,
+        "grade": "correct",
+        "logprobs": [
+          -5.512108,
+          -6.887108,
+          -7.387108,
+          -0.012108,
+          -6.262108,
+          -7.137108,
+          -6.887108,
+          -7.949608,
+          -6.262108
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          2,
+          4,
+          3,
+          0,
+          5,
+          7,
+          1,
+          6
+        ],
+        "letter": "D",
+        "answer": "唐老鸭",
+        "top1_prob_t1": 0.9889,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "E",
+        "answer": "功夫熊猫阿宝",
+        "top1_prob_t1": 0.1516,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-12-14",
+        "letter": "D",
+        "answer": "唐老鸭",
+        "top1_prob_t1": 0.4209,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-12-14",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "F",
+        "answer": "匹诺曹",
+        "top1_prob_t1": 0.9871,
+        "grade": "correct",
+        "logprobs": [
+          -7.263457,
+          -5.263457,
+          -6.388457,
+          -6.138457,
+          -6.888457,
+          -0.013457,
+          -7.950957,
+          -6.888457,
+          -7.138457
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          8,
+          7,
+          5,
+          1,
+          2,
+          0,
+          3,
+          6
+        ],
+        "letter": "D",
+        "answer": "匹诺曹",
+        "top1_prob_t1": 0.991,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "蒙奇·D·路飞",
+        "top1_prob_t1": 0.1763,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-18-13",
+        "letter": "E",
+        "answer": "哈利·波特",
+        "top1_prob_t1": 0.8302,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-18-13",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 3,
+      "original": {
+        "letter": "E",
+        "answer": "景元",
+        "top1_prob_t1": 0.3924,
+        "grade": "wrong",
+        "logprobs": [
+          -3.811976,
+          -2.186976,
+          -3.561976,
+          -3.061976,
+          -0.936976,
+          -3.436976,
+          -4.061976,
+          -1.061976,
+          -6.249476
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          7,
+          3,
+          4,
+          5,
+          1,
+          6,
+          2,
+          8
+        ],
+        "letter": "D",
+        "answer": "景元",
+        "top1_prob_t1": 0.3674,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "B",
+        "answer": "银狼",
+        "top1_prob_t1": 0.1782,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-18-14",
+        "letter": "G",
+        "answer": "希儿",
+        "top1_prob_t1": 0.3906,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-18-14",
+      "visible_tiles": [
+        1,
+        5
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "C",
+        "answer": "伊布",
+        "top1_prob_t1": 0.7078,
+        "grade": "correct",
+        "logprobs": [
+          -5.097105,
+          -1.722105,
+          -0.347105,
+          -2.972105,
+          -4.347105,
+          -6.409605,
+          -5.222105,
+          -5.347105,
+          -3.472105
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          8,
+          4,
+          7,
+          6,
+          2,
+          5,
+          3,
+          1
+        ],
+        "letter": "F",
+        "answer": "伊布",
+        "top1_prob_t1": 0.5648,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "月亮伊布",
+        "top1_prob_t1": 0.1821,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-19-13",
+        "letter": "E",
+        "answer": "呆呆兽",
+        "top1_prob_t1": 0.4773,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-19-13",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "D",
+        "answer": "胖丁",
+        "top1_prob_t1": 0.4763,
+        "grade": "wrong",
+        "logprobs": [
+          -1.493841,
+          -3.493841,
+          -4.618841,
+          -0.743841,
+          -4.993841,
+          -4.618841,
+          -1.743841,
+          -2.993841,
+          -4.118841
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          1,
+          0,
+          7,
+          8,
+          4,
+          2,
+          6,
+          3,
+          5
+        ],
+        "letter": "H",
+        "answer": "胖丁",
+        "top1_prob_t1": 0.3962,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "耿鬼",
+        "top1_prob_t1": 0.1651,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-19-14",
+        "letter": "F",
+        "answer": "暴鲤龙",
+        "top1_prob_t1": 0.298,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-19-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 8,
+      "original": {
+        "letter": "H",
+        "answer": "艾瑞莉娅",
+        "top1_prob_t1": 0.4577,
+        "grade": "wrong",
+        "logprobs": [
+          -3.159202,
+          -3.284202,
+          -2.909202,
+          -3.159202,
+          -2.034202,
+          -3.159202,
+          -3.159202,
+          -0.784202,
+          -1.909202
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          5,
+          0,
+          4,
+          1,
+          3,
+          2,
+          8,
+          7,
+          6
+        ],
+        "letter": "G",
+        "answer": "盖伦",
+        "top1_prob_t1": 0.3488,
+        "grade": "correct",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "娜美",
+        "top1_prob_t1": 0.1692,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-20-13",
+        "letter": "B",
+        "answer": "璐璐",
+        "top1_prob_t1": 0.2015,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-20-13",
+      "visible_tiles": [
+        5,
+        2
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "D",
+        "answer": "知更鸟",
+        "top1_prob_t1": 0.2755,
+        "grade": "wrong",
+        "logprobs": [
+          -3.292185,
+          -1.792185,
+          -1.667185,
+          -1.292185,
+          -3.167185,
+          -2.292185,
+          -2.167185,
+          -4.542185,
+          -2.792185
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          3,
+          7,
+          6,
+          2,
+          5,
+          0,
+          1,
+          4
+        ],
+        "letter": "B",
+        "answer": "知更鸟",
+        "top1_prob_t1": 0.2244,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "E",
+        "answer": "符玄",
+        "top1_prob_t1": 0.2016,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-20-14",
+        "letter": "G",
+        "answer": "藿藿",
+        "top1_prob_t1": 0.2587,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-20-14",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "H",
+        "answer": "甲贺忍蛙",
+        "top1_prob_t1": 0.6942,
+        "grade": "correct",
+        "logprobs": [
+          -3.36758,
+          -2.74258,
+          -3.36758,
+          -2.49258,
+          -2.99258,
+          -3.99258,
+          -5.11758,
+          -0.36758,
+          -4.24258
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          5,
+          7,
+          0,
+          6,
+          3,
+          4,
+          8,
+          2,
+          1
+        ],
+        "letter": "B",
+        "answer": "甲贺忍蛙",
+        "top1_prob_t1": 0.7599,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.1592,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-22-13",
+        "letter": "E",
+        "answer": "路卡利欧",
+        "top1_prob_t1": 0.3742,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-22-13",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "F",
+        "answer": "杰帕德",
+        "top1_prob_t1": 0.8317,
+        "grade": "correct",
+        "logprobs": [
+          -4.686118,
+          -3.936118,
+          -3.936118,
+          -3.811118,
+          -2.561118,
+          -0.186118,
+          -5.311118,
+          -4.311118,
+          -6.186118
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          8,
+          7,
+          2,
+          1,
+          6,
+          4,
+          3,
+          5
+        ],
+        "letter": "I",
+        "answer": "杰帕德",
+        "top1_prob_t1": 0.713,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "镜流",
+        "top1_prob_t1": 0.1766,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-22-14",
+        "letter": "D",
+        "answer": "罗刹",
+        "top1_prob_t1": 0.3144,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-22-14",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "B",
+        "answer": "耿鬼",
+        "top1_prob_t1": 0.9579,
+        "grade": "correct",
+        "logprobs": [
+          -5.919106,
+          -0.044105,
+          -4.919106,
+          -5.294106,
+          -5.294106,
+          -4.544106,
+          -5.419106,
+          -5.794106,
+          -5.544106
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          1,
+          3,
+          0,
+          6,
+          5,
+          7,
+          2,
+          8
+        ],
+        "letter": "B",
+        "answer": "耿鬼",
+        "top1_prob_t1": 0.9462,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.186,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-23-13",
+        "letter": "D",
+        "answer": "水伊布",
+        "top1_prob_t1": 0.1975,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-23-13",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "B",
+        "answer": "胖丁",
+        "top1_prob_t1": 0.2761,
+        "grade": "wrong",
+        "logprobs": [
+          -3.164402,
+          -1.289402,
+          -2.914402,
+          -2.164402,
+          -2.914402,
+          -1.789402,
+          -3.164402,
+          -1.539402,
+          -3.414402
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          4,
+          0,
+          7,
+          6,
+          8,
+          5,
+          1,
+          2
+        ],
+        "letter": "D",
+        "answer": "超梦",
+        "top1_prob_t1": 0.2293,
+        "grade": "correct",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "梦幻",
+        "top1_prob_t1": 0.1661,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-23-14",
+        "letter": "I",
+        "answer": "水箭龟",
+        "top1_prob_t1": 0.4009,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-23-14",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "F",
+        "answer": "暴鲤龙",
+        "top1_prob_t1": 0.3899,
+        "grade": "correct",
+        "logprobs": [
+          -2.945082,
+          -1.320082,
+          -3.195082,
+          -3.320082,
+          -3.570082,
+          -0.945082,
+          -5.445082,
+          -2.695082,
+          -2.195082
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          4,
+          8,
+          7,
+          0,
+          1,
+          3,
+          5,
+          2
+        ],
+        "letter": "H",
+        "answer": "暴鲤龙",
+        "top1_prob_t1": 0.3793,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "E",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.1567,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-24-13",
+        "letter": "E",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.3259,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-24-13",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 4,
+      "original": {
+        "letter": "F",
+        "answer": "凯特琳",
+        "top1_prob_t1": 0.233,
+        "grade": "wrong",
+        "logprobs": [
+          -1.585794,
+          -1.960794,
+          -4.210793,
+          -2.460793,
+          -1.960794,
+          -1.460794,
+          -2.710793,
+          -3.335793,
+          -2.585793
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          7,
+          1,
+          2,
+          5,
+          3,
+          4,
+          6,
+          0,
+          8
+        ],
+        "letter": "D",
+        "answer": "凯特琳",
+        "top1_prob_t1": 0.2944,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "劫",
+        "top1_prob_t1": 0.1667,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-24-14",
+        "letter": "D",
+        "answer": "劫",
+        "top1_prob_t1": 0.4458,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-24-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 6,
+      "original": {
+        "letter": "G",
+        "answer": "劫",
+        "top1_prob_t1": 0.2426,
+        "grade": "correct",
+        "logprobs": [
+          -1.918742,
+          -2.668742,
+          -3.543742,
+          -1.668742,
+          -2.418742,
+          -1.793742,
+          -1.418742,
+          -2.793742,
+          -5.168742
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          5,
+          6,
+          4,
+          3,
+          7,
+          8,
+          2,
+          1
+        ],
+        "letter": "C",
+        "answer": "劫",
+        "top1_prob_t1": 0.3096,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "锐雯",
+        "top1_prob_t1": 0.1318,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-25-13",
+        "letter": "F",
+        "answer": "莎弥拉",
+        "top1_prob_t1": 0.2593,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-25-13",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 6,
+      "original": {
+        "letter": "E",
+        "answer": "安妮",
+        "top1_prob_t1": 0.2139,
+        "grade": "wrong",
+        "logprobs": [
+          -2.545618,
+          -2.295618,
+          -2.045618,
+          -1.670618,
+          -1.545618,
+          -3.170618,
+          -1.795618,
+          -3.170618,
+          -3.295618
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          7,
+          1,
+          5,
+          8,
+          4,
+          2,
+          6,
+          0
+        ],
+        "letter": "H",
+        "answer": "拉克丝",
+        "top1_prob_t1": 0.1703,
+        "grade": "correct",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "劫",
+        "top1_prob_t1": 0.1366,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-25-14",
+        "letter": "G",
+        "answer": "拉克丝",
+        "top1_prob_t1": 0.205,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-25-14",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 8,
+      "original": {
+        "letter": "D",
+        "answer": "流萤",
+        "top1_prob_t1": 0.4289,
+        "grade": "wrong",
+        "logprobs": [
+          -2.599287,
+          -2.849287,
+          -2.974287,
+          -0.849286,
+          -3.474287,
+          -2.849287,
+          -3.849287,
+          -4.099287,
+          -1.349286
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          8,
+          5,
+          1,
+          3,
+          2,
+          6,
+          7,
+          4
+        ],
+        "letter": "E",
+        "answer": "流萤",
+        "top1_prob_t1": 0.4082,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "流萤",
+        "top1_prob_t1": 0.1994,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-26-13",
+        "letter": "D",
+        "answer": "流萤",
+        "top1_prob_t1": 0.4738,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-26-13",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "H",
+        "answer": "莎弥拉",
+        "top1_prob_t1": 0.2807,
+        "grade": "wrong",
+        "logprobs": [
+          -1.398951,
+          -2.773951,
+          -2.648951,
+          -3.148951,
+          -2.648951,
+          -2.273951,
+          -3.523951,
+          -1.273951,
+          -2.398951
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          5,
+          1,
+          0,
+          4,
+          2,
+          3,
+          7,
+          6
+        ],
+        "letter": "H",
+        "answer": "莎弥拉",
+        "top1_prob_t1": 0.3394,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "莫甘娜",
+        "top1_prob_t1": 0.1624,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-26-14",
+        "letter": "F",
+        "answer": "卡莎",
+        "top1_prob_t1": 0.2817,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-26-14",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 6,
+      "original": {
+        "letter": "A",
+        "answer": "薇恩",
+        "top1_prob_t1": 0.3351,
+        "grade": "wrong",
+        "logprobs": [
+          -1.095389,
+          -4.220388,
+          -1.845389,
+          -3.970388,
+          -1.720389,
+          -3.345388,
+          -1.720389,
+          -2.970388,
+          -3.595388
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          0,
+          1,
+          8,
+          5,
+          3,
+          7,
+          2,
+          4
+        ],
+        "letter": "A",
+        "answer": "艾瑞莉娅",
+        "top1_prob_t1": 0.2747,
+        "grade": "correct",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "提莫",
+        "top1_prob_t1": 0.1549,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-27-13",
+        "letter": "A",
+        "answer": "薇恩",
+        "top1_prob_t1": 0.2989,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-27-13",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "C",
+        "answer": "阿卡丽",
+        "top1_prob_t1": 0.2471,
+        "grade": "correct",
+        "logprobs": [
+          -2.026646,
+          -3.026646,
+          -1.401646,
+          -1.776646,
+          -2.151646,
+          -3.401646,
+          -2.526646,
+          -2.151646,
+          -2.901646
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          4,
+          8,
+          2,
+          5,
+          7,
+          3,
+          6,
+          1
+        ],
+        "letter": "B",
+        "answer": "佐伊",
+        "top1_prob_t1": 0.282,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "B",
+        "answer": "亚索",
+        "top1_prob_t1": 0.1351,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-27-14",
+        "letter": "A",
+        "answer": "安妮",
+        "top1_prob_t1": 0.2035,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-27-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 8,
+      "original": {
+        "letter": "F",
+        "answer": "劫",
+        "top1_prob_t1": 0.2232,
+        "grade": "wrong",
+        "logprobs": [
+          -1.876716,
+          -2.251716,
+          -1.751716,
+          -4.126716,
+          -2.126716,
+          -1.501716,
+          -2.251716,
+          -2.376716,
+          -4.626716
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          7,
+          0,
+          2,
+          3,
+          1,
+          6,
+          5,
+          8,
+          4
+        ],
+        "letter": "A",
+        "answer": "佐伊",
+        "top1_prob_t1": 0.2251,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "安妮",
+        "top1_prob_t1": 0.1401,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-30-13",
+        "letter": "F",
+        "answer": "劫",
+        "top1_prob_t1": 0.2596,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-30-13",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "B",
+        "answer": "景元",
+        "top1_prob_t1": 0.551,
+        "grade": "correct",
+        "logprobs": [
+          -4.847682,
+          -0.597682,
+          -1.222682,
+          -3.097682,
+          -3.472682,
+          -3.847682,
+          -3.972682,
+          -4.347682,
+          -4.097682
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          3,
+          1,
+          6,
+          2,
+          5,
+          7,
+          8,
+          4
+        ],
+        "letter": "C",
+        "answer": "景元",
+        "top1_prob_t1": 0.4348,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "丹恒",
+        "top1_prob_t1": 0.1884,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-30-14",
+        "letter": "D",
+        "answer": "希儿",
+        "top1_prob_t1": 0.1784,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-30-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "G",
+        "answer": "月亮伊布",
+        "top1_prob_t1": 0.4031,
+        "grade": "wrong",
+        "logprobs": [
+          -2.660162,
+          -2.410162,
+          -1.785162,
+          -3.410162,
+          -1.785162,
+          -3.035162,
+          -0.910162,
+          -4.285162,
+          -5.160162
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          5,
+          4,
+          7,
+          6,
+          3,
+          2,
+          0,
+          1
+        ],
+        "letter": "E",
+        "answer": "月亮伊布",
+        "top1_prob_t1": 0.6324,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.1591,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-31-13",
+        "letter": "F",
+        "answer": "喵喵",
+        "top1_prob_t1": 0.2379,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-31-13",
+      "visible_tiles": [
+        5,
+        2
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "D",
+        "answer": "李青",
+        "top1_prob_t1": 0.2223,
+        "grade": "wrong",
+        "logprobs": [
+          -4.38226,
+          -4.00726,
+          -1.75726,
+          -1.50726,
+          -1.75726,
+          -3.88226,
+          -2.63226,
+          -2.00726,
+          -1.75726
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          4,
+          5,
+          1,
+          7,
+          0,
+          2,
+          6,
+          3
+        ],
+        "letter": "A",
+        "answer": "卡特琳娜",
+        "top1_prob_t1": 0.3638,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "B",
+        "answer": "锤石",
+        "top1_prob_t1": 0.1545,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-31-14",
+        "letter": "B",
+        "answer": "锤石",
+        "top1_prob_t1": 0.2828,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-31-14",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "C",
+        "answer": "卡比兽",
+        "top1_prob_t1": 0.679,
+        "grade": "correct",
+        "logprobs": [
+          -1.638196,
+          -4.763196,
+          -0.388196,
+          -4.638196,
+          -3.263196,
+          -3.513196,
+          -4.513196,
+          -3.638196,
+          -5.888196
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          7,
+          0,
+          3,
+          1,
+          6,
+          2,
+          4,
+          5,
+          8
+        ],
+        "letter": "F",
+        "answer": "卡比兽",
+        "top1_prob_t1": 0.7006,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "卡比兽",
+        "top1_prob_t1": 0.2095,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-32-13",
+        "letter": "G",
+        "answer": "耿鬼",
+        "top1_prob_t1": 0.3199,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-32-13",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "H",
+        "answer": "丹恒",
+        "top1_prob_t1": 0.6348,
+        "grade": "correct",
+        "logprobs": [
+          -4.830957,
+          -2.080957,
+          -2.955957,
+          -2.330957,
+          -2.830957,
+          -4.080957,
+          -5.205957,
+          -0.455957,
+          -6.643457
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          1,
+          6,
+          7,
+          2,
+          8,
+          0,
+          5,
+          3,
+          4
+        ],
+        "letter": "C",
+        "answer": "丹恒",
+        "top1_prob_t1": 0.6285,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "H",
+        "answer": "丹恒",
+        "top1_prob_t1": 0.1832,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-32-14",
+        "letter": "H",
+        "answer": "丹恒",
+        "top1_prob_t1": 0.4052,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-32-14",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 6,
+      "original": {
+        "letter": "B",
+        "answer": "银狼",
+        "top1_prob_t1": 0.495,
+        "grade": "wrong",
+        "logprobs": [
+          -3.58017,
+          -0.70517,
+          -4.20517,
+          -1.33017,
+          -2.83017,
+          -3.83017,
+          -3.08017,
+          -2.70517,
+          -5.70517
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          1,
+          2,
+          0,
+          4,
+          7,
+          3,
+          5,
+          8
+        ],
+        "letter": "B",
+        "answer": "银狼",
+        "top1_prob_t1": 0.3864,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "E",
+        "answer": "镜流",
+        "top1_prob_t1": 0.2096,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-35-13",
+        "letter": "C",
+        "answer": "三月七",
+        "top1_prob_t1": 0.5802,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-35-13",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "H",
+        "answer": "花火",
+        "top1_prob_t1": 0.4978,
+        "grade": "correct",
+        "logprobs": [
+          -4.449347,
+          -3.074347,
+          -5.199347,
+          -1.574347,
+          -2.199347,
+          -2.199347,
+          -4.949347,
+          -0.699347,
+          -6.261847
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          4,
+          7,
+          1,
+          8,
+          2,
+          0,
+          5,
+          3
+        ],
+        "letter": "C",
+        "answer": "花火",
+        "top1_prob_t1": 0.6134,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "砂金",
+        "top1_prob_t1": 0.1608,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-35-14",
+        "letter": "H",
+        "answer": "花火",
+        "top1_prob_t1": 0.2499,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-35-14",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 3,
+      "original": {
+        "letter": "D",
+        "answer": "妙蛙种子",
+        "top1_prob_t1": 0.9694,
+        "grade": "correct",
+        "logprobs": [
+          -5.03179,
+          -5.15679,
+          -6.15679,
+          -0.03179,
+          -5.03179,
+          -6.03179,
+          -6.28179,
+          -6.28179,
+          -5.65679
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          2,
+          4,
+          6,
+          1,
+          3,
+          8,
+          5,
+          0,
+          7
+        ],
+        "letter": "E",
+        "answer": "妙蛙种子",
+        "top1_prob_t1": 0.9818,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "妙蛙种子",
+        "top1_prob_t1": 0.163,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-37-13",
+        "letter": "F",
+        "answer": "梦幻",
+        "top1_prob_t1": 0.4258,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-37-13",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "A",
+        "answer": "镜流",
+        "top1_prob_t1": 0.5366,
+        "grade": "correct",
+        "logprobs": [
+          -0.625364,
+          -3.875364,
+          -2.000364,
+          -3.875364,
+          -2.125364,
+          -3.000364,
+          -4.750364,
+          -6.125364,
+          -2.250364
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          0,
+          4,
+          8,
+          6,
+          7,
+          2,
+          1,
+          5
+        ],
+        "letter": "B",
+        "answer": "镜流",
+        "top1_prob_t1": 0.6074,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "镜流",
+        "top1_prob_t1": 0.1684,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-37-14",
+        "letter": "C",
+        "answer": "布洛妮娅",
+        "top1_prob_t1": 0.3639,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-37-14",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "C",
+        "answer": "佐伊",
+        "top1_prob_t1": 0.3587,
+        "grade": "correct",
+        "logprobs": [
+          -2.527367,
+          -1.902367,
+          -1.027367,
+          -3.027367,
+          -1.902367,
+          -3.277367,
+          -3.402367,
+          -2.152367,
+          -3.652367
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          3,
+          4,
+          7,
+          0,
+          2,
+          5,
+          6,
+          1
+        ],
+        "letter": "F",
+        "answer": "佐伊",
+        "top1_prob_t1": 0.3568,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "卡特琳娜",
+        "top1_prob_t1": 0.1753,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-38-13",
+        "letter": "E",
+        "answer": "莎弥拉",
+        "top1_prob_t1": 0.198,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-38-13",
+      "visible_tiles": [
+        3,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "D",
+        "answer": "卡芙卡",
+        "top1_prob_t1": 0.2793,
+        "grade": "wrong",
+        "logprobs": [
+          -2.40352,
+          -3.90352,
+          -1.40352,
+          -1.27852,
+          -1.77852,
+          -3.90352,
+          -4.15352,
+          -2.90352,
+          -2.27852
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          1,
+          6,
+          5,
+          0,
+          4,
+          2,
+          7,
+          3,
+          8
+        ],
+        "letter": "F",
+        "answer": "刃",
+        "top1_prob_t1": 0.3054,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "卡芙卡",
+        "top1_prob_t1": 0.2277,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-38-14",
+        "letter": "D",
+        "answer": "卡芙卡",
+        "top1_prob_t1": 0.4174,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-38-14",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 8,
+      "original": {
+        "letter": "I",
+        "answer": "艾希",
+        "top1_prob_t1": 0.3315,
+        "grade": "correct",
+        "logprobs": [
+          -4.107386,
+          -1.732386,
+          -3.232386,
+          -1.357386,
+          -3.482386,
+          -2.607386,
+          -2.982386,
+          -3.857386,
+          -1.107386
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          4,
+          0,
+          1,
+          2,
+          8,
+          5,
+          7,
+          3
+        ],
+        "letter": "F",
+        "answer": "艾希",
+        "top1_prob_t1": 0.4176,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "卡莎",
+        "top1_prob_t1": 0.1622,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-40-13",
+        "letter": "F",
+        "answer": "娜美",
+        "top1_prob_t1": 0.3155,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-40-13",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 4,
+      "original": {
+        "letter": "G",
+        "answer": "莫甘娜",
+        "top1_prob_t1": 0.2447,
+        "grade": "wrong",
+        "logprobs": [
+          -2.035301,
+          -2.410301,
+          -1.910301,
+          -2.410301,
+          -2.285301,
+          -2.035301,
+          -1.410301,
+          -2.910301,
+          -4.785301
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          5,
+          6,
+          7,
+          3,
+          2,
+          1,
+          4,
+          0
+        ],
+        "letter": "C",
+        "answer": "莫甘娜",
+        "top1_prob_t1": 0.2376,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "娜美",
+        "top1_prob_t1": 0.1523,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-40-14",
+        "letter": "B",
+        "answer": "阿狸",
+        "top1_prob_t1": 0.2948,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-40-14",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "B",
+        "answer": "月亮伊布",
+        "top1_prob_t1": 0.3316,
+        "grade": "wrong",
+        "logprobs": [
+          -1.730637,
+          -1.105637,
+          -4.730637,
+          -3.605637,
+          -2.480637,
+          -1.230637,
+          -2.730637,
+          -4.855637,
+          -5.230637
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          2,
+          3,
+          0,
+          8,
+          6,
+          4,
+          1,
+          7,
+          5
+        ],
+        "letter": "G",
+        "answer": "月亮伊布",
+        "top1_prob_t1": 0.2581,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "H",
+        "answer": "梦幻",
+        "top1_prob_t1": 0.226,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-42-13",
+        "letter": "D",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.3052,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-42-13",
+      "visible_tiles": [
+        5,
+        2
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "B",
+        "answer": "瓦尔特",
+        "top1_prob_t1": 0.6194,
+        "grade": "correct",
+        "logprobs": [
+          -4.105813,
+          -0.480813,
+          -2.355813,
+          -4.105813,
+          -4.605813,
+          -2.230813,
+          -2.105813,
+          -5.480813,
+          -4.730813
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          4,
+          2,
+          6,
+          0,
+          5,
+          1,
+          3,
+          7
+        ],
+        "letter": "G",
+        "answer": "瓦尔特",
+        "top1_prob_t1": 0.5699,
+        "grade": "correct",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "银狼",
+        "top1_prob_t1": 0.2013,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-42-14",
+        "letter": "F",
+        "answer": "银狼",
+        "top1_prob_t1": 0.6992,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-42-14",
+      "visible_tiles": [
+        6,
+        5
+      ],
+      "target_index": 3,
+      "original": {
+        "letter": "F",
+        "answer": "阿卡丽",
+        "top1_prob_t1": 0.3087,
+        "grade": "wrong",
+        "logprobs": [
+          -2.179661,
+          -3.304661,
+          -2.929661,
+          -1.429661,
+          -3.304661,
+          -1.179661,
+          -2.804661,
+          -2.429661,
+          -2.804661
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          0,
+          1,
+          5,
+          2,
+          4,
+          3,
+          6,
+          7,
+          8
+        ],
+        "letter": "C",
+        "answer": "阿卡丽",
+        "top1_prob_t1": 0.2887,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "洛",
+        "top1_prob_t1": 0.1429,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-43-13",
+        "letter": "A",
+        "answer": "洛",
+        "top1_prob_t1": 0.353,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-43-13",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "H",
+        "answer": "卡芙卡",
+        "top1_prob_t1": 0.2015,
+        "grade": "wrong",
+        "logprobs": [
+          -2.980724,
+          -3.230724,
+          -1.855724,
+          -3.230724,
+          -2.855724,
+          -2.605724,
+          -1.730724,
+          -1.605724,
+          -1.605724
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          8,
+          0,
+          3,
+          1,
+          7,
+          5,
+          2,
+          4
+        ],
+        "letter": "B",
+        "answer": "停云",
+        "top1_prob_t1": 0.2652,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "H",
+        "answer": "卡芙卡",
+        "top1_prob_t1": 0.2004,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-43-14",
+        "letter": "F",
+        "answer": "黑天鹅",
+        "top1_prob_t1": 0.2999,
+        "grade": "correct"
+      }
+    },
+    {
+      "id": "bank-43-14",
+      "visible_tiles": [
+        8,
+        5
+      ],
+      "target_index": 2,
+      "original": {
+        "letter": "E",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.3144,
+        "grade": "wrong",
+        "logprobs": [
+          -3.533317,
+          -1.283317,
+          -1.908317,
+          -3.908317,
+          -1.158317,
+          -4.033317,
+          -1.658317,
+          -6.783317,
+          -7.345817
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          0,
+          1,
+          7,
+          5,
+          8,
+          3,
+          4,
+          2
+        ],
+        "letter": "H",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.4106,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "E",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.2347,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-45-13",
+        "letter": "H",
+        "answer": "小火龙",
+        "top1_prob_t1": 0.1811,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-45-13",
+      "visible_tiles": [
+        2,
+        5
+      ],
+      "target_index": 5,
+      "original": {
+        "letter": "A",
+        "answer": "薇恩",
+        "top1_prob_t1": 0.2037,
+        "grade": "wrong",
+        "logprobs": [
+          -1.594427,
+          -1.844427,
+          -2.469427,
+          -2.719427,
+          -2.094427,
+          -1.844427,
+          -3.844427,
+          -3.719427,
+          -1.844427
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          5,
+          7,
+          0,
+          3,
+          1,
+          4,
+          6,
+          2,
+          8
+        ],
+        "letter": "C",
+        "answer": "薇恩",
+        "top1_prob_t1": 0.228,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "B",
+        "answer": "阿卡丽",
+        "top1_prob_t1": 0.1406,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-45-14",
+        "letter": "G",
+        "answer": "锤石",
+        "top1_prob_t1": 0.3792,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-45-14",
+      "visible_tiles": [
+        3,
+        5
+      ],
+      "target_index": 6,
+      "original": {
+        "letter": "H",
+        "answer": "呆呆兽",
+        "top1_prob_t1": 0.2293,
+        "grade": "wrong",
+        "logprobs": [
+          -1.599205,
+          -2.474205,
+          -1.724205,
+          -2.349205,
+          -3.849205,
+          -1.974205,
+          -3.099205,
+          -1.474205,
+          -5.474205
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          5,
+          8,
+          1,
+          2,
+          7,
+          6,
+          0,
+          4
+        ],
+        "letter": "F",
+        "answer": "呆呆兽",
+        "top1_prob_t1": 0.3065,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "C",
+        "answer": "卡比兽",
+        "top1_prob_t1": 0.1798,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-46-13",
+        "letter": "A",
+        "answer": "谜拟丘",
+        "top1_prob_t1": 0.2743,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-46-13",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "H",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.2082,
+        "grade": "wrong",
+        "logprobs": [
+          -3.19664,
+          -1.82164,
+          -2.57164,
+          -2.44664,
+          -1.69664,
+          -1.94664,
+          -2.44664,
+          -1.57164,
+          -4.44664
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          8,
+          4,
+          5,
+          0,
+          1,
+          7,
+          2,
+          6,
+          3
+        ],
+        "letter": "B",
+        "answer": "拉普拉斯",
+        "top1_prob_t1": 0.2026,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "H",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.232,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-46-14",
+        "letter": "E",
+        "answer": "拉普拉斯",
+        "top1_prob_t1": 0.5564,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-46-14",
+      "visible_tiles": [
+        4,
+        5
+      ],
+      "target_index": 1,
+      "original": {
+        "letter": "G",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.3457,
+        "grade": "wrong",
+        "logprobs": [
+          -3.06507,
+          -2.56507,
+          -3.69007,
+          -1.44007,
+          -3.94007,
+          -1.56507,
+          -1.06507,
+          -4.31507,
+          -3.69007
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          3,
+          1,
+          0,
+          8,
+          4,
+          5,
+          6,
+          2,
+          7
+        ],
+        "letter": "G",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.3173,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "急冻鸟",
+        "top1_prob_t1": 0.2132,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-47-13",
+        "letter": "F",
+        "answer": "暴鲤龙",
+        "top1_prob_t1": 0.3129,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-47-13",
+      "visible_tiles": [
+        9,
+        5
+      ],
+      "target_index": 0,
+      "original": {
+        "letter": "G",
+        "answer": "烬",
+        "top1_prob_t1": 0.6268,
+        "grade": "wrong",
+        "logprobs": [
+          -2.218921,
+          -3.843921,
+          -2.218921,
+          -2.718921,
+          -2.968921,
+          -4.843921,
+          -0.468921,
+          -5.468921,
+          -5.468921
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          6,
+          8,
+          5,
+          0,
+          4,
+          2,
+          3,
+          1,
+          7
+        ],
+        "letter": "A",
+        "answer": "烬",
+        "top1_prob_t1": 0.4835,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "亚托克斯",
+        "top1_prob_t1": 0.1901,
+        "grade": "correct"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-47-14",
+        "letter": "F",
+        "answer": "提莫",
+        "top1_prob_t1": 0.3036,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-47-14",
+      "visible_tiles": [
+        3,
+        5
+      ],
+      "target_index": 4,
+      "original": {
+        "letter": "D",
+        "answer": "伊布",
+        "top1_prob_t1": 0.3117,
+        "grade": "wrong",
+        "logprobs": [
+          -2.919519,
+          -2.544519,
+          -2.419519,
+          -1.169519,
+          -2.544519,
+          -3.419519,
+          -3.169519,
+          -2.669519,
+          -1.419519
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          5,
+          2,
+          6,
+          8,
+          7,
+          4,
+          3,
+          0,
+          1
+        ],
+        "letter": "D",
+        "answer": "皮卡丘",
+        "top1_prob_t1": 0.2468,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "F",
+        "answer": "洛奇亚",
+        "top1_prob_t1": 0.1701,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-49-13",
+        "letter": "D",
+        "answer": "伊布",
+        "top1_prob_t1": 0.3654,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-49-13",
+      "visible_tiles": [
+        7,
+        5
+      ],
+      "target_index": 7,
+      "original": {
+        "letter": "F",
+        "answer": "艾希",
+        "top1_prob_t1": 0.3369,
+        "grade": "wrong",
+        "logprobs": [
+          -1.715955,
+          -3.715955,
+          -1.465955,
+          -2.465955,
+          -3.090955,
+          -1.090955,
+          -3.715955,
+          -4.340955,
+          -2.840955
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          4,
+          2,
+          8,
+          7,
+          1,
+          6,
+          3,
+          0,
+          5
+        ],
+        "letter": "H",
+        "answer": "艾瑞莉娅",
+        "top1_prob_t1": 0.2857,
+        "grade": "wrong",
+        "same_character_as_orig": false
+      },
+      "control2_all_blank": {
+        "letter": "A",
+        "answer": "艾瑞莉娅",
+        "top1_prob_t1": 0.1709,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-49-14",
+        "letter": "I",
+        "answer": "娜美",
+        "top1_prob_t1": 0.6474,
+        "grade": "wrong"
+      }
+    },
+    {
+      "id": "bank-49-14",
+      "visible_tiles": [
+        5,
+        2
+      ],
+      "target_index": 4,
+      "original": {
+        "letter": "C",
+        "answer": "青雀",
+        "top1_prob_t1": 0.3936,
+        "grade": "wrong",
+        "logprobs": [
+          -4.184451,
+          -3.684451,
+          -0.934451,
+          -2.434451,
+          -2.434451,
+          -1.059451,
+          -4.559451,
+          -4.059451,
+          -4.184451
+        ]
+      },
+      "control1_option_shuffle": {
+        "perm": [
+          2,
+          7,
+          3,
+          8,
+          6,
+          4,
+          5,
+          1,
+          0
+        ],
+        "letter": "A",
+        "answer": "青雀",
+        "top1_prob_t1": 0.2921,
+        "grade": "wrong",
+        "same_character_as_orig": true
+      },
+      "control2_all_blank": {
+        "letter": "D",
+        "answer": "银狼",
+        "top1_prob_t1": 0.2394,
+        "grade": "wrong"
+      },
+      "control3_swapped_image": {
+        "swapped_from_id": "bank-01-13",
+        "letter": "F",
+        "answer": "希儿",
+        "top1_prob_t1": 0.3024,
+        "grade": "wrong"
+      }
+    }
+  ]
+}

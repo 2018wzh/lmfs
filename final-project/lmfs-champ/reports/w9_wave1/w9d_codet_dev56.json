@@ -1,0 +1,929 @@
+{
+  "task": "W9-D_codet_dev56",
+  "split": "dev",
+  "total": 56,
+  "public_tests_available_cards": 0,
+  "baseline_correct": 40,
+  "baseline_acc": 0.714286,
+  "codet_correct": 40,
+  "codet_acc": 0.714286,
+  "pass_at_4": 41,
+  "pass_at_4_acc": 0.732143,
+  "rescues": 0,
+  "regressions": 0,
+  "net_gain": 0,
+  "replaced_c0_count": 1,
+  "repaired_count": 0,
+  "codet_gate_pass": false,
+  "codet_gate_rule": "pass@4 >= 48/56 and final >= 44/56 and regressions <= 1",
+  "baseline_p50_ms": 317.79,
+  "baseline_p95_ms": 986.14,
+  "codet_p50_ms": 490.32,
+  "codet_p95_ms": 1124.97,
+  "timeouts": 0,
+  "errors": 0,
+  "peak_gpu4_mib": 25104,
+  "elapsed_s": 31.71,
+  "rescues_detail": [],
+  "regressions_detail": [],
+  "per_card": [
+    {
+      "id": "bank-01-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 601.7
+    },
+    {
+      "id": "bank-01-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 593.1
+    },
+    {
+      "id": "bank-03-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 450.9
+    },
+    {
+      "id": "bank-03-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 327.0
+    },
+    {
+      "id": "bank-06-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 407.0
+    },
+    {
+      "id": "bank-06-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 357.1
+    },
+    {
+      "id": "bank-08-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 486.9
+    },
+    {
+      "id": "bank-08-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 697.6
+    },
+    {
+      "id": "bank-11-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 1280.9
+    },
+    {
+      "id": "bank-11-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 1354.7
+    },
+    {
+      "id": "bank-12-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 524.3
+    },
+    {
+      "id": "bank-12-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 473.4
+    },
+    {
+      "id": "bank-18-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 301.7
+    },
+    {
+      "id": "bank-18-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 571.8
+    },
+    {
+      "id": "bank-19-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 499.4
+    },
+    {
+      "id": "bank-19-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 484.5
+    },
+    {
+      "id": "bank-20-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 352.8
+    },
+    {
+      "id": "bank-20-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 403.2
+    },
+    {
+      "id": "bank-22-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 466.3
+    },
+    {
+      "id": "bank-22-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 411.0
+    },
+    {
+      "id": "bank-23-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 395.5
+    },
+    {
+      "id": "bank-23-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 543.7
+    },
+    {
+      "id": "bank-24-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 801.7
+    },
+    {
+      "id": "bank-24-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 366.0
+    },
+    {
+      "id": "bank-25-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 764.1
+    },
+    {
+      "id": "bank-25-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 512.0
+    },
+    {
+      "id": "bank-26-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 689.6
+    },
+    {
+      "id": "bank-26-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 615.0
+    },
+    {
+      "id": "bank-27-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 470.9
+    },
+    {
+      "id": "bank-27-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 667.8
+    },
+    {
+      "id": "bank-30-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 521.3
+    },
+    {
+      "id": "bank-30-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 385.7
+    },
+    {
+      "id": "bank-31-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 445.8
+    },
+    {
+      "id": "bank-31-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 438.8
+    },
+    {
+      "id": "bank-32-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 453.5
+    },
+    {
+      "id": "bank-32-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 812.3
+    },
+    {
+      "id": "bank-35-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 509.9
+    },
+    {
+      "id": "bank-35-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 524.9
+    },
+    {
+      "id": "bank-37-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": true,
+      "repaired": false,
+      "source": "C3",
+      "replace_reason": "c0_crash_or_invalid",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 1125.0
+    },
+    {
+      "id": "bank-37-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 397.7
+    },
+    {
+      "id": "bank-38-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 6
+      },
+      "codet_ms": 289.4
+    },
+    {
+      "id": "bank-38-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 506.9
+    },
+    {
+      "id": "bank-40-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 439.4
+    },
+    {
+      "id": "bank-40-12",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 492.0
+    },
+    {
+      "id": "bank-42-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 838.8
+    },
+    {
+      "id": "bank-42-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 277.8
+    },
+    {
+      "id": "bank-43-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 460.8
+    },
+    {
+      "id": "bank-43-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 375.9
+    },
+    {
+      "id": "bank-45-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 760.1
+    },
+    {
+      "id": "bank-45-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "codet_ms": 588.9
+    },
+    {
+      "id": "bank-46-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 868.8
+    },
+    {
+      "id": "bank-46-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 1
+      },
+      "codet_ms": 488.6
+    },
+    {
+      "id": "bank-47-11",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 470.1
+    },
+    {
+      "id": "bank-47-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 446.2
+    },
+    {
+      "id": "bank-49-11",
+      "baseline": "wrong",
+      "codet": "wrong",
+      "pass4": false,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 2
+      },
+      "codet_ms": 803.6
+    },
+    {
+      "id": "bank-49-12",
+      "baseline": "correct",
+      "codet": "correct",
+      "pass4": true,
+      "replaced_c0": false,
+      "repaired": false,
+      "source": "C0",
+      "replace_reason": "no_valid_candidates_or_tests",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 0
+      },
+      "codet_ms": 592.4
+    }
+  ],
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

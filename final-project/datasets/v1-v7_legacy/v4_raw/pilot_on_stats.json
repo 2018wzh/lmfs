@@ -1,0 +1,28 @@
+{
+  "factory": "synth_v4_arc",
+  "enable_thinking": true,
+  "concurrency": 4,
+  "model": "qwen4-35b-a3b",
+  "target_prog": 12,
+  "target_grid": 6,
+  "accepted_prog": 2,
+  "accepted_grid": 2,
+  "emitted_total": 4,
+  "attempts": 52,
+  "sandbox_pass_rate": 0.0385,
+  "unique_ast_skeletons": 2,
+  "elapsed_s": 186.01,
+  "prog_per_min": 0.65,
+  "rows_per_min": 1.29,
+  "bank52_leakage_hits_filtered": 0,
+  "family_counts": {
+    "color_mapping_swap": 1,
+    "connected_component_recolor": 1
+  },
+  "reject_reasons": {
+    "llm_or_json:JSONDecodeError": 45,
+    "llm_or_json:ValueError": 5
+  },
+  "prog_out": "pilot_on_prog.jsonl",
+  "grid_out": "pilot_on_grid.jsonl"
+}

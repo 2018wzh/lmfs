@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\Workspace\lmfs\lmfs-champ\v8\status\w7transfer.py", line 30, in <module>
+    assert sha(p)==h
+           ^^^^^^^^^
+AssertionError

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅上坐着两个人，一个是爸爸，一个是儿子，可他们却不是父子关系，为什么？\n只输出最简答案。","target":"母子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人把一棵树砍倒，树却一点也没少，为什么？\n只输出最简答案。","target":"倒影","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的湖里飘着一片叶子，风一吹它就往前走，风停了它还在走，为什么？\n只输出最简答案。","target":"水流","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有个小孩一直在跑，可他的鞋底始终没沾过地面，为什么？\n只输出最简答案。","target":"在秋千上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的石桌上有三只鸟，有人拍了一下手，三只都没飞走，为什么？\n只输出最简答案。","target":"雕塑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人举着伞站在太阳下，伞下却一点阴影也没有，为什么？\n只输出最简答案。","target":"伞是透明的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的长椅有四条腿，却只有三条腿着地，椅子却没倒，为什么？\n只输出最简答案。","target":"靠墙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人把一张纸扔进垃圾桶，纸却落在了桶外，为什么？\n只输出最简答案。","target":"垃圾桶满","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里的喷泉日夜不停地喷水，水却从来没满过池子，为什么？\n只输出最简答案。","target":"循环水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人一直喊找不到自己的影子，可他明明站在太阳下，为什么？\n只输出最简答案。","target":"在树荫下","meta":{"family":"synthetic"}}

@@ -1,0 +1,10 @@
+{
+  "scope": "training-only 60 program examples, independent generator test input",
+  "outcomes": {
+    "abstain": 47,
+    "old_correct": 12,
+    "new_correct": 1
+  },
+  "max_ms": 16.404599999077618,
+  "mean_ms": 7.28865666508985
+}

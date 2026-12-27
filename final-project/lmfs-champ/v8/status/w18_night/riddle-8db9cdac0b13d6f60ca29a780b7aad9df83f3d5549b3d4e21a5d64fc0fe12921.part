@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间里面一条龙，日夜不停转隆隆，生产线上显神通，有电没电大不同。\n只输出最简答案。","target":"机器","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁打身子铁打心，专在车间钉叮叮，敲敲打打不停手，工人们都靠它行。\n只输出最简答案。","target":"锤子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小盒子墙上挂，一按开关亮万家，电流通过它身上，照亮车间你我他。\n只输出最简答案。","target":"电灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方正正一层层，放在角落不吭声，货物箱箱往上码，仓库里面它最能。\n只输出最简答案。","target":"货架","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身穿铠甲亮光光，拧拧转转力气强，螺母螺钉遇上它，严丝合缝不留缝。\n只输出最简答案。","target":"扳手","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长长身子墙上靠，一格格子排排好，工具零件各归位，取用方便不乱跑。\n只输出最简答案。","target":"工具箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n嗡嗡作响转不停，风扇叶片送清风，车间里面暑气重，全靠它来解闷情。\n只输出最简答案。","target":"电风扇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方一块挂墙上，数字跳动不停忙，几点上班几点走，人人抬头看它行。\n只输出最简答案。","target":"钟表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小管子连成排，水来水去不出差，洗手洗脸冲地面，工厂里面少不了它。\n只输出最简答案。","target":"水管","meta":{"family":"synthetic"}}

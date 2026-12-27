@@ -1,0 +1,109 @@
+{
+  "job": "W8-V2-Launch",
+  "status": "RUNNING",
+  "timestamp_utc": "2026-12-22T10:17:02Z",
+  "code_changes": {
+    "cleaner_path": "train/clean_v1_dataset.py",
+    "cleaner_sha256": "771ef9b7dfb1951320361de52e55c102eeb53d4c8d8cd4d265150778a2ae1ad0",
+    "remote_sha256_match": true,
+    "tests_path": "tests/test_clean_v1_dataset.py",
+    "pytest_passed": 5,
+    "pytest_failed": 0,
+    "fixes": [
+      "source-namespaced image isolation under images/<source_tag>/... with absolute/traversal rejection and SHA256 conflict assertion",
+      "--drop-v1-arc-program filter dropping V1 ARC [PROGRAM] (800 rows) while keeping V1 [GRID] and all V2 ARC [PROGRAM] (600 rows)"
+    ]
+  },
+  "dataset_materialization": {
+    "out_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/w8_v2_clean",
+    "audit_report": "D:\\Workspace\\lmfs\\lmfs-champ\\reports\\w8_v2_merged_audit.json",
+    "preflight_report": "D:\\Workspace\\lmfs\\lmfs-champ\\reports\\w8_v2_merged_preflight.json",
+    "total_input": 20000,
+    "total_kept": 19051,
+    "total_dropped": 949,
+    "dropped_rule_counts": {
+      "code_hits_set_pos_template": 126,
+      "math_blind_int_truncation": 23,
+      "v1_arc_program_template_replaced_by_v2": 800
+    },
+    "v2_kept_added": 8000,
+    "per_task_counts": {
+      "arc": 2000,
+      "cast": 4000,
+      "code": 2974,
+      "math": 3077,
+      "object": 1200,
+      "picture": 1650,
+      "poem": 2100,
+      "riddle": 2050
+    },
+    "images_copied": 8127,
+    "image_reference_count": 8727,
+    "unique_image_sha256_count": 8127,
+    "decoded_images": 8727,
+    "image_decode_rate": 1.0,
+    "prefix_counts": {
+      "[GRID]": 1400,
+      "[PROGRAM]": 600,
+      "[CAST]": 3850,
+      "[PICK]": 150,
+      "[CODE]": 2774,
+      "[TEST]": 200,
+      "[MATH]": 950,
+      "[CALC]": 1527,
+      "[CHOICE]": 600,
+      "[ASK]": 684,
+      "[GUESS]": 516,
+      "[PICTURE]": 1650,
+      "[POEM]": 2100,
+      "[RIDDLE]": 2050
+    },
+    "tokenized": 19051,
+    "validation_errors": 0,
+    "leakage_errors": 0,
+    "errors": 0,
+    "overlong_gt_8192": 0,
+    "token_max_total": 4378,
+    "token_p95_total": 676
+  },
+  "training_launch": {
+    "run_dir": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v2_clean_lr8e5",
+    "pid": 1692511,
+    "ps": "1692511       02:54 Ssl   1.4  0.1",
+    "model": "/data/lmfs2026/base-models/Qwen3.5-4B-Base",
+    "gpus": "4,5",
+    "lr": "8e-5",
+    "grad_accum": 8,
+    "epochs": 2,
+    "max_length": 8192,
+    "save_steps": 298,
+    "save_total_limit": 3,
+    "pre_launch_gpu_mib": [2, 2],
+    "pre_launch_disk_free_gib": 723
+  },
+  "steps_1_50_monitor": {
+    "latest_step_seen": 61,
+    "steps_1_50_count": 50,
+    "all_finite_loss_grad": true,
+    "all_no_sync_microsteps_7": true,
+    "step1_seconds": 7.243,
+    "step1_loss": 1.7598,
+    "step50_loss": 0.7749,
+    "loss_mean_1_10": 1.635,
+    "loss_mean_41_50": 0.7998,
+    "grad_norm_min": 4.451,
+    "grad_norm_max": 24.1136,
+    "steady_avg_sec_per_step_2_50": 2.4711,
+    "avg_sec_per_step_1_50": 2.5665,
+    "total_sec_steps_1_50": 128.33,
+    "gpu_4_5": [
+      "4, 16874 MiB, 32607 MiB, 52 %, 186.41 W",
+      "5, 17092 MiB, 32607 MiB, 100 %, 226.13 W"
+    ],
+    "eta_beijing": {
+      "epoch1_step1191": "2026-12-22 19:03:34 CST",
+      "epoch1_5_step1788": "2026-12-22 19:28:09 CST",
+      "epoch2_step2382": "2026-12-22 19:52:37 CST"
+    }
+  }
+}

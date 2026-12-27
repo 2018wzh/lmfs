@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园树下见二人，一个站来一个蹲，站者伸手摘绿叶，蹲者低头看草根。（打一字）\n只输出最简答案。","target":"坐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园门口四四方，里面人来又人往，白天开门迎宾客，夜晚关门静悄悄。（打一建筑设施）\n只输出最简答案。","target":"亭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一根柱子立园中，头上戴着圆帽子，白天不见它的影，夜晚照得满地红。（打一公园设施）\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n生在泥土里，长在公园边，春天开黄花，秋天结籽粒，风来点头笑，雨来洗洗脸。（打一植物）\n只输出最简答案。","target":"蒲公英","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四脚方方一座台，摆在公园树荫下，老人围坐下棋子，小孩旁边看热闹。（打一设施）\n只输出最简答案。","target":"石桌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园小路弯又弯，两旁种着绿衣裳，夏天遮阳冬挡风，行人走过心舒畅。（打一植物）\n只输出最简答案。","target":"树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有嘴不会说，有腿不会走，天天坐公园，专等人来坐。（打一设施）\n只输出最简答案。","target":"长椅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园上空飘又飘，有时白来有时灰，太阳出来它躲藏，风儿一吹它就跑。（打一天气现象）\n只输出最简答案。","target":"云","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园草地绿油油，小小虫儿上面游，白天唱歌夜晚歇，秋天一到命到头。（打一动物）\n只输出最简答案。","target":"蟋蟀","meta":{"family":"synthetic"}}

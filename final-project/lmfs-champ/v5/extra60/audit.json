@@ -1,0 +1,546 @@
+{
+  "audit": {
+    "arc_grids_checked": 196,
+    "arc_programs": 24,
+    "arc_private": 72,
+    "arc_public": 100,
+    "programs_shortened": 8,
+    "math_verified_values": 24
+  },
+  "by_item": {
+    "lm5_arc_01": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_02": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_03": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_04": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_05": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_06": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_07": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_08": {
+      "group": "team60_arc_mask_overlay",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_09": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_10": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_11": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_12": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_13": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_14": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_15": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_16": {
+      "group": "team60_arc_component_recolor",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": [],
+      "compact": true
+    },
+    "lm5_arc_17": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_18": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_19": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_20": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_21": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_22": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_23": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_arc_24": {
+      "group": "team60_arc_conditional_color_mapping",
+      "split": "train",
+      "admitted": [
+        "[PROGRAM]",
+        "[GRID]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_01": {
+      "group": "team60_lm5_pair_slope",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_02": {
+      "group": "team60_lm5_pair_slope",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_03": {
+      "group": "team60_lm5_pair_scale",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_04": {
+      "group": "team60_lm5_pair_scale",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_05": {
+      "group": "team60_lm5_pair_voice",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_06": {
+      "group": "team60_lm5_pair_voice",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_07": {
+      "group": "team60_lm5_pair_boat",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_08": {
+      "group": "team60_lm5_pair_boat",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_09": {
+      "group": "team60_lm5_picture_09",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_10": {
+      "group": "team60_lm5_picture_10",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": [
+        "previous_answer_new_image"
+      ]
+    },
+    "lm5_picture_11": {
+      "group": "team60_lm5_picture_11",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_12": {
+      "group": "team60_lm5_picture_12",
+      "split": "dev",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_13": {
+      "group": "team60_lm5_picture_13",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": [
+        "previous_answer_new_image"
+      ]
+    },
+    "lm5_picture_14": {
+      "group": "team60_lm5_picture_14",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_15": {
+      "group": "team60_lm5_picture_15",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_16": {
+      "group": "team60_lm5_picture_16",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_17": {
+      "group": "team60_lm5_picture_17",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_18": {
+      "group": "team60_lm5_picture_18",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_19": {
+      "group": "team60_lm5_picture_19",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_20": {
+      "group": "team60_lm5_picture_20",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": [
+        "previous_answer_new_image"
+      ]
+    },
+    "lm5_picture_21": {
+      "group": "team60_lm5_picture_21",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_22": {
+      "group": "team60_lm5_picture_22",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": [
+        "previous_answer_new_image"
+      ]
+    },
+    "lm5_picture_23": {
+      "group": "team60_lm5_picture_23",
+      "split": "check",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_picture_24": {
+      "group": "team60_lm5_picture_24",
+      "split": "train",
+      "admitted": [
+        "[PICTURE]"
+      ],
+      "flags": []
+    },
+    "lm5_math_01": {
+      "group": "team60_lm5_math_01",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_02": {
+      "group": "team60_lm5_math_02",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_03": {
+      "group": "team60_lm5_math_03",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_04": {
+      "group": "team60_lm5_math_04",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_05": {
+      "group": "team60_lm5_math_05",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_06": {
+      "group": "team60_lm5_math_06",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_07": {
+      "group": "team60_lm5_math_07",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_08": {
+      "group": "team60_lm5_math_08",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_09": {
+      "group": "team60_lm5_math_09",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_10": {
+      "group": "team60_lm5_math_10",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_11": {
+      "group": "team60_lm5_math_11",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    },
+    "lm5_math_12": {
+      "group": "team60_lm5_math_12",
+      "split": "train",
+      "admitted": [
+        "[MATH]",
+        "[CALC]"
+      ],
+      "flags": []
+    }
+  },
+  "groups": 56,
+  "images": 36
+}

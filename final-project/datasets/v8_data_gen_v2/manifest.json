@@ -1,0 +1,210 @@
+{
+  "files": [
+    {
+      "file": "arc_program_v2.jsonl",
+      "rows": 1500,
+      "prefix_counts": {
+        "[PROGRAM]": 1500
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "and": 19,
+        "and+mirror": 27,
+        "and+rotate": 29,
+        "border": 75,
+        "checker": 75,
+        "connect": 38,
+        "connect+flip": 9,
+        "connect+mirror": 10,
+        "connect+rotate": 11,
+        "connect+slide": 7,
+        "count": 75,
+        "crop": 32,
+        "crop+flip": 7,
+        "crop+mirror": 8,
+        "crop+rotate": 7,
+        "crop+slide": 13,
+        "fill": 76,
+        "flip": 76,
+        "gravity": 76,
+        "largest": 38,
+        "largest+flip": 9,
+        "largest+mirror": 10,
+        "largest+rotate": 11,
+        "largest+slide": 7,
+        "majority": 75,
+        "mirror": 76,
+        "remap": 38,
+        "remap+flip": 8,
+        "remap+mirror": 10,
+        "remap+rotate": 6,
+        "remap+slide": 13,
+        "rotate": 76,
+        "scale": 38,
+        "scale+flip": 9,
+        "scale+mirror": 16,
+        "scale+rotate": 9,
+        "scale+slide": 4,
+        "slide": 76,
+        "smallest": 38,
+        "smallest+flip": 7,
+        "smallest+mirror": 4,
+        "smallest+rotate": 10,
+        "smallest+slide": 16,
+        "swap": 38,
+        "swap+flip": 11,
+        "swap+mirror": 9,
+        "swap+rotate": 7,
+        "swap+slide": 11,
+        "tile": 37,
+        "tile+flip": 6,
+        "tile+mirror": 12,
+        "tile+rotate": 7,
+        "tile+slide": 13,
+        "xor": 29,
+        "xor+mirror": 20,
+        "xor+rotate": 26
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "6d5ad68c60824a44e06eeae60ffd9f4f3a2ad24d5061c8b423a19c555ccbbd10",
+      "verified_cases": 5993
+    },
+    {
+      "file": "code_python_v2.jsonl",
+      "rows": 600,
+      "prefix_counts": {
+        "[CODE]": 600
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "coins": 107,
+        "masks": 58,
+        "parse": 99,
+        "queue_load": 53,
+        "reachable": 106,
+        "segments": 56,
+        "stairs": 103,
+        "windows": 18
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "73656b97b40dd92c964ababdc872e389f83a87aaf25ce9d229371e8e6857aac8",
+      "verified_cases": 3600
+    },
+    {
+      "file": "math_calc_v2.jsonl",
+      "rows": 1200,
+      "prefix_counts": {
+        "[CALC]": 1200
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "area": 101,
+        "committee": 89,
+        "graph": 100,
+        "lcm": 102,
+        "mod": 102,
+        "paths": 101,
+        "probability": 101,
+        "recurrence": 102,
+        "roots": 98,
+        "space": 101,
+        "system": 102,
+        "work": 101
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "4105b969bdbc891daa665fe1e4a255d860020ee2806f4720e6534940f5f9041f",
+      "verified_cases": 1200
+    },
+    {
+      "file": "poem_shijing_v2.jsonl",
+      "rows": 1000,
+      "prefix_counts": {
+        "[POEM]": 1000
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "forward": 500,
+        "reverse": 500
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "2c41f30571f658587f1c95e7ac49dc7a3dee1e49cffad81788b5c705365d5191",
+      "verified_cases": 1000
+    },
+    {
+      "file": "cast_multimask_v2.jsonl",
+      "rows": 2602,
+      "prefix_counts": {
+        "[CAST]": 2602
+      },
+      "unique_images": 2602,
+      "archetype_or_family_counts": {
+        "cast_extra_jewelsavior": 2602
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "d7437e4820e06b2984e3d2719f3b4e650b95bbfec7130109a0ed1dabb6c39201",
+      "verified_cases": 2602
+    },
+    {
+      "file": "cast_kl_v2.jsonl",
+      "rows": 14,
+      "prefix_counts": {
+        "[CAST]": 14
+      },
+      "unique_images": 14,
+      "archetype_or_family_counts": {
+        "cast_aux_full": 14
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "831fdf2443ec6cdab535f4d0adaa9f4ba83125c64d5f35b393eb2fd2dc00dfb1",
+      "verified_cases": 14
+    },
+    {
+      "file": "picture_exact_v2.jsonl",
+      "rows": 1369,
+      "prefix_counts": {
+        "[PICTURE]": 1369
+      },
+      "unique_images": 400,
+      "archetype_or_family_counts": {
+        "picture_alternating": 72,
+        "picture_biography": 60,
+        "picture_count_idiom": 71,
+        "picture_crossword": 79,
+        "picture_extra_lamps": 155,
+        "picture_extra_lookup": 134,
+        "picture_extra_stubs": 128,
+        "picture_extra_timetable": 127,
+        "picture_fold_word": 79,
+        "picture_hero_placard": 18,
+        "picture_phonogram": 12,
+        "picture_province": 86,
+        "picture_saying_mate": 80,
+        "picture_saying_tail": 53,
+        "picture_sender": 48,
+        "picture_signed_words": 62,
+        "picture_snake_idiom": 20,
+        "picture_two_stems": 85
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {},
+      "sha256": "48d8f9366c3dc5a25758b356ff07b78e8653862a41c80e3f8a92125a8ac3f3de",
+      "verified_cases": 1369
+    }
+  ],
+  "bank52_leakage_hits": 0,
+  "bank52_sha256": "001f64aa124ab63c575468adab94e92368c56f61ee6e36f6074cb16482b116fa",
+  "checks": "w4gate.safe + audit_v4_harvest.check_file_leakage + V8 sandbox replay. Poem checks are reconstruction, not execution. Public edition training whitelist, reject normalized 3-grams and complete segments >=2 from 31 nontraining works. No bank52 verse fingerprints; independent blind coverage unproven.",
+  "w20": {
+    "checks": "w4gate.safe (pinned bank52 + frozen image and prompt scan) and check_file_leakage. Source verified labels. Image paths relative to manifest.",
+    "image_count": 3016,
+    "model": "qwen4-35b-a3b",
+    "picture_requests": 400,
+    "vision_workers": 1
+  }
+}

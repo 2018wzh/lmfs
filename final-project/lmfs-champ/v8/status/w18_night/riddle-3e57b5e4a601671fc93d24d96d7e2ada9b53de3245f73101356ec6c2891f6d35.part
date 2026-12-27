@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车室里，人人低头看它，方寸之间装天下，打一物\n只输出最简答案。","target":"手机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n检票口前它先到一步，提示车次和时刻，打一物\n只输出最简答案。","target":"显示屏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上它日晒雨淋不离岗，为旅客挡雨遮阳，打一设施\n只输出最简答案。","target":"雨棚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车进站前它滴答作响，提醒旅客把握时间，打一物\n只输出最简答案。","target":"时钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车厅里它默默喝水，形状如柱不会说话，打一物\n只输出最简答案。","target":"饮水机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n旅途中它装满行囊，拉杆一提便能推走，打一物\n只输出最简答案。","target":"行李箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站前广场上它一圈又一圈，载着旅客绕城去，打一物\n只输出最简答案。","target":"出租车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站内通道里它贴地延伸，却提醒人们小心思量，打一设施\n只输出最简答案。","target":"盲道","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n售票窗口旁它排起长龙，人人都想先拿到它，打一物\n只输出最简答案。","target":"车票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上它一响列车就动，旅客闻声赶紧上车，打一物\n只输出最简答案。","target":"铃声","meta":{"family":"synthetic"}}

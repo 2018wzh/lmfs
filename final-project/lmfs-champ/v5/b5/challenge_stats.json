@@ -1,0 +1,21 @@
+{
+  "teacher": {
+    "verified": 365,
+    "invalid": 14,
+    "failed_tests": 7,
+    "truncated_or_empty": 2
+  },
+  "prefix": {
+    "[CODE]": 348,
+    "[CALC]": 222,
+    "[PICTURE]": 230,
+    "[PROGRAM]": 85,
+    "[RIDDLE]": 70,
+    "[TEST]": 356,
+    "[POEM]": 150,
+    "[GRID]": 43,
+    "[GUESS]": 34,
+    "[CAST]": 80,
+    "[ASK]": 31
+  }
+}

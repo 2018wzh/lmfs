@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号站台上，一位乘客把刚买的冰淇淋掉在地上，冰淇淋化了却没人擦，为什么？\n只输出最简答案。","target":"因为冰淇淋自己会化","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号候车室里，有个人一直对着空气说话，周围人却觉得正常，为什么？\n只输出最简答案。","target":"他在打电话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号站台上，一位旅客提着空箱子却走得很吃力，为什么？\n只输出最简答案。","target":"箱子底下装了轮子卡住了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号站台广播说列车晚点，乘客却都不着急，为什么？\n只输出最简答案。","target":"因为他们坐的是下一班","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号车站的饮水机前排着长队，却没人接水，为什么？\n只输出最简答案。","target":"那是厕所排队","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号站台上有个人把车票撕了，检票员却让他上车，为什么？\n只输出最简答案。","target":"他撕的是废票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号候车室的椅子有五条腿，为什么没人觉得奇怪？\n只输出最简答案。","target":"其中一条是旁边人的拐杖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n116号站台上雨下得很大，一位乘客却没打伞也没淋湿，为什么？\n只输出最简答案。","target":"他站在雨棚下","meta":{"family":"synthetic"}}

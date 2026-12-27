@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n滩涂一串小洞洞，退潮之后冒泡泡，挖开沙土细又长，煮汤鲜美味道好。\n只输出最简答案。","target":"蛤蜊","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n红白相间悬海边，随风摇摆不停歇，救生员见它放心，泳客见它知深浅。\n只输出最简答案。","target":"救生圈","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一条长堤伸入海，人在上面慢慢行，脚下浪花拍不停，观景散步两相宜。\n只输出最简答案。","target":"栈桥","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n烈日当头站滩边，张开双臂遮太阳，收起来时细又长，撑开一片小阴凉。\n只输出最简答案。","target":"遮阳伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n退潮之后露青色，长在礁石表面层，太阳晒干变白色，煮汤提鲜有奇功。\n只输出最简答案。","target":"海带","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海风阵阵吹过来，手中握着线一根，空中飘起彩色翼，越飞越高入云端。\n只输出最简答案。","target":"风筝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n沙滩之上画方框，中间拉网分两边，你抛我接球不落，欢声笑语满海边。\n只输出最简答案。","target":"沙滩排球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n赶海归来手脚脏，拧开龙头水哗哗，冲掉满身沙和盐，清爽干净乐哈哈。\n只输出最简答案。","target":"淋浴","meta":{"family":"synthetic"}}

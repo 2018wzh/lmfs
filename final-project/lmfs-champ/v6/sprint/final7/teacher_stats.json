@@ -1,0 +1,441 @@
+{
+  "scope": "Independent synthetic training pool. Only stopped, validated outputs count. Missing reasoning usage counted as zero.",
+  "out_sha": "264c0450264b6b8c1c11e09305e253595b7e17057485532176813c52f106634a",
+  "input_sha": "d59455dfb472006b3519cf806a60ea6aae5e98168f528c2e84f95f50aed2b8ed",
+  "truth_sha": "b625860ab74cc4e93c78ea75c51b6527d4d8b84d3d081e8eabdb29d697b264e8",
+  "summary": {
+    "answer0": {
+      "n": 256,
+      "valid": 170,
+      "hit": 12,
+      "pairs": 128,
+      "both": 0,
+      "mean_tokens": 55.66,
+      "mean_ms": 217.172,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 170,
+        "length": 86
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "facts0": {
+      "n": 256,
+      "valid": 59,
+      "hit": 59,
+      "pairs": 128,
+      "both": 15,
+      "mean_tokens": 56.652,
+      "mean_ms": 200.069,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "malformed": 197,
+        "parsed": 59
+      },
+      "exact_facts": 59,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "program0": {
+      "n": 256,
+      "valid": 126,
+      "hit": 111,
+      "pairs": 128,
+      "both": 50,
+      "mean_tokens": 129.488,
+      "mean_ms": 371.29,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "length": 110,
+        "parsed": 126,
+        "restricted": 14,
+        "check_failed": 6
+      },
+      "exact_facts": 126,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 15
+    },
+    "answer320": {
+      "n": 256,
+      "valid": 242,
+      "hit": 85,
+      "pairs": 128,
+      "both": 35,
+      "mean_tokens": 296.043,
+      "mean_ms": 750.463,
+      "mean_reported_thinking": 285.785,
+      "finish": {
+        "parsed": 242,
+        "length": 9,
+        "malformed": 5
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "program320": {
+      "n": 256,
+      "valid": 75,
+      "hit": 74,
+      "pairs": 128,
+      "both": 35,
+      "mean_tokens": 406.898,
+      "mean_ms": 1015.77,
+      "mean_reported_thinking": 292.512,
+      "finish": {
+        "length": 162,
+        "parsed": 75,
+        "restricted": 15,
+        "check_failed": 4
+      },
+      "exact_facts": 75,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 1
+    }
+  },
+  "family": {
+    "path_answer0": {
+      "n": 64,
+      "valid": 60,
+      "hit": 2,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 12.828,
+      "mean_ms": 112.294,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 60,
+        "length": 4
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "path_facts0": {
+      "n": 64,
+      "valid": 9,
+      "hit": 9,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 59.609,
+      "mean_ms": 201.191,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "malformed": 55,
+        "parsed": 9
+      },
+      "exact_facts": 9,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "path_program0": {
+      "n": 64,
+      "valid": 0,
+      "hit": 0,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 156.422,
+      "mean_ms": 438.866,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "length": 50,
+        "restricted": 14
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "path_answer320": {
+      "n": 64,
+      "valid": 63,
+      "hit": 8,
+      "pairs": 32,
+      "both": 1,
+      "mean_tokens": 352.938,
+      "mean_ms": 855.006,
+      "mean_reported_thinking": 345.984,
+      "finish": {
+        "parsed": 63,
+        "length": 1
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "path_program320": {
+      "n": 64,
+      "valid": 1,
+      "hit": 1,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 469.797,
+      "mean_ms": 1134.541,
+      "mean_reported_thinking": 327.141,
+      "finish": {
+        "length": 48,
+        "restricted": 15,
+        "parsed": 1
+      },
+      "exact_facts": 1,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "border_facts0": {
+      "n": 64,
+      "valid": 32,
+      "hit": 32,
+      "pairs": 32,
+      "both": 11,
+      "mean_tokens": 49.047,
+      "mean_ms": 187.298,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 32,
+        "malformed": 32
+      },
+      "exact_facts": 32,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "border_program0": {
+      "n": 64,
+      "valid": 57,
+      "hit": 54,
+      "pairs": 32,
+      "both": 23,
+      "mean_tokens": 143.656,
+      "mean_ms": 399.4,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 57,
+        "length": 7
+      },
+      "exact_facts": 57,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 3
+    },
+    "border_answer320": {
+      "n": 64,
+      "valid": 53,
+      "hit": 12,
+      "pairs": 32,
+      "both": 2,
+      "mean_tokens": 364.953,
+      "mean_ms": 913.381,
+      "mean_reported_thinking": 343.125,
+      "finish": {
+        "parsed": 53,
+        "malformed": 4,
+        "length": 7
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "border_program320": {
+      "n": 64,
+      "valid": 8,
+      "hit": 8,
+      "pairs": 32,
+      "both": 3,
+      "mean_tokens": 471.188,
+      "mean_ms": 1165.209,
+      "mean_reported_thinking": 337.797,
+      "finish": {
+        "length": 52,
+        "parsed": 8,
+        "check_failed": 4
+      },
+      "exact_facts": 8,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "border_answer0": {
+      "n": 64,
+      "valid": 38,
+      "hit": 4,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 66.766,
+      "mean_ms": 233.787,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 38,
+        "length": 26
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "surface_program0": {
+      "n": 64,
+      "valid": 11,
+      "hit": 0,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 158.016,
+      "mean_ms": 426.478,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "length": 53,
+        "parsed": 11
+      },
+      "exact_facts": 11,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 11
+    },
+    "surface_answer320": {
+      "n": 64,
+      "valid": 62,
+      "hit": 1,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 354.609,
+      "mean_ms": 922.406,
+      "mean_reported_thinking": 345.984,
+      "finish": {
+        "length": 1,
+        "parsed": 62,
+        "malformed": 1
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "surface_program320": {
+      "n": 64,
+      "valid": 2,
+      "hit": 1,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 479.859,
+      "mean_ms": 1214.431,
+      "mean_reported_thinking": 346,
+      "finish": {
+        "length": 62,
+        "parsed": 2
+      },
+      "exact_facts": 2,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 1
+    },
+    "surface_answer0": {
+      "n": 64,
+      "valid": 8,
+      "hit": 0,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 140.453,
+      "mean_ms": 430.772,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "length": 56,
+        "parsed": 8
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "surface_facts0": {
+      "n": 64,
+      "valid": 9,
+      "hit": 9,
+      "pairs": 32,
+      "both": 2,
+      "mean_tokens": 60.141,
+      "mean_ms": 212.052,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "malformed": 55,
+        "parsed": 9
+      },
+      "exact_facts": 9,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows_answer320": {
+      "n": 64,
+      "valid": 64,
+      "hit": 64,
+      "pairs": 32,
+      "both": 32,
+      "mean_tokens": 111.672,
+      "mean_ms": 311.058,
+      "mean_reported_thinking": 108.047,
+      "finish": {
+        "parsed": 64
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows_program320": {
+      "n": 64,
+      "valid": 64,
+      "hit": 64,
+      "pairs": 32,
+      "both": 32,
+      "mean_tokens": 206.75,
+      "mean_ms": 548.897,
+      "mean_reported_thinking": 159.109,
+      "finish": {
+        "parsed": 64
+      },
+      "exact_facts": 64,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows_answer0": {
+      "n": 64,
+      "valid": 64,
+      "hit": 6,
+      "pairs": 32,
+      "both": 0,
+      "mean_tokens": 2.594,
+      "mean_ms": 91.834,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 64
+      },
+      "exact_facts": 0,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows_facts0": {
+      "n": 64,
+      "valid": 9,
+      "hit": 9,
+      "pairs": 32,
+      "both": 2,
+      "mean_tokens": 57.812,
+      "mean_ms": 199.736,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 9,
+        "malformed": 55
+      },
+      "exact_facts": 9,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 0
+    },
+    "rows_program0": {
+      "n": 64,
+      "valid": 58,
+      "hit": 57,
+      "pairs": 32,
+      "both": 27,
+      "mean_tokens": 59.859,
+      "mean_ms": 220.416,
+      "mean_reported_thinking": 0,
+      "finish": {
+        "parsed": 58,
+        "check_failed": 6
+      },
+      "exact_facts": 58,
+      "correct_after_wrong_facts": 0,
+      "exact_but_failed": 1
+    }
+  }
+}

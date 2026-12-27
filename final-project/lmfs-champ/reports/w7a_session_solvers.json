@@ -1,0 +1,71 @@
+{
+  "job": "W7-A",
+  "title": "Native lmfs.v1 Event-Driven Session + Unified Anytime Solvers",
+  "status": "PASS",
+  "generated_at": "2026-12-22T04:19:51Z",
+  "files_created": [
+    {
+      "path": "d:\\Workspace\\lmfs\\lmfs-champ\\harness\\session.py",
+      "relative_path": "harness/session.py",
+      "bytes": 17691,
+      "lines": 450,
+      "sha256": "d0dcc9c92e6ab4a6e01d9a7660e5c9146d23251e6217871cc44c6803fe803d46"
+    },
+    {
+      "path": "d:\\Workspace\\lmfs\\lmfs-champ\\harness\\solvers.py",
+      "relative_path": "harness/solvers.py",
+      "bytes": 31906,
+      "lines": 775,
+      "sha256": "640de131f954446024d7aebcd716c64b9e0485b225cec86d8b90295123a7c0ba"
+    },
+    {
+      "path": "d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_session_solvers.py",
+      "relative_path": "tests/test_session_solvers.py",
+      "bytes": 18447,
+      "lines": 497,
+      "sha256": "b864270da06e36508f722a24abb44d0f74581d699410b9c6b371646fc512c30a"
+    }
+  ],
+  "pytest": {
+    "command": "pytest -q d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_session_solvers.py",
+    "passed": 16,
+    "failed": 0,
+    "duration_s": 2.52
+  },
+  "verified_invariants": [
+    "Full preview -> buzz_open -> my_turn/submit -> result lifecycle across all 8 tasks (arc, picture, poem, riddle, math, code, cast, object)",
+    "opponent_turn cancels asyncio tasks AND invokes backend.cancel(request_id) stream abort hook",
+    "Stale generation_id and late non-streaming score() results cannot contaminate newer questions",
+    "Monotonic deadline with configurable 300ms submit_margin_ms returns best valid Fast candidate before timeout and aborts late verify",
+    "opponent_wrong answer exclusion cleanly re-ranks Cast (A-I) and Math choice (A-D) candidates",
+    "Math & Code strict protection: broken/failed Verify (tested with real local SandboxPool) never overwrites a valid Fast candidate",
+    "Strict Zero-RAG compliance: session.py and solvers.py do not import or load any offline fact tables or dataset files",
+    "result / new_question / disconnect cancel active requests, purge per-question state, and rotate generation_id",
+    "ArcSolver exposes clean W7-B hooks (program_search_fn, d4_vote_fn) without refactoring",
+    "CastSolver.choose_tile returns valid unrevealed tile in 1..9",
+    "Priority invariant: IMMEDIATE_SUBMIT < FAST < NECESSARY_VERIFY < OPTIONAL_SAMPLING"
+  ],
+  "protocol_nuances_pk_agent": {
+    "role": "WebSocket server (judge connects to agent)",
+    "subprotocol": "lmfs.v1",
+    "paths": {
+      "health": "/health (200 ready / 409 busy, header X-LMFS-Agent: 1)",
+      "play": "/play"
+    },
+    "rev_monotonicity": "Ignore incoming snapshots with rev <= latest.rev",
+    "buzz_image_carryover": "Copy image from latest snapshot on buzz phase when number matches",
+    "preview_ack": "Must send {action: received, value: null, rev} immediately on preview",
+    "cast_pick": "Return (pick, tile) for unrevealed int 1..9 before answering if team not in picked",
+    "math_help_hint": "When state.hint is non-empty, answer must be single letter A/B/C/D",
+    "object_actions": "ask_or_guess returns (ask, question) or (answer, name)",
+    "margin_diff": "pk_agent.py uses remaining - 0.15s; QuestionSession defaults to stricter 300ms margin",
+    "cancel_diff": "pk_agent.py only calls Task.cancel(); QuestionSession also calls backend.cancel(request_id)"
+  },
+  "compliance": {
+    "zero_rag": true,
+    "calib_requests": 0,
+    "locked_holdout_requests": 0,
+    "remote_gpus_touched": false,
+    "object20_touched": false
+  }
+}

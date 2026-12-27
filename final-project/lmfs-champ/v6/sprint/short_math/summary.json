@@ -1,0 +1,185 @@
+{
+  "scope": "308 original training records with known generator facts. No image model or test set.",
+  "records_sha256": "ce9125cebfaa3f96ece4c47c5bf344eab4e75391cea9cd67126918293587c660",
+  "tokenizer_sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+  "sandbox_sha256": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+  "train_sha256": "31a54c76011cb3caaad36fc3c2ba6c2858872b32a00e5835982ba893033c47c8",
+  "checks_sha256": "f805d7704c6cb239d87512e0b23390c366ca972566c5222b6c5f1763aaa3710d",
+  "image_root_from_output": "../../diagrams",
+  "end_tokens": 1,
+  "paired_delta_ok": 154,
+  "executions": 1232,
+  "overall": {
+    "n": 308,
+    "original_executed": 308,
+    "compact_executed": 308,
+    "labels_matched": 308,
+    "invariant_ok": 308,
+    "changed_ok": 308,
+    "changed_inputs": 308,
+    "original": {
+      "code_tokens": 12455,
+      "min": 14,
+      "max": 109,
+      "p95": 109,
+      "mean": 40.44,
+      "within_160": 308,
+      "within_160_including_stop": 308
+    },
+    "compact": {
+      "code_tokens": 9351,
+      "min": 12,
+      "max": 83,
+      "p95": 83,
+      "mean": 30.36,
+      "within_160": 308,
+      "within_160_including_stop": 308
+    },
+    "caps": {
+      "16": 132,
+      "24": 88,
+      "72": 40,
+      "80": 24,
+      "96": 24
+    },
+    "within_cap_including_stop": 308,
+    "allocated_tokens": 11328,
+    "fixed_160_tokens": 49280
+  },
+  "families": {
+    "angular": {
+      "n": 84,
+      "original_executed": 84,
+      "compact_executed": 84,
+      "labels_matched": 84,
+      "invariant_ok": 84,
+      "changed_ok": 84,
+      "changed_inputs": 84,
+      "original": {
+        "code_tokens": 1176,
+        "min": 14,
+        "max": 14,
+        "p95": 14,
+        "mean": 14.0,
+        "within_160": 84,
+        "within_160_including_stop": 84
+      },
+      "compact": {
+        "code_tokens": 1092,
+        "min": 13,
+        "max": 13,
+        "p95": 13,
+        "mean": 13.0,
+        "within_160": 84,
+        "within_160_including_stop": 84
+      },
+      "caps": {
+        "16": 84
+      },
+      "within_cap_including_stop": 84,
+      "allocated_tokens": 1344,
+      "fixed_160_tokens": 13440
+    },
+    "percent": {
+      "n": 48,
+      "original_executed": 48,
+      "compact_executed": 48,
+      "labels_matched": 48,
+      "invariant_ok": 48,
+      "changed_ok": 48,
+      "changed_inputs": 48,
+      "original": {
+        "code_tokens": 919,
+        "min": 18,
+        "max": 20,
+        "p95": 20,
+        "mean": 19.15,
+        "within_160": 48,
+        "within_160_including_stop": 48
+      },
+      "compact": {
+        "code_tokens": 631,
+        "min": 12,
+        "max": 14,
+        "p95": 14,
+        "mean": 13.15,
+        "within_160": 48,
+        "within_160_including_stop": 48
+      },
+      "caps": {
+        "16": 48
+      },
+      "within_cap_including_stop": 48,
+      "allocated_tokens": 768,
+      "fixed_160_tokens": 7680
+    },
+    "stack": {
+      "n": 88,
+      "original_executed": 88,
+      "compact_executed": 88,
+      "labels_matched": 88,
+      "invariant_ok": 88,
+      "changed_ok": 88,
+      "changed_inputs": 88,
+      "original": {
+        "code_tokens": 2480,
+        "min": 23,
+        "max": 35,
+        "p95": 35,
+        "mean": 28.18,
+        "within_160": 88,
+        "within_160_including_stop": 88
+      },
+      "compact": {
+        "code_tokens": 1284,
+        "min": 12,
+        "max": 18,
+        "p95": 18,
+        "mean": 14.59,
+        "within_160": 88,
+        "within_160_including_stop": 88
+      },
+      "caps": {
+        "24": 88
+      },
+      "within_cap_including_stop": 88,
+      "allocated_tokens": 2112,
+      "fixed_160_tokens": 14080
+    },
+    "route": {
+      "n": 88,
+      "original_executed": 88,
+      "compact_executed": 88,
+      "labels_matched": 88,
+      "invariant_ok": 88,
+      "changed_ok": 88,
+      "changed_inputs": 88,
+      "original": {
+        "code_tokens": 7880,
+        "min": 77,
+        "max": 109,
+        "p95": 109,
+        "mean": 89.55,
+        "within_160": 88,
+        "within_160_including_stop": 88
+      },
+      "compact": {
+        "code_tokens": 6344,
+        "min": 65,
+        "max": 83,
+        "p95": 83,
+        "mean": 72.09,
+        "within_160": 88,
+        "within_160_including_stop": 88
+      },
+      "caps": {
+        "72": 40,
+        "80": 24,
+        "96": 24
+      },
+      "within_cap_including_stop": 88,
+      "allocated_tokens": 7104,
+      "fixed_160_tokens": 14080
+    }
+  }
+}

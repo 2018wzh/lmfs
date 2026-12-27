@@ -1,0 +1,261 @@
+{"id": "v5_math_f3848a1b321391834ce7", "code": "import math\na = 65\nb = 71\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_3388ee7541c916c184ca", "code": "angle1 = 42\nangle2 = 35\nresult = 180 - angle1 - angle2", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_c7658c0e9047b1a965f0", "code": "import math\na = 76\nb = 41\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_38998fb7c1ee2009673c", "code": "a = 56\nb = 71\nresult = 180 - a - b\nprint(result)", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_48c2cb9402a690f92bd6", "code": "a = 51\nb = 35\nresult = 180 - a - b", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_34e371fa5d4a60f10c15", "code": "import math\nbase_angle = 65\nx = 180 - 2 * base_angle\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_2250d013b950e4f55b83", "code": "top_angle = 104\nbase_angles_sum = 180 - top_angle\nx = base_angles_sum / 2\nresult = x", "tokens": 33, "previously_verified": true}
+{"id": "v5_math_cd139fe531a8505373fa", "code": "top_angle = 42\nbase_angles_sum = 180 - top_angle\nx = base_angles_sum / 2\nresult = x", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_58b829b3e39bc531ae69", "code": "a = 66\nb = 49\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_82b4b314a4e1b3abfc71", "code": "angle1 = 40\nangle2 = 42\nresult = 180 - angle1 - angle2", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_6702df38afa56ea2f3a1", "code": "angle1 = 67\nangle2 = 41\nx = 180 - angle1 - angle2\nresult = x", "tokens": 31, "previously_verified": false}
+{"id": "v5_math_f898449777d6276079e4", "code": "import math\na = 44\nb = 71\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_7b5a2103435923eba41f", "code": "top_angle = 84\nx = (180 - top_angle) / 2\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_8f5210b198ad11cff4cd", "code": "a = 54\nb = 74\nresult = 180 - a - b\nprint(result)", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_a71d2235a16fa73d4c2a", "code": "angle1 = 70\nangle2 = 65\nresult = 180 - angle1 - angle2", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_ea1c84fc57d0b6388e1f", "code": "import math\na = 46\nb = 71\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_4a557e453efa8324f3b3", "code": "import math\na = 55\nb = 67\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_343e687cb70ca7aede95", "code": "a = 46\nb = 67\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_b54c722fcd6a6fe099b3", "code": "base_angle = 54\nx = 180 - 2 * base_angle\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_aad1a5a9ddc40dc41d1e", "code": "import math\na = 52\nb = 65\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_f08366be58f7ba12ad7a", "code": "a = 70\nb = 64\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_08746073730c134d91fd", "code": "base_angle = 40\nx = 180 - 2 * base_angle\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_5f22574aefe9ea8888a6", "code": "import math\na = 57\nb = 52\nresult = 180 - a - b", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_6055d3bf84e8a9ce3b52", "code": "a = 37\nb = 62\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": false}
+{"id": "v5_math_d2218d4fce0f8733df72", "code": "angle1 = 49\nangle2 = 56\nresult = angle1 + angle2", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_b02dac6f5a0a9b389b92", "code": "a = 38\nb = 55\nresult = 180 - a - b", "tokens": 23, "previously_verified": false}
+{"id": "v5_math_6680178d35c6e8a6d5b2", "code": "a = 60\nb = 68\nx = a + b\nresult = x", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_03895217a9fc837cbfca", "code": "a = 59\nb = 42\nx = a + b\nresult = x", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_87535580c00a35eb71b1", "code": "a = 53\nb = 70\nx = a + b\nresult = x", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_8038cba0e0cabe9f4335", "code": "import math\na = 55\nb = 60\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_5c52674671002ba461a6", "code": "a = 60\nb = 62\nresult = 180 - a - b\nprint(result)", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_c9e466603f9ca03503a6", "code": "import math\na = 42\nb = 43\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_0c284481d90e91a302ae", "code": "a = 65\nb = 54\nresult = 180 - a - b", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_5e6c96fb72ac005ad6f4", "code": "import math\ntop_angle = 78\nbase_angles_sum = 180 - top_angle\nx = base_angles_sum / 2\nresult = x", "tokens": 35, "previously_verified": true}
+{"id": "v5_math_cf24984d0a572c1d74a1", "code": "a = 53\nb = 54\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_56a2e8934cd82f191479", "code": "import math\na = 58\nb = 50\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_8eaa4ea55a7f0568ab5e", "code": "import math\na = 47\nb = 71\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_dec79fbd19d28f45c877", "code": "import math\na = 66\nb = 46\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_2b7ca74dd87d231dfb51", "code": "import math\na = 69\nb = 49\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_3b90e9bbcd16b2e6cdbb", "code": "import math\na = 63\nb = 47\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_9eb60d2f32dc08454f1d", "code": "import math\na = 48\nb = 51\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_77f48fdf244a804bdc20", "code": "import math\na = 50\nb = 65\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_304986bb9a16630b082d", "code": "vertex_angle = 58\nbase_angles_sum = 180 - vertex_angle\nx = base_angles_sum / 2\nresult = x", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_353026ac64923e16200d", "code": "import math\na = 35\nb = 73\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_0519fd52d8fc623598ee", "code": "import math\na = 54\nb = 62\nx = a + b\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_a9703e8551c321cd6c5f", "code": "import math\na = 57\nb = 34\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_8d8b5e43637dcc75ad38", "code": "top = 48\nx = (180 - top) / 2\nresult = x", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_738b8ef3cb8fca1eaac5", "code": "import math\na = 62\nb = 63\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_2ea6d05d75f981d7f176", "code": "import math\ntop_angle = 86\nx = (180 - top_angle) / 2\nresult = x", "tokens": 28, "previously_verified": true}
+{"id": "v5_math_42d90a2c38cc57be06cc", "code": "a = 42\nb = 58\nx = 180 - a - b\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_6c1d3e1c31da03b6c7b5", "code": "a = 42\nb = 63\nresult = 180 - a - b\nprint(result)", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_3b1c082775796fd441de", "code": "angle1 = 46\nangle2 = 70\nresult = 180 - angle1 - angle2", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_ccfce93671e94e3820e3", "code": "import math\na = 37\nb = 38\nresult = 180 - a - b", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_0b04ede95b9b097a07a8", "code": "import math\na = 45\nb = 49\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_8f71b2291c79e99315a9", "code": "vertex_angle = 54\nbase_angles_sum = 180 - vertex_angle\nx = base_angles_sum / 2\nresult = x", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_c45b3f2e8b0ae0603036", "code": "import math\na = 80\nb = 45\nx = a + b\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_937ec42c212a2dc51b6b", "code": "import math\na = 53\nb = 70\nx = 180 - a - b\nresult = x", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_a899f75f8440b475b5ea", "code": "top = 44\nx = (180 - top) / 2\nresult = x", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_9a76a86ba09e0a6aac35", "code": "known = 141\nresult = 180 - known\nprint(result)", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_4562bcea3e739a206b4b", "code": "right_angle = 90\nknown_part = 30\nx = right_angle - known_part\nresult = x", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_5fdeb687fa5fcabb0e8b", "code": "import math\nangle1 = 42\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_1b60b5210536f968f138", "code": "import math\nangle1 = 60\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_836863c746a5510d302b", "code": "import math\nangle1 = 110\nx = 180 - angle1\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_abfaf87597120335efe1", "code": "import math\nangle1 = 80\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_e4a1bf7c243463645c51", "code": "import math\nangle1 = 78\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_3c72c0d45eaf33e0a9d9", "code": "import math\ntotal_angle = 90\nknown_part = 57\nx = total_angle - known_part\nresult = x", "tokens": 29, "previously_verified": true}
+{"id": "v5_math_8faf2213f05e854bc3aa", "code": "known = 90\ntotal = 180\nx = total - known\nresult = x", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_46c4898d18aae39459d6", "code": "import math\nangle1 = 67\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_8bc68f028afaacb8ff97", "code": "right_angle = 90\nknown_angle = 28\nresult = right_angle - known_angle\nprint(result)", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_383187aa5e2a45bf06f2", "code": "a = 87\nx = 180 - a\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_4e3bfd0550e5a599fce7", "code": "right_angle = 90\nknown_part = 68\nresult = right_angle - known_part\nprint(result)", "tokens": 26, "previously_verified": false}
+{"id": "v5_math_2c7272d50f696f51c4ae", "code": "total_angle = 90\nknown_angle = 38\nx = total_angle - known_angle\nresult = x", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_bb737567b7dacfc0dd44", "code": "total_angle = 90\nknown_angle = 56\nresult = total_angle - known_angle\nprint(result)", "tokens": 26, "previously_verified": false}
+{"id": "v5_math_928474150110ef9fb673", "code": "known = 65\nx = 180 - known\nresult = x", "tokens": 19, "previously_verified": false}
+{"id": "v5_math_66d23752c4d79efda26a", "code": "total_angle = 90\nknown_part = 65\nresult = total_angle - known_part", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_89c58fe9838ff0d835ee", "code": "import math\nangle1 = 69\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_f8b7386592eafc7c538f", "code": "known = 121\nstraight_angle = 180\nresult = straight_angle - known", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_3289b9ae3bc779a24c74", "code": "known = 139\nresult = 180 - known\nprint(result)", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_0ce94a56536a0cd26b71", "code": "total_angle = 90\nknown_angle = 43\nresult = total_angle - known_angle\nprint(result)", "tokens": 26, "previously_verified": false}
+{"id": "v5_math_840afb32de3d7ad75ebe", "code": "import math\nangle1 = 107\nx = 180 - angle1\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_eb1d953c969c4452e1f1", "code": "total_angle = 90\nknown_part = 45\nresult = total_angle - known_part\nprint(result)", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_67e4e9f3209ff8a7c1fc", "code": "known = 111\nresult = 180 - known\nprint(result)", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_53fc44db572247eaef3b", "code": "known = 81\nresult = 180 - known\nprint(result)", "tokens": 19, "previously_verified": false}
+{"id": "v5_math_1e4fa935ed3e79316f1c", "code": "a = 72\nx = 180 - a\nresult = x\nprint(result)", "tokens": 23, "previously_verified": false}
+{"id": "v5_math_cdb9a9368ba3b16431a9", "code": "given_angle = 131\nresult = 180 - given_angle", "tokens": 18, "previously_verified": false}
+{"id": "v5_math_4b688a394e85b31fb6b8", "code": "known = 136\nresult = 180 - known", "tokens": 16, "previously_verified": false}
+{"id": "v5_math_575c196887144f055fdf", "code": "import math\nangle1 = 58\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_c79d719095ecc6c9aa29", "code": "known = 104\nresult = 180 - known\nprint(result)", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_81092b36c888f81a2d85", "code": "known = 143\nresult = 180 - known\nprint(result)", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_8834ea7fc2f1ce11b48b", "code": "total_angle = 90\npart1 = 66\nresult = total_angle - part1", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_4143bdf854096c16fcca", "code": "a = 77\nx = 180 - a\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_76598e44c7a523f74106", "code": "known = 118\nstraight_line = 180\nresult = straight_line - known", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_d45b8b6e983b38985aa2", "code": "import math\nknown = 46\nstraight_line = 180\nresult = straight_line - known", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_c5fdd718df7b7aec1442", "code": "right_angle = 90\nknown_angle = 27\nresult = right_angle - known_angle\nprint(result)", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_a6df086bed9e0e20a102", "code": "x = 90 - 44\nresult = x", "tokens": 14, "previously_verified": true}
+{"id": "v5_math_a1e9e4354a985043a94a", "code": "total_angle = 90\nknown_part = 20\nresult = total_angle - known_part\nprint(result)", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_97e11cff2fe3f9cfc568", "code": "import math\nangle1 = 128\nx = 180 - angle1\nresult = x", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_37446a059cc1a96fa1e6", "code": "a = 62\nx = 180 - a\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_270e7607334cef0afc8c", "code": "import math\nangle1 = 130\nx = 180 - angle1\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_bccd0d63d8adc0081600", "code": "import math\nangle1 = 73\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": false}
+{"id": "v5_math_0950cedc6decab8a7234", "code": "import math\nangle1 = 123\nx = 180 - angle1\nresult = x", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_4d587f6c3827f93e3069", "code": "import math\nangle1 = 84\nx = 180 - angle1\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_946b496e7d48bc2ba22e", "code": "right_angle = 90\nknown_part = 25\nx = right_angle - known_part\nresult = x", "tokens": 26, "previously_verified": false}
+{"id": "v5_math_a6b8f329befa6545465e", "code": "import math\ntangent_chord_angle = 74.0\ninscribed_angle = tangent_chord_angle\ncentral_angle = 2 * inscribed_angle\nresult = central_angle", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_60657d0d18e3d375d267", "code": "inscribed = 52\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_37d9c92e692c787cf945", "code": "import math\ntangent_chord_angle = 62\ninscribed_angle = tangent_chord_angle\narc_degrees = 2 * inscribed_angle\nx = arc_degrees\nresult = x", "tokens": 43, "previously_verified": true}
+{"id": "v5_math_355ceb2c9d941bf55fea", "code": "import math\ninscribed = 44\nx = 2 * inscribed\nresult = x", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_7b9c2c98f7fc0072d43f", "code": "import math\ncentral_angle = 102\nx = central_angle / 2\nresult = x", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_9d2c9284f5af55f0097f", "code": "r = 53\nx = 2 * r\nresult = x", "tokens": 17, "previously_verified": true}
+{"id": "v5_math_11c8ce249274656b1add", "code": "import math\ntangent_chord_angle = 63\ncentral_angle = 2 * tangent_chord_angle\nresult = central_angle", "tokens": 29, "previously_verified": true}
+{"id": "v5_math_37f4f9247f4925e60b0f", "code": "inscribed = 33\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_4304ef691d7ad3736946", "code": "central_angle = 74\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_9f055e1a2571a67ca9c5", "code": "import math\ntangent_chord_angle = 43\nx = 2 * tangent_chord_angle\nresult = x", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_a2f6efb7e7e401ed170d", "code": "inscribed = 34\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_7d3d9ca5d0068a5e32e2", "code": "import math\ntangent_chord_angle = 48\ninscribed_angle = tangent_chord_angle\ncentral_angle = 2 * inscribed_angle\nresult = central_angle", "tokens": 37, "previously_verified": false}
+{"id": "v5_math_8db38c7571ff3ea2d818", "code": "central_angle = 60\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_e911a06942867b34975a", "code": "import math\ntangent_chord_angle = 33\nradius = 1\nchord = 2 * radius * math.sin(math.radians(tangent_chord_angle))\nhalf_central = math.degrees(math.asin(chord / (2 * radius)))\nx = 2 * half_central\nresult = x", "tokens": 69, "previously_verified": true}
+{"id": "v5_math_76d02aa0ed605d799d62", "code": "inscribed = 28\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_24b370944e11acdeb63b", "code": "inscribed = 40\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_0ea6519f8ea362ddeb03", "code": "inscribed = 30\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_8caa8f64c7a1f4dca401", "code": "central_angle = 98\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_46dc31917c287c8bcd89", "code": "inscribed = 60\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_42e499564c3a47525314", "code": "inscribed = 53\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_9822d413bad75fb1c2b3", "code": "inscribed = 46\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_c2e35e49837652bd3bce", "code": "inscribed = 26\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_182893c9609643ee31bf", "code": "central_angle = 118\ninscribed_angle = central_angle / 2\nresult = inscribed_angle", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_dc5809d2154d7ee22caf", "code": "import math\ntangent_angle = 59\ninscribed_angle = tangent_angle\ncentral_angle = 2 * inscribed_angle\nresult = central_angle", "tokens": 33, "previously_verified": true}
+{"id": "v5_math_6c54680a7ab7d91e9c3e", "code": "inscribed = 61\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_9d0635a5a37401109bb5", "code": "central_angle = 90\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_6d56993386879120fb95", "code": "import math\nangle_tangent_chord = 60\ninscribed_angle = angle_tangent_chord\ncentral_angle = 2 * inscribed_angle\nresult = central_angle", "tokens": 38, "previously_verified": true}
+{"id": "v5_math_47e149d242231b31391b", "code": "central_angle = 94\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_1dbfa8ed313fc230f39e", "code": "central_angle = 58\nx = central_angle / 2\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_bc0ab792bdfd0b835db9", "code": "inscribed = 57\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_91b74d190420ae12cbdd", "code": "import math\ncentral_angle = 124\nx = central_angle / 2\nresult = x", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_3176cfe6affa110e05dc", "code": "import math\ntangent_chord_angle = 64\ninscribed_angle = tangent_chord_angle\ncentral_angle = 2 * inscribed_angle\nresult = central_angle", "tokens": 37, "previously_verified": true}
+{"id": "v5_math_07e59a80676fdd702767", "code": "import math\ninscribed_angle = 62\nx = 2 * inscribed_angle\nresult = x", "tokens": 24, "previously_verified": true}
+{"id": "v5_math_e49dfaecd038070bbc90", "code": "inscribed = 55\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_c4e1525e2b2684e31cda", "code": "inscribed = 63\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_a3c92b13ed0ca6f8deb6", "code": "inscribed = 58\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_3f7e44f9d3db50157bfd", "code": "import math\ninscribed = 36\nx = 2 * inscribed\nresult = x", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_6cf1c02f9010f96ec811", "code": "import math\ncentral_angle = 86\nx = central_angle / 2\nresult = x", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_ee0dc1500ee80d9ecccc", "code": "inscribed = 38\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_78608a3b176ab6c46fe2", "code": "inscribed = 59\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": true}
+{"id": "v5_math_471a29649f8d034b88fa", "code": "import math\ncentral_angle = 54\nx = central_angle / 2\nresult = x", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_1ea025816b532ffa0fd4", "code": "inscribed = 29\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": false}
+{"id": "v5_math_91677bc257c2e65cecea", "code": "central_angle = 96\nresult = central_angle / 2", "tokens": 15, "previously_verified": true}
+{"id": "v5_math_0fab6c0e474aa928087f", "code": "inscribed = 32\nx = 2 * inscribed\nresult = x", "tokens": 19, "previously_verified": false}
+{"id": "v5_math_395936062c79a6912534", "code": "w = 3\nh = 2\ncut = 1\nresult = 2 * (w + h) + 2 * cut", "tokens": 31, "previously_verified": true}
+{"id": "v5_math_ac089cb5555110af377e", "code": "top = 1\nmid = 4\nbot = 4\nresult = top + mid + bot", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_46623e0306e3a8abd3b9", "code": "w = 3\nh = 3\ntop_w = 1\ntop_h = 1\nresult = w * h + top_w * top_h", "tokens": 34, "previously_verified": false}
+{"id": "v5_math_d0515ebf19f6ae8acdc3", "code": "w = 3\nh = 4\nhole = 1\ntail_w = 1\ntail_h = 1\nresult = w * h - hole + tail_w * tail_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_46708b6a77f758391de2", "code": "w = 4\nh = 2\nt_w = 1\nt_h = 1\nresult = 2 * (w + h) + 2 * t_h", "tokens": 39, "previously_verified": false}
+{"id": "v5_math_caa87f17f3660ccb6544", "code": "w = 2\nh = 2\ne = 1\nresult = 2 * (w + h) + 4 * e", "tokens": 31, "previously_verified": false}
+{"id": "v5_math_1825b29ae211af2818e7", "code": "top_row = 4\nsecond_row = 4\nthird_row = 2\nfourth_row = 1\narea = top_row + second_row + third_row + fourth_row\nresult = area", "tokens": 43, "previously_verified": true}
+{"id": "v5_math_cfe17bb0b4f1b84e365a", "code": "import math\ntop_row = 3\nmid_row = 4\nbot_row = 2\nresult = top_row + mid_row + bot_row", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_e9a944fac17fcd074134", "code": "top = 3\nmid = 5\nbot_left = 2\nbot_right = 1\narea = top + mid + bot_left + bot_right\nresult = area", "tokens": 38, "previously_verified": true}
+{"id": "v5_math_955ac21bbef14e11c693", "code": "r1=2\nr2=3\nr3=4\nr4=2\ntotal=r1+r2+r3+r4\nresult=total", "tokens": 34, "previously_verified": false}
+{"id": "v5_math_c797a6423a1ec31d7b8d", "code": "rows = [1, 2, 4, 2]\narea = sum(rows)\nresult = area", "tokens": 25, "previously_verified": false}
+{"id": "v5_math_2b15bea31b38bf690f62", "code": "import math\ncol1 = 4\ncol2 = 3\ncol3 = 1\narea = col1 + col2 + col3\nresult = area", "tokens": 36, "previously_verified": false}
+{"id": "v5_math_b99ed8a91ab1173a0a41", "code": "h=4\nw=3\ntop_w=1\nbot_w=2\nresult=2*(h+w)+2*(top_w+bot_w)", "tokens": 34, "previously_verified": true}
+{"id": "v5_math_3fc23b1323af636adea9", "code": "r1 = 1\nr2 = 3\nr3 = 2\nr4 = 1\nresult = r1 + r2 + r3 + r4", "tokens": 38, "previously_verified": true}
+{"id": "v5_math_f900afebf792a17bbbdd", "code": "r=1\nw=2\nh=4\np=2*(w+h)+2*r\nresult = p", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_b60035c8517037bd0be0", "code": "top_rows = 3 * 3\nbottom_part = 1 + 2\nresult = top_rows + bottom_part", "tokens": 26, "previously_verified": true}
+{"id": "v5_math_7019f2c7d8723202cc37", "code": "import math\nW = 18\nH = 15\nw = 5\nh = 12\nresult = W * H - w * h\nprint(result)", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_c056e225dec4b3548f21", "code": "outer_w = 20\nouter_h = 12\ninner_w = 6\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 44, "previously_verified": true}
+{"id": "v5_math_abc951a4361d519fd84c", "code": "W = 10\nH = 17\nw = 3\nh = 3\nresult = W * H - w * h", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_b20ccc6e843433ddf258", "code": "import math\nW = 21\nH = 10\nw = 13\nh = 5\nresult = W * H - w * h\nprint(result)", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_d6c5a10311d17ceeed20", "code": "import math\nL = 13\nW = 9\nl = 7\nw = 5\nresult = L * W - l * w", "tokens": 34, "previously_verified": true}
+{"id": "v5_math_bb62cd9dea6333a880ad", "code": "import math\nW = 20\nH = 16\nw = 3\nh = 6\nresult = W * H - w * h", "tokens": 35, "previously_verified": true}
+{"id": "v5_math_d11f2daa48d9199198c8", "code": "outer_w = 19\nouter_h = 8\ninner_w = 3\ninner_h = 3\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_2d443b97538aaf2f5c1c", "code": "outer_w = 22\nouter_h = 10\ninner_w = 15\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_645070a5aecb701a8584", "code": "import math\nL = 16\nW = 9\nl = 10\nw = 6\nA_large = L * W\nA_small = l * w\nresult = A_large - A_small", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_17e618722c09aab14971", "code": "outer_w = 17\nouter_h = 12\ninner_w = 7\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 44, "previously_verified": true}
+{"id": "v5_math_bc29da5da18dc2d2f521", "code": "import math\nW = 19\nH = 17\nw = 5\nh = 12\nresult = W * H - w * h", "tokens": 36, "previously_verified": true}
+{"id": "v5_math_f4aae0cd1e020ce04dd2", "code": "outer_w = 21\nouter_h = 15\ninner_w = 11\ninner_h = 6\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_a5b076bc8780e5aeef72", "code": "import math\nouter_w = 20\nouter_h = 11\ninner_w = 5\ninner_h = 6\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_64c03512bc4afd40d6d5", "code": "import math\nL = 13\nW = 10\ns = 5\nresult = L * W - s * s\nprint(result)", "tokens": 34, "previously_verified": true}
+{"id": "v5_math_d1255163bcc284bd872e", "code": "outer_w = 18\nouter_h = 17\ninner_w = 6\ninner_h = 11\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_57f137fa933078e83d27", "code": "outer_w = 11\nouter_h = 10\ninner_w = 7\ninner_h = 6\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_e142a84402dff9e02633", "code": "import math\nL = 21\nW = 10\nl = 9\nw = 4\nresult = L * W - l * w", "tokens": 35, "previously_verified": true}
+{"id": "v5_math_61755a13333d7548a051", "code": "import math\nL = 12\nW = 13\nl = 7\nw = 4\nresult = L * W - l * w\nprint(result)", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_f510969d71a59542cc11", "code": "import math\nW = 17\nH = 10\nw = 8\nh = 7\nresult = W * H - w * h\nprint(result)", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_589c8d693a837e28445b", "code": "import math\nW = 15\nH = 9\nw = 4\nh = 6\nresult = W * H - w * h\nprint(result)", "tokens": 38, "previously_verified": true}
+{"id": "v5_math_136d7dc6c05f2edb435c", "code": "import math\nouter_w = 15\nouter_h = 9\ninner_w = 9\ninner_h = 3\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 42, "previously_verified": true}
+{"id": "v5_math_29837f1eeccece0cb235", "code": "import math\nouter_w = 13\nouter_h = 11\ninner_w = 5\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_89bdc5aa02ca64783c3c", "code": "W = 15\nH = 10\nw = 12\nh = 3\nresult = W * H - w * h\nprint(result)", "tokens": 37, "previously_verified": true}
+{"id": "v5_math_862b8c6ce460efdd333c", "code": "W=14\nH=12\nw=7\nh=8\nresult=W*H-w*h", "tokens": 25, "previously_verified": true}
+{"id": "v5_math_9d23022936f80d96ab77", "code": "import math\nouter_w = 20\nouter_h = 9\ninner_w = 9\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 42, "previously_verified": true}
+{"id": "v5_math_577c8b38486cb534e738", "code": "import math\nW = 11\nH = 17\nw = 7\nh = 5\nresult = W * H - w * h", "tokens": 35, "previously_verified": true}
+{"id": "v5_math_b74783c1230307822cd9", "code": "import math\nL = 18\nW = 16\nl = 6\nw = 3\nresult = L * W - l * w\nprint(result)", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_402d040019070aa1d12e", "code": "outer_w = 10\nouter_h = 8\ninner_w = 6\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 43, "previously_verified": true}
+{"id": "v5_math_f625034be5bb23ccdc83", "code": "outer_w = 13\nouter_h = 9\ninner_w = 7\ninner_h = 3\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_848aa81ac3bbcd7623a2", "code": "outer_w = 21\nouter_h = 14\ninner_w = 13\ninner_h = 4\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 45, "previously_verified": true}
+{"id": "v5_math_72adb7349d72a9aebf12", "code": "outer_w = 13\nouter_h = 18\ninner_w = 9\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_4bc4af6ef7c3dd463a87", "code": "outer_w = 17\nouter_h = 16\ninner_w = 7\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_62fb6f55daf7baca77b1", "code": "W = 11\nH = 17\ns = 4\nresult = W * H - s * s", "tokens": 27, "previously_verified": true}
+{"id": "v5_math_6f4c7cc05c7f3cb33414", "code": "import math\nouter_w = 12\nouter_h = 18\ninner_w = 4\ninner_h = 8\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_78e06d9306beb7da6d26", "code": "import math\nw_large = 22\nh_large = 12\nw_small = 11\nh_small = 6\narea_large = w_large * h_large\narea_small = w_small * h_small\nresult = area_large - area_small", "tokens": 56, "previously_verified": true}
+{"id": "v5_math_24c852282b9563abd81b", "code": "outer_w = 12\nouter_h = 16\ninner_w = 6\ninner_h = 13\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_707d4cfe326295304516", "code": "import math\nW = 13\nH = 8\nw = 8\nh = 3\nresult = W * H - w * h", "tokens": 34, "previously_verified": true}
+{"id": "v5_math_e980e4cf9b21029e90bb", "code": "outer_w = 18\nouter_h = 12\ninner_w = 11\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_6bdfec0c1e9059e40d01", "code": "import math\nouter_w = 18\nouter_h = 9\ninner_w = 13\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_6390e6511e1553606c96", "code": "import math\nouter_w = 11\nouter_h = 14\ninner_w = 5\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_2fabea9ba672cf6a55d4", "code": "import math\nouter_w = 13\nouter_h = 8\ninner_w = 6\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 42, "previously_verified": true}
+{"id": "v5_math_a1ba7e035de3023043e9", "code": "import math\nW = 16\nH = 10\nw = 4\nh = 7\nresult = W * H - w * h\nprint(result)", "tokens": 39, "previously_verified": true}
+{"id": "v5_math_141950bd5416ef5e5d18", "code": "import math\nW = 13\nH = 11\nw = 7\nh = 3\nresult = W * H - w * h", "tokens": 35, "previously_verified": true}
+{"id": "v5_math_66bc574a1cacb485be08", "code": "outer_w = 16\nouter_h = 14\ninner_w = 7\ninner_h = 4\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 44, "previously_verified": true}
+{"id": "v5_math_d9d89e59104e41242596", "code": "outer_w = 22\nouter_h = 13\ninner_w = 17\ninner_h = 7\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 41, "previously_verified": true}
+{"id": "v5_math_257614d941e2a55b3799", "code": "import math\nouter_w = 10\nouter_h = 15\ninner_w = 6\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 47, "previously_verified": true}
+{"id": "v5_math_72aa62c87a6ecca6613c", "code": "outer_w = 18\nouter_h = 16\ninner_w = 9\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_214e6103d351d2d66d19", "code": "W = 21\nH = 14\nw = 3\nh = 4\nresult = W * H - w * h", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_75f82a8c0ecfc63cc883", "code": "import math\nW = 20\nH = 17\nw = 10\nh = 3\nresult = W * H - w * h\nprint(result)", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_2c5b9640f595489e28c3", "code": "outer_w = 15\nouter_h = 13\ninner_w = 12\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 45, "previously_verified": true}
+{"id": "v5_math_bd4a37f56067e39a4f69", "code": "w = 13\nh = 16\niw = 3\nih = 4\nresult = w * h - iw * ih", "tokens": 32, "previously_verified": true}
+{"id": "v5_math_eb9946adf1339d353bf0", "code": "outer_w = 18\nouter_h = 15\ninner_w = 4\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_fa36f6652276b3ab3f86", "code": "outer_w = 17\nouter_h = 16\ninner_w = 9\ninner_h = 9\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_2e9e971c98d8746be767", "code": "import math\nW = 14\nH = 13\ns = 4\nresult = W * H - s * s", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_a9b2bb962a20dd79c08b", "code": "outer_w = 15\nouter_h = 13\ninner_w = 8\ninner_h = 4\nresult = outer_w * outer_h - inner_w * inner_h\nprint(result)", "tokens": 44, "previously_verified": true}
+{"id": "v5_math_c7c954d04fb888f34087", "code": "outer_w = 22\nouter_h = 8\ninner_w = 18\ninner_h = 3\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_a850f9f24d21f2080475", "code": "import math\nw = 17\nh = 18\ns = 6\nresult = w * h - s * s", "tokens": 30, "previously_verified": true}
+{"id": "v5_math_3984e53701fd9dc17dc5", "code": "import math\nW = 11\nH = 17\nw = 4\nh = 13\nresult = W * H - w * h\nprint(result)", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_14f091c85ba1c51bd6d4", "code": "outer_w = 22\nouter_h = 9\ninner_w = 18\ninner_h = 5\nresult = outer_w * outer_h - inner_w * inner_h", "tokens": 40, "previously_verified": true}
+{"id": "v5_math_b00a9a4a32a9cafa2311", "code": "W = 15\nH = 16\nw = 10\nh = 5\nresult = W * H - w * h", "tokens": 33, "previously_verified": true}
+{"id": "v5_math_4a4a5460b6698472dc4b", "code": "r = 8\nR = 14\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_3c704dccffa214eafb48", "code": "r = 7\nR = 9\nresult = R**2 - r**2", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_cc6e65081887d9bc61f7", "code": "r = 2\nR = 9\nresult = R**2 - r**2", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_fe3085d329c3a58ff5ea", "code": "r = 11\nR = 14\nresult = R**2 - r**2", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_3987b77b3abd35a8b507", "code": "R = 13\nr = 7\nresult = R**2 - r**2", "tokens": 21, "previously_verified": false}
+{"id": "v5_math_3d0fe78fa9de1019a1bd", "code": "r = 3\nR = 9\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_efc2a262ce70f8a82447", "code": "R = 13\nr = 4\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_f748b305f61bc247e5d9", "code": "R=11\nr=9\nresult=R**2-r**2", "tokens": 17, "previously_verified": false}
+{"id": "v5_math_4049d57a217a4b8262f0", "code": "r = 2\nR = 8\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_1075de186c59534042df", "code": "r = 3\nR = 8\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_8d5fe6ec1af5ced426a4", "code": "import math\nr = 2\nR = 7\nresult = R**2 - r**2", "tokens": 23, "previously_verified": true}
+{"id": "v5_math_daab1872d4780e526b17", "code": "R = 8\nr = 5\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_4325d441592c7e4347d6", "code": "R = 13\nr = 3\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_a70bf20c2a3ac8e29b79", "code": "r = 3\nR = 6\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_ea4ad538e8ba0f4785ab", "code": "r = 3\nR = 7\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_cf85e6d28f519c2b7d3b", "code": "R = 10\nr = 5\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_297f28e18fbbc0e9c848", "code": "r = 12\nR = 15\nresult = R**2 - r**2", "tokens": 22, "previously_verified": true}
+{"id": "v5_math_5bfe9b2efc7d7b7361d8", "code": "R = 5\nr = 2\nresult = R**2 - r**2", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_475e13d3861022f1e0d0", "code": "R = 13\nr = 8\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_571371898f3e86f1b43a", "code": "R = 10\nr = 2\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_6fbcef1ba444342e30ac", "code": "r = 9\nR = 12\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_35bd3479b055a0238d83", "code": "r = 7\nR = 10\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_aa814ed5c92e83b048ca", "code": "r = 6\nR = 9\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_c9bb515d9a19e89f0a3c", "code": "r = 7\nR = 14\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_2149809042508514370c", "code": "r = 7\nR = 15\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_d0dc49173c14eb9c7f3e", "code": "r = 5\nR = 12\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_d473eaac7e6be3d0eea6", "code": "r = 10\nR = 14\nresult = R**2 - r**2", "tokens": 22, "previously_verified": false}
+{"id": "v5_math_1a988237ca5cd61ffce2", "code": "R = 10\nr = 3\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_a466283026a483e1f411", "code": "R = 5\nr = 3\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_611e4f3480bf6029467b", "code": "r = 6\nR = 14\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_8f78f979ebd56e113cc6", "code": "r = 5\nR = 15\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_7ff13beaf6faf0166954", "code": "r = 6\nR = 13\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_eb66b1b0820df1882abc", "code": "R = 6\nr = 2\nresult = R**2 - r**2", "tokens": 20, "previously_verified": true}
+{"id": "v5_math_738ba7831f256dfe1e74", "code": "r = 9\nR = 14\nresult = R**2 - r**2", "tokens": 21, "previously_verified": false}
+{"id": "v5_math_da3ca95fe7b188e2933d", "code": "r = 6\nR = 15\nresult = R**2 - r**2", "tokens": 21, "previously_verified": false}
+{"id": "v5_math_0446e6ce80447b032d54", "code": "r = 4\nR = 12\nresult = R**2 - r**2", "tokens": 21, "previously_verified": true}
+{"id": "v5_math_0b6977f67fc7a834fa25", "code": "r = 5\nR = 9\nresult = R**2 - r**2", "tokens": 20, "previously_verified": false}
+{"id": "v5_math_38bc37153cdccc5604d2", "code": "r = 10\nR = 12\nresult = R**2 - r**2", "tokens": 22, "previously_verified": true}

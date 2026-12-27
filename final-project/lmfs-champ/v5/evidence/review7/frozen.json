@@ -1,0 +1,10 @@
+{
+  "candidate": {
+    "folder": "b4_run/e2",
+    "sha": "bc989a30fbbf2a37a76c66cdb9be6d1d7694be99ab1b57a4a3897316b91c3135"
+  },
+  "reference": {
+    "folder": "arc_only",
+    "sha": "00137dda7a4a5583609b544f8980f95344c3c15f612d9c98aa820f9736b2b1fb"
+  }
+}

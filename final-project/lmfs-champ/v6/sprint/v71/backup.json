@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-25T00:01:17+08:00",
+  "bf16": "3064e7f22a0dbbb5a3beab3d0ca8a6f04f1f5c5cf36f5231a1a7f21b5fa77ca5",
+  "files": 7,
+  "bytes": 9098622905,
+  "manifest_sha256": "538a7f3a2b7070aba0aed703fb259d8cc53ff72787f463468df013d0f66f1416",
+  "standalone_model": true,
+  "compatible": [
+    "vh71_live"
+  ]
+}

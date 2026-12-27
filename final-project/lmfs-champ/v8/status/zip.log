@@ -1,0 +1,1 @@
+SSHResult(success=True, stdout='File uploaded: D:/Workspace/lmfs/lmfs-champ/v8/data_prep/LMFS_V8_DATA_LOCAL_ONLY.zip -> /sata/public/zhw/lmfs-v8/data_prep/LMFS_V8_DATA_LOCAL_ONLY.zip', stderr='', exit_code=0)

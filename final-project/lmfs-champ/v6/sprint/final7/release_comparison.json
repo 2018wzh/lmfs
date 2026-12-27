@@ -1,0 +1,482 @@
+{
+  "z7ymbpick_a": {
+    "sha": "cecb30d3ad2025644bfd8c44b2caa03fbdb0c019428d1562e670980d8dbc2167",
+    "dev_source": "6cb6a512112f79478199dabb51928b72071b8f31f12ac805b5e0f16c4d21ed5d",
+    "vllm": "0.35.0",
+    "dtype": "bfloat16",
+    "seconds": 441.17115033301525,
+    "cancel_ok": 5,
+    "cancel_tries": 5,
+    "next_ttft": 18.03454995388165,
+    "peak": 15736,
+    "summary": {
+      "snapshot": "local_bank_sha256",
+      "total": 448,
+      "independent_total": 392,
+      "final_points": 103.92857142857143,
+      "fast_points": 89.28571428571428,
+      "final_p95_ms": 4752.895473036915,
+      "error_tag_counts": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 118,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26
+      },
+      "output_flags": {
+        "raw_empty": 0,
+        "think_overflow": 0,
+        "clean_empty": 0,
+        "final_empty": 0
+      },
+      "http_400_count": 0,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    },
+    "by_kind": {
+      "poem": {
+        "count": 56,
+        "fast_correct": 46,
+        "final_correct": 51,
+        "rescued": 5,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 2675.031448015943,
+        "empty": 0,
+        "requests": 278,
+        "token_count": 11437
+      },
+      "math": {
+        "count": 56,
+        "fast_correct": 19,
+        "final_correct": 33,
+        "rescued": 14,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5600.3720939625055,
+        "empty": 0,
+        "requests": 317,
+        "token_count": 20297
+      },
+      "arc": {
+        "count": 56,
+        "fast_correct": 10,
+        "final_correct": 28,
+        "rescued": 18,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 4951.609165989794,
+        "empty": 0,
+        "requests": 325,
+        "token_count": 20758
+      },
+      "cast": {
+        "count": 56,
+        "fast_correct": 30,
+        "final_correct": 30,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 510.039039014373,
+        "empty": 0,
+        "requests": 195,
+        "token_count": 0
+      },
+      "code": {
+        "count": 56,
+        "fast_correct": 46,
+        "final_correct": 48,
+        "rescued": 2,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5660.443971981294,
+        "empty": 0,
+        "requests": 557,
+        "token_count": 33244
+      },
+      "picture": {
+        "count": 56,
+        "fast_correct": 34,
+        "final_correct": 34,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 22,
+        "final_p95_ms": 2013.3777870214544,
+        "empty": 0,
+        "requests": 246,
+        "token_count": 10119
+      },
+      "riddle": {
+        "count": 56,
+        "fast_correct": 27,
+        "final_correct": 28,
+        "rescued": 1,
+        "regressed": 0,
+        "review": 28,
+        "final_p95_ms": 1096.0129509912804,
+        "empty": 0,
+        "requests": 136,
+        "token_count": 1468
+      }
+    }
+  },
+  "z7ymbpick_b": {
+    "sha": "ef582d163723920f04880205d61f295048ddcdd189cf6dfd24c4b3d7fda7f055",
+    "dev_source": "a1cd95c0e9d31928ef5df8a506a7bd4085089189aed016dcbe3939390a63ac41",
+    "vllm": "0.35.0",
+    "dtype": "bfloat16",
+    "seconds": 439.3689307870227,
+    "cancel_ok": 5,
+    "cancel_tries": 5,
+    "next_ttft": 17.28695898782462,
+    "peak": 15810,
+    "summary": {
+      "snapshot": "local_bank_sha256",
+      "total": 448,
+      "independent_total": 392,
+      "final_points": 105,
+      "fast_points": 89.46428571428571,
+      "final_p95_ms": 4695.725142024457,
+      "error_tag_counts": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 116,
+        "TEST_FAILURE": 6,
+        "WRONG_CHOICE": 26
+      },
+      "output_flags": {
+        "raw_empty": 0,
+        "think_overflow": 0,
+        "clean_empty": 0,
+        "final_empty": 0
+      },
+      "http_400_count": 0,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    },
+    "by_kind": {
+      "poem": {
+        "count": 56,
+        "fast_correct": 46,
+        "final_correct": 51,
+        "rescued": 5,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 2688.4888019994833,
+        "empty": 0,
+        "requests": 274,
+        "token_count": 11392
+      },
+      "math": {
+        "count": 56,
+        "fast_correct": 19,
+        "final_correct": 34,
+        "rescued": 15,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5672.812452015933,
+        "empty": 0,
+        "requests": 318,
+        "token_count": 20862
+      },
+      "arc": {
+        "count": 56,
+        "fast_correct": 9,
+        "final_correct": 27,
+        "rescued": 18,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 4968.503665004391,
+        "empty": 0,
+        "requests": 327,
+        "token_count": 21015
+      },
+      "cast": {
+        "count": 56,
+        "fast_correct": 30,
+        "final_correct": 30,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 576.4904459938407,
+        "empty": 0,
+        "requests": 195,
+        "token_count": 0
+      },
+      "code": {
+        "count": 56,
+        "fast_correct": 47,
+        "final_correct": 50,
+        "rescued": 3,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5674.85241801478,
+        "empty": 0,
+        "requests": 558,
+        "token_count": 33377
+      },
+      "picture": {
+        "count": 56,
+        "fast_correct": 34,
+        "final_correct": 34,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 22,
+        "final_p95_ms": 2089.8589119897224,
+        "empty": 0,
+        "requests": 244,
+        "token_count": 10057
+      },
+      "riddle": {
+        "count": 56,
+        "fast_correct": 27,
+        "final_correct": 28,
+        "rescued": 1,
+        "regressed": 0,
+        "review": 28,
+        "final_p95_ms": 1086.0388970468193,
+        "empty": 0,
+        "requests": 136,
+        "token_count": 1468
+      }
+    }
+  },
+  "z7ezoom_a": {
+    "sha": "2a93c5224d1e24615c8f98f0176745bc2efc0679042f2a7fb16203492afa735e",
+    "dev_source": "1361d0072191a8b1b1da57741a5c682352fd8ee9092356407ac9ccc15b2997eb",
+    "vllm": "0.35.0",
+    "dtype": "bfloat16",
+    "seconds": 352.12902730796486,
+    "cancel_ok": 5,
+    "cancel_tries": 5,
+    "next_ttft": 25.228588026948273,
+    "peak": 15686,
+    "summary": {
+      "snapshot": "local_bank_sha256",
+      "total": 448,
+      "independent_total": 392,
+      "final_points": 104.10714285714286,
+      "fast_points": 89.46428571428571,
+      "final_p95_ms": 4301.596378965769,
+      "error_tag_counts": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 118,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 26
+      },
+      "output_flags": {
+        "raw_empty": 0,
+        "think_overflow": 0,
+        "clean_empty": 0,
+        "final_empty": 0
+      },
+      "http_400_count": 0,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    },
+    "by_kind": {
+      "poem": {
+        "count": 56,
+        "fast_correct": 46,
+        "final_correct": 51,
+        "rescued": 5,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 2684.774463006761,
+        "empty": 0,
+        "requests": 278,
+        "token_count": 11449
+      },
+      "math": {
+        "count": 56,
+        "fast_correct": 19,
+        "final_correct": 33,
+        "rescued": 14,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 3530.2867350401357,
+        "empty": 0,
+        "requests": 264,
+        "token_count": 13328
+      },
+      "arc": {
+        "count": 56,
+        "fast_correct": 9,
+        "final_correct": 27,
+        "rescued": 18,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 4962.439704977442,
+        "empty": 0,
+        "requests": 326,
+        "token_count": 20971
+      },
+      "cast": {
+        "count": 56,
+        "fast_correct": 30,
+        "final_correct": 30,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 573.8114819978364,
+        "empty": 0,
+        "requests": 195,
+        "token_count": 0
+      },
+      "code": {
+        "count": 56,
+        "fast_correct": 47,
+        "final_correct": 49,
+        "rescued": 2,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5663.060485967435,
+        "empty": 0,
+        "requests": 557,
+        "token_count": 33383
+      },
+      "picture": {
+        "count": 56,
+        "fast_correct": 34,
+        "final_correct": 34,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 22,
+        "final_p95_ms": 411.0818710178137,
+        "empty": 0,
+        "requests": 132,
+        "token_count": 462
+      },
+      "riddle": {
+        "count": 56,
+        "fast_correct": 27,
+        "final_correct": 28,
+        "rescued": 1,
+        "regressed": 0,
+        "review": 28,
+        "final_p95_ms": 190.96704595722258,
+        "empty": 0,
+        "requests": 128,
+        "token_count": 316
+      }
+    }
+  },
+  "z7ezoom_b": {
+    "sha": "f40acb478bb13034e2f85e9a37e4fa4234b754862b35363376e224c1c21c35e3",
+    "dev_source": "b0aece143e867984c37bebdef1849e413a8c1c1c3152b94fe2670664f3623f0f",
+    "vllm": "0.35.0",
+    "dtype": "bfloat16",
+    "seconds": 352.33923868101556,
+    "cancel_ok": 5,
+    "cancel_tries": 5,
+    "next_ttft": 20.394606981426477,
+    "peak": 15812,
+    "summary": {
+      "snapshot": "local_bank_sha256",
+      "total": 448,
+      "independent_total": 392,
+      "final_points": 104.82142857142857,
+      "fast_points": 89.64285714285714,
+      "final_p95_ms": 4298.117963015102,
+      "error_tag_counts": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 117,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 26
+      },
+      "output_flags": {
+        "raw_empty": 0,
+        "think_overflow": 0,
+        "clean_empty": 0,
+        "final_empty": 0
+      },
+      "http_400_count": 0,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0
+    },
+    "by_kind": {
+      "poem": {
+        "count": 56,
+        "fast_correct": 47,
+        "final_correct": 52,
+        "rescued": 5,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 2651.590285007842,
+        "empty": 0,
+        "requests": 277,
+        "token_count": 11294
+      },
+      "math": {
+        "count": 56,
+        "fast_correct": 19,
+        "final_correct": 33,
+        "rescued": 14,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 3373.360505036544,
+        "empty": 0,
+        "requests": 268,
+        "token_count": 14110
+      },
+      "arc": {
+        "count": 56,
+        "fast_correct": 9,
+        "final_correct": 27,
+        "rescued": 18,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 4966.377497999929,
+        "empty": 0,
+        "requests": 324,
+        "token_count": 20643
+      },
+      "cast": {
+        "count": 56,
+        "fast_correct": 30,
+        "final_correct": 30,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 530.5406999541447,
+        "empty": 0,
+        "requests": 195,
+        "token_count": 0
+      },
+      "code": {
+        "count": 56,
+        "fast_correct": 46,
+        "final_correct": 49,
+        "rescued": 3,
+        "regressed": 0,
+        "review": 0,
+        "final_p95_ms": 5655.305400956422,
+        "empty": 0,
+        "requests": 555,
+        "token_count": 33188
+      },
+      "picture": {
+        "count": 56,
+        "fast_correct": 34,
+        "final_correct": 34,
+        "rescued": 0,
+        "regressed": 0,
+        "review": 22,
+        "final_p95_ms": 404.95548001490533,
+        "empty": 0,
+        "requests": 132,
+        "token_count": 462
+      },
+      "riddle": {
+        "count": 56,
+        "fast_correct": 28,
+        "final_correct": 29,
+        "rescued": 1,
+        "regressed": 0,
+        "review": 27,
+        "final_p95_ms": 201.47334499051794,
+        "empty": 0,
+        "requests": 128,
+        "token_count": 317
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "job": "W8-Data-Prep",
+  "status": "code_ready_live_pilot_blocked_on_rtx3090x2_ssh",
+  "created_files": [
+    "data_factory/__init__.py",
+    "data_factory/common.py",
+    "data_factory/synth_arc_reverse.py",
+    "data_factory/synth_code_reinforce.py",
+    "tests/test_data_factory.py"
+  ],
+  "isolation_compliance": {
+    "touched_target5090": false,
+    "touched_eval_harness_train_contracts": false,
+    "qengine_concurrency_cap": 2,
+    "qengine_model": "qwen4-35b-a3b",
+    "qengine_enable_thinking": false
+  },
+  "unit_tests": {
+    "command": "pytest -q d:\\Workspace\\lmfs\\lmfs-champ\\tests\\test_data_factory.py",
+    "passed": 8,
+    "failed": 0,
+    "duration_s": 1.58
+  },
+  "local_contract_and_leakage_smoke": {
+    "input": "reports/w8_data_pilot/smoke_combined.jsonl",
+    "records_scanned": 3,
+    "kinds": {
+      "arc": 2,
+      "code": 1
+    },
+    "prefixes": {
+      "[PROGRAM]": 1,
+      "[GRID]": 1,
+      "[CODE]": 1
+    },
+    "check_sandbox": true,
+    "validation_errors": 0,
+    "leakage_errors": 0,
+    "status": "PASSED"
+  },
+  "live_pilot": {
+    "executed": false,
+    "target_samples": {
+      "arc": 20,
+      "code": 20
+    },
+    "blocker": "SSH port 22 on RTX3090x2 (49.52.27.63:22) closes connection immediately before handshake",
+    "probes": [
+      {
+        "route": "direct RTX3090x2 (daemon)",
+        "exit_code": 255,
+        "stderr": "Connection closed by 49.52.27.63 port 22"
+      },
+      {
+        "route": "direct RTX3090x2 (--no-daemon)",
+        "exit_code": 255,
+        "stderr": "Connection closed by 49.52.27.63 port 22"
+      },
+      {
+        "route": "RTX3090x2-via-n100 (--no-daemon)",
+        "exit_code": 255,
+        "stderr": "Connection closed by UNKNOWN port 65535"
+      },
+      {
+        "route": "ecnu-n100 reachable (OK) -> ssh wzh@49.52.27.63",
+        "exit_code": 255,
+        "stderr": "Connection closed by 49.52.27.63 port 22"
+      },
+      {
+        "route": "direct RTX3090x2 retry",
+        "exit_code": 255,
+        "stderr": "Connection closed by 49.52.27.63 port 22"
+      }
+    ]
+  },
+  "scale_commands_when_rtx3090x2_online": {
+    "pilot_arc": "python3 /tmp/lmfs-w8-data/synth_arc_reverse.py --target-count 20 --emit-grid --concurrency 2 --base-url http://127.0.0.1:18080/v1 --model qwen4-35b-a3b --output /tmp/lmfs-w8-data/arc_pilot.jsonl --stats-out /tmp/lmfs-w8-data/arc_pilot_stats.json",
+    "pilot_code": "python3 /tmp/lmfs-w8-data/synth_code_reinforce.py --target-count 20 --concurrency 2 --base-url http://127.0.0.1:18080/v1 --model qwen4-35b-a3b --output /tmp/lmfs-w8-data/code_pilot.jsonl --stats-out /tmp/lmfs-w8-data/code_pilot_stats.json",
+    "full_arc": "python3 /tmp/lmfs-w8-data/synth_arc_reverse.py --target-count 400 --emit-grid --concurrency 2 --base-url http://127.0.0.1:18080/v1 --model qwen4-35b-a3b --output /tmp/lmfs-w8-data/arc_400.jsonl --stats-out /tmp/lmfs-w8-data/arc_400_stats.json",
+    "full_code": "python3 /tmp/lmfs-w8-data/synth_code_reinforce.py --target-count 600 --concurrency 2 --base-url http://127.0.0.1:18080/v1 --model qwen4-35b-a3b --output /tmp/lmfs-w8-data/code_600.jsonl --stats-out /tmp/lmfs-w8-data/code_600_stats.json"
+  }
+}

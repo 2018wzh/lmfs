@@ -1,0 +1,3020 @@
+{
+  "mode": "v1",
+  "injection": {
+    "groups": {
+      "1.5e-05": {
+        "modules": 200,
+        "parameters": 243793920
+      }
+    },
+    "trainable": 243793920,
+    "total": 4783059456,
+    "module_count": 200,
+    "module_specs": {
+      "model.language_model.layers.0.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.0.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.0.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.0.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.0.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.0.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.1.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.2.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.3.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.4.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.5.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.6.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.7.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.8.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.9.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.10.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.11.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.12.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.13.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.14.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.15.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.16.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.17.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.18.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.19.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.20.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.21.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.22.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.23.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.24.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.25.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.26.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.27.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.28.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.29.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.linear_attn.out_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.linear_attn.in_proj_qkv": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.linear_attn.in_proj_z": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.30.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.self_attn.q_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.self_attn.k_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.self_attn.v_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.self_attn.o_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.mlp.gate_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.mlp.up_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      },
+      "model.language_model.layers.31.mlp.down_proj": {
+        "r": 128,
+        "alpha": 256,
+        "lr": 1.5e-05
+      }
+    },
+    "trainable_fraction": 0.05097028841951322
+  },
+  "records": [
+    {
+      "rank": 0,
+      "physical_gpu": 1,
+      "gpu_name": "NVIDIA L40",
+      "before": "d9f8cc66b162fa7a8ef976816bddb917b3b1a6200530002bf4fbb83254bdfdd9",
+      "after": "7fc4518187c1329937a23f9dc492b5ca1c040084ef5878c4d40617ec9cb75aff",
+      "steps": [
+        {
+          "step": 1,
+          "loss": 0.5680586798116565,
+          "grad_norm": 5.9488654136657715,
+          "seconds": 4.927776221185923,
+          "tokens": 2878,
+          "supervised_tokens": 528,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_object_38ab73a90954e80af5a1",
+            "v4_arc_00262",
+            "v5_cast_43e56f26cc7ac4c60db0",
+            "v5_picture_d4191bfe4feda4dff6a5",
+            "v5_teacher_w8_code_00145",
+            "v5_picture_cd83544f068a31ea53df",
+            "v5_poem_916b7ab3f26351876d5b",
+            "v5_poem_25b393950a156ce72604"
+          ],
+          "sample_token_counts": [
+            136,
+            806,
+            245,
+            535,
+            333,
+            546,
+            149,
+            128
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 8
+        },
+        {
+          "step": 2,
+          "loss": 0.5933762630447745,
+          "grad_norm": 5.073686122894287,
+          "seconds": 2.7706571742892265,
+          "tokens": 2173,
+          "supervised_tokens": 326,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_poem_0b60ef21f943fbf4e071",
+            "v5_cast_72a01a0dbb9198764eaf",
+            "v5_arc_618ae410b5ea243073ed",
+            "v5_poem_ebc18a56cf1d7a1f3614",
+            "v5_poem_3e969a398fef46f2f344",
+            "v4_riddle_00063",
+            "v5_arc_2c6dac40724bc2e4d8c4",
+            "v5_picture_b84f422b81abf96e4eab"
+          ],
+          "sample_token_counts": [
+            109,
+            245,
+            454,
+            156,
+            167,
+            32,
+            474,
+            536
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 16
+        },
+        {
+          "step": 3,
+          "loss": 0.453394994707196,
+          "grad_norm": 3.755990743637085,
+          "seconds": 3.135408341884613,
+          "tokens": 4081,
+          "supervised_tokens": 370,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_code_e87f20adb419753e9548",
+            "v5_math_a747692b11b6664f904e",
+            "v5_picture_e5a3dae5b898dd4261f1",
+            "v5_teacher_w8_code_00257",
+            "v5_arc_d4626f51da8428c3c963",
+            "v5_arc_229d515a1f7227be4617",
+            "v5_arc_22eafa47b352fb589a0c",
+            "v4_math_0480_choice"
+          ],
+          "sample_token_counts": [
+            125,
+            635,
+            535,
+            298,
+            368,
+            1356,
+            401,
+            363
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 24
+        },
+        {
+          "step": 4,
+          "loss": 0.31205620308901416,
+          "grad_norm": 5.23642635345459,
+          "seconds": 3.01725597679615,
+          "tokens": 3130,
+          "supervised_tokens": 647,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v4_arc_00264_grid",
+            "v5_poem_567f6cf9466d4da5209d",
+            "v5_poem_89375f9cc02f4bb2f6f9",
+            "v5_arc_15900c20a72d182140e9",
+            "v5_math_f1d16a3094d6bd5f2556",
+            "v4_math_0203_math_en_CALC",
+            "v5_teacher_w8_code_00046",
+            "v5_teacher_w8_code_00201"
+          ],
+          "sample_token_counts": [
+            413,
+            107,
+            153,
+            556,
+            568,
+            424,
+            548,
+            361
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 32
+        },
+        {
+          "step": 5,
+          "loss": 0.3347422117367387,
+          "grad_norm": 3.9816322326660156,
+          "seconds": 2.940928801894188,
+          "tokens": 2851,
+          "supervised_tokens": 309,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_teacher_w8_code_00149",
+            "v5_math_a5919d1cc6435bd8099f",
+            "v4_math_0106_choice",
+            "v5_math_0fb4236bd4e495a57d5a",
+            "v4_math_0115_choice",
+            "v5_code_a0964b2270cf67e46415",
+            "v5_teacher_w8_code_00075",
+            "v5_poem_c4362a36532ff89a62a8"
+          ],
+          "sample_token_counts": [
+            352,
+            549,
+            373,
+            561,
+            355,
+            133,
+            342,
+            186
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 40
+        },
+        {
+          "step": 6,
+          "loss": 0.7659190053091152,
+          "grad_norm": 9.841072082519531,
+          "seconds": 2.795546479523182,
+          "tokens": 2473,
+          "supervised_tokens": 182,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_b12498ea45d02b670068",
+            "v5_picture_7fe3996948da4edf259f",
+            "v5_math_d240081e36df519c93ed",
+            "v4_arc_00220_grid",
+            "v4_riddle_00496",
+            "v4_riddle_00127",
+            "v4_arc_00101_grid",
+            "v4_arc_00292_grid"
+          ],
+          "sample_token_counts": [
+            140,
+            532,
+            570,
+            326,
+            27,
+            34,
+            390,
+            454
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 48
+        },
+        {
+          "step": 7,
+          "loss": 0.4933066931553185,
+          "grad_norm": 6.167431354522705,
+          "seconds": 3.1538961343467236,
+          "tokens": 2730,
+          "supervised_tokens": 369,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0406_calc",
+            "v5_math_0c6069114262bf4e526f",
+            "v5_teacher_w8_code_00089",
+            "v5_teacher_w8_code_00000",
+            "v5_picture_b02ebf179ba06faacae8",
+            "v5_teacher_v3_obj_ask_g18_t3",
+            "v5_teacher_v3_obj_ask_g6_t3",
+            "v5_code_e40ff2868f21343999ac"
+          ],
+          "sample_token_counts": [
+            470,
+            558,
+            349,
+            467,
+            544,
+            111,
+            118,
+            113
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 56
+        },
+        {
+          "step": 8,
+          "loss": 0.4934501638635993,
+          "grad_norm": 4.7096333503723145,
+          "seconds": 2.8367369771003723,
+          "tokens": 1960,
+          "supervised_tokens": 183,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_163352295e488566f6e3",
+            "v4_math_0057_math_en_MATH",
+            "v5_code_613f8c28f66e63730d7a",
+            "v5_poem_e3c97335f4b65d0bce9c",
+            "v4_pic_0094",
+            "v5_arc_727ab124c2cd5e83bde7",
+            "v5_cast_e14feae6c724b70d1e40",
+            "v5_poem_1294bff28544c3961c8d"
+          ],
+          "sample_token_counts": [
+            240,
+            365,
+            111,
+            128,
+            325,
+            409,
+            241,
+            141
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 64
+        },
+        {
+          "step": 9,
+          "loss": 0.4705793969333172,
+          "grad_norm": 4.097465991973877,
+          "seconds": 2.7925404012203217,
+          "tokens": 2333,
+          "supervised_tokens": 416,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0159_math_en_MATH",
+            "v5_cast_45b49413d6ced7d9fab4",
+            "v5_arc_5c9356028fb8e57f36cb",
+            "v5_arc_6200cbc533388e080eba",
+            "v5_cast_cee4abfd26d03051f595",
+            "v5_poem_fd6f100d52303acbb01c",
+            "v5_poem_22fe5f561960542b3cb5",
+            "v5_teacher_w8_code_00260"
+          ],
+          "sample_token_counts": [
+            343,
+            242,
+            357,
+            344,
+            245,
+            123,
+            110,
+            569
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 72
+        },
+        {
+          "step": 10,
+          "loss": 0.8483382258564234,
+          "grad_norm": 6.74519157409668,
+          "seconds": 3.2659631073474884,
+          "tokens": 3041,
+          "supervised_tokens": 297,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_arc_d80238886f5b26bac8cb",
+            "v5_poem_513f4f78fca5e1a73c6a",
+            "v5_cast_75152f8466f3205aa885",
+            "v5_arc_16ab1effa3565ccdced5",
+            "v5_cast_86f40741a171f99e8da2",
+            "v5_math_8541ed1d5cdbe841e933",
+            "v5_poem_819230aed828d0bc7c04",
+            "v5_poem_08c324a5844a71d7227c"
+          ],
+          "sample_token_counts": [
+            399,
+            117,
+            240,
+            1176,
+            245,
+            634,
+            148,
+            82
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 80
+        },
+        {
+          "step": 11,
+          "loss": 0.6327625662088394,
+          "grad_norm": 12.111992835998535,
+          "seconds": 2.8707551285624504,
+          "tokens": 2041,
+          "supervised_tokens": 171,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_9bee36910e716cf715fc",
+            "v5_math_e8c8d53feed1e7c69ef8",
+            "v5_teacher_w8_code_00115",
+            "v4_math_0464_choice",
+            "v5_picture_cf0b8202b7112028d927",
+            "v4_riddle_00279",
+            "v4_riddle_00143",
+            "v4_riddle_00265"
+          ],
+          "sample_token_counts": [
+            163,
+            591,
+            276,
+            387,
+            536,
+            39,
+            26,
+            23
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 88
+        },
+        {
+          "step": 12,
+          "loss": 0.24147311126580462,
+          "grad_norm": 3.9674150943756104,
+          "seconds": 2.937644898891449,
+          "tokens": 3311,
+          "supervised_tokens": 275,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "sample_ids": [
+            "v5_teacher_w8_code_00240",
+            "v5_teacher_v3_obj_ask_g13_t7",
+            "v5_picture_7fe6006c21287e3eaa1d",
+            "v5_teacher_w8_code_00039",
+            "v5_cast_7c01a8a0de6ada56e081",
+            "v5_picture_ce5c82bfbabfb698ef05",
+            "v5_math_d8e102a5389c2b2b285e",
+            "v5_math_43511112700cd9060cca"
+          ],
+          "sample_token_counts": [
+            509,
+            164,
+            536,
+            440,
+            249,
+            281,
+            558,
+            574
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 96
+        },
+        {
+          "step": 13,
+          "loss": 0.566105829551816,
+          "grad_norm": 4.223403453826904,
+          "seconds": 3.0585543029010296,
+          "tokens": 2332,
+          "supervised_tokens": 184,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_arc_835ea64261de941f550f",
+            "v5_poem_2e16641c655f0c5db89d",
+            "v5_cast_73c1bd3077f455943b95",
+            "v4_riddle_00494",
+            "v5_code_a9cdbbee765898739800",
+            "v5_cast_6fd39a4bfff36698d2d7",
+            "v5_arc_20b71080e22df234be1b",
+            "v5_math_9d15d78c38b2738e6ac9"
+          ],
+          "sample_token_counts": [
+            455,
+            152,
+            241,
+            42,
+            119,
+            247,
+            455,
+            621
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 104
+        },
+        {
+          "step": 14,
+          "loss": 0.9610867397859693,
+          "grad_norm": 10.025627136230469,
+          "seconds": 3.302541732788086,
+          "tokens": 4399,
+          "supervised_tokens": 616,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_object_f4bf9a1715bf8113359e",
+            "v5_teacher_w8_code_00007",
+            "v5_arc_af3b89485fb2881e767a",
+            "v5_picture_339d673aee3a78d67f22",
+            "v5_arc_8fa08e4ed4208f0caeeb",
+            "v5_poem_f98d5cc9e0d47d17fe90",
+            "v5_teacher_w8_code_00154",
+            "v5_picture_b695cd9d6a0ab7174eba"
+          ],
+          "sample_token_counts": [
+            132,
+            333,
+            1261,
+            533,
+            1176,
+            108,
+            318,
+            538
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 112
+        },
+        {
+          "step": 15,
+          "loss": 0.5227296524681151,
+          "grad_norm": 9.26746654510498,
+          "seconds": 2.8684573993086815,
+          "tokens": 2406,
+          "supervised_tokens": 319,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0036_calc",
+            "v5_poem_9e97ff3da2774cc31da6",
+            "v5_teacher_w8_code_00105",
+            "v5_arc_e53016d79cf3d9c0050c",
+            "v4_arc_00415_q4guided",
+            "v5_arc_09d9e04a00bc337cdf18",
+            "v5_picture_d8c35c416e28fcbcb1bb",
+            "v4_riddle_00362"
+          ],
+          "sample_token_counts": [
+            373,
+            137,
+            317,
+            400,
+            441,
+            426,
+            281,
+            31
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 120
+        },
+        {
+          "step": 16,
+          "loss": 0.4951376720855478,
+          "grad_norm": 7.707203388214111,
+          "seconds": 4.371150553226471,
+          "tokens": 2789,
+          "supervised_tokens": 668,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0239_choice",
+            "v5_poem_6e1e52e80883dcdaf264",
+            "v5_math_8def8493e9d2e50bf168",
+            "v4_riddle_00138",
+            "v4_riddle_00230",
+            "v5_cast_aea7487466f7760a3422",
+            "v5_picture_85a7ba7865dabb132d35",
+            "v5_teacher_w8_code_00204"
+          ],
+          "sample_token_counts": [
+            393,
+            138,
+            609,
+            25,
+            27,
+            242,
+            533,
+            822
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 128
+        },
+        {
+          "step": 17,
+          "loss": 0.41451194579713047,
+          "grad_norm": 3.9761650562286377,
+          "seconds": 4.007705524563789,
+          "tokens": 2640,
+          "supervised_tokens": 337,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_c6c3c14b3dec010f450e",
+            "v5_poem_ad04b7b9447005090aee",
+            "v5_cast_9a42929d07b42195ed7c",
+            "v5_arc_4632c237c18b1f44adae",
+            "v5_arc_37403e6748cb0a514e50",
+            "v4_riddle_00460",
+            "v5_poem_7ee098c1d9cf2796bf93",
+            "v5_poem_be87947646ff7340b485"
+          ],
+          "sample_token_counts": [
+            156,
+            104,
+            244,
+            429,
+            1396,
+            44,
+            112,
+            155
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 136
+        },
+        {
+          "step": 18,
+          "loss": 0.20862373075215146,
+          "grad_norm": 3.6912598609924316,
+          "seconds": 3.870226614177227,
+          "tokens": 2219,
+          "supervised_tokens": 604,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_0c2ec10a4757d77a04a3",
+            "v5_teacher_w8_code_00215",
+            "v5_teacher_w8_code_00200",
+            "v5_poem_bec47c7a27def200733b",
+            "v5_poem_b8750d395dc61ed89ba6",
+            "v5_poem_e9bf99cf91fca8ee134e",
+            "v5_picture_63ea36bb595604a2eb2f",
+            "v5_teacher_w8_code_00188"
+          ],
+          "sample_token_counts": [
+            244,
+            414,
+            426,
+            111,
+            105,
+            149,
+            286,
+            484
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 144
+        },
+        {
+          "step": 19,
+          "loss": 0.2969541158527136,
+          "grad_norm": 2.297373056411743,
+          "seconds": 4.365492105484009,
+          "tokens": 3526,
+          "supervised_tokens": 509,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_object_0fb30c364eb4b1e26013",
+            "v5_poem_9001ec839002a1d94187",
+            "v5_cast_120e5456017316600c1b",
+            "v4_math_0199_choice",
+            "v5_arc_2f14694b7c438ebb4522",
+            "v4_arc_00581",
+            "v5_teacher_w8_code_00133",
+            "v5_teacher_w8_code_00013"
+          ],
+          "sample_token_counts": [
+            109,
+            149,
+            246,
+            356,
+            1452,
+            470,
+            296,
+            448
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 152
+        },
+        {
+          "step": 20,
+          "loss": 0.35217243153601885,
+          "grad_norm": 2.4868760108947754,
+          "seconds": 3.9480810798704624,
+          "tokens": 3478,
+          "supervised_tokens": 768,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_math_9222cd75bf8d44fec15f",
+            "v5_cast_e975bc61193d5e79db80",
+            "v4_arc_00249_grid",
+            "v4_math_0069_calc",
+            "v5_poem_1196dd97f3cd20e7ac46",
+            "v5_teacher_w8_code_00126",
+            "v5_arc_2f057609be048e96db35",
+            "v5_teacher_w8_code_00022"
+          ],
+          "sample_token_counts": [
+            614,
+            245,
+            534,
+            406,
+            98,
+            695,
+            472,
+            414
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 160
+        },
+        {
+          "step": 21,
+          "loss": 0.5062341224402189,
+          "grad_norm": 7.435523509979248,
+          "seconds": 4.2914487943053246,
+          "tokens": 3076,
+          "supervised_tokens": 525,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_arc_c4a656b5cb7f34053384",
+            "v5_poem_d413c60e4d9d6bf03370",
+            "v5_poem_93936927170b711375c9",
+            "v5_picture_e82bbaaf579ccc5a3d97",
+            "v5_poem_496ab1e9740ebbaef8be",
+            "v4_math_0020_calc",
+            "v5_teacher_w8_code_00266",
+            "v5_picture_c1792af58c4cc214db03"
+          ],
+          "sample_token_counts": [
+            510,
+            110,
+            154,
+            543,
+            149,
+            437,
+            639,
+            534
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 168
+        },
+        {
+          "step": 22,
+          "loss": 0.257766256632749,
+          "grad_norm": 6.082430362701416,
+          "seconds": 3.8198705539107323,
+          "tokens": 1294,
+          "supervised_tokens": 260,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v4_riddle_00534",
+            "v5_teacher_w8_code_00248",
+            "v5_cast_a115f26d982a3c6c55d8",
+            "v5_poem_35c8a9a7a6cfb64d8f01",
+            "v4_riddle_00511",
+            "v5_code_e784a64477ac1f081d21",
+            "v5_poem_eed227d67d19bbf4dfc7",
+            "v5_cast_a9205e7e7795a7308310"
+          ],
+          "sample_token_counts": [
+            25,
+            309,
+            246,
+            142,
+            40,
+            117,
+            175,
+            240
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 176
+        },
+        {
+          "step": 23,
+          "loss": 0.2532624439045321,
+          "grad_norm": 4.280115604400635,
+          "seconds": 3.897348031401634,
+          "tokens": 2189,
+          "supervised_tokens": 424,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_arc_491a14a3c79607ca9e91",
+            "v5_poem_6b5dc272b62527a36250",
+            "v4_riddle_00348",
+            "v5_picture_b76cebd7f8ea7a4c95b1",
+            "v5_teacher_v3_obj_guess_g7_t6",
+            "v5_poem_f4e22763ad73efb8cef1",
+            "v5_teacher_w8_code_00090",
+            "v5_cast_cef7da11a8d4534eb745"
+          ],
+          "sample_token_counts": [
+            452,
+            107,
+            29,
+            546,
+            152,
+            131,
+            529,
+            243
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 184
+        },
+        {
+          "step": 24,
+          "loss": 0.45614685921464115,
+          "grad_norm": 4.241386890411377,
+          "seconds": 3.9364430122077465,
+          "tokens": 3104,
+          "supervised_tokens": 672,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_math_0fa629271a9789b064f7",
+            "v5_poem_21faf4c7bb51a23ffeef",
+            "v5_math_43e3dc7a55a1c65f4df5",
+            "v4_arc_00083",
+            "v5_picture_468dc35ffa04bab37556",
+            "v5_poem_ba6be75d103cb7ca37d1",
+            "v5_poem_9269cbd97e1b8ae3b76d",
+            "v4_riddle_00013"
+          ],
+          "sample_token_counts": [
+            543,
+            131,
+            701,
+            930,
+            535,
+            106,
+            131,
+            27
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 192
+        },
+        {
+          "step": 25,
+          "loss": 0.513261882821098,
+          "grad_norm": 7.998654365539551,
+          "seconds": 2.696738962084055,
+          "tokens": 2260,
+          "supervised_tokens": 377,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_code_710996230e6358b82112",
+            "v5_object_3cc04ce0205861ff5a76",
+            "v5_cast_a2fe10110ff200811bb1",
+            "v5_arc_4d65a7e7c2aa1c9bfdd1",
+            "v5_arc_be49897d4fbc88458201",
+            "v5_cast_42b12518b1bbf0860b0f",
+            "v5_teacher_w8_code_00088",
+            "v5_poem_2cfa19f9e63daa6114f3"
+          ],
+          "sample_token_counts": [
+            116,
+            134,
+            245,
+            455,
+            424,
+            242,
+            491,
+            153
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 200
+        },
+        {
+          "step": 26,
+          "loss": 0.4239351972937584,
+          "grad_norm": 5.14589262008667,
+          "seconds": 2.9965803772211075,
+          "tokens": 2443,
+          "supervised_tokens": 369,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_poem_c2a03498f11160f01357",
+            "v5_arc_de9ecf677230449bfc15",
+            "v5_poem_05a67656faaf0be2a808",
+            "v4_math_0310_math_en_CALC",
+            "v5_object_46478c877f64ad9c92bf",
+            "v4_math_0208_math_en_CALC",
+            "v4_arc_00373",
+            "v5_cast_245ceccf96b4f183ed11"
+          ],
+          "sample_token_counts": [
+            78,
+            514,
+            140,
+            429,
+            138,
+            405,
+            496,
+            243
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 208
+        },
+        {
+          "step": 27,
+          "loss": 0.45181772857904434,
+          "grad_norm": 4.815556049346924,
+          "seconds": 4.21763176843524,
+          "tokens": 2582,
+          "supervised_tokens": 371,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_bdc8f998c1dc6a912a4f",
+            "v4_arc_00145",
+            "v5_teacher_w8_code_00141",
+            "v5_math_f37cabff7d7f8639ba15",
+            "v5_poem_b92f4e5a1024366f590e",
+            "v5_cast_c1231aa64ef0f106f593",
+            "v5_object_14772257ad3b1be3a65f",
+            "v4_arc_00180_grid"
+          ],
+          "sample_token_counts": [
+            248,
+            502,
+            338,
+            554,
+            145,
+            248,
+            146,
+            401
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 216
+        },
+        {
+          "step": 28,
+          "loss": 0.3536160779185593,
+          "grad_norm": 5.422306060791016,
+          "seconds": 3.949177760630846,
+          "tokens": 3164,
+          "supervised_tokens": 794,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_384f55d62d615af6bd88",
+            "v4_arc_00019",
+            "v5_picture_3105792e5da1d42aa734",
+            "v5_math_e792a9bb629457c90ceb",
+            "v5_teacher_w8_code_00196",
+            "v4_riddle_00034",
+            "v4_arc_00451",
+            "v5_poem_d89811c7c4eecd97eb83"
+          ],
+          "sample_token_counts": [
+            142,
+            532,
+            536,
+            577,
+            222,
+            27,
+            988,
+            140
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 224
+        },
+        {
+          "step": 29,
+          "loss": 0.4609461356885731,
+          "grad_norm": 4.497674942016602,
+          "seconds": 3.8036697283387184,
+          "tokens": 1756,
+          "supervised_tokens": 363,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_0b5b24ab76fb7e1ad080",
+            "v5_teacher_v3_obj_ask_g17_t2",
+            "v5_poem_446267ae8fa58b079964",
+            "v5_teacher_v3_obj_ask_g25_t2",
+            "v5_arc_515cd1e5315ebcd3ed5a",
+            "v4_math_0127_math_en_CALC",
+            "v5_code_4856d1d308499f42ca9d",
+            "v5_teacher_w8_code_00175"
+          ],
+          "sample_token_counts": [
+            121,
+            119,
+            161,
+            107,
+            400,
+            499,
+            125,
+            224
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 232
+        },
+        {
+          "step": 30,
+          "loss": 0.2150876938831061,
+          "grad_norm": 2.8389554023742676,
+          "seconds": 4.15934681892395,
+          "tokens": 2633,
+          "supervised_tokens": 583,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_dd06264632629b29f809",
+            "v4_math_0416_calc",
+            "v5_object_5db5ee097b68ebfc9b81",
+            "v5_picture_3c2de9966d5f48504654",
+            "v5_poem_a2c2591c8ddb09a169fb",
+            "v4_arc_00426_q4guided",
+            "v5_arc_0623a009251a4a21428b",
+            "v4_arc_00553"
+          ],
+          "sample_token_counts": [
+            137,
+            437,
+            142,
+            286,
+            93,
+            554,
+            563,
+            421
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 240
+        },
+        {
+          "step": 31,
+          "loss": 0.42435950972139835,
+          "grad_norm": 5.661748886108398,
+          "seconds": 4.069660075008869,
+          "tokens": 3886,
+          "supervised_tokens": 396,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v5_arc_970d63df2057ad567f5c",
+            "v5_picture_3179d032b0f7c03f68a6",
+            "v5_cast_1ec2e19ba74070a9989e",
+            "v5_picture_e97b0317a5c9c1f2027e",
+            "v5_teacher_w8_code_00087",
+            "v5_arc_a23a1cff7d2eda4c9ed2",
+            "v5_cast_a35603e7726c1093508e",
+            "v5_arc_5be45318176defc2dfcd"
+          ],
+          "sample_token_counts": [
+            1176,
+            280,
+            244,
+            539,
+            436,
+            498,
+            248,
+            465
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 248
+        },
+        {
+          "step": 32,
+          "loss": 0.715548551059328,
+          "grad_norm": 8.913675308227539,
+          "seconds": 4.016417935490608,
+          "tokens": 3164,
+          "supervised_tokens": 296,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0330_calc",
+            "v5_picture_cdafa9376ee57fcfeb91",
+            "v5_code_6a0602c857a67d493416",
+            "v5_arc_44325159edf11d8d981e",
+            "v5_arc_39845cecc7e2d72f595e",
+            "v5_teacher_v3_obj_guess_g14_t6",
+            "v5_cast_064f823c7740ff764edc",
+            "v5_teacher_v3_obj_ask_g8_t1"
+          ],
+          "sample_token_counts": [
+            417,
+            534,
+            127,
+            454,
+            1156,
+            142,
+            243,
+            91
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 256
+        },
+        {
+          "step": 33,
+          "loss": 0.5409742644988,
+          "grad_norm": 8.668128967285156,
+          "seconds": 4.340688735246658,
+          "tokens": 3669,
+          "supervised_tokens": 578,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_64fc4447b028e95e4456",
+            "v5_arc_74161bea5b30d92a5376",
+            "v5_cast_856729e2dcee346861d5",
+            "v4_arc_00551",
+            "v5_arc_cfd6836f3c600fe9bfec",
+            "v5_teacher_w8_code_00152",
+            "v5_picture_09e521add37887a22e40",
+            "v5_poem_388cdbba2c3e8d21b99a"
+          ],
+          "sample_token_counts": [
+            243,
+            1176,
+            244,
+            811,
+            400,
+            180,
+            537,
+            78
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 264
+        },
+        {
+          "step": 34,
+          "loss": 0.5298078591004014,
+          "grad_norm": 6.0114898681640625,
+          "seconds": 3.997072257101536,
+          "tokens": 3100,
+          "supervised_tokens": 389,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0096_calc",
+            "v5_arc_bb2c9fee4beb1837763e",
+            "v5_object_2e62a3fbf427f950bd65",
+            "v5_cast_1a40a49b3d4e73907b92",
+            "v5_arc_23534a7a18340ee1e426",
+            "v5_poem_173410a69e81796a0d49",
+            "v5_poem_5a8981294e02511a6099",
+            "v5_arc_3e747fd2857786386c37"
+          ],
+          "sample_token_counts": [
+            368,
+            1256,
+            180,
+            244,
+            368,
+            144,
+            109,
+            431
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 272
+        },
+        {
+          "step": 35,
+          "loss": 0.5654155910015106,
+          "grad_norm": 11.308000564575195,
+          "seconds": 3.9503850899636745,
+          "tokens": 2409,
+          "supervised_tokens": 211,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_ef4ac55f86c983690c80",
+            "v5_arc_310d6358ec1f25c41d4a",
+            "v5_teacher_w8_code_00074",
+            "v5_cast_944791d5c48175d1c7a4",
+            "v5_cast_8c893e5d7c5bee381e17",
+            "v5_math_082154398d1d38bde5d1",
+            "v5_poem_fcbc2e8764a5cce9be3d",
+            "v5_teacher_w8_code_00009"
+          ],
+          "sample_token_counts": [
+            243,
+            385,
+            234,
+            246,
+            244,
+            559,
+            163,
+            335
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 280
+        },
+        {
+          "step": 36,
+          "loss": 0.6821661405265331,
+          "grad_norm": 7.676772117614746,
+          "seconds": 4.195256341248751,
+          "tokens": 2298,
+          "supervised_tokens": 233,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_teacher_w8_code_00140",
+            "v5_arc_a6369aac1624f19690fa",
+            "v5_poem_218ecad64985cd21c1a6",
+            "v5_teacher_v3_obj_guess_g431_t4",
+            "v5_picture_8e129e61134ee31617f0",
+            "v5_picture_c6beefbc9ca84e7e8661",
+            "v5_arc_8618fb87e2979b79eae9",
+            "v5_poem_015078b0fa385efc5eaa"
+          ],
+          "sample_token_counts": [
+            257,
+            400,
+            152,
+            137,
+            539,
+            285,
+            400,
+            128
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 288
+        },
+        {
+          "step": 37,
+          "loss": 0.17135425852029584,
+          "grad_norm": 1.4261107444763184,
+          "seconds": 3.8159034326672554,
+          "tokens": 2766,
+          "supervised_tokens": 512,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_teacher_w8_code_00111",
+            "v4_arc_00108_grid",
+            "v4_arc_00510_q4guided",
+            "v5_teacher_w8_code_00218",
+            "v4_math_0335_math_en_CALC",
+            "v4_arc_00282",
+            "v4_arc_00572_q4guided",
+            "v4_riddle_00130"
+          ],
+          "sample_token_counts": [
+            351,
+            448,
+            480,
+            328,
+            409,
+            376,
+            347,
+            27
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 296
+        },
+        {
+          "step": 38,
+          "loss": 0.25880621997930575,
+          "grad_norm": 3.4421136379241943,
+          "seconds": 3.8747015707194805,
+          "tokens": 1552,
+          "supervised_tokens": 269,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_picture_584fa497c8bb0a784556",
+            "v5_cast_12b85a7e5b07148f7a2b",
+            "v5_picture_f4b809b5649b7b62f5ff",
+            "v4_riddle_00071",
+            "v5_poem_35b28bdb5d881d0504f9",
+            "v4_riddle_00246",
+            "v5_teacher_w8_code_00043",
+            "v5_teacher_w8_code_00177"
+          ],
+          "sample_token_counts": [
+            282,
+            243,
+            284,
+            39,
+            174,
+            25,
+            241,
+            264
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 304
+        },
+        {
+          "step": 39,
+          "loss": 0.6116455625742674,
+          "grad_norm": 9.516050338745117,
+          "seconds": 4.653659429401159,
+          "tokens": 4605,
+          "supervised_tokens": 377,
+          "samples": 8,
+          "image_batch": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "sample_ids": [
+            "v5_picture_05a09638a76f1b9a9253",
+            "v5_math_bfa7fbb2f234745e1750",
+            "v5_arc_040de7a7881703d841ac",
+            "v5_poem_675b2b84d8d6734a8e68",
+            "v5_cast_b30b41ed3fbd2ace5fd7",
+            "v5_arc_6821c407b0d891b8d4ae",
+            "v5_math_f3af74e3800c8eebc1ad",
+            "v5_math_768cc3594879fac512ad"
+          ],
+          "sample_token_counts": [
+            535,
+            607,
+            1426,
+            137,
+            244,
+            400,
+            625,
+            631
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 312
+        },
+        {
+          "step": 40,
+          "loss": 0.6806637728586793,
+          "grad_norm": 8.187883377075195,
+          "seconds": 4.074743330478668,
+          "tokens": 3040,
+          "supervised_tokens": 141,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "sample_ids": [
+            "v5_picture_4727d7c301b460a83282",
+            "v5_poem_0e1f93336eb3874b9fa3",
+            "v5_arc_e4514720fd2010f9463f",
+            "v5_object_de3c789c0ed3bd1ded1a",
+            "v4_math_0180_choice",
+            "v5_teacher_v3_obj_ask_g0_t2",
+            "v5_math_71791017d7e86ba39ad4",
+            "v4_pic_0186"
+          ],
+          "sample_token_counts": [
+            282,
+            73,
+            1156,
+            169,
+            363,
+            116,
+            554,
+            327
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 320
+        },
+        {
+          "step": 41,
+          "loss": 0.150767469254788,
+          "grad_norm": 1.8900388479232788,
+          "seconds": 4.063634376972914,
+          "tokens": 3599,
+          "supervised_tokens": 595,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "sample_ids": [
+            "v4_math_0341_math_en_CALC",
+            "v5_poem_1fcad9f4fc577d6af2cb",
+            "v5_code_5a19e2749ab983a7e388",
+            "v4_riddle_00125",
+            "v4_math_0099_choice",
+            "v4_arc_00516",
+            "v4_math_0119_calc",
+            "v5_arc_2daf4e2274a8bd4afba7"
+          ],
+          "sample_token_counts": [
+            396,
+            145,
+            130,
+            29,
+            372,
+            765,
+            406,
+            1356
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 328
+        },
+        {
+          "step": 42,
+          "loss": 0.3907211114928941,
+          "grad_norm": 2.756253242492676,
+          "seconds": 4.408532790839672,
+          "tokens": 3341,
+          "supervised_tokens": 515,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_arc_7f1a889f47f04f899ab4",
+            "v5_teacher_w8_code_00171",
+            "v5_poem_fe68de72adb59c671c35",
+            "v5_poem_47eb2f188f1d09e6adfd",
+            "v4_riddle_00474",
+            "v5_math_c44dc2524d2dca44acdb",
+            "v4_riddle_00024",
+            "v5_arc_3e3455e114802e369d19"
+          ],
+          "sample_token_counts": [
+            1474,
+            415,
+            135,
+            132,
+            38,
+            597,
+            29,
+            521
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 336
+        },
+        {
+          "step": 43,
+          "loss": 0.3945866302237846,
+          "grad_norm": 8.479433059692383,
+          "seconds": 4.024363815784454,
+          "tokens": 2573,
+          "supervised_tokens": 269,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "sample_ids": [
+            "v5_picture_4479c281adaf9c4b3e3c",
+            "v5_poem_79270cf87904df1f75ad",
+            "v5_picture_48befe820e7208152861",
+            "v4_arc_00501",
+            "v4_math_0306_calc",
+            "v4_math_0167_calc",
+            "v4_math_0483_choice",
+            "v5_cast_74a3aef47092ef857e83"
+          ],
+          "sample_token_counts": [
+            286,
+            91,
+            285,
+            441,
+            450,
+            404,
+            372,
+            244
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 344
+        },
+        {
+          "step": 44,
+          "loss": 0.36301424726843834,
+          "grad_norm": 6.493638515472412,
+          "seconds": 4.17737602815032,
+          "tokens": 4097,
+          "supervised_tokens": 570,
+          "samples": 8,
+          "image_batch": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_poem_d82c400332fa8a1f1008",
+            "v5_picture_c041f87026da5ce98d4f",
+            "v5_math_9fb16406e7d0e9c65f47",
+            "v5_poem_68223f6d0b8a45817220",
+            "v4_pic_0047",
+            "v5_teacher_w8_code_00153",
+            "v5_arc_2e55cbae1c898930aaf2",
+            "v5_teacher_w8_code_00147"
+          ],
+          "sample_token_counts": [
+            111,
+            537,
+            608,
+            159,
+            328,
+            488,
+            1440,
+            426
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 352
+        },
+        {
+          "step": 45,
+          "loss": 0.569100092863664,
+          "grad_norm": 15.156299591064453,
+          "seconds": 4.291550025343895,
+          "tokens": 2838,
+          "supervised_tokens": 326,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "sample_ids": [
+            "v5_cast_565a6f198436446507e3",
+            "v5_teacher_w8_code_00246",
+            "v5_arc_490c48c9cf05ce6ca849",
+            "v5_teacher_v3_obj_ask_g20_t3",
+            "v5_cast_da9f0f5ce6af8ae7554c",
+            "v5_cast_fbb28b7e087a1d8c5cac",
+            "v5_poem_8f45545423accf20ab67",
+            "v5_poem_4209bb31b8b522590782"
+          ],
+          "sample_token_counts": [
+            240,
+            371,
+            1356,
+            119,
+            246,
+            243,
+            152,
+            111
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 360
+        },
+        {
+          "step": 46,
+          "loss": 0.23345203534699976,
+          "grad_norm": 3.1915197372436523,
+          "seconds": 3.828244850039482,
+          "tokens": 2273,
+          "supervised_tokens": 434,
+          "samples": 8,
+          "image_batch": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v4_math_0094_math",
+            "v4_arc_00005_grid",
+            "v4_riddle_00187",
+            "v4_riddle_00397",
+            "v5_poem_0cf164598a04a5d949ea",
+            "v4_arc_00051",
+            "v5_poem_5833d6575f39afb3938e",
+            "v4_math_0463_calc"
+          ],
+          "sample_token_counts": [
+            336,
+            318,
+            28,
+            36,
+            153,
+            811,
+            110,
+            481
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 0,
+          "sampler_offset": 368
+        },
+        {
+          "step": 47,
+          "loss": 0.07562103414966259,
+          "grad_norm": 3.9556684494018555,
+          "seconds": 3.9099634289741516,
+          "tokens": 1892,
+          "supervised_tokens": 247,
+          "samples": 8,
+          "image_batch": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "sample_ids": [
+            "v5_poem_ec37381be7bd41d464ec",
+            "v5_poem_70ae9a829ed17c559856",
+            "v5_poem_1c9ba1d07099eca61de8",
+            "v5_picture_bab81cb4d15fbc49ffb9",
+            "v4_math_0375_calc",
+            "v5_picture_10add6a083a9ee331db8",
+            "v5_teacher_w8_code_00096",
+            "v5_cast_c839ff43e0c22c18bc46"
+          ],
+          "sample_token_counts": [
+            153,
+            79,
+            153,
+            283,
+            400,
+            283,
+            301,
+            240
+          ],
+          "no_sync_microsteps": 0,
+          "epoch": 1,
+          "sampler_offset": 0
+        }
+      ],
+      "peak_allocated": 15423454720,
+      "peak_reserved": 18779996160,
+      "vision_grad_modules": [],
+      "fast_path": {
+        "is_fast_path_available": false,
+        "delta_modules": 24,
+        "fla_modules": 24,
+        "causal_conv_modules": 0
+      }
+    }
+  ],
+  "step": 47,
+  "choice_loss": false,
+  "checkpoint": "full3/checkpoint",
+  "dataset_hash": "83a83a39550ecab462b44e6f6ea7072410b54aac6b627e940186e19bc1aca2e4",
+  "training_config_hash": "2a66dac800a025d3328d45b0e0b83c4dd74e39f2621aa15edfbdb4fd0a202ae5",
+  "epoch": 1,
+  "sampler_offset": 0,
+  "init_adapter_from": "/sata/public/zhw/lmfs-v5/full2/checkpoint-epoch-000001",
+  "loaded_lora_tensors": 400
+}

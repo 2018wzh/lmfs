@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架排排站，红黄蓝绿各不同，买它回家擦一擦，脏东西全不见影。打一日常用品\n只输出最简答案。","target":"抹布","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市冷柜里面藏，四季常青不怕凉，切段下锅炒一炒，家家餐桌少不了。打一蔬菜\n只输出最简答案。","target":"葱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架像树林，一根一根立得稳，吃饭时候拿一双，夹菜喝汤都靠它。打一日常用具\n只输出最简答案。","target":"筷子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市门口推着走，四个轮子转悠悠，买好东西往里放，推回家去不用愁。打一超市设施\n只输出最简答案。","target":"购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架小盒子，白白方方一块块，洗完衣服晾起来，阳光一照香喷喷。打一洗涤用品\n只输出最简答案。","target":"肥皂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市袋装一粒粒，白白胖胖圆溜溜，下锅煮熟香又软，逢年过节碗里留。打一食品\n只输出最简答案。","target":"汤圆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架一排排，透明瓶子装起来，做饭炒菜少不了，滴滴香浓味道来。打一调味品\n只输出最简答案。","target":"油","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里面圆又圆，一层一层剥开看，切片炒肉味道鲜，眼泪汪汪为哪般。打一蔬菜\n只输出最简答案。","target":"洋葱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架长又长，白白卷卷纸一张，用完随手丢一旁，清洁卫生它帮忙。打一日常用品\n只输出最简答案。","target":"纸巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市冷柜摆成排，白白方方一块块，下锅煮开浮起来，蘸点醋吃真不赖。打一食品\n只输出最简答案。","target":"饺子","meta":{"family":"synthetic"}}

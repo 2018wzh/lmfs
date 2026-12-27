@@ -1,0 +1,2 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅上，大爷把收音机音量调到最小，嘴里却说“这样才听得清”，他是在说“小声”还是“小升”？——打一公园设施，提示：与“音量”反义有关的谐音。\n只输出最简答案。","target":"清音台","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园健身区，大爷做引体向上，边做边说“我在‘上引’”，旁人问“你引什么？”——打一公园健身器材，谐音“引体向上”。\n只输出最简答案。","target":"单杠","meta":{"family":"synthetic"}}

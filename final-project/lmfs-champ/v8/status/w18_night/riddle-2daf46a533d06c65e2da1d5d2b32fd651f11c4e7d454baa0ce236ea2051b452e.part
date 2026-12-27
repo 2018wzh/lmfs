@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边一件宝，太阳底下晒得巧，洗完衣服挂上去，风吹日晒它不老。\n只输出最简答案。","target":"晾衣绳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道旁边立得直，白天不亮夜里明，一声哨响它最忙，照得球场亮晶晶。\n只输出最简答案。","target":"灯柱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场角落一棵树，夏天撑伞冬天秃，树下乘凉人不断，风吹叶响似读书。\n只输出最简答案。","target":"大树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n足球场上白线画，一圈围住绿草地，球员进球它不动，裁判看它定胜负。\n只输出最简答案。","target":"球场线","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道中间一条线，笔直伸向远方边，运动员们踩它过，不分胜负它在前。\n只输出最简答案。","target":"终点线","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上一声响，运动员们齐出发，声音虽小传得远，全靠气息送出来。\n只输出最简答案。","target":"哨声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n球场边上一块牌，上面数字不停改，主队客队各一边，比赛时间它来摆。\n只输出最简答案。","target":"计分牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边小房子，运动员们换衣裳，进去出来精神爽，比赛之前要进场。\n只输出最简答案。","target":"更衣室","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场中央一块地，白色粉末画线忙，比赛之前先撒上，界线分明不乱行。\n只输出最简答案。","target":"石灰粉","meta":{"family":"synthetic"}}

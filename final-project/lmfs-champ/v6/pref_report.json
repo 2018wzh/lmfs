@@ -1,0 +1,17 @@
+{
+  "arc": {
+    "n": 96,
+    "normal_correct": 54,
+    "reverse_correct": 58,
+    "both_correct": 42,
+    "same_letter": 28,
+    "invalid": 14
+  },
+  "math": {
+    "n": 96,
+    "normal_correct": 51,
+    "reverse_correct": 46,
+    "both_correct": 1,
+    "same_letter": 95
+  }
+}

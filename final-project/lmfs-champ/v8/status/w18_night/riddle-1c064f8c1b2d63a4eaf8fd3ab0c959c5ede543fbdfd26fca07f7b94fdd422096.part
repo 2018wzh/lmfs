@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园篱边一根藤，藤上百花开得盛，一人立在花前看，下面藏着一颗心。\n只输出最简答案。","target":"蕊","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花圃中间方方土，土上一口小方井，井边一人低头看，园中浇水靠它行。\n只输出最简答案。","target":"畦","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花坛边上草初生，草下藏着一颗日，日光照得草儿绿，园中处处是春光。\n只输出最简答案。","target":"萌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园树上挂小灯，灯下一点小火星，树上有人轻轻摘，摘下一串红果子。\n只输出最简答案。","target":"枣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园角落月光照，月下一人倚着树，树下小犬正打盹，夜深园静闻虫鸣。\n只输出最简答案。","target":"床","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园水池边一方，方中一竖立中央，池水清清映蓝天，园丁取水浇花忙。\n只输出最简答案。","target":"由","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花棚顶上竹片编，竹下藏着一颗心，棚中花香阵阵来，蝴蝶蜜蜂常来做客。\n只输出最简答案。","target":"篇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园门口立根木，木旁一人正张望，门内小径通深处，来人问路指方向。\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花圃尽头一座亭，亭下藏着一颗心，亭中人儿静读书，花香伴着书声起。\n只输出最简答案。","target":"停","meta":{"family":"synthetic"}}

@@ -1,0 +1,99 @@
+
+=================================== ERRORS ====================================
+____________ ERROR collecting v6/sprint/tests/test_cast_sprint.py _____________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\tests\test_cast_sprint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\tests\test_cast_sprint.py:11: in <module>
+    from harness.pk_server import should_request_free_help
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+___________ ERROR collecting v6/sprint/tests/test_picture_sprint.py ___________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\tests\test_picture_sprint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\tests\test_picture_sprint.py:9: in <module>
+    from harness.pk_server import MatchSessionHandler
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+__________ ERROR collecting v6/sprint/tests/test_protocol_sprint.py ___________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\tests\test_protocol_sprint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\tests\test_protocol_sprint.py:11: in <module>
+    from harness.pk_server import MatchSessionHandler, _extract_opponent_wrong_answers
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+___________ ERROR collecting v6/sprint/tests/test_riddle_sprint.py ____________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\tests\test_riddle_sprint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\tests\test_riddle_sprint.py:10: in <module>
+    from harness.pk_server import MatchSessionHandler
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+_______________ ERROR collecting v6/sprint/final7/test_joint.py _______________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\final7\test_joint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\final7\test_joint.py:5: in <module>
+    import torch
+E   ModuleNotFoundError: No module named 'torch'
+______________ ERROR collecting v6/sprint/final7/test_native.py _______________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\final7\test_native.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\final7\test_native.py:8: in <module>
+    from tokenizers import Tokenizer
+E   ModuleNotFoundError: No module named 'tokenizers'
+_______________ ERROR collecting v6/sprint/final7/test_views.py _______________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v6\sprint\final7\test_views.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+..\v6\sprint\final7\test_views.py:7: in <module>
+    from test_cast_sprint import fixture,A
+..\v6\sprint\tests\test_cast_sprint.py:11: in <module>
+    from harness.pk_server import should_request_free_help
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+____________________ ERROR collecting v8/tests/test_v8.py _____________________
+ImportError while importing test module 'D:\Workspace\lmfs\lmfs-champ\v8\tests\test_v8.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+D:\anaconda3\Lib\importlib\__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_v8.py:21: in <module>
+    from harness.pk_server import MatchSessionHandler
+runtime\harness\pk_server.py:20: in <module>
+    from websockets.exceptions import ConnectionClosed
+E   ModuleNotFoundError: No module named 'websockets'
+=========================== short test summary info ===========================
+ERROR ..\v6\sprint\tests\test_cast_sprint.py
+ERROR ..\v6\sprint\tests\test_picture_sprint.py
+ERROR ..\v6\sprint\tests\test_protocol_sprint.py
+ERROR ..\v6\sprint\tests\test_riddle_sprint.py
+ERROR ..\v6\sprint\final7\test_joint.py
+ERROR ..\v6\sprint\final7\test_native.py
+ERROR ..\v6\sprint\final7\test_views.py
+ERROR tests\test_v8.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 8 errors during collection !!!!!!!!!!!!!!!!!!!
+8 errors in 8.73s

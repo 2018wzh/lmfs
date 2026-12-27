@@ -1,0 +1,11 @@
+{
+  "scope": "Admitted training PROGRAM inputs. Local target functions must pass all demonstrations.",
+  "tasks": 60,
+  "result": {
+    "abstain": 48,
+    "previous_hit": 11,
+    "new_hit": 1
+  },
+  "p95_ms": 13.727600016864017,
+  "max_ms": 18.34370000869967
+}

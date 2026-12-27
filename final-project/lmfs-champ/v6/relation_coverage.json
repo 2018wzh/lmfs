@@ -1,0 +1,56 @@
+{
+  "synthetic": {
+    "generated": 120,
+    "valid_unique": 77,
+    "rules": {
+      "compress": {
+        "trials": 20,
+        "correct": 17,
+        "declined": 3
+      },
+      "halo": {
+        "trials": 20,
+        "correct": 20
+      },
+      "island": {
+        "trials": 20,
+        "declined": 15,
+        "correct": 5
+      },
+      "reflect": {
+        "trials": 20,
+        "correct": 19,
+        "declined": 1
+      },
+      "negative": {
+        "trials": 20,
+        "declined": 20
+      }
+    }
+  },
+  "b2": {
+    "counts": {
+      "total": 18,
+      "old_tried": 18,
+      "old_correct": 18,
+      "tried": 18,
+      "correct": 18
+    },
+    "increment_by_rule": {},
+    "p95_pair_of_calls_ms": 34.1
+  },
+  "dev": {
+    "counts": {
+      "total": 56,
+      "old_tried": 18,
+      "old_correct": 17,
+      "tried": 19,
+      "correct": 18
+    },
+    "increment_by_rule": {
+      "local_correct": 1
+    },
+    "p95_pair_of_calls_ms": 17.71
+  },
+  "sha256": "e0704c34f4f50d90a13cdd5180b08a389992a11540e7baf005d68db6c0bdc737"
+}

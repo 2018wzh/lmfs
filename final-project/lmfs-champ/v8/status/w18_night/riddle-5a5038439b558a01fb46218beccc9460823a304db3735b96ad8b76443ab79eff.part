@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的车间里，铁臂挥舞从不停歇，虽无骨肉却力大无穷，日夜替人搬东西。打一物\n只输出最简答案。","target":"机械臂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的流水线上，它吞进原料吐出成品，昼夜轰鸣不喊累，工人守着它转。打一机器\n只输出最简答案。","target":"机床","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的仓库角落，它浑身刻满横线，量的是长短，帮人裁料不差分毫。打一工具\n只输出最简答案。","target":"卷尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的质检台上，它睁一只眼紧盯瑕疵，光一扫便见分晓，从不放过半点错。打一工具\n只输出最简答案。","target":"放大镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的配电房里，它默默蓄着能量，断电时才显身手，关键时刻救命急。打一设备\n只输出最简答案。","target":"应急灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的车间门口，它站着不动却记性极好，谁进谁出它都清楚，刷脸才放行。打一设备\n只输出最简答案。","target":"门禁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的工人手上，它薄如蝉翼护着掌心，搬料时不伤手，用完随手一扔。打一物\n只输出最简答案。","target":"手套","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的茶水间里，它肚中滚烫冒着白气，工人排队等它开口，一杯暖心提精神。打一物\n只输出最简答案。","target":"热水壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的车间墙上，它圆面红心挂得高，火起时无人敢碰，砸碎才保平安。打一设备\n只输出最简答案。","target":"消防栓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号243的厂区路上，它四个轮子载着货物，来回穿梭不歇脚，叉起托盘就走。打一车辆\n只输出最简答案。","target":"叉车","meta":{"family":"synthetic"}}

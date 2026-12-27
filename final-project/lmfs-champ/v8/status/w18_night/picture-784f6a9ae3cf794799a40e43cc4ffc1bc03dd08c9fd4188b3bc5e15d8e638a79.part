@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"柳岸","meta":{"family":"teacher","caption":"一张公交到站信息图，左侧显示到站时间为17:19，右侧表格列出茶室、草坡、桃源、柳岸、北门五个终点的发车时间。"},"image":"images/b6fd9d6a45b3e5a0e53ab5e573309256a2cbced60c98ecf61189f92d78a0b0b1.png"}

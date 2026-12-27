@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里切菜，刀落砧板响叮当，妈妈问盐放哪了，爸爸指指灶台旁——打一家庭用品（谐音）\n只输出最简答案。","target":"盐罐（言官）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n洗衣机转得欢，衣服在里面翻跟头，突然停了不转了，妈妈说它——打一电器故障（谐音）\n只输出最简答案。","target":"没电（没颠）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n客厅沙发上，爸爸看球赛喊加油，妈妈嫌吵捂住耳朵，爸爸递给她——打一物品（谐音）\n只输出最简答案。","target":"耳塞（尔赛）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n阳台上晾衣服，风吹衣架晃悠悠，一件衬衫掉下楼，邻居捡到喊——打一动作（谐音）\n只输出最简答案。","target":"还衣（怀疑）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冰箱里拿鸡蛋，手一滑掉地上，蛋清蛋黄流一地，妈妈叹气说——打一成语（谐音）\n只输出最简答案。","target":"完蛋（碗蛋）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卫生间水龙头滴水，滴答滴答不停歇，爸爸拿扳手来修，拧了半天说——打一状态（谐音）\n只输出最简答案。","target":"没拧（没宁）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n餐桌上吃饺子，醋瓶空了倒不出，弟弟跑去厨房拿，回来却说——打一物品（谐音）\n只输出最简答案。","target":"瓶子（平子）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卧室里关灯睡觉，窗外月光照进来，妈妈拉窗帘说——打一动作（谐音）\n只输出最简答案。","target":"遮光（折光）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里找本书看，书架太高够不着，爸爸搬来凳子踩上去，妈妈说——打一提醒（谐音）\n只输出最简答案。","target":"小心（小心）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n过年大扫除，拖把水桶齐上阵，擦完玻璃擦地板，爸爸累得说——打一感受（谐音）\n只输出最简答案。","target":"腰酸（要酸）","meta":{"family":"synthetic"}}

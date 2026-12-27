@@ -1,0 +1,12 @@
+{
+  "source": 307,
+  "outcomes": {
+    "eligible": 261,
+    "constant_only": 9,
+    "incorrect": 35,
+    "exec_error": 1,
+    "incomplete_or_invalid": 1
+  },
+  "new_for_teacher": 60,
+  "note": "Training only. Numerical execution does not establish generality or program independence."
+}

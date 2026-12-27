@@ -1,0 +1,15 @@
+{
+  "corpus": "public305_training_only",
+  "interpretation": "Teacher, first six characters of line one. Not whole poem accuracy.",
+  "counts": {
+    "total": 2135,
+    "direct": 591,
+    "stopped": 2085,
+    "valid_guesses": 1804,
+    "guessed_or_direct": 990,
+    "rescues": 456,
+    "regressions": 57,
+    "exact_name_then_prefix": 770,
+    "groups_with_at_least_one_correct_prefix": 273
+  }
+}

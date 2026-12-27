@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n下课铃一响，食堂门口排长队，打一校园常见物品——它先被端在手上，再被送进嘴里\n只输出最简答案。","target":"饭卡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n黑板上写满字，课间有人擦得飞快，打一文具——用完它就得换新的\n只输出最简答案。","target":"粉笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n操场边一到中午就冒热气，打一器具——它能把饭保温到下午\n只输出最简答案。","target":"饭桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n课间十分钟，走廊里最热闹，打一动作——人多时总显得挤\n只输出最简答案。","target":"抢厕所","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老师一进教室先看这个，打一物件——每天的值日生都会填它\n只输出最简答案。","target":"出勤表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n图书馆里最安静，打一行为——做久了脖子会酸\n只输出最简答案。","target":"看书","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n放学路上有人扛着它，打一校园物品——里面装着今天的作业\n只输出最简答案。","target":"书包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n教室里最怕停电，一停就全暗，打一物品——挂在头顶，按开关就亮\n只输出最简答案。","target":"日光灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n体育课跑完步，人人手里都拿着它，打一器具——拧开盖子才能喝\n只输出最简答案。","target":"水壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n考试前老师发下来，写完还要交回去，打一物品——上面印着格子和题号\n只输出最简答案。","target":"试卷","meta":{"family":"synthetic"}}

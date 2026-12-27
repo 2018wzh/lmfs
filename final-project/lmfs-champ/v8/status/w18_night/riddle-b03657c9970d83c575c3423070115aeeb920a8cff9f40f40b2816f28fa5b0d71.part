@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么商品越买越少，不买反而越来越多？\n只输出最简答案。","target":"欠款","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架上什么商品标价越高，顾客越愿意拿？\n只输出最简答案。","target":"免费样品","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么车不用推也不用开，却每天被顾客推着走？\n只输出最简答案。","target":"购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么门顾客天天进，却从不见它关上？\n只输出最简答案。","target":"旋转门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么秤称什么都不显示重量，只显示价格？\n只输出最简答案。","target":"计价秤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么袋子越装越轻，顾客却越装越高兴？\n只输出最简答案。","target":"购物袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么商品摆在最显眼处，顾客却从不掏钱买？\n只输出最简答案。","target":"警示牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么声音每天响无数遍，却没有人接听？\n只输出最简答案。","target":"广播","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么车永远停在门口，谁都可以推走？\n只输出最简答案。","target":"购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么商品过期反而更值钱？\n只输出最简答案。","target":"积分","meta":{"family":"synthetic"}}

@@ -1,0 +1,17 @@
+# Worker 63 · V9 staging on 37563 · 2026-12-26
+- Local runtime: 531 passed, 0 failures in 4.92 s with PYTHONPATH set to runtime (initial collection lacked contracts).
+- Base: lmfs-final-gpu:/ai/lmfs2026/gjzwzh/v8/ · CPU only, no GPU workloads or RC1 changes.
+- runtime_v9/ staged. Archive SHA-256 matched 61af0e0a5e993d035fe17813794e762c3f30d5f082bd858a3b6c4d89e7bca60a.
+- Verified SHA-256 under runtime_v9/harness/ against local files
+  - arc_turbo.py 9870d3ad17d71af669d393820c868a0ba74376519ad9517b405c0336139a6ec6
+  - math_fusion.py 8823d90bbb5aacba87cc05e580f6fc29faf852edf66868267304e5a1aa46e990
+  - code_codet.py 805048037a5044980bf2c657cfb67e035bcb75bcbf789670df80ff980c28e73b
+  - solvers.py 69acd936f12b8fc79fac8d576873dd3a0402b8988117fb313f741b3fdd282663
+  - v9_consistency.py 9a5d0bcbdebbf3e917446a5bf76289d67846408fb04a8db378388fe4d90243fc
+- Verified picture_v4_gen2_v9.tar.zst from L40: ccb497ff33c323827301dfd0dc80f5b332293ecdef26d3fc828fc46c3309bb7e
+- loras/picture_v4_gen2_v9/adapter_model.safetensors a176100cea55cafb7b385ddf103590ea2852087a244158095b82567161948ada
+  - 400/400 finite BF16 tensors. Valid LoRA adapter_config.json, rank 128, SHA-256 1c29ccecb7908d4a4d501c66af38285ea56a50b07bb51246bed63e7f55c53b09
+- loras/riddle_strong_v9/adapter_model.safetensors f1a61aed5949712c7efdaa464dd92c1f6d103f06112e3ae303c91dde8021415c
+  - 400/400 finite BF16 tensors. Valid LoRA adapter_config.json, rank 64, SHA-256 e9f5a84a9cdf20ffc2f9399e001d204b450422c2edd5d633c92af347e81b5c12
+- GPU 0 A800 at 18:10 server time: 0% utilization, 53,039 MiB free, 28,115/81,920 MiB used. VLLM::EngineCore PID 215534 held 28,104 MiB.
+- df -h /ai/lmfs2026/gjzwzh after cleanup: 2.0T total, 2.0T used (rounded), 51G available, 98% used.

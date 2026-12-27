@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房灯下，一物方正，页页有字，篇篇无声，读书人日日相对，却不是书。\n只输出最简答案。","target":"本子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n桌角静坐，腹中藏钉，张口便咬，咬住纸张不放松。\n只输出最简答案。","target":"订书机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗边，细长一枝，头上有花，花开五瓣，五瓣都是小尖牙。\n只输出最简答案。","target":"梅花针","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n案头一物，圆圆如镜，照人照物，照不出声，翻过来却见一片黑。\n只输出最简答案。","target":"放大镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房墙上，白面黑字，一日一换，过时不候，催人起身。\n只输出最简答案。","target":"日历","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书桌一角，方方正正，面如棋盘，格中有字，落子无声。\n只输出最简答案。","target":"字帖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房门后，立着一物，布衣裹身，不食不语，客来先迎，客去不语。\n只输出最简答案。","target":"衣帽架","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n案上小杯，肚里装水，笔来便饮，饮罢吐黑。\n只输出最简答案。","target":"墨水瓶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房地上，圆圆一物，脚踏便转，转出风来，风凉人不凉。\n只输出最简答案。","target":"电风扇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书桌抽屉，藏着一物，扁扁长长，量长量短，量不出心。\n只输出最简答案。","target":"直尺","meta":{"family":"synthetic"}}

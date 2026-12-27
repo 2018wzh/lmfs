@@ -1,0 +1,1921 @@
+{
+  "schema_version": 1,
+  "project": "LMFS 2026 Final Project",
+  "plan": "FINAL_PROJECT_PLAN.md",
+  "target": {
+    "name": "target5090",
+    "endpoint": "wzhgjz@120.224.203.37:10052",
+    "hostname": "dz-a4-4-s52-gpu",
+    "survey_time": "2026-12-21T15:43:31+00:00",
+    "assignment_source": "https://dasellmg.yuque.com/org-wiki-dasellmg-vsl5wg/lmfs2026/bbzdvbyemcii7q94",
+    "assignment": [
+      4,
+      5
+    ],
+    "guard": "CUDA_VISIBLE_DEVICES=4,5 for remote shell; 4 only for model runs. Physical UUID checked against cuda:0. No training.",
+    "initial_smi_columns": "index,uuid,bus,name,used,total,util,driver",
+    "initial": [
+      "4, GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 00000001:16:00.0, NVIDIA GeForce RTX 5090, 2 MiB, 32607 MiB, 0 %, 620.73.04",
+      "5, GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8, 00000001:40:00.0, NVIDIA GeForce RTX 5090, 2 MiB, 32607 MiB, 0 %, 620.73.04"
+    ],
+    "initial_compute_processes": 0,
+    "driver_cuda_max": "13.5",
+    "final_smi": [
+      "4, 2 MiB, 0 %",
+      "5, 2 MiB, 0 %"
+    ]
+  },
+  "shared": {
+    "root": "/data/lmfs2026/wzhgjz/final_project",
+    "mkdir_p_verified": [
+      "contracts 775 directory",
+      "datasets/v1 775 directory",
+      "datasets/v2_error_fix 775 directory",
+      "datasets/object_facts 775 directory",
+      "error_logs 775 directory",
+      "checkpoints 775 directory"
+    ],
+    "disk_bytes": {
+      "total": 7619772022784,
+      "used": 6018689814528,
+      "free": 1216990445568
+    },
+    "scope": "/data filesystem availability, user quota unknown"
+  },
+  "environment": {
+    "uv": "0.14.0",
+    "python": [
+      {
+        "path": "/usr/bin/python3",
+        "version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+        "packages": {
+          "torch": null,
+          "transformers": null,
+          "peft": null,
+          "accelerate": null,
+          "sglang": null,
+          "vllm": null,
+          "flash-attn": null,
+          "flash-linear-attention": null,
+          "fla-core": null,
+          "causal-conv1d": null,
+          "triton": null,
+          "websockets": null,
+          "sympy": null,
+          "xgrammar": null
+        }
+      },
+      {
+        "path": "/data/lmfs2026/wzhgjz/final_project/.venv/bin/python",
+        "version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+        "packages": {
+          "torch": "2.10.0",
+          "transformers": "5.5.4",
+          "peft": "0.22.0",
+          "accelerate": "1.16.0",
+          "sglang": null,
+          "vllm": null,
+          "flash-attn": null,
+          "flash-linear-attention": null,
+          "fla-core": null,
+          "causal-conv1d": null,
+          "triton": "3.6.0",
+          "websockets": null,
+          "sympy": "1.14.0",
+          "xgrammar": null
+        }
+      }
+    ],
+    "project_import_discovery": {
+      "fla": false,
+      "causal_conv1d": false,
+      "vllm": false,
+      "sglang": false,
+      "flash_attn": false
+    },
+    "backend_resolution": {
+      "command": "uv pip install --python .venv/bin/python --dry-run --only-binary :all: --no-cache <package>",
+      "output": [
+        "vllm",
+        "Resolved 200 packages in 10.19s",
+        "Would download 162 packages",
+        "Would uninstall 9 packages",
+        "Would install 162 packages",
+        " - torch==2.10.0",
+        " + torch==2.14.0",
+        " - transformers==5.5.4",
+        " + transformers==5.25.1",
+        " + vllm==0.35.0",
+        "exit 0",
+        "sglang",
+        "Resolved 206 packages in 6.75s",
+        "Would download 168 packages",
+        "Would uninstall 9 packages",
+        "Would install 168 packages",
+        " + sglang==1.0.1",
+        " - torch==2.10.0",
+        " + torch==2.15.0",
+        " - transformers==5.5.4",
+        " + transformers==5.19.0",
+        "exit 0"
+      ],
+      "decision": "Both wheel dependency graphs resolve, both replace torch and transformers. Use separate environments. No installation, kernel compatibility or engine performance verified."
+    }
+  },
+  "base_models": {
+    "root": "/data/lmfs2026/base-models",
+    "entries": [
+      "Qwen3.5-4B-Base",
+      "gemma-3-4b-pt"
+    ],
+    "models": {
+      "Qwen3.5-4B-Base": {
+        "files": {
+          "model.safetensors-00002-of-00002.safetensors": 3990429344,
+          "config.json": 3161,
+          "merges.txt": 3353259,
+          "LICENSE": 11343,
+          "model.safetensors.index.json": 76196,
+          "README.md": 3722,
+          "video_preprocessor_config.json": 386,
+          "tokenizer_config.json": 16713,
+          "vocab.json": 6722759,
+          "tokenizer.json": 12807196,
+          "model.safetensors-00001-of-00002.safetensors": 5329398712,
+          "preprocessor_config.json": 390,
+          ".gitattributes": 1570
+        },
+        "shards": {
+          "model.safetensors-00001-of-00002.safetensors": {
+            "tensors": 87,
+            "payload": 5329387520
+          },
+          "model.safetensors-00002-of-00002.safetensors": {
+            "tensors": 651,
+            "payload": 3990350336
+          }
+        },
+        "index_metadata": {
+          "total_size": 9319737856
+        },
+        "payload_sum": 9319737856,
+        "index_keys": 738,
+        "json_parse": true,
+        "keys_and_bounds_match": true
+      },
+      "gemma-3-4b-pt": {
+        "files": {
+          "config.json": 815,
+          "generation_config.json": 215,
+          "model.safetensors.index.json": 90558,
+          "processor_config.json": 70,
+          "special_tokens_map.json": 662,
+          "model-00002-of-00002.safetensors": 3639026128,
+          "README.md": 24011,
+          "tokenizer_config.json": 1155389,
+          "tokenizer.model": 4689074,
+          "tokenizer.json": 33384570,
+          "added_tokens.json": 35,
+          "preprocessor_config.json": 570,
+          ".gitattributes": 1760,
+          "model-00001-of-00002.safetensors": 4961251752
+        },
+        "shards": {
+          "model-00001-of-00002.safetensors": {
+            "tensors": 630,
+            "payload": 4961166048
+          },
+          "model-00002-of-00002.safetensors": {
+            "tensors": 253,
+            "payload": 3638992896
+          }
+        },
+        "index_metadata": {
+          "total_size": 8600158944
+        },
+        "payload_sum": 8600158944,
+        "index_keys": 883,
+        "json_parse": true,
+        "keys_and_bounds_match": true
+      }
+    },
+    "integrity": "JSON parsing, safetensors headers, exact shard key sets and data bounds, payload sums vs index metadata. No upstream checksum comparison. Qwen loaded for inference."
+  },
+  "qwen": {
+    "config": {
+      "architectures": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "image_token_id": 248056,
+      "model_type": "qwen3_5",
+      "text_config": {
+        "attention_bias": false,
+        "attention_dropout": 0,
+        "attn_output_gate": true,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "full_attention_interval": 4,
+        "head_dim": 256,
+        "hidden_act": "silu",
+        "hidden_size": 2560,
+        "initializer_range": 0.02,
+        "intermediate_size": 9216,
+        "layer_types": [
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention"
+        ],
+        "linear_conv_kernel_dim": 4,
+        "linear_key_head_dim": 128,
+        "linear_num_key_heads": 16,
+        "linear_num_value_heads": 32,
+        "linear_value_head_dim": 128,
+        "max_position_embeddings": 262144,
+        "mlp_only_layers": [],
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "mtp_use_dedicated_embeddings": false,
+        "num_attention_heads": 16,
+        "num_hidden_layers": 32,
+        "num_key_value_heads": 4,
+        "rms_norm_eps": 0.000001,
+        "tie_word_embeddings": true,
+        "use_cache": true,
+        "vocab_size": 248320,
+        "mamba_ssm_dtype": "float32",
+        "rope_parameters": {
+          "mrope_interleaved": true,
+          "mrope_section": [
+            11,
+            11,
+            10
+          ],
+          "rope_type": "default",
+          "rope_theta": 10000000,
+          "partial_rotary_factor": 0.25
+        }
+      },
+      "tie_word_embeddings": true,
+      "transformers_version": "4.57.0.dev0",
+      "video_token_id": 248057,
+      "vision_config": {
+        "deepstack_visual_indexes": [],
+        "depth": 24,
+        "hidden_act": "gelu_pytorch_tanh",
+        "hidden_size": 1024,
+        "in_channels": 3,
+        "initializer_range": 0.02,
+        "intermediate_size": 4096,
+        "model_type": "qwen3_5",
+        "num_heads": 16,
+        "num_position_embeddings": 2304,
+        "out_hidden_size": 2560,
+        "patch_size": 16,
+        "spatial_merge_size": 2,
+        "temporal_patch_size": 2
+      },
+      "vision_end_token_id": 248054,
+      "vision_start_token_id": 248053
+    },
+    "index_patterns": {
+      "model.language_model.embed_tokens.weight": 1,
+      "model.language_model.layers.{i}.mlp.down_proj.weight": 32,
+      "model.language_model.layers.{i}.mlp.gate_proj.weight": 32,
+      "model.language_model.layers.{i}.mlp.up_proj.weight": 32,
+      "mtp.layers.{i}.mlp.down_proj.weight": 1,
+      "mtp.layers.{i}.mlp.gate_proj.weight": 1,
+      "mtp.layers.{i}.mlp.up_proj.weight": 1,
+      "model.language_model.layers.{i}.self_attn.q_proj.weight": 8,
+      "model.language_model.layers.{i}.linear_attn.in_proj_qkv.weight": 24,
+      "mtp.layers.{i}.self_attn.q_proj.weight": 1,
+      "model.visual.merger.linear_fc1.weight": 1,
+      "mtp.fc.weight": 1,
+      "model.language_model.layers.{i}.linear_attn.out_proj.weight": 24,
+      "model.language_model.layers.{i}.self_attn.o_proj.weight": 8,
+      "model.language_model.layers.{i}.linear_attn.in_proj_z.weight": 24,
+      "mtp.layers.{i}.self_attn.o_proj.weight": 1,
+      "model.visual.merger.linear_fc2.weight": 1,
+      "model.visual.blocks.{i}.mlp.linear_fc1.weight": 24,
+      "model.visual.blocks.{i}.mlp.linear_fc2.weight": 24,
+      "model.visual.blocks.{i}.attn.qkv.weight": 24,
+      "model.language_model.layers.{i}.self_attn.k_proj.weight": 8,
+      "model.language_model.layers.{i}.self_attn.v_proj.weight": 8,
+      "mtp.layers.{i}.self_attn.k_proj.weight": 1,
+      "mtp.layers.{i}.self_attn.v_proj.weight": 1,
+      "model.visual.pos_embed.weight": 1,
+      "model.visual.patch_embed.proj.weight": 1,
+      "model.visual.blocks.{i}.attn.proj.weight": 24,
+      "model.language_model.layers.{i}.linear_attn.in_proj_b.weight": 24,
+      "model.language_model.layers.{i}.linear_attn.in_proj_a.weight": 24,
+      "model.language_model.layers.{i}.linear_attn.conv1d.weight": 24,
+      "model.visual.blocks.{i}.mlp.linear_fc1.bias": 24,
+      "model.visual.merger.linear_fc1.bias": 1,
+      "model.visual.blocks.{i}.attn.qkv.bias": 24,
+      "model.language_model.layers.{i}.post_attention_layernorm.weight": 32,
+      "model.language_model.layers.{i}.input_layernorm.weight": 32,
+      "mtp.layers.{i}.input_layernorm.weight": 1,
+      "mtp.pre_fc_norm_embedding.weight": 1,
+      "mtp.pre_fc_norm_hidden.weight": 1,
+      "mtp.layers.{i}.post_attention_layernorm.weight": 1,
+      "mtp.norm.weight": 1,
+      "model.language_model.norm.weight": 1,
+      "model.visual.merger.linear_fc2.bias": 1,
+      "model.visual.blocks.{i}.attn.proj.bias": 24,
+      "model.visual.blocks.{i}.mlp.linear_fc2.bias": 24,
+      "model.visual.blocks.{i}.norm1.bias": 24,
+      "model.visual.blocks.{i}.norm1.weight": 24,
+      "model.visual.blocks.{i}.norm2.bias": 24,
+      "model.visual.blocks.{i}.norm2.weight": 24,
+      "model.visual.merger.norm.bias": 1,
+      "model.visual.merger.norm.weight": 1,
+      "model.visual.patch_embed.proj.bias": 1,
+      "model.language_model.layers.{i}.self_attn.k_norm.weight": 8,
+      "model.language_model.layers.{i}.self_attn.q_norm.weight": 8,
+      "model.language_model.layers.{i}.linear_attn.norm.weight": 24,
+      "mtp.layers.{i}.self_attn.k_norm.weight": 1,
+      "mtp.layers.{i}.self_attn.q_norm.weight": 1,
+      "model.language_model.layers.{i}.linear_attn.A_log": 24,
+      "model.language_model.layers.{i}.linear_attn.dt_bias": 24
+    },
+    "zero_based_layers": {
+      "linear_attention": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30
+      ],
+      "full_attention": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31
+      ]
+    },
+    "runtime_modules": {
+      "model.visual.patch_embed.proj": {
+        "type": "Conv3d",
+        "shape": [
+          1024,
+          3,
+          2,
+          16,
+          16
+        ],
+        "count": 1
+      },
+      "model.visual.blocks.{i}.attn.qkv": {
+        "type": "Linear",
+        "shape": [
+          3072,
+          1024
+        ],
+        "count": 24
+      },
+      "model.visual.blocks.{i}.attn.proj": {
+        "type": "Linear",
+        "shape": [
+          1024,
+          1024
+        ],
+        "count": 24
+      },
+      "model.visual.blocks.{i}.mlp.linear_fc1": {
+        "type": "Linear",
+        "shape": [
+          4096,
+          1024
+        ],
+        "count": 24
+      },
+      "model.visual.blocks.{i}.mlp.linear_fc2": {
+        "type": "Linear",
+        "shape": [
+          1024,
+          4096
+        ],
+        "count": 24
+      },
+      "model.visual.merger.linear_fc1": {
+        "type": "Linear",
+        "shape": [
+          4096,
+          4096
+        ],
+        "count": 1
+      },
+      "model.visual.merger.linear_fc2": {
+        "type": "Linear",
+        "shape": [
+          2560,
+          4096
+        ],
+        "count": 1
+      },
+      "model.language_model.layers.{i}.linear_attn.conv1d": {
+        "type": "Conv1d",
+        "shape": [
+          8192,
+          1,
+          4
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.linear_attn.out_proj": {
+        "type": "Linear",
+        "shape": [
+          2560,
+          4096
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.linear_attn.in_proj_qkv": {
+        "type": "Linear",
+        "shape": [
+          8192,
+          2560
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.linear_attn.in_proj_z": {
+        "type": "Linear",
+        "shape": [
+          4096,
+          2560
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.linear_attn.in_proj_b": {
+        "type": "Linear",
+        "shape": [
+          32,
+          2560
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.linear_attn.in_proj_a": {
+        "type": "Linear",
+        "shape": [
+          32,
+          2560
+        ],
+        "count": 24
+      },
+      "model.language_model.layers.{i}.mlp.gate_proj": {
+        "type": "Linear",
+        "shape": [
+          9216,
+          2560
+        ],
+        "count": 32
+      },
+      "model.language_model.layers.{i}.mlp.up_proj": {
+        "type": "Linear",
+        "shape": [
+          9216,
+          2560
+        ],
+        "count": 32
+      },
+      "model.language_model.layers.{i}.mlp.down_proj": {
+        "type": "Linear",
+        "shape": [
+          2560,
+          9216
+        ],
+        "count": 32
+      },
+      "model.language_model.layers.{i}.self_attn.q_proj": {
+        "type": "Linear",
+        "shape": [
+          8192,
+          2560
+        ],
+        "count": 8
+      },
+      "model.language_model.layers.{i}.self_attn.k_proj": {
+        "type": "Linear",
+        "shape": [
+          1024,
+          2560
+        ],
+        "count": 8
+      },
+      "model.language_model.layers.{i}.self_attn.v_proj": {
+        "type": "Linear",
+        "shape": [
+          1024,
+          2560
+        ],
+        "count": 8
+      },
+      "model.language_model.layers.{i}.self_attn.o_proj": {
+        "type": "Linear",
+        "shape": [
+          2560,
+          4096
+        ],
+        "count": 8
+      },
+      "lm_head": {
+        "type": "Linear",
+        "shape": [
+          248320,
+          2560
+        ],
+        "count": 1
+      }
+    },
+    "linear_weight_shape": "[out_features, in_features]",
+    "lora": {
+      "language_linear_count": 248,
+      "language_only_regex": "^model\\.language_model\\.layers\\.\\d+\\.(?:mlp\\.(?:gate_proj|up_proj|down_proj)|self_attn\\.(?:q_proj|k_proj|v_proj|o_proj)|linear_attn\\.(?:in_proj_qkv|in_proj_z|in_proj_a|in_proj_b|out_proj))$",
+      "verification": "Index plus loaded named_modules; no adapter attached. 96 MLP + 32 full attention + 120 Gated DeltaNet. Exclude conv1d, visual, tied head and mtp. One MTP layer in index absent from loaded linear modules.",
+      "vision": "24 blocks, 96 linear projections; model.visual.merger has norm and 2 linear layers. patch_embed.proj is Conv3d."
+    },
+    "tokenizer": {
+      "length": 248077,
+      "vocab_size": 248044,
+      "processor": "Qwen3VLProcessor",
+      "tokenizer": "TokenizersBackend",
+      "tests": {
+        "1": {
+          "ids": [
+            16
+          ],
+          "processor_ids": [
+            16
+          ],
+          "processor_tokenizer_ids": [
+            16
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "2": {
+          "ids": [
+            17
+          ],
+          "processor_ids": [
+            17
+          ],
+          "processor_tokenizer_ids": [
+            17
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "3": {
+          "ids": [
+            18
+          ],
+          "processor_ids": [
+            18
+          ],
+          "processor_tokenizer_ids": [
+            18
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "4": {
+          "ids": [
+            19
+          ],
+          "processor_ids": [
+            19
+          ],
+          "processor_tokenizer_ids": [
+            19
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "5": {
+          "ids": [
+            20
+          ],
+          "processor_ids": [
+            20
+          ],
+          "processor_tokenizer_ids": [
+            20
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "6": {
+          "ids": [
+            21
+          ],
+          "processor_ids": [
+            21
+          ],
+          "processor_tokenizer_ids": [
+            21
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "7": {
+          "ids": [
+            22
+          ],
+          "processor_ids": [
+            22
+          ],
+          "processor_tokenizer_ids": [
+            22
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "8": {
+          "ids": [
+            23
+          ],
+          "processor_ids": [
+            23
+          ],
+          "processor_tokenizer_ids": [
+            23
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "9": {
+          "ids": [
+            24
+          ],
+          "processor_ids": [
+            24
+          ],
+          "processor_tokenizer_ids": [
+            24
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "[POEM]": {
+          "ids": [
+            58,
+            1977,
+            2629,
+            60
+          ],
+          "processor_ids": [
+            58,
+            1977,
+            2629,
+            60
+          ],
+          "processor_tokenizer_ids": [
+            58,
+            1977,
+            2629,
+            60
+          ],
+          "single": false,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " [POEM]": {
+          "ids": [
+            498,
+            1977,
+            2629,
+            60
+          ],
+          "processor_ids": [
+            498,
+            1977,
+            2629,
+            60
+          ],
+          "processor_tokenizer_ids": [
+            498,
+            1977,
+            2629,
+            60
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "A": {
+          "ids": [
+            32
+          ],
+          "processor_ids": [
+            32
+          ],
+          "processor_tokenizer_ids": [
+            32
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " A": {
+          "ids": [
+            357
+          ],
+          "processor_ids": [
+            357
+          ],
+          "processor_tokenizer_ids": [
+            357
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "B": {
+          "ids": [
+            33
+          ],
+          "processor_ids": [
+            33
+          ],
+          "processor_tokenizer_ids": [
+            33
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " B": {
+          "ids": [
+            417
+          ],
+          "processor_ids": [
+            417
+          ],
+          "processor_tokenizer_ids": [
+            417
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "C": {
+          "ids": [
+            34
+          ],
+          "processor_ids": [
+            34
+          ],
+          "processor_tokenizer_ids": [
+            34
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " C": {
+          "ids": [
+            351
+          ],
+          "processor_ids": [
+            351
+          ],
+          "processor_tokenizer_ids": [
+            351
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "D": {
+          "ids": [
+            35
+          ],
+          "processor_ids": [
+            35
+          ],
+          "processor_tokenizer_ids": [
+            35
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " D": {
+          "ids": [
+            414
+          ],
+          "processor_ids": [
+            414
+          ],
+          "processor_tokenizer_ids": [
+            414
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "E": {
+          "ids": [
+            36
+          ],
+          "processor_ids": [
+            36
+          ],
+          "processor_tokenizer_ids": [
+            36
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " E": {
+          "ids": [
+            458
+          ],
+          "processor_ids": [
+            458
+          ],
+          "processor_tokenizer_ids": [
+            458
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "F": {
+          "ids": [
+            37
+          ],
+          "processor_ids": [
+            37
+          ],
+          "processor_tokenizer_ids": [
+            37
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " F": {
+          "ids": [
+            426
+          ],
+          "processor_ids": [
+            426
+          ],
+          "processor_tokenizer_ids": [
+            426
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "G": {
+          "ids": [
+            38
+          ],
+          "processor_ids": [
+            38
+          ],
+          "processor_tokenizer_ids": [
+            38
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " G": {
+          "ids": [
+            469
+          ],
+          "processor_ids": [
+            469
+          ],
+          "processor_tokenizer_ids": [
+            469
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "H": {
+          "ids": [
+            39
+          ],
+          "processor_ids": [
+            39
+          ],
+          "processor_tokenizer_ids": [
+            39
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " H": {
+          "ids": [
+            462
+          ],
+          "processor_ids": [
+            462
+          ],
+          "processor_tokenizer_ids": [
+            462
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        "I": {
+          "ids": [
+            40
+          ],
+          "processor_ids": [
+            40
+          ],
+          "processor_tokenizer_ids": [
+            40
+          ],
+          "single": true,
+          "context": {
+            "Answer:": false,
+            "答案：": true,
+            "\n": true,
+            " ": false
+          }
+        },
+        " I": {
+          "ids": [
+            353
+          ],
+          "processor_ids": [
+            353
+          ],
+          "processor_tokenizer_ids": [
+            353
+          ],
+          "single": true,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 1": {
+          "ids": [
+            220,
+            16
+          ],
+          "processor_ids": [
+            220,
+            16
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            16
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 2": {
+          "ids": [
+            220,
+            17
+          ],
+          "processor_ids": [
+            220,
+            17
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            17
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 3": {
+          "ids": [
+            220,
+            18
+          ],
+          "processor_ids": [
+            220,
+            18
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            18
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 4": {
+          "ids": [
+            220,
+            19
+          ],
+          "processor_ids": [
+            220,
+            19
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            19
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 5": {
+          "ids": [
+            220,
+            20
+          ],
+          "processor_ids": [
+            220,
+            20
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            20
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 6": {
+          "ids": [
+            220,
+            21
+          ],
+          "processor_ids": [
+            220,
+            21
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            21
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 7": {
+          "ids": [
+            220,
+            22
+          ],
+          "processor_ids": [
+            220,
+            22
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            22
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 8": {
+          "ids": [
+            220,
+            23
+          ],
+          "processor_ids": [
+            220,
+            23
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            23
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        },
+        " 9": {
+          "ids": [
+            220,
+            24
+          ],
+          "processor_ids": [
+            220,
+            24
+          ],
+          "processor_tokenizer_ids": [
+            220,
+            24
+          ],
+          "single": false,
+          "context": {
+            "Answer:": true,
+            "答案：": true,
+            "\n": true,
+            " ": true
+          }
+        }
+      },
+      "add_special_tokens": false,
+      "context_definition": "encode(prefix+label)==encode(prefix)+encode(label). A-D subset of A-I. Use fullwidth colon with bare labels or ASCII colon with space-prefixed letters. [POEM] is 4 tokens."
+    }
+  },
+  "gate1": {
+    "status": "FAIL_TORCH_BASELINE",
+    "criteria": {
+      "single_tps_min": 150,
+      "score_ms_lt": 100,
+      "consecutive_requests": 100
+    },
+    "protocol": "HF Transformers AutoModelForImageTextToText, eval, torch.inference_mode, BF16, 4 CPU threads, perf_counter + cuda synchronize. TTFT from tokenizer to first greedy ID on CPU, excludes model load. Identical unpadded text rows, KV cached 32 decode steps ignoring EOS, final ID copied to CPU, 3 warm runs. score uses fresh prefill without cache, logits_to_keep=1, gather IDs 32..40 and softmax to host. smi strings UUID, used MiB, util percent. RGB diagnostic synthetic 384x384 gray. No HTTP, cancellation, MTP, prefix sharing or live matches tested.",
+    "primary_score_fullwidth_colon": {
+      "prompt": "Choose the best option. A: option 1. B: option 2. C: option 3. D: option 4. E: option 5. F: option 6. G: option 7. H: option 8. I: option 9. Which option is number seven? Answer：",
+      "score_ms": [
+        100.00980101176538,
+        100.74378797435202,
+        97.7959820011165,
+        97.73052798118442,
+        98.58258999884129,
+        97.86080999765545,
+        100.4221229813993,
+        99.60063602193259,
+        98.20341601152904,
+        98.50817700498737,
+        97.54913998767734,
+        98.74305399716832,
+        96.8553019920364,
+        96.94445700733922,
+        96.9984800030943,
+        99.16873602196574,
+        99.45808298652992,
+        97.06033597467467,
+        97.32810099376366,
+        98.06941699935123,
+        97.00898799928837,
+        98.5289950040169,
+        98.19397298269905,
+        98.6508639762178,
+        97.21261900267564,
+        97.01264300383627,
+        96.84512400417589,
+        99.4455259933602,
+        97.68568497383967,
+        96.7300689953845,
+        97.59071099688299,
+        98.00137198180892,
+        98.24075398501009,
+        97.35095899668522,
+        97.24700398510322,
+        97.25466099916957,
+        97.25564598920755,
+        97.24547099904157,
+        97.4954039847944,
+        97.56365400971845,
+        97.12106100050732,
+        97.05020999535918,
+        97.34802399179898,
+        97.24604798248038,
+        97.1259249781724,
+        97.92322799330577,
+        97.18595299636945,
+        97.63003900297917,
+        97.50666399486363,
+        97.38532299525104,
+        97.50274301040918,
+        97.24979699240066,
+        98.51065400289372,
+        98.22272000019439,
+        97.76882699225098,
+        97.485615988262,
+        98.00870099570602,
+        100.84354298305698,
+        97.80292000505142,
+        97.46771800564602,
+        97.45113798999228,
+        99.61823001503944,
+        102.2100989939645,
+        101.39719798462465,
+        101.78491598344408,
+        98.90821101726033,
+        98.37504700408317,
+        98.78409199882299,
+        99.38327100826427,
+        97.9001609957777,
+        98.25552100664936,
+        98.09496198431589,
+        97.42157100117765,
+        97.3901620018296,
+        97.59685897734016,
+        97.82388701569289,
+        97.14975400129333,
+        97.93170201010071,
+        97.51276799943298,
+        97.40394601249136,
+        97.70886399201117,
+        97.35157500836067,
+        97.26415300974622,
+        97.23077999660745,
+        97.14634402189404,
+        97.37942001083866,
+        97.06723500858061,
+        97.2988239955157,
+        97.41420001955703,
+        97.3085819859989,
+        97.21945700584911,
+        97.34671699698083,
+        97.32926599099301,
+        97.30167000088841,
+        97.25643700221553,
+        97.45840402320027,
+        97.73914801189676,
+        98.16755400970578,
+        98.05914197931997,
+        97.28367900243029
+      ],
+      "forward_ms": [
+        99.24564999528229,
+        100.25515197776258,
+        97.20306898816489,
+        97.2512669977732,
+        98.11122200335376,
+        97.33413302456029,
+        99.91351398639381,
+        99.09722401062027,
+        97.74339300929569,
+        97.97821901156567,
+        97.04229299677536,
+        98.2798479963094,
+        96.40317899174988,
+        96.52569200261496,
+        96.57806501490995,
+        98.75557801569812,
+        99.01269400143065,
+        96.62535699317232,
+        96.92875199834816,
+        97.65166899887845,
+        96.58257401315495,
+        98.10668401769362,
+        97.78289799578488,
+        98.22038499987684,
+        96.81807598099113,
+        96.63514199201018,
+        96.45603099488653,
+        99.04354499303736,
+        97.0608719799202,
+        96.35864701704122,
+        97.21996600273997,
+        97.57013397756964,
+        97.78031200403348,
+        96.9124769908376,
+        96.83246701024473,
+        96.89155599335209,
+        96.87899600248784,
+        96.85117998742498,
+        97.13464198284782,
+        97.21110400278121,
+        96.78500398877077,
+        96.67661698767915,
+        96.96621500188485,
+        96.85815498232841,
+        96.74343399819918,
+        97.54725999664515,
+        96.82304601301439,
+        97.29124201112427,
+        97.10225398885086,
+        96.99333799653687,
+        97.1519450249616,
+        96.89346799859777,
+        98.13333302736282,
+        97.82801300752908,
+        97.40726900054142,
+        97.09957899758592,
+        97.6366930117365,
+        100.50022200448439,
+        97.46663001715206,
+        97.09352999925613,
+        97.08556398982182,
+        99.2642109922599,
+        101.20025198557414,
+        100.63907300354913,
+        101.26646800199524,
+        98.46852300688624,
+        97.92951898998581,
+        98.37288700509816,
+        98.8309670065064,
+        97.4093789991457,
+        97.79498900752515,
+        97.64209899003617,
+        96.99210300459526,
+        96.94319101981819,
+        97.1668409765698,
+        97.38238801946864,
+        96.7251060064882,
+        97.51747798873112,
+        97.0783329976257,
+        97.00037201400846,
+        97.2718519915361,
+        96.93269801209681,
+        96.85821901075542,
+        96.8409429769963,
+        96.74803700181656,
+        96.98484701220877,
+        96.68286200030707,
+        96.91578597994521,
+        97.04374900320545,
+        96.92200800054707,
+        96.85450198594481,
+        96.97298999526538,
+        96.94874699926004,
+        96.93167899968103,
+        96.88183802063577,
+        97.08181000314653,
+        97.36235899617895,
+        97.77179002412595,
+        97.65560997766443,
+        96.9057779875584
+      ],
+      "memory": {
+        "peak_allocated_bytes": 9120753152,
+        "peak_reserved_bytes": 9143582720,
+        "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9368, 37"
+      },
+      "probs": [
+        0.08768510818481445,
+        0.03891003131866455,
+        0.11985132843255997,
+        0.036552589386701584,
+        0.044090840965509415,
+        0.06026503071188927,
+        0.5717787146568298,
+        0.017266221344470978,
+        0.023600127547979355
+      ],
+      "input_tokens": 67,
+      "runs": [
+        {
+          "stop": false,
+          "seconds": 0.9604848099988885,
+          "tokens": 32
+        },
+        {
+          "stop": true,
+          "seconds": 3.371584011008963,
+          "tokens": 32
+        },
+        {
+          "stop": false,
+          "seconds": 0.7790264940122142,
+          "tokens": 32
+        },
+        {
+          "stop": true,
+          "seconds": 3.215328422986204,
+          "tokens": 32
+        }
+      ],
+      "total": {
+        "median_ms": 97.53095399355516,
+        "p95_ms": 100.4221229813993,
+        "max_ms": 102.2100989939645,
+        "under100": 93
+      },
+      "forward": {
+        "median_ms": 97.11844798584934,
+        "p95_ms": 99.91351398639381,
+        "max_ms": 101.26646800199524,
+        "under100": 95
+      },
+      "errors": 0,
+      "requests": 100,
+      "description": "Verified prompt + label segmentation for all nine. runs is separate generate stop_strings ablation, 32 new tokens per call."
+    },
+    "ascii_colon_diagnostic": {
+      "start": "2026-12-21T15:44:15.534983+00:00",
+      "before": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 2, 0",
+      "torch": "2.10.0+cu128",
+      "cuda": "12.8",
+      "capability": [
+        12,
+        0
+      ],
+      "loaded": {
+        "peak_allocated_bytes": 9078571008,
+        "peak_reserved_bytes": 9089056768,
+        "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9304, 8"
+      },
+      "attention": "sdpa",
+      "delta_functions": {
+        "causal_conv1d_fn": "None",
+        "causal_conv1d_update": "torch_causal_conv1d_update",
+        "chunk_gated_delta_rule": "torch_chunk_gated_delta_rule",
+        "recurrent_gated_delta_rule": "torch_recurrent_gated_delta_rule"
+      },
+      "prompt": "Choose the best option. A: option 1. B: option 2. C: option 3. D: option 4. E: option 5. F: option 6. G: option 7. H: option 8. I: option 9. Which option is number seven? Answer:",
+      "bs1": {
+        "first_run": {
+          "input_tokens": 67,
+          "ttft_ms": 2230.4296999936923,
+          "prefill_to_first_ms": 2229.8948779935017,
+          "decode_steps": 3,
+          "decode_s": 0.09313110299990512,
+          "per_sequence_tps": 32.21265402604602,
+          "aggregate_tps": 32.21265402604602
+        },
+        "trials": [
+          {
+            "input_tokens": 67,
+            "ttft_ms": 100.93199298717082,
+            "prefill_to_first_ms": 100.33582398318686,
+            "decode_steps": 32,
+            "decode_s": 0.6697376000229269,
+            "per_sequence_tps": 47.779906636426794,
+            "aggregate_tps": 47.779906636426794
+          },
+          {
+            "input_tokens": 67,
+            "ttft_ms": 100.16231099143624,
+            "prefill_to_first_ms": 99.6470539830625,
+            "decode_steps": 32,
+            "decode_s": 0.6648358840029687,
+            "per_sequence_tps": 48.132179339250456,
+            "aggregate_tps": 48.132179339250456
+          },
+          {
+            "input_tokens": 67,
+            "ttft_ms": 101.60661398549564,
+            "prefill_to_first_ms": 101.11160000087693,
+            "decode_steps": 32,
+            "decode_s": 0.6698853659909219,
+            "per_sequence_tps": 47.76936715532558,
+            "aggregate_tps": 47.76936715532558
+          }
+        ],
+        "median": {
+          "input_tokens": 67,
+          "ttft_ms": 100.93199298717082,
+          "prefill_to_first_ms": 100.33582398318686,
+          "decode_steps": 32,
+          "decode_s": 0.6697376000229269,
+          "per_sequence_tps": 47.779906636426794,
+          "aggregate_tps": 47.779906636426794
+        },
+        "memory": {
+          "peak_allocated_bytes": 9148364288,
+          "peak_reserved_bytes": 9172942848,
+          "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9396, 50"
+        }
+      },
+      "bs4": {
+        "first_run": {
+          "input_tokens": 67,
+          "ttft_ms": 122.35566601157188,
+          "prefill_to_first_ms": 119.87793102161959,
+          "decode_steps": 3,
+          "decode_s": 0.0663204790034797,
+          "per_sequence_tps": 45.2348964464294,
+          "aggregate_tps": 180.9395857857176
+        },
+        "trials": [
+          {
+            "input_tokens": 67,
+            "ttft_ms": 113.87667802046053,
+            "prefill_to_first_ms": 112.42959802621044,
+            "decode_steps": 32,
+            "decode_s": 0.6956268419744447,
+            "per_sequence_tps": 46.001675135439335,
+            "aggregate_tps": 184.00670054175734
+          },
+          {
+            "input_tokens": 67,
+            "ttft_ms": 119.20785700203851,
+            "prefill_to_first_ms": 117.64725798275322,
+            "decode_steps": 32,
+            "decode_s": 0.6933467609924264,
+            "per_sequence_tps": 46.15295231811077,
+            "aggregate_tps": 184.61180927244308
+          },
+          {
+            "input_tokens": 67,
+            "ttft_ms": 135.9598039998673,
+            "prefill_to_first_ms": 134.31695199687965,
+            "decode_steps": 32,
+            "decode_s": 0.7017968180007301,
+            "per_sequence_tps": 45.597242933020404,
+            "aggregate_tps": 182.38897173208161
+          }
+        ],
+        "median": {
+          "input_tokens": 67,
+          "ttft_ms": 119.20785700203851,
+          "prefill_to_first_ms": 117.64725798275322,
+          "decode_steps": 32,
+          "decode_s": 0.6956268419744447,
+          "per_sequence_tps": 46.001675135439335,
+          "aggregate_tps": 184.00670054175734
+        },
+        "memory": {
+          "peak_allocated_bytes": 9331272192,
+          "peak_reserved_bytes": 9382658048,
+          "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9596, 57"
+        }
+      },
+      "score_text": {
+        "n": 100,
+        "input_tokens": 67,
+        "first_ms": 1208.136775996536,
+        "median_ms": 100.59070949500892,
+        "median_forward_ms": 100.17657848948147,
+        "p95_ms": 104.67682301532477,
+        "under100": 33,
+        "samples_ms": [
+          102.842,
+          100.874,
+          100.634,
+          99.299,
+          100.616,
+          99.619,
+          99.823,
+          99.639,
+          103.7,
+          99.269,
+          99.548,
+          98.857,
+          99.083,
+          98.184,
+          98.26,
+          98.37,
+          99.509,
+          98.606,
+          99.291,
+          100.85,
+          105.408,
+          100.518,
+          100.343,
+          101.048,
+          101.101,
+          100.324,
+          100.44,
+          101.504,
+          100.324,
+          100.365,
+          104.162,
+          103.744,
+          101.553,
+          101.155,
+          100.367,
+          100.636,
+          100.649,
+          101.306,
+          102.317,
+          100.502,
+          101.068,
+          104.677,
+          100.196,
+          100.365,
+          101.744,
+          100.513,
+          100.58,
+          100.779,
+          101.48,
+          100.09,
+          100.315,
+          101.762,
+          100.761,
+          102.514,
+          107.927,
+          102.956,
+          102.289,
+          101.89,
+          102.724,
+          101.894,
+          101.082,
+          101.667,
+          103.166,
+          120.743,
+          100.601,
+          101.792,
+          100.45,
+          101.985,
+          101.912,
+          100.734,
+          100.7,
+          101.375,
+          105.095,
+          101.05,
+          118.811,
+          98.822,
+          98.676,
+          100.324,
+          100.927,
+          99.644,
+          99.948,
+          99.538,
+          99.683,
+          98.385,
+          104.499,
+          99.133,
+          99.774,
+          98.765,
+          100.488,
+          98.384,
+          104.081,
+          98.935,
+          101.955,
+          98.265,
+          98.806,
+          99.091,
+          98.741,
+          98.05,
+          99.289,
+          98.342
+        ],
+        "probs": [
+          0.003876612288877368,
+          0.0026643541641533375,
+          0.02690902352333069,
+          0.004126632120460272,
+          0.004126632120460272,
+          0.004676086828112602,
+          0.9485757350921631,
+          0.0022088270634412766,
+          0.002836190164089203
+        ],
+        "memory": {
+          "peak_allocated_bytes": 9120753152,
+          "peak_reserved_bytes": 9382658048,
+          "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9596, 37"
+        }
+      },
+      "score_rgb": {
+        "n": 10,
+        "input_tokens": 213,
+        "first_ms": 1157.1019170223735,
+        "median_ms": 120.29261399584357,
+        "median_forward_ms": 114.73077049595304,
+        "p95_ms": 124.64991200249642,
+        "under100": 0,
+        "samples_ms": [
+          120.505,
+          124.65,
+          119.832,
+          120.376,
+          120.909,
+          121.208,
+          119.77,
+          120.209,
+          120.085,
+          119.363
+        ],
+        "probs": [
+          0.0021022760774940252,
+          0.0017702938057482243,
+          0.02025993913412094,
+          0.002496514469385147,
+          0.005804569460451603,
+          0.009570118971168995,
+          0.946144700050354,
+          0.009275676682591438,
+          0.00257576210424304
+        ],
+        "memory": {
+          "peak_allocated_bytes": 9156296704,
+          "peak_reserved_bytes": 9382658048,
+          "smi": "GPU-7b5daa81-aa14-2db9-e9b1-f097a3b79e9a, 9606, 42"
+        }
+      }
+    },
+    "diagnosis": {
+      "historical_single_jsonl_columns": "kind tokens seconds tokens_per_elapsed_second",
+      "historical": [
+        "arc 91 4.591 19.82",
+        "arc 91 4.64 19.61",
+        "cast 4 2.857 1.4",
+        "cast 7 2.925 2.39",
+        "code 48 4.25 11.29",
+        "code 90 6.197 14.52",
+        "math 2 2.803 0.71",
+        "math 2 2.803 0.71",
+        "object 1 2.728 0.37",
+        "object 1 2.73 0.37",
+        "picture 4 2.858 1.4",
+        "picture 4 2.836 1.41",
+        "poem 768 20.265 37.9",
+        "poem 768 20.509 37.45",
+        "riddle 1 2.713 0.37",
+        "riddle 1 2.701 0.37",
+        ""
+      ],
+      "source": "Qwen3.5-4B-Base.single.jsonl, Q.single.log, gpu.py",
+      "findings": [
+        "Historical elapsed time includes prefill and generate overhead. ARC 91 tokens ~4.6s. Reproduced ~2.4s additional cost with five stop_strings vs none on same 67-token prompt. Not a pure decode metric.",
+        "Both old log and current runtime show torch fallback for DeltaNet and causal convolution. Fused speedup unmeasured.",
+        "ASCII colon + bare labels can merge at boundary. ASCII diagnostic scores fixed token IDs only. Primary fullwidth test validates concatenation."
+      ]
+    }
+  }
+}

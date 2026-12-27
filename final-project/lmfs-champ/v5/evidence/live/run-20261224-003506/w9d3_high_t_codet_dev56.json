@@ -1,0 +1,1068 @@
+{
+  "task": "W9-D3_high_t_codet_dev56",
+  "split": "dev",
+  "total": 56,
+  "high_temp_k6": true,
+  "budget_s": 6.0,
+  "public_tests_available_cards": 0,
+  "oracle_pass_at_6": 50,
+  "oracle_pass_at_6_acc": 0.892857,
+  "arms": {
+    "A_greedy_c0": {
+      "correct": 42,
+      "acc": 0.75,
+      "p50_ms": 818.49,
+      "p95_ms": 2433.55
+    },
+    "B_high_t_codet_k6": {
+      "correct": 42,
+      "acc": 0.75,
+      "rescues": 0,
+      "regressions": 0,
+      "net_gain": 0,
+      "replaced_c0_count": 1,
+      "p50_ms": 7.19,
+      "p95_ms": 220.95
+    },
+    "C_high_t_codet_k6_repair": {
+      "correct": 42,
+      "acc": 0.75,
+      "rescues": 0,
+      "regressions": 0,
+      "net_gain": 0,
+      "replaced_c0_count": 1,
+      "repaired_count": 0,
+      "p50_ms": 1531.81,
+      "p95_ms": 3011.71
+    }
+  },
+  "rescues": 0,
+  "regressions": 0,
+  "net_gain": 0,
+  "replaced_c0_count": 1,
+  "repaired_count": 0,
+  "tests_kept_avg": 8.7679,
+  "bronze_tests_kept_avg": 8.7679,
+  "p50_ms": 1531.81,
+  "p95_ms": 3011.71,
+  "timeouts": 0,
+  "errors": 0,
+  "gate_pass": false,
+  "gate_rule": "final >= 44/56 and regressions <= 1",
+  "peak_gpu0_mib": 35902,
+  "elapsed_s": 100.59,
+  "rescues_detail": [],
+  "regressions_detail": [],
+  "per_card": [
+    {
+      "id": "bank-01-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1265.7
+    },
+    {
+      "id": "bank-01-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1735.8
+    },
+    {
+      "id": "bank-03-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 3
+      },
+      "c_ms": 1186.0
+    },
+    {
+      "id": "bank-03-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 917.9
+    },
+    {
+      "id": "bank-06-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 815.4
+    },
+    {
+      "id": "bank-06-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 946.7
+    },
+    {
+      "id": "bank-08-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1101.9
+    },
+    {
+      "id": "bank-08-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1905.9
+    },
+    {
+      "id": "bank-11-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 3011.7
+    },
+    {
+      "id": "bank-11-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 4440.4
+    },
+    {
+      "id": "bank-12-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1407.9
+    },
+    {
+      "id": "bank-12-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1477.4
+    },
+    {
+      "id": "bank-18-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 727.1
+    },
+    {
+      "id": "bank-18-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1270.8
+    },
+    {
+      "id": "bank-19-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1234.8
+    },
+    {
+      "id": "bank-19-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1471.2
+    },
+    {
+      "id": "bank-20-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1704.3
+    },
+    {
+      "id": "bank-20-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1128.4
+    },
+    {
+      "id": "bank-22-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1095.2
+    },
+    {
+      "id": "bank-22-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 966.3
+    },
+    {
+      "id": "bank-23-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 828.8
+    },
+    {
+      "id": "bank-23-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1765.9
+    },
+    {
+      "id": "bank-24-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2289.8
+    },
+    {
+      "id": "bank-24-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1907.9
+    },
+    {
+      "id": "bank-25-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1644.8
+    },
+    {
+      "id": "bank-25-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 7
+      },
+      "c_ms": 2262.7
+    },
+    {
+      "id": "bank-26-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1936.7
+    },
+    {
+      "id": "bank-26-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1601.8
+    },
+    {
+      "id": "bank-27-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 5
+      },
+      "c_ms": 1244.5
+    },
+    {
+      "id": "bank-27-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1586.2
+    },
+    {
+      "id": "bank-30-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2197.7
+    },
+    {
+      "id": "bank-30-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 850.1
+    },
+    {
+      "id": "bank-31-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1014.2
+    },
+    {
+      "id": "bank-31-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1190.6
+    },
+    {
+      "id": "bank-32-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1286.3
+    },
+    {
+      "id": "bank-32-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": true,
+      "replaced_c0_c": true,
+      "repaired_c": false,
+      "source_c": "C1",
+      "replace_reason_c": "discriminating_tests_9",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2220.9
+    },
+    {
+      "id": "bank-35-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1347.5
+    },
+    {
+      "id": "bank-35-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2931.9
+    },
+    {
+      "id": "bank-37-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 4197.0
+    },
+    {
+      "id": "bank-37-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 936.1
+    },
+    {
+      "id": "bank-38-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 999.0
+    },
+    {
+      "id": "bank-38-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1072.6
+    },
+    {
+      "id": "bank-40-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2153.9
+    },
+    {
+      "id": "bank-40-12",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1599.5
+    },
+    {
+      "id": "bank-42-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2775.4
+    },
+    {
+      "id": "bank-42-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1926.3
+    },
+    {
+      "id": "bank-43-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1266.1
+    },
+    {
+      "id": "bank-43-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 781.8
+    },
+    {
+      "id": "bank-45-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": false,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2157.3
+    },
+    {
+      "id": "bank-45-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1659.2
+    },
+    {
+      "id": "bank-46-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 2352.2
+    },
+    {
+      "id": "bank-46-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1689.4
+    },
+    {
+      "id": "bank-47-11",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1446.6
+    },
+    {
+      "id": "bank-47-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1863.9
+    },
+    {
+      "id": "bank-49-11",
+      "A_c0": "wrong",
+      "B_codet_k6": "wrong",
+      "C_codet_k6_repair": "wrong",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 8
+      },
+      "c_ms": 1658.8
+    },
+    {
+      "id": "bank-49-12",
+      "A_c0": "correct",
+      "B_codet_k6": "correct",
+      "C_codet_k6_repair": "correct",
+      "oracle_pass6": true,
+      "replaced_c0_b": false,
+      "replaced_c0_c": false,
+      "repaired_c": false,
+      "source_c": "C0",
+      "replace_reason_c": "best_is_c0",
+      "tests_used": {
+        "gold": 0,
+        "silver": 0,
+        "bronze": 9
+      },
+      "c_ms": 1955.9
+    }
+  ],
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

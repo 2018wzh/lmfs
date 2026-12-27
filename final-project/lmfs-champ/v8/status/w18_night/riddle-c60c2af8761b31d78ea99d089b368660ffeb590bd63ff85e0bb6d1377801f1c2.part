@@ -1,0 +1,3 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁匠铺前挂招牌，火红炉膛映脸来。一撇一捺撑天下，人立炉旁汗满腮。\n只输出最简答案。","target":"大","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n布庄门前晒新绸，风吹一角飘悠悠。白巾挂在木杆上，猜一字。\n只输出最简答案。","target":"帕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n米铺掌柜量升斗，一斗米来一斗豆。十字街头放只斗，猜一字。\n只输出最简答案。","target":"料","meta":{"family":"synthetic"}}

@@ -1,0 +1,24 @@
+{
+  "picture": {
+    "n": 61,
+    "original": 28,
+    "alternate": 28,
+    "both_orders_choose_alt": 22,
+    "both_orders_choose_first": 18,
+    "invalid_or_abstained": 2,
+    "gain": 20,
+    "loss": 0,
+    "chosen": 48
+  },
+  "riddle": {
+    "n": 139,
+    "original": 65,
+    "alternate": 49,
+    "both_orders_choose_alt": 14,
+    "both_orders_choose_first": 17,
+    "invalid_or_abstained": 55,
+    "gain": 3,
+    "loss": 4,
+    "chosen": 64
+  }
+}

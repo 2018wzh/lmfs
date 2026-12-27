@@ -1,0 +1,24 @@
+{
+  "phase": "stop_insufficient_experts",
+  "training_side_only": true,
+  "check": {
+    "before": {
+      "precursor": 7,
+      "calc": 14
+    },
+    "specialist": {
+      "precursor": 10,
+      "calc": 13
+    }
+  },
+  "n_each": 16,
+  "sources": {
+    "default": "7b0415d6dcfe504bcfa900b12abb0b5fcfbd42d6dfc47292ac16a01b9770433d",
+    "precursor": "6a0700b680e2bb6d7978eff0c30fe471e141df3cad4076c41890db230d262dd1",
+    "calc": "8514fea3ab7f21f9c124f0486bed7f03780572c152e74f4a4b9d3b8b17629650"
+  },
+  "elapsed": 142.4837233349681,
+  "eligible": [
+    "precursor"
+  ]
+}

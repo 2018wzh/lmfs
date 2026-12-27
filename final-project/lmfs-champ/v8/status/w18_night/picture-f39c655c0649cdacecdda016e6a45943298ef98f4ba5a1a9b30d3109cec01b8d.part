@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"北门","meta":{"family":"teacher","caption":"图片显示一个到站时间与班次发车时间表，左侧显示到站时间为17:21，右侧列出桃源、草坡、星潭、曲廊、北门五个终点的发车时间。"},"image":"images/7362bca6aef167bc9c6b4ca7578e7b9ad264aa5960721a089fe879c00dda2120.png"}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bank-19-04",
+    "kind": "picture",
+    "before": "correct",
+    "after": "review",
+    "same_mask": true
+  },
+  {
+    "id": "bank-24-05",
+    "kind": "poem",
+    "before": "correct",
+    "after": "wrong",
+    "same_mask": true
+  },
+  {
+    "id": "bank-43-05",
+    "kind": "poem",
+    "before": "correct",
+    "after": "wrong",
+    "same_mask": true
+  },
+  {
+    "id": "bank-45-10",
+    "kind": "math",
+    "before": "wrong",
+    "after": "correct",
+    "same_mask": true
+  },
+  {
+    "id": "bank-46-11",
+    "kind": "code",
+    "before": "correct",
+    "after": "wrong",
+    "same_mask": true
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "orders": {
+    "default": {
+      "orders": [
+        "123456789",
+        "456789123",
+        "789123456"
+      ],
+      "adjacency": 9,
+      "both_directions": 27,
+      "position_sum_1based": [
+        12,
+        15,
+        18,
+        12,
+        15,
+        18,
+        12,
+        15,
+        18
+      ]
+    },
+    "proposal": {
+      "orders": [
+        "123456789",
+        "974812635",
+        "568397241"
+      ],
+      "adjacency": 21,
+      "both_directions": 36,
+      "position_sum_1based": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    }
+  },
+  "cast": {
+    "A3": {
+      "correct": 28,
+      "gained": 0,
+      "lost": 2
+    },
+    "B4E2": {
+      "correct": 30,
+      "gained": 0,
+      "lost": 0
+    },
+    "same_pick": 45,
+    "union": 30,
+    "logprob_mean": {
+      "correct": 28,
+      "gained": 0,
+      "lost": 2
+    },
+    "prob_mean": {
+      "correct": 30,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "first_token": {
+    "poem": {
+      "distinct": 987,
+      "one_hanzi": 776,
+      "merged": 93,
+      "fragment": 118
+    },
+    "picture": {
+      "distinct": 211,
+      "one_hanzi": 139,
+      "merged": 71,
+      "fragment": 1
+    },
+    "riddle": {
+      "distinct": 93,
+      "merged": 59,
+      "one_hanzi": 34
+    }
+  },
+  "b2": {
+    "n": 12,
+    "exact": 12,
+    "cells": 570
+  },
+  "poem_training": {
+    "blanks": 99020,
+    "supported": 25077,
+    "match": 10715,
+    "unanimous": 959,
+    "unanimous_match": 661,
+    "examples": 2370,
+    "has_anchor": 1449,
+    "groups": 228
+  },
+  "dev": {
+    "math": {
+      "checked": 56,
+      "with_image": 56,
+      "recognized_shapes": 2
+    },
+    "poem_input_only": {
+      "blanks": 2046,
+      "examples": 56,
+      "supported": 1435,
+      "has_anchor": 43,
+      "unanimous": 79
+    }
+  }
+}

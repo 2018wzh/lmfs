@@ -1,0 +1,11 @@
+# Worker 27 — Final GPU audit | 2026-12-25
+- `lmfs-final-gpu` (`gjzwzh@172.23.166.144:37563`), hostname `ai`, 128 CPUs, 400 GiB RAM (397 available), no swap.
+- GPUs 0 and 1 each reported NVIDIA A800 80GB PCIe, 0/81920 MiB used. No GPU job launched.
+- Root overlay 125 GiB free. Shared GlusterFS `/ai/lmfs2026` has 115 GiB free of 2 TiB (95% used).
+- `/ai/data/lmfs2026` and `/data` absent. `/ai/lmfs2026/wzhgjz/v8` belongs to zzyzjr and is not writable.
+- Created and verified writable `/ai/lmfs2026/gjzwzh/v8/{runtime,loras,reports}` under the account-owned directory.
+- `/opt/shared-vllm/vllm-env/bin/python` imported torch 2.10.0+cu128, vllm 0.19.0, websockets 17.4, httpx 0.29.0 and PIL 13.0.0.
+- Missing modules: `peft`, `zstandard`. No packages installed.
+- Judge `172.23.166.133:8080` passed the 3-second TCP probe. No agent handshake attempted.
+- `/ai/lmfs2026/lzych/Final_Project/models/Qwen3.5-4B-Base` has readable config and two weight shards (5.0 and 3.8 GiB). Third-party copy, neither loaded nor validated.
+- No `base_mb` found in checked paths. The wider GlusterFS search timed out, so coverage is partial.

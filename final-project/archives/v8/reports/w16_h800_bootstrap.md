@@ -1,0 +1,18 @@
+# W16 · Campus H800 bootstrap · 2026-12-25
+- Host `lmfs-ass4-wzhgjz`, root `/ai/lmfs2026/wzhgjz/v8`. All new remote project files are under V8.
+- Arena client already local. See `final-project-arena/examples/pk_agent.py`, API § agent-presence and V8 `runtime/harness/pk_server.py:569,685`.
+- `PK_HOST=0.0.0.0 JUDGE_IP=<IPv4> JUDGE_PORT=8080` enables launch.py auto-registration via POST /api/agent-presence. Enter the returned address on the judge page.
+- /pk/connect belongs to the practice judge. No separate connect CLI found or fetch needed for this flow. Live judge handshake untested.
+- `../final-retest/base-models/Qwen3.5-4B-Base` has both indexed shards. Header lengths match file sizes despite stale .incomplete files. No full model load or digest check.
+- No base_mb or reusable wheel found in searched paths. A separate user has vLLM 0.35.0. Shared env had a1 and uv only.
+- PyPI and mirrors reachable. Shared uv created `venv` with Python 3.13.16, vLLM 0.35.0, PEFT 0.22.0 and requested dependencies. uv pip check passed for 206 packages.
+- **From V8 run `source ./activate_v8.sh`**. Driver 570 needs the SHA-verified local CUDA 13 compatibility libraries for torch 2.14.0+cu130. System unchanged.
+- Native vLLM extension import and CUDA initialization passed. Four devices enumerated. No inference tested.
+- Last GPU snapshot (MiB used / utilization) 0 18909/100%, 1 69406/99%, 2 69282/100%, 3 0/0%. Free space 150G shared, 2.1T /tmp and /.
+- Runtime tar SHA-256 `eea3d64566ccd446c4f7924e099b74121ead74d6c33823c6790138c164f5e558` verified. 47/47 files byte-identical, start.sh executable.
+- **232/232 passed**, 66 subtests, 38.37 s in final venv. See `w16/final.log`. Historical fixtures copied under w16 with paths adjusted. Frozen trees unchanged.
+- Reproduce after activation with `CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=2 PYTHONPATH="$PWD/runtime/harness" python -B w16/v8/tests/run_w2.py`.
+- MB absent from loras_from_5090. Local `v8/tmp_mb` contains five sidecars and verified BF16 zst (379,980,414 bytes, SHA-256 67fbe10bc8f6b46d5913e556adee7e5d9b20e6eed23a1034cb19fda8c6640c0e).
+- Fastest path is to upload tmp_mb (~34 s including sidecars at 11.9 MB/s), adapt scripts/merge_mb_on_l40.sh paths, CPU BF16 safe-merge at 0.8 and verify argmax parity after reload.
+- Point runtime/model to base_mb. All three cast_v2 hashes match. Decompress to adapter_model.safetensors and copy its config to adapter_config.json in a serving directory.
+- Set `V8_LORA_ROUTE=1`, `V8_LORA_MAP='{"cast":"cast_v2"}'`, `V8_LORA_MODULES='{"cast_v2":"<absolute serving directory>"}'`. Recheck GPU allocation before Dev eval. No merge or eval run.

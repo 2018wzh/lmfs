@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n同事对着电脑屏幕连点三下鼠标，嘴里说：“这邮件太‘沉’了，得减减。”他其实在做什么？\n只输出最简答案。","target":"撤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n开会时领导说：“这个方案还得‘加’把劲。”大家纷纷点头，请问大家点头表示什么？\n只输出最简答案。","target":"同意","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n同事说：“我这份报告写得‘干’净利落。”请问他可能在报告里用了什么？\n只输出最简答案。","target":"水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n午休时有人趴在桌上说：“我要‘睡’一会儿。”结果他掏出了手机，请问他在看什么？\n只输出最简答案。","target":"税","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n办公室空调坏了，大家说：“屋里真‘闷’。”于是有人去开了窗，请问开窗是为了什么？\n只输出最简答案。","target":"透气","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小李说：“这份合同得‘签’一下。”结果他拿起了笔，请问他签的是哪里？\n只输出最简答案。","target":"名","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n同事抱怨：“今天‘忙’死了。”可他一直在整理文件夹，请问他在做什么？\n只输出最简答案。","target":"盲","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n下班前有人说：“我得‘走’了。”结果他去了茶水间，请问他实际去做什么？\n只输出最简答案。","target":"粥","meta":{"family":"synthetic"}}

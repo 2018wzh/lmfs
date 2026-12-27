@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n在车站，一辆列车刚进站就要马上开走，为什么站台上的小卖部老板一点也不着急？\n只输出最简答案。","target":"那是玩具列车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车室里，一位旅客把手机举到头顶，却不是在找信号，他在干什么？\n只输出最简答案。","target":"给手机充电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站自动售票机前，有人一直对屏幕说“要一张”，机器却没有任何反应，为什么？\n只输出最简答案。","target":"那是取款机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站的行李寄存处，一个箱子存了一天，取时反而比存进去时轻，为什么？\n只输出最简答案。","target":"里面是气球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站月台上，列车员吹响哨子，所有乘客都往后退，只有一个人往前走，他是谁？\n只输出最简答案。","target":"盲人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站公共厕所里，一个人洗手洗了半小时还没洗完，为什么？\n只输出最简答案。","target":"水龙头没水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车厅的长椅上，三个人坐得挤挤的，旁边却还有空位没人坐，为什么？\n只输出最简答案。","target":"空位是湿的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站里一位旅客排队买票，队伍很长，他却一直低头看表，为什么还不离开？\n只输出最简答案。","target":"表是坏的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站出站口，一位旅客拖着行李箱走，箱轮一点声音都没有，为什么？\n只输出最简答案。","target":"箱子是提着的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站的候车室里，广播说“请旅客们注意”，一位旅客立刻抬头看，他看的是什么？\n只输出最简答案。","target":"天花板上的钟","meta":{"family":"synthetic"}}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家庭晚餐时，爸爸说：“我每天都要切它，但从来不把它切开。”爸爸说的是什么？\n只输出最简答案。","target":"话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，妈妈把一样东西放进冰箱，过一会儿拿出来，它反而比放进去时更热。这是什么？\n只输出最简答案。","target":"热水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，哥哥说：“我有一个房间，里面的人每天都出门，却从来不离开房间。”这是什么房间？\n只输出最简答案。","target":"镜中房间","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，妹妹把一样东西扔进水里，它不会湿。这是什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，奶奶说：“我每天都用它开门，但它自己从来不动。”奶奶说的是什么？\n只输出最简答案。","target":"钥匙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，妈妈问：“什么东西白天在家睡觉，晚上出门工作，还从不领工资？”\n只输出最简答案。","target":"月亮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，弟弟说：“我有一个杯子，装满水后反而变轻了。”为什么？\n只输出最简答案。","target":"杯子破了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，爷爷说：“我每天都要走过它，但它从来不嫌我踩。”这是什么？\n只输出最简答案。","target":"地板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n204号家里，全家人都说它最听话，叫它停就停，叫它走就走，可它自己不会动。这是什么？\n只输出最简答案。","target":"电梯","meta":{"family":"synthetic"}}

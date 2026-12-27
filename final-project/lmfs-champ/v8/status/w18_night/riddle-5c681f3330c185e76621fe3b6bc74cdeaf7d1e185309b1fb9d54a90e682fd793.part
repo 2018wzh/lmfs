@@ -1,0 +1,7 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小李每天上班都带保温杯泡枸杞，同事笑他‘养生’，请问他最可能坐在办公室的哪个区域？（谐音：办公区域）\n只输出最简答案。","target":"工位","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n打印机卡纸了，小张拍了三下就好了，同事说他有‘手感’，请问他拍的是打印机的哪个部位？（谐音：打印机部件）\n只输出最简答案。","target":"纸盒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n午休时大家都在工位上趴着睡，只有小陈去了茶水间，同事说他‘不合群’，请问茶水间里他最可能拿着什么？（谐音：茶水间物品）\n只输出最简答案。","target":"杯子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老板说要‘降本增效’，行政立刻把空调温度调高了两度，同事说这是‘省电’，请问空调遥控器上按的是哪个键？（谐音：遥控器按键）\n只输出最简答案。","target":"升温","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n加班到深夜，保安大叔来锁门，小刘说‘再给我五分钟’，同事说他‘恋战’，请问他还在电脑前干什么？（谐音：电脑操作）\n只输出最简答案。","target":"打字","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公司年会抽奖，小赵抽到一箱纸巾，同事说他‘手气好’，请问抽奖箱里他摸到的是什么？（谐音：抽奖物品）\n只输出最简答案。","target":"纸条","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n周一早上电梯坏了，大家爬楼梯到十楼，同事说这是‘健身’，请问楼梯间里大家最需要什么？（谐音：楼梯间设施）\n只输出最简答案。","target":"扶手","meta":{"family":"synthetic"}}

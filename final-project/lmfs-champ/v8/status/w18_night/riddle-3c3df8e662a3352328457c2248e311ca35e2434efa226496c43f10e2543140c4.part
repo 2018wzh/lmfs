@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里，演员们正在排练，导演突然说“停”，可没有一个人停下来，为什么？\n只输出最简答案。","target":"因为是录音带在播放","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场观众席上，所有人都站起来鼓掌，只有一个人坐着不动，他却是最受欢迎的，为什么？\n只输出最简答案。","target":"他是舞台上的演员","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台，化妆师给演员画眉毛，为什么画了两次才画好？\n只输出最简答案。","target":"因为先画的是草稿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场开演前，工作人员把一块石头搬上舞台，演出结束后又搬走，观众却毫无察觉，为什么？\n只输出最简答案。","target":"那是布景的一部分","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里，演员哭着说台词，观众却笑了，为什么？\n只输出最简答案。","target":"因为他在演喜剧","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场停电了，舞台上却依然明亮，为什么？\n只输出最简答案。","target":"因为舞台上点着蜡烛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里，一个观众从头到尾闭着眼睛，却知道剧情，为什么？\n只输出最简答案。","target":"他在听广播剧","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口，有人买了票却不进去，为什么？\n只输出最简答案。","target":"他是检票员","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里，演员说“我饿了”，观众立刻递上食物，为什么？\n只输出最简答案。","target":"因为演出在餐厅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里，一位老人说“我年轻时也在这里演过戏”，可没人相信，为什么？\n只输出最简答案。","target":"因为他是剧场的观众席座椅","meta":{"family":"synthetic"}}

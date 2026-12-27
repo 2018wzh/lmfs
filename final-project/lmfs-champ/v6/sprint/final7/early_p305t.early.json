@@ -1,0 +1,156 @@
+{
+  "scope": "Fresh simple diagnostic drawings. Three-way exact agreement, two distinct program ASTs. Offline content eligibility only. Teacher and student prompts differ. Later answers are never allowed to overwrite a live decision.",
+  "sha": "c55edb3b810a79febf57e82c5d8272ab749c2591f3ca0c7fc18d66e23f43b503",
+  "results": {
+    "all": {
+      "n": 160,
+      "direct": 114,
+      "program": 120,
+      "all_agree": 132,
+      "eligible": 29,
+      "mistakes": 4,
+      "shadows": {
+        "fixed_full": {
+          "cost_tokens": 1026,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 1
+        },
+        "fixed_zoom": {
+          "cost_tokens": 1150,
+          "correct_despite_wrong_agreement": 1,
+          "dissent": 2
+        },
+        "dynamic_full": {
+          "cost_tokens": 1026,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 1
+        },
+        "dynamic_zoom": {
+          "cost_tokens": 1150,
+          "correct_despite_wrong_agreement": 1,
+          "dissent": 2
+        }
+      }
+    },
+    "area": {
+      "n": 40,
+      "direct": 38,
+      "program": 39,
+      "all_agree": 38,
+      "eligible": 0,
+      "mistakes": 0,
+      "shadows": {
+        "fixed_full": {
+          "cost_tokens": 0,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "fixed_zoom": {
+          "cost_tokens": 0,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_full": {
+          "cost_tokens": 0,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_zoom": {
+          "cost_tokens": 0,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        }
+      }
+    },
+    "count": {
+      "n": 40,
+      "direct": 1,
+      "program": 1,
+      "all_agree": 19,
+      "eligible": 5,
+      "mistakes": 4,
+      "shadows": {
+        "fixed_full": {
+          "cost_tokens": 124,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 1
+        },
+        "fixed_zoom": {
+          "cost_tokens": 122,
+          "correct_despite_wrong_agreement": 1,
+          "dissent": 2
+        },
+        "dynamic_full": {
+          "cost_tokens": 124,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 1
+        },
+        "dynamic_zoom": {
+          "cost_tokens": 122,
+          "correct_despite_wrong_agreement": 1,
+          "dissent": 2
+        }
+      }
+    },
+    "perimeter": {
+      "n": 40,
+      "direct": 38,
+      "program": 40,
+      "all_agree": 38,
+      "eligible": 23,
+      "mistakes": 0,
+      "shadows": {
+        "fixed_full": {
+          "cost_tokens": 860,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "fixed_zoom": {
+          "cost_tokens": 986,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_full": {
+          "cost_tokens": 860,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_zoom": {
+          "cost_tokens": 986,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        }
+      }
+    },
+    "triangle": {
+      "n": 40,
+      "direct": 37,
+      "program": 40,
+      "all_agree": 37,
+      "eligible": 1,
+      "mistakes": 0,
+      "shadows": {
+        "fixed_full": {
+          "cost_tokens": 42,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "fixed_zoom": {
+          "cost_tokens": 42,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_full": {
+          "cost_tokens": 42,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        },
+        "dynamic_zoom": {
+          "cost_tokens": 42,
+          "correct_despite_wrong_agreement": 0,
+          "dissent": 0
+        }
+      }
+    }
+  }
+}

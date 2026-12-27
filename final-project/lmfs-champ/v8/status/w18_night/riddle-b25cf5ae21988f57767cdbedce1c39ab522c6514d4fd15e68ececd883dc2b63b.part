@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂车间里，师傅用扳手拧紧了最后一颗螺丝，大家说这叫‘完工’，请问这像哪个成语？\n只输出最简答案。","target":"大功告成","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n流水线上零件一个接一个，工人说‘别停’，请问这像哪个词？\n只输出最简答案。","target":"连续不断","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间墙上挂着安全生产的标语，工人每天上班前都要看一遍，请问这像哪个成语？\n只输出最简答案。","target":"警钟长鸣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂仓库里堆满了原料，管理员说‘够用一年’，请问这像哪个成语？\n只输出最简答案。","target":"绰绰有余","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n机器运转时发出‘嗡嗡’声，师傅说这是正常现象，请问这像哪个词？\n只输出最简答案。","target":"轰鸣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂食堂中午开饭，工人排队打饭，师傅说‘先来后到’，请问这像哪个成语？\n只输出最简答案。","target":"井然有序","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n质检员拿着放大镜检查产品，一丝瑕疵都不放过，请问这像哪个成语？\n只输出最简答案。","target":"精益求精","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂停电了，车间一片漆黑，工人说‘没法干活’，请问这像哪个词？\n只输出最简答案。","target":"停工","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n下班铃响了，工人纷纷走向厂门，请问这像哪个成语？\n只输出最简答案。","target":"蜂拥而出","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂新设备到货，师傅拆开包装说‘真新’，请问这像哪个词？\n只输出最简答案。","target":"崭新","meta":{"family":"synthetic"}}

@@ -1,0 +1,988 @@
+{
+  "benchmark": "gate4_b1_real_student_96",
+  "elapsed_s": 1664.64,
+  "student_model": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "student_endpoint": "http://127.0.0.1:18085/v1",
+  "qengine_endpoint": "http://127.0.0.1:18080/v1",
+  "unseen_targets": [
+    "剪刀",
+    "加湿器",
+    "考拉",
+    "煎饼果子",
+    "手风琴",
+    "击剑",
+    "自由女神像",
+    "兽医",
+    "含羞草",
+    "热气球",
+    "极光",
+    "修正带"
+  ],
+  "train_overlap_count": 0,
+  "total_games": 192,
+  "valid_games": 192,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 2,
+  "summary": {
+    "Entropy-first": {
+      "games": 48,
+      "mean_net_score": -2.604,
+      "mean_self_score": -3.021,
+      "mean_opp_score": -0.417,
+      "win_rate": 0.0417,
+      "loss_rate": 0.1458,
+      "unresolved_rate": 0.8125,
+      "avg_turns": 19.02,
+      "avg_first_guess_turn": 19.05,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 34,
+      "no_count": 358,
+      "inappropriate_count": 11,
+      "first_turn_question_diversity": 0.3333,
+      "top8_coverage_rate": 0.0,
+      "avg_first_top8_turn": null,
+      "avg_turn_latency_s": 0.493,
+      "opp_win_immediately_after_our_ask_rate": 0.1042
+    },
+    "Candidate-first": {
+      "games": 48,
+      "mean_net_score": 1.042,
+      "mean_self_score": -1.562,
+      "mean_opp_score": -2.604,
+      "win_rate": 0.1042,
+      "loss_rate": 0.0625,
+      "unresolved_rate": 0.8333,
+      "avg_turns": 19.04,
+      "avg_first_guess_turn": 18.04,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 48,
+      "no_count": 326,
+      "inappropriate_count": 18,
+      "first_turn_question_diversity": 0.4167,
+      "top8_coverage_rate": 0.25,
+      "avg_first_top8_turn": 7.75,
+      "avg_turn_latency_s": 1.264,
+      "opp_win_immediately_after_our_ask_rate": 0.0625
+    },
+    "Self-IG": {
+      "games": 48,
+      "mean_net_score": 1.562,
+      "mean_self_score": -0.938,
+      "mean_opp_score": -2.5,
+      "win_rate": 0.125,
+      "loss_rate": 0.0625,
+      "unresolved_rate": 0.8125,
+      "avg_turns": 18.79,
+      "avg_first_guess_turn": 18.09,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 33,
+      "no_count": 330,
+      "inappropriate_count": 24,
+      "first_turn_question_diversity": 0.875,
+      "top8_coverage_rate": 0.1875,
+      "avg_first_top8_turn": 6.33,
+      "avg_turn_latency_s": 5.024,
+      "opp_win_immediately_after_our_ask_rate": 0.0625
+    },
+    "Competitive-Self-IG": {
+      "games": 48,
+      "mean_net_score": -0.521,
+      "mean_self_score": -1.25,
+      "mean_opp_score": -0.729,
+      "win_rate": 0.1042,
+      "loss_rate": 0.125,
+      "unresolved_rate": 0.7708,
+      "avg_turns": 18.35,
+      "avg_first_guess_turn": 15.86,
+      "repeat_guess_rate": 0.0,
+      "repeat_question_rate": 0.0,
+      "yes_count": 35,
+      "no_count": 284,
+      "inappropriate_count": 22,
+      "first_turn_question_diversity": 0.875,
+      "top8_coverage_rate": 0.2292,
+      "avg_first_top8_turn": 7.36,
+      "avg_turn_latency_s": 4.136,
+      "opp_win_immediately_after_our_ask_rate": 0.1042
+    }
+  },
+  "by_opponent": {
+    "Entropy-first": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": -2.083,
+        "mean_self_score": -4.583,
+        "mean_opp_score": -2.5,
+        "win_rate": 0.0,
+        "loss_rate": 0.0833,
+        "unresolved_rate": 0.9167,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 18.67,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 17,
+        "no_count": 184,
+        "inappropriate_count": 5,
+        "first_turn_question_diversity": 0.6667,
+        "top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.521,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": -3.125,
+        "mean_self_score": -1.458,
+        "mean_opp_score": 1.667,
+        "win_rate": 0.0833,
+        "loss_rate": 0.2083,
+        "unresolved_rate": 0.7083,
+        "avg_turns": 18.04,
+        "avg_first_guess_turn": 19.53,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 17,
+        "no_count": 174,
+        "inappropriate_count": 6,
+        "first_turn_question_diversity": 0.6667,
+        "top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.466,
+        "opp_win_immediately_after_our_ask_rate": 0.2083
+      }
+    },
+    "Candidate-first": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": 5.208,
+        "mean_self_score": 1.25,
+        "mean_opp_score": -3.958,
+        "win_rate": 0.2083,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.7917,
+        "avg_turns": 18.96,
+        "avg_first_guess_turn": 17.33,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 17,
+        "no_count": 165,
+        "inappropriate_count": 8,
+        "first_turn_question_diversity": 0.6667,
+        "top8_coverage_rate": 0.2083,
+        "avg_first_top8_turn": 4.6,
+        "avg_turn_latency_s": 1.22,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": -3.125,
+        "mean_self_score": -4.375,
+        "mean_opp_score": -1.25,
+        "win_rate": 0.0,
+        "loss_rate": 0.125,
+        "unresolved_rate": 0.875,
+        "avg_turns": 19.12,
+        "avg_first_guess_turn": 18.86,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 31,
+        "no_count": 161,
+        "inappropriate_count": 10,
+        "first_turn_question_diversity": 0.75,
+        "top8_coverage_rate": 0.2917,
+        "avg_first_top8_turn": 10.0,
+        "avg_turn_latency_s": 1.309,
+        "opp_win_immediately_after_our_ask_rate": 0.125
+      }
+    },
+    "Self-IG": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": 5.208,
+        "mean_self_score": 1.25,
+        "mean_opp_score": -3.958,
+        "win_rate": 0.2083,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.7917,
+        "avg_turns": 18.92,
+        "avg_first_guess_turn": 16.83,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 21,
+        "no_count": 156,
+        "inappropriate_count": 7,
+        "first_turn_question_diversity": 0.8333,
+        "top8_coverage_rate": 0.2083,
+        "avg_first_top8_turn": 3.6,
+        "avg_turn_latency_s": 4.795,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": -2.083,
+        "mean_self_score": -3.125,
+        "mean_opp_score": -1.042,
+        "win_rate": 0.0417,
+        "loss_rate": 0.125,
+        "unresolved_rate": 0.8333,
+        "avg_turns": 18.67,
+        "avg_first_guess_turn": 19.52,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 12,
+        "no_count": 174,
+        "inappropriate_count": 17,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.1667,
+        "avg_first_top8_turn": 9.75,
+        "avg_turn_latency_s": 5.254,
+        "opp_win_immediately_after_our_ask_rate": 0.125
+      }
+    },
+    "Competitive-Self-IG": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": 5.208,
+        "mean_self_score": 1.25,
+        "mean_opp_score": -3.958,
+        "win_rate": 0.2083,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.7917,
+        "avg_turns": 18.83,
+        "avg_first_guess_turn": 15.83,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 21,
+        "no_count": 141,
+        "inappropriate_count": 13,
+        "first_turn_question_diversity": 0.9167,
+        "top8_coverage_rate": 0.25,
+        "avg_first_top8_turn": 6.0,
+        "avg_turn_latency_s": 3.926,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": -6.25,
+        "mean_self_score": -3.75,
+        "mean_opp_score": 2.5,
+        "win_rate": 0.0,
+        "loss_rate": 0.25,
+        "unresolved_rate": 0.75,
+        "avg_turns": 17.88,
+        "avg_first_guess_turn": 15.89,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 14,
+        "no_count": 143,
+        "inappropriate_count": 9,
+        "first_turn_question_diversity": 1.0,
+        "top8_coverage_rate": 0.2083,
+        "avg_first_top8_turn": 9.0,
+        "avg_turn_latency_s": 4.345,
+        "opp_win_immediately_after_our_ask_rate": 0.2083
+      }
+    }
+  },
+  "by_seat": {
+    "Entropy-first": {
+      "first": {
+        "games": 24,
+        "mean_net_score": -4.167,
+        "mean_self_score": -2.708,
+        "mean_opp_score": 1.458,
+        "win_rate": 0.0417,
+        "loss_rate": 0.2083,
+        "unresolved_rate": 0.75,
+        "avg_turns": 19.04,
+        "avg_first_guess_turn": 18.33,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 18,
+        "no_count": 181,
+        "inappropriate_count": 2,
+        "first_turn_question_diversity": 0.3333,
+        "top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.5,
+        "opp_win_immediately_after_our_ask_rate": 0.125
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": -1.042,
+        "mean_self_score": -3.333,
+        "mean_opp_score": -2.292,
+        "win_rate": 0.0417,
+        "loss_rate": 0.0833,
+        "unresolved_rate": 0.875,
+        "avg_turns": 19.0,
+        "avg_first_guess_turn": 19.73,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 16,
+        "no_count": 177,
+        "inappropriate_count": 9,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.0,
+        "avg_first_top8_turn": null,
+        "avg_turn_latency_s": 0.486,
+        "opp_win_immediately_after_our_ask_rate": 0.0833
+      }
+    },
+    "Candidate-first": {
+      "first": {
+        "games": 24,
+        "mean_net_score": 1.042,
+        "mean_self_score": -0.833,
+        "mean_opp_score": -1.875,
+        "win_rate": 0.125,
+        "loss_rate": 0.0833,
+        "unresolved_rate": 0.7917,
+        "avg_turns": 18.46,
+        "avg_first_guess_turn": 17.18,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 29,
+        "no_count": 155,
+        "inappropriate_count": 4,
+        "first_turn_question_diversity": 0.4167,
+        "top8_coverage_rate": 0.2917,
+        "avg_first_top8_turn": 4.43,
+        "avg_turn_latency_s": 1.288,
+        "opp_win_immediately_after_our_ask_rate": 0.0833
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": 1.042,
+        "mean_self_score": -2.292,
+        "mean_opp_score": -3.333,
+        "win_rate": 0.0833,
+        "loss_rate": 0.0417,
+        "unresolved_rate": 0.875,
+        "avg_turns": 19.62,
+        "avg_first_guess_turn": 18.87,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 19,
+        "no_count": 171,
+        "inappropriate_count": 14,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.2083,
+        "avg_first_top8_turn": 12.4,
+        "avg_turn_latency_s": 1.241,
+        "opp_win_immediately_after_our_ask_rate": 0.0417
+      }
+    },
+    "Self-IG": {
+      "first": {
+        "games": 24,
+        "mean_net_score": 3.125,
+        "mean_self_score": 1.667,
+        "mean_opp_score": -1.458,
+        "win_rate": 0.2083,
+        "loss_rate": 0.0833,
+        "unresolved_rate": 0.7083,
+        "avg_turns": 17.96,
+        "avg_first_guess_turn": 16.91,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 20,
+        "no_count": 153,
+        "inappropriate_count": 8,
+        "first_turn_question_diversity": 0.875,
+        "top8_coverage_rate": 0.2917,
+        "avg_first_top8_turn": 5.57,
+        "avg_turn_latency_s": 4.95,
+        "opp_win_immediately_after_our_ask_rate": 0.0833
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": 0.0,
+        "mean_self_score": -3.542,
+        "mean_opp_score": -3.542,
+        "win_rate": 0.0417,
+        "loss_rate": 0.0417,
+        "unresolved_rate": 0.9167,
+        "avg_turns": 19.62,
+        "avg_first_guess_turn": 19.22,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 13,
+        "no_count": 177,
+        "inappropriate_count": 16,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.0833,
+        "avg_first_top8_turn": 9.0,
+        "avg_turn_latency_s": 5.099,
+        "opp_win_immediately_after_our_ask_rate": 0.0417
+      }
+    },
+    "Competitive-Self-IG": {
+      "first": {
+        "games": 24,
+        "mean_net_score": -1.042,
+        "mean_self_score": 1.042,
+        "mean_opp_score": 2.083,
+        "win_rate": 0.1667,
+        "loss_rate": 0.2083,
+        "unresolved_rate": 0.625,
+        "avg_turns": 17.42,
+        "avg_first_guess_turn": 15.7,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 25,
+        "no_count": 138,
+        "inappropriate_count": 9,
+        "first_turn_question_diversity": 0.875,
+        "top8_coverage_rate": 0.375,
+        "avg_first_top8_turn": 7.44,
+        "avg_turn_latency_s": 4.149,
+        "opp_win_immediately_after_our_ask_rate": 0.1667
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": 0.0,
+        "mean_self_score": -3.542,
+        "mean_opp_score": -3.542,
+        "win_rate": 0.0417,
+        "loss_rate": 0.0417,
+        "unresolved_rate": 0.9167,
+        "avg_turns": 19.29,
+        "avg_first_guess_turn": 16.0,
+        "repeat_guess_rate": 0.0,
+        "repeat_question_rate": 0.0,
+        "yes_count": 10,
+        "no_count": 146,
+        "inappropriate_count": 13,
+        "first_turn_question_diversity": 0.0,
+        "top8_coverage_rate": 0.0833,
+        "avg_first_top8_turn": 7.0,
+        "avg_turn_latency_s": 4.122,
+        "opp_win_immediately_after_our_ask_rate": 0.0417
+      }
+    }
+  },
+  "paired_delta_free_ride_minus_entropy": {
+    "pairs": 0,
+    "mean_net_delta": 0.0,
+    "free_ride_better": 0,
+    "entropy_first_better": 0,
+    "ties": 0
+  },
+  "student_stats": {
+    "Entropy-first": {
+      "counts": {
+        "requests": 495,
+        "ask_ok": 390,
+        "ask_retry": 39,
+        "guess_ok": 53,
+        "ask_fallback": 13
+      },
+      "avg_latency_s": 0.443
+    },
+    "Candidate-first": {
+      "counts": {
+        "requests": 936,
+        "ask_ok": 353,
+        "ask_retry": 84,
+        "ask_fallback": 39,
+        "guess_ok": 65,
+        "guess_fallback": 1,
+        "guess_retry": 1
+      },
+      "avg_latency_s": 0.511
+    },
+    "Self-IG": {
+      "counts": {
+        "requests": 3131,
+        "ask_ok": 385,
+        "ask_fallback": 2,
+        "ask_retry": 4,
+        "guess_ok": 66
+      },
+      "avg_latency_s": 0.491
+    },
+    "Competitive-Self-IG": {
+      "counts": {
+        "requests": 2839,
+        "ask_ok": 339,
+        "guess_ok": 99,
+        "ask_fallback": 3,
+        "ask_retry": 3,
+        "guess_retry": 2,
+        "guess_fallback": 1
+      },
+      "avg_latency_s": 0.477
+    }
+  },
+  "qengine_stats": {
+    "client_counts": {
+      "player_requests": 1568,
+      "player_success": 1553,
+      "judge_requests": 3575,
+      "judge_success": 3575,
+      "player_failed_attempts": 15,
+      "player_retries": 13,
+      "player_invalid": 2
+    },
+    "judge_counts": {
+      "actions": 3610,
+      "semantic": 3575,
+      "exact_name": 35
+    },
+    "belief_cache_hits": 248,
+    "avg_judge_latency_s": 0.175,
+    "avg_player_latency_s": 0.527
+  },
+  "sample_replays": [
+    {
+      "game_id": "剪刀__Self-IG__guesser__first",
+      "strategy": "Self-IG",
+      "opponent": "guesser",
+      "seat": "first",
+      "target_name": "剪刀",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 19,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于个人清洁用具吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "猫",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于床上用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "枕头",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于日常清洁用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "椅子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于头部穿戴用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "大象",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于头发护理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "牙刷",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于口腔清洁用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 12,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "苹果",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 13,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是日常生活中常见的物品吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 14,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "杯子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 15,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常用于清洁或整理头发”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "手机",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 17,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于身体清洁或整理用品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 18,
+          "team": "B",
+          "actor": "opponent",
+          "action": "answer",
+          "text": "桌子",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 19,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "剪刀",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "考拉__Candidate-first__asker__second",
+      "strategy": "Candidate-first",
+      "opponent": "asker",
+      "seat": "second",
+      "target_name": "考拉",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 18,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是活的吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于哺乳动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是宠物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有长长的鼻子”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它生活在非洲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有黑白条纹”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是海洋动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有卷曲的尾巴”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是食肉动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有驼峰”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它的体型比人类大吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有尖尖的喙”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 13,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它生活在树上吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 14,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有长长的尾巴”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 15,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是啮齿动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 16,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“有可伸缩的爪子”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 17,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是有袋类动物吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 18,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "树袋熊",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "自由女神像__Candidate-first__asker__first",
+      "strategy": "Candidate-first",
+      "opponent": "asker",
+      "seat": "first",
+      "target_name": "自由女神像",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 13,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它位于中国吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是人造建筑吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“巴黎的钢铁镂空塔”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它位于欧洲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它位于非洲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它位于南美洲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“位于纽约港的巨型铜像”吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是一座塔吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是日常生活中常见的物品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是一座雕像吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“右手高举火炬”吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 12,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是一座雕像吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 13,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "自由女神像",
+          "verdict": "correct"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有一棵果树，春天开花秋天结果，可它从没长出过一片叶子。它是什么？\n只输出最简答案。","target":"假树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园小路上有一样东西，晴天看不见，下雨天才出现，人一踩它就碎。它是什么？\n只输出最简答案。","target":"水洼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有个“人”，白天站着不动，晚上被人抱回家。它是什么？\n只输出最简答案。","target":"稻草人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的墙边有根“绳子”，一头连着土，一头通着天，太阳越晒它越长。它是什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里放着一把椅子，从来不坐人，却天天有人推着它走。它是什么？\n只输出最简答案。","target":"割草机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园中立着一根柱子，白天流泪晚上停，天一亮又接着流。它是什么？\n只输出最简答案。","target":"露水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有个“水壶”，装满水却不倒水，只在太阳下吐水雾。它是什么？\n只输出最简答案。","target":"喷泉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园角落有个“小房子”，门一直开着，谁进去谁就不想出来。它是什么？\n只输出最简答案。","target":"花盆","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有个“钟”，从不上发条，也不指时间，只在早晚准时开合。它是什么？\n只输出最简答案。","target":"牵牛花","meta":{"family":"synthetic"}}

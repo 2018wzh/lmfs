@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场中央有口井，井边立着一块木牌，牌上写着“禁止打水”，可牛还是天天来喝水，为什么？\n只输出最简答案。","target":"牛不懂字","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫养了一群鸡，每天早上都少一只蛋，他数了数鸡窝里的鸡，发现数目没变，蛋却没了，怎么回事？\n只输出最简答案。","target":"蛋被偷了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里有一头奶牛，挤出来的奶特别稀，农夫尝了一口说“这奶不浓”，可奶牛吃的是上等草料，为什么？\n只输出最简答案。","target":"牛没吃饱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的猪圈里养了十头猪，农夫每天喂十斤饲料，猪却越来越瘦，为什么？\n只输出最简答案。","target":"饲料被偷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫在田里种了一片玉米，秋天收成时发现玉米棒子特别短，他叹气说“这玉米不长”，可玉米苗长得挺高，为什么？\n只输出最简答案。","target":"只长秆不长棒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里的狗每天晚上都叫，农夫以为来了贼，起来一看什么也没有，狗却叫得更凶了，为什么？\n只输出最简答案。","target":"狗在追影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫买了一头驴拉磨，驴走一圈磨一圈，可磨出来的面粉总是不够细，农夫说“这驴磨得不细”，驴却走得很卖力，为什么？\n只输出最简答案。","target":"磨盘有缺口","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的羊圈里养了二十只羊，农夫数来数去只有十九只，可羊圈门关得好好的，羊也没少，为什么？\n只输出最简答案。","target":"有一只羊躺着","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫在果园里摘苹果，摘了一筐又一筐，最后发现筐底全是烂的，上面全是好的，他说“这苹果烂得快”，可苹果刚摘下来，为什么？\n只输出最简答案。","target":"筐底漏水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的水塘里养了一群鸭子，农夫每天赶鸭子下水，可鸭子总是不肯下水，农夫说“这鸭子怕水”，可鸭子是水禽，为什么？\n只输出最简答案。","target":"水塘干了","meta":{"family":"synthetic"}}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里看熊猫吃竹子，猜一生活用品：圆筒形，中间空，纸卷层层绕，用时拉一拉——打一物\n只输出最简答案。","target":"卷纸","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n猴山猴子爱吃桃，猜一厨房用品：圆肚深，肚里空，煮饭煮汤都能用——打一物\n只输出最简答案。","target":"锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n长颈鹿脖子长，猜一穿衣用品：细又长，围在脖，天冷戴上暖呵呵——打一物\n只输出最简答案。","target":"围巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n大象鼻子长又弯，猜一收纳用品：长筒形，口敞开，雨伞插里立起来——打一物\n只输出最简答案。","target":"伞桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n河马嘴大爱张嘴，猜一日常用品：上下合，中间缝，刷牙挤上白膏来——打一物\n只输出最简答案。","target":"牙膏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n企鹅走路摇摇摆，猜一儿童用品：两个轮，脚下踩，一蹬一滑跑得快——打一物\n只输出最简答案。","target":"滑板车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老虎睡觉爱打盹，猜一卧室用品：软又鼓，四方方，头靠上去睡得香——打一物\n只输出最简答案。","target":"枕头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n鹦鹉学舌会说话，猜一通信用品：小方块，随身带，千里之外能通话——打一物\n只输出最简答案。","target":"手机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n乌龟背着硬壳爬，猜一随身用品：背着走，装书本，上学放学不离身——打一物\n只输出最简答案。","target":"书包","meta":{"family":"synthetic"}}

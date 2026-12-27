@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n园里劳作除杂草，日头底下汗珠摇，一把铁器手中握，专挖泥土不伤苗。（打一农具）\n只输出最简答案。","target":"锄头","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园角落立四方，肚里盛水不张扬，轻轻一按头儿低，细雨纷纷洒花旁。（打一园艺用具）\n只输出最简答案。","target":"喷壶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茎上开花红似火，朵朵朝东不朝西，清晨迎日暮合拢，园中种下报时多。（打一花卉）\n只输出最简答案。","target":"向日葵","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小灯笼枝头挂，外皮橘红内里沙，秋来摘下一团团，甜香入口乐开花。（打一果实）\n只输出最简答案。","target":"柿子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n园中一盏小灯笼，夜里飞来不点灯，翅膀透明身带火，夏夜草丛闪光明。（打一昆虫）\n只输出最简答案。","target":"萤火虫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n细长身躯卧墙根，一节一节往上伸，风吹雨打腰不弯，园中篱笆靠它撑。（打一植物）\n只输出最简答案。","target":"竹子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园小径石缝中，小小身躯排成行，背上有壳慢慢走，雨后出来晒太阳。（打一小动物）\n只输出最简答案。","target":"蜗牛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n泥土底下住得深，身子弯曲似弯弓，春雨一过把头探，园中松土它最勤。（打一动物）\n只输出最简答案。","target":"蚯蚓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n园边一丛绿衣裳，叶儿细长向四方，秋天开出金黄朵，泡茶清香满院香。（打一植物）\n只输出最简答案。","target":"菊花","meta":{"family":"synthetic"}}

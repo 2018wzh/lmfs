@@ -1,0 +1,42 @@
+{
+  "task": "W9-H1b_object_factory",
+  "dry_run": false,
+  "qengine_endpoint": "http://127.0.0.1:18080/v1",
+  "model": "qwen4-35b-a3b",
+  "max_qengine_concurrency": 1,
+  "qengine_requests": 7274,
+  "qengine_errors": 0,
+  "forbidden_stats": {
+    "object_train_all": 336,
+    "unseen_12_primary": 12,
+    "unseen_12_all": 17,
+    "unseen_48_primary": 48,
+    "unseen_48_all": 70,
+    "forbidden_total": 423
+  },
+  "entities_count": 1150,
+  "completed_games": 1092,
+  "ask_count": 1600,
+  "guess_count": 1400,
+  "distinct_ask_targets": 1044,
+  "distinct_guess_targets": 704,
+  "distinct_all_targets": 1062,
+  "max_ask_per_game": 2,
+  "max_guess_per_game": 2,
+  "ask_sub_buckets": {
+    "guesser_battle": 498,
+    "multi_no_pivot": 704,
+    "opening": 240,
+    "midgame": 158
+  },
+  "guess_sub_buckets": {
+    "guesser_battle": 695,
+    "standard_narrowed": 705
+  },
+  "elapsed_s": 1626.87,
+  "outputs": {
+    "entities": "reports\\w9_wave2\\v3_object_factory\\v3_object_entities.jsonl",
+    "object_ask": "reports\\w9_wave2\\v3_object_factory\\object_ask.jsonl",
+    "object_guess": "reports\\w9_wave2\\v3_object_factory\\object_guess.jsonl"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "dataset_sha256": "1464d24f287e0c0fc4763810fb5309c7a9e3d1b1ccfd381f276000a4c25cb315",
+  "gate": {
+    "checked": 2048,
+    "evaluation_records": 0,
+    "object_index": true,
+    "rejected": 0
+  },
+  "gate_sha256": {
+    "contracts/leakage_index.json": "f2d6feac6d51c01df5cb5202733a6c4b9caf049f01f3d7acfdf52daa44afb2d1",
+    "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+    "contracts/validate_dataset.py": "3ec1bbfad02bf9e02bb779eec85aeb4b873fb597bdb31e29077c7e7cce6d2964",
+    "datasets/v4_raw/bank52_exclusion_hashes.json": "001f64aa124ab63c575468adab94e92368c56f61ee6e36f6074cb16482b116fa",
+    "v6/train_gate.py": "0d7d48ee2c94c826a9c4b3b652fdefa45bcfeccf1abb386a284044a887420b40"
+  },
+  "input_sha256": {
+    "v5/evidence/b4/train.jsonl": "f8e17a24beb3d9bf6c817804d424a91be549ccaa4c8709c28f9b06e6467deadd",
+    "v5/s1/train.jsonl": "fdd25d2bbd96da0e63737b289740716697a864e7f5f81bd2b6e8e8364c1c2a17",
+    "v6/pools/p305/coverage.json": "3506ae7f6a1a5bbd0084f9531533d13632343827b8564fb8ed8d45d7b869f0af",
+    "v6/pools/p305/train.jsonl": "2bf02ba1befbfbbbb70468dc24a99db1ca4819c2f395796e67dcc57452107ee5",
+    "v6/pools/p305t/train.jsonl": "03310bb235ea2aa6e980e983b78d2aba95de5ba93bb6c2394f11afdcf7c08af8"
+  },
+  "regime": "public305_known_text_not_title_holdout",
+  "replay": {
+    "b4_original": 650,
+    "s1_same_group_and_source": {
+      "arc": 30,
+      "cast": 50,
+      "code": 14,
+      "math": 50,
+      "object": 24,
+      "picture": 10
+    }
+  },
+  "seed": "gen2-public305-paired-v1",
+  "split": "train",
+  "summary": {
+    "cue_lengths": {
+      "4": 86,
+      "8": 805,
+      "12": 24
+    },
+    "image_files": 356,
+    "image_rows": 430,
+    "kinds": {
+      "arc": 130,
+      "cast": 160,
+      "code": 114,
+      "math": 160,
+      "object": 74,
+      "picture": 110,
+      "poem": 1220,
+      "riddle": 80
+    },
+    "per_group": {
+      "fragment": 2,
+      "name": 1,
+      "title": 1
+    },
+    "poem_groups": 305,
+    "replay_groups": 454,
+    "replay_order_sha256": "fdee07dc7b2c0c28658a734b092a2f5f4f97e4ad393b6c7d08e67aa0c2658f84",
+    "replay_rows": 828,
+    "rows": 2048
+  },
+  "tag": "gen2_a",
+  "train_sha256": "397535cbec7c845af7984f895cf70308105d69545c25e1e193873675fa705b11",
+  "treatment": "alternate disjoint fragments, fixed title, targets, replay and slot order"
+}

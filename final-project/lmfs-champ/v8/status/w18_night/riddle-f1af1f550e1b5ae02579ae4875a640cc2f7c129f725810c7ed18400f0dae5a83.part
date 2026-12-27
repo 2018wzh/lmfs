@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边一口田，田上禾苗被水淹，打一字（生活场所）\n只输出最简答案。","target":"溜冰场","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道尽头有木桩，木桩旁边日头长，打一字（体育运动）\n只输出最简答案。","target":"晨跑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n球门前方两棵树，树间一人忙追逐，打一字（运动项目）\n只输出最简答案。","target":"足球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n看台上面一人立，人字旁边手高举，打一字（运动动作）\n只输出最简答案。","target":"投篮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跳远沙坑旁有米，米字上面一撇起，打一字（食品）\n只输出最简答案。","target":"爆米花","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n泳池里面水汪汪，水旁一口日头长，打一字（体育设施）\n只输出最简答案。","target":"温水池","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道两侧立双木，木间一口笑声出，打一字（生活用品）\n只输出最简答案。","target":"杯子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n足球场上言字旁，言旁一人射门忙，打一字（运动规则）\n只输出最简答案。","target":"裁判","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n健身房内木一架，架上两火燃烧罢，打一字（运动器材）\n只输出最简答案。","target":"杠铃","meta":{"family":"synthetic"}}

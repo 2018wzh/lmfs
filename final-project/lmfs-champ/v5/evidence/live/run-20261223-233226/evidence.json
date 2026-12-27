@@ -1,0 +1,28 @@
+{
+  "cards": 48,
+  "illegal": 0,
+  "timeouts": 0,
+  "no_buzz": 1,
+  "paid": 0,
+  "health": true,
+  "cast_submitted": 6,
+  "proxy_cast_correct": 6,
+  "stale_replies": 42,
+  "other_protocol_errors": 0,
+  "no_buzz_by_kind": [
+    "poem"
+  ],
+  "summary_lines": [
+    "SUMMARY W9-E3: {\"fast\": 17, \"A_k1\": 25, \"B_k1_raw\": 27, \"B_k1_fused\": 27, \"B_help\": 40, \"C_k4_no_help\": 29, \"C_k4_raw\": 30, \"C_k4_fused\": 31, \"C_help\": 24}",
+    "SUMMARY W9-G2: {\"fast_correct\": 6, \"final_correct\": 16, \"cpu_solved\": 9, \"prog_solved\": 2, \"d4_rescues\": 1, \"timeouts\": 41, \"answer_ready_p50_ms\": 469.33, \"verify_finished_p95_ms\": 4001.59}",
+    "SUMMARY W9-D3: {\"A\": 40, \"B\": 42, \"C\": 42, \"oracle_pass_at_6\": 50, \"rescues\": 2, \"regressions\": 0, \"gate_pass\": false}"
+  ],
+  "version": "full1/e2",
+  "cast_controls": {
+    "orig_acc_ge_18_56": true,
+    "all_blank_acc_le_0_25": true,
+    "swapped_image_acc_le_0_25": true,
+    "all_pass": true
+  },
+  "launcher_exit": "candidate verification exit=0 2026-12-23T23:45:46+08:00"
+}

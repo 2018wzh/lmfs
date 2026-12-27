@@ -1,0 +1,3858 @@
+{
+  "scope": "Frozen local Dev 28 only. Bootstrap resamples banks after averaging both seeds. Selection statistics, not a blind claim. Gate is provisional until rehearsals.",
+  "stable": 244,
+  "runs": {
+    "mb_tuning2": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "fix04",
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.78571428571429,
+      "fast": 89.28571428571428,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15732,
+      "policy": "330972b6e9708cc8e139a9e33242d42effbf2783355ccee165fad1b92b351570",
+      "ms95": 4535.88,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 52,
+          "fast": 47,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11349,
+          "truncated": 0,
+          "calls": 277,
+          "p95_ms": 2651.232
+        },
+        "math": {
+          "n": 56,
+          "correct": 30,
+          "fast": 19,
+          "changed": 23,
+          "gain": 12,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13594,
+          "truncated": 17,
+          "calls": 280,
+          "p95_ms": 3061.84
+        },
+        "arc": {
+          "n": 56,
+          "correct": 24,
+          "fast": 9,
+          "changed": 22,
+          "gain": 15,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21160,
+          "truncated": 1,
+          "calls": 325,
+          "p95_ms": 4966.454
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 195,
+          "p95_ms": 507.441
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 46,
+          "changed": 5,
+          "gain": 2,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32281,
+          "truncated": 5,
+          "calls": 558,
+          "p95_ms": 5240.32
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 1,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 457,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 364.871
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 192.19
+        }
+      },
+      "missed_stable": {},
+      "matched": {},
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 135,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 75,
+        "3ef17f78cd80": 130,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 85,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "mb_tuning": {
+      "seed": 6102,
+      "slot": 4,
+      "version": "fix04",
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.96428571428572,
+      "fast": 89.82142857142857,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15594,
+      "policy": "330972b6e9708cc8e139a9e33242d42effbf2783355ccee165fad1b92b351570",
+      "ms95": 4446.75,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11413,
+          "truncated": 0,
+          "calls": 273,
+          "p95_ms": 2690.641
+        },
+        "math": {
+          "n": 56,
+          "correct": 29,
+          "fast": 19,
+          "changed": 20,
+          "gain": 12,
+          "regression": 2,
+          "empty": 0,
+          "tokens": 14133,
+          "truncated": 18,
+          "calls": 280,
+          "p95_ms": 3149.032
+        },
+        "arc": {
+          "n": 56,
+          "correct": 25,
+          "fast": 10,
+          "changed": 22,
+          "gain": 15,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21587,
+          "truncated": 1,
+          "calls": 329,
+          "p95_ms": 4966.539
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 195,
+          "p95_ms": 579.92
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 47,
+          "changed": 3,
+          "gain": 2,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32349,
+          "truncated": 3,
+          "calls": 555,
+          "p95_ms": 5665.473
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 1,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 457,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 358.779
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 197.48
+        }
+      },
+      "missed_stable": {},
+      "matched": {},
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 135,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 75,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 95,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 85,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 80,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "vh71_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "flex71",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 103.21428571428572,
+      "fast": 90.89285714285714,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 122,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15658,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4539.03,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10963,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2396.174
+        },
+        "math": {
+          "n": 56,
+          "correct": 30,
+          "fast": 19,
+          "changed": 19,
+          "gain": 12,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13660,
+          "truncated": 19,
+          "calls": 266,
+          "p95_ms": 3458.724
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21750,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4960.569
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 524.63
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32371,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5668.14
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 376.361
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 315,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 206.598
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "math": {
+          "lost": 2,
+          "won": 2
+        },
+        "code": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 115,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "vh71_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "flex71",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 102.85714285714286,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15692,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4427.21,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11101,
+          "truncated": 0,
+          "calls": 272,
+          "p95_ms": 2251.895
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 16,
+          "gain": 10,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13998,
+          "truncated": 17,
+          "calls": 266,
+          "p95_ms": 3400.584
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21945,
+          "truncated": 1,
+          "calls": 331,
+          "p95_ms": 4968.012
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 527.157
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32271,
+          "truncated": 3,
+          "calls": 555,
+          "p95_ms": 5689.856
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 374.655
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 317,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 198.566
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "8c9acb49fa80": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 90,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7ce_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "flex71",
+      "model": "z7ce",
+      "weight": "a22b3a77b6936cf287994968e095d675bffaab9224d5fed12683816081e9c7f9",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.78571428571429,
+      "fast": 89.82142857142857,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15838,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4496.24,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 52,
+          "fast": 48,
+          "changed": 5,
+          "gain": 4,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10876,
+          "truncated": 1,
+          "calls": 273,
+          "p95_ms": 2146.699
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 18,
+          "changed": 21,
+          "gain": 11,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13816,
+          "truncated": 22,
+          "calls": 268,
+          "p95_ms": 3459.565
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21627,
+          "truncated": 1,
+          "calls": 329,
+          "p95_ms": 4962.682
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 520.386
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32152,
+          "truncated": 4,
+          "calls": 555,
+          "p95_ms": 5688.54
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 463,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 362.916
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 315,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 188.626
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 1
+        },
+        "arc": {
+          "won": 2
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 130,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7ce_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "flex71",
+      "model": "z7ce",
+      "weight": "a22b3a77b6936cf287994968e095d675bffaab9224d5fed12683816081e9c7f9",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 102.14285714285715,
+      "fast": 89.64285714285714,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15808,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4422.85,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 52,
+          "fast": 48,
+          "changed": 5,
+          "gain": 4,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11040,
+          "truncated": 1,
+          "calls": 273,
+          "p95_ms": 2155.255
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 18,
+          "changed": 17,
+          "gain": 11,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 14203,
+          "truncated": 18,
+          "calls": 268,
+          "p95_ms": 3368.695
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21685,
+          "truncated": 1,
+          "calls": 329,
+          "p95_ms": 4970.205
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 525.04
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 46,
+          "changed": 2,
+          "gain": 2,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32189,
+          "truncated": 3,
+          "calls": 553,
+          "p95_ms": 5661.09
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 463,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 378.751
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 215.242
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "1e33bfd99726": "math",
+        "05912865682b": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "poem": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "code": {
+          "lost": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 75,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 130,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7df_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 103.39285714285714,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 122,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15722,
+      "policy": "77771580e4860f1d8277d862be700c0f7b4922ac0a46dfac69b82a5bedfbf6fd",
+      "ms95": 4498.38,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10956,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2104.085
+        },
+        "math": {
+          "n": 56,
+          "correct": 31,
+          "fast": 19,
+          "changed": 21,
+          "gain": 13,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13616,
+          "truncated": 19,
+          "calls": 268,
+          "p95_ms": 3375.39
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21890,
+          "truncated": 1,
+          "calls": 332,
+          "p95_ms": 4962.465
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 496.449
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 32347,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5689.424
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 385.771
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 317,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 182.486
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "math": {
+          "lost": 1,
+          "won": 2
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 115,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7df_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 103.21428571428572,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 123,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15696,
+      "policy": "77771580e4860f1d8277d862be700c0f7b4922ac0a46dfac69b82a5bedfbf6fd",
+      "ms95": 4470.23,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11082,
+          "truncated": 0,
+          "calls": 272,
+          "p95_ms": 2365.008
+        },
+        "math": {
+          "n": 56,
+          "correct": 29,
+          "fast": 19,
+          "changed": 21,
+          "gain": 12,
+          "regression": 2,
+          "empty": 0,
+          "tokens": 13807,
+          "truncated": 16,
+          "calls": 264,
+          "p95_ms": 3425.443
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21760,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4972.371
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 522.953
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32365,
+          "truncated": 3,
+          "calls": 555,
+          "p95_ms": 5660.268
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 389.092
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 185.067
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "4348b8584d63": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 3
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 125,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 90
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7dz_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 103.39285714285714,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 122,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15720,
+      "policy": "a15a8b33a600228d3004dd98420e9abdd25974c1d84d0892920c94d04a50a29e",
+      "ms95": 4537.28,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11087,
+          "truncated": 1,
+          "calls": 274,
+          "p95_ms": 2366.251
+        },
+        "math": {
+          "n": 56,
+          "correct": 31,
+          "fast": 19,
+          "changed": 24,
+          "gain": 13,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13583,
+          "truncated": 16,
+          "calls": 266,
+          "p95_ms": 3407.321
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21790,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4981.308
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 605.132
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 32453,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5682.986
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 463,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 363.983
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 200.057
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "math": {
+          "lost": 1,
+          "won": 2
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 115,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7dz_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 102.85714285714286,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15664,
+      "policy": "a15a8b33a600228d3004dd98420e9abdd25974c1d84d0892920c94d04a50a29e",
+      "ms95": 4403.26,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11042,
+          "truncated": 0,
+          "calls": 272,
+          "p95_ms": 2055.096
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 19,
+          "gain": 10,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 14129,
+          "truncated": 17,
+          "calls": 266,
+          "p95_ms": 3302.257
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21761,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4964.1
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 522.466
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32213,
+          "truncated": 3,
+          "calls": 553,
+          "p95_ms": 5660.124
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 3,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 134,
+          "p95_ms": 401.078
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 209.377
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7ff_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 103.92857142857143,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 121,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15688,
+      "policy": "71c7c0aca9550b6ae868465f51c21277cfe34999c570b80ce7853c0e5e1a3e33",
+      "ms95": 4497.07,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10986,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2389.316
+        },
+        "math": {
+          "n": 56,
+          "correct": 31,
+          "fast": 19,
+          "changed": 21,
+          "gain": 13,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13341,
+          "truncated": 12,
+          "calls": 264,
+          "p95_ms": 3236.45
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21792,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4947.583
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 517.773
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32354,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5684.551
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 3,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 134,
+          "p95_ms": 404.635
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 204.573
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "math": {
+          "lost": 1,
+          "won": 2
+        },
+        "code": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 115,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7ff_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 102.85714285714286,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 3
+      },
+      "http400": 0,
+      "peak": 15712,
+      "policy": "71c7c0aca9550b6ae868465f51c21277cfe34999c570b80ce7853c0e5e1a3e33",
+      "ms95": 4401.61,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11082,
+          "truncated": 0,
+          "calls": 272,
+          "p95_ms": 2261.452
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 21,
+          "gain": 12,
+          "regression": 3,
+          "empty": 0,
+          "tokens": 13964,
+          "truncated": 14,
+          "calls": 266,
+          "p95_ms": 3306.251
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21890,
+          "truncated": 1,
+          "calls": 331,
+          "p95_ms": 4962.402
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 511.795
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32381,
+          "truncated": 3,
+          "calls": 555,
+          "p95_ms": 5656.243
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 3,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 134,
+          "p95_ms": 404.969
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 317,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 177.787
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "4348b8584d63": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 125,
+        "02a5588124a3": 80,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 90
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7fz_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 103.03571428571429,
+      "fast": 90.71428571428571,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 123,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15676,
+      "policy": "b0444709236f5dab461dfb0dcee8deb76851648cecb80bdde293e3cdeb65c4fc",
+      "ms95": 4501.85,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11001,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2389.552
+        },
+        "math": {
+          "n": 56,
+          "correct": 30,
+          "fast": 19,
+          "changed": 22,
+          "gain": 12,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13444,
+          "truncated": 11,
+          "calls": 265,
+          "p95_ms": 3216.959
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21824,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4966.826
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 521.258
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32414,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5686.847
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 380.282
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 193.429
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "math": {
+          "lost": 2,
+          "won": 2
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 115,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7fz_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "matrix72",
+      "model": "vh71",
+      "weight": "5c122acff38c68856740509ec0c1ecfc9264f8ccdfaf9273b6f7c740542b53b5",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 102.5,
+      "fast": 91.25,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 125,
+        "TEST_FAILURE": 7,
+        "WRONG_CHOICE": 25,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15690,
+      "policy": "b0444709236f5dab461dfb0dcee8deb76851648cecb80bdde293e3cdeb65c4fc",
+      "ms95": 4439.04,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11004,
+          "truncated": 0,
+          "calls": 272,
+          "p95_ms": 2020.868
+        },
+        "math": {
+          "n": 56,
+          "correct": 27,
+          "fast": 19,
+          "changed": 16,
+          "gain": 10,
+          "regression": 2,
+          "empty": 0,
+          "tokens": 14116,
+          "truncated": 16,
+          "calls": 266,
+          "p95_ms": 3312.782
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 10,
+          "changed": 22,
+          "gain": 16,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21798,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4966.251
+        },
+        "cast": {
+          "n": 56,
+          "correct": 31,
+          "fast": 31,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 498.409
+        },
+        "code": {
+          "n": 56,
+          "correct": 49,
+          "fast": 48,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32380,
+          "truncated": 3,
+          "calls": 553,
+          "p95_ms": 5685.441
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 363.755
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 317,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 186.031
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math",
+        "4348b8584d63": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 4,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "cast": {
+          "won": 1
+        },
+        "riddle": {
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 95,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 125,
+        "02a5588124a3": 90,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7lang_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "flex71",
+      "model": "z7lang",
+      "weight": "57b7993716aff8bf829c0f98df35dc0408048e38b774c38ac9fecb5f42dffed0",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 102.14285714285715,
+      "fast": 89.82142857142857,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15728,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4497.98,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10956,
+          "truncated": 0,
+          "calls": 276,
+          "p95_ms": 2397.791
+        },
+        "math": {
+          "n": 56,
+          "correct": 29,
+          "fast": 19,
+          "changed": 18,
+          "gain": 11,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13632,
+          "truncated": 19,
+          "calls": 268,
+          "p95_ms": 3290.638
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21610,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4968.61
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 512.146
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32333,
+          "truncated": 5,
+          "calls": 555,
+          "p95_ms": 5689.819
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 455.538
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 312,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 216.989
+        }
+      },
+      "missed_stable": {
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "math": {
+          "lost": 2,
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7lang_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "flex71",
+      "model": "z7lang",
+      "weight": "57b7993716aff8bf829c0f98df35dc0408048e38b774c38ac9fecb5f42dffed0",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.78571428571429,
+      "fast": 89.82142857142857,
+      "error": {
+        "NEEDS_REVIEW": 49,
+        "WRONG_ANSWER": 125,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15632,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4442.06,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11129,
+          "truncated": 0,
+          "calls": 276,
+          "p95_ms": 2356.675
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 18,
+          "gain": 10,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13753,
+          "truncated": 22,
+          "calls": 266,
+          "p95_ms": 3023.907
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21571,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4970.613
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 581.338
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32468,
+          "truncated": 3,
+          "calls": 554,
+          "p95_ms": 5692.637
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 398.544
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 29,
+          "fast": 28,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 312,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 206.225
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "05912865682b": "math",
+        "8c9acb49fa80": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "riddle": {
+          "won": 1
+        },
+        "code": {
+          "lost": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 105,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 90,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7mb_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "flex71",
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 102.85714285714286,
+      "fast": 89.64285714285714,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 121,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15830,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4503.23,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 52,
+          "fast": 47,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11364,
+          "truncated": 0,
+          "calls": 281,
+          "p95_ms": 2664.047
+        },
+        "math": {
+          "n": 56,
+          "correct": 30,
+          "fast": 19,
+          "changed": 23,
+          "gain": 12,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13511,
+          "truncated": 22,
+          "calls": 264,
+          "p95_ms": 3439.136
+        },
+        "arc": {
+          "n": 56,
+          "correct": 27,
+          "fast": 10,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21772,
+          "truncated": 1,
+          "calls": 331,
+          "p95_ms": 4968.105
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 195,
+          "p95_ms": 521.986
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 46,
+          "changed": 4,
+          "gain": 2,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32440,
+          "truncated": 5,
+          "calls": 558,
+          "p95_ms": 5656.52
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 393.836
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 181.869
+        }
+      },
+      "missed_stable": {
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 3
+        },
+        "math": {
+          "won": 1,
+          "lost": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 130,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 80,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 95,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 85,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 75,
+        "880544db0a69": 85,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7mb_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "flex71",
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 100.89285714285714,
+      "fast": 89.46428571428571,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 126,
+        "TEST_FAILURE": 9,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15690,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4448.47,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11393,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2674.328
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 20,
+          "gain": 11,
+          "regression": 2,
+          "empty": 0,
+          "tokens": 13844,
+          "truncated": 21,
+          "calls": 267,
+          "p95_ms": 3482.937
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 22,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21346,
+          "truncated": 1,
+          "calls": 327,
+          "p95_ms": 4970.434
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 195,
+          "p95_ms": 537.845
+        },
+        "code": {
+          "n": 56,
+          "correct": 47,
+          "fast": 47,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32421,
+          "truncated": 3,
+          "calls": 557,
+          "p95_ms": 5707.766
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 408.691
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 177.628
+        }
+      },
+      "missed_stable": {
+        "e6b7383d47e4": "code",
+        "8c9acb49fa80": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "code": {
+          "lost": 2
+        },
+        "math": {
+          "lost": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 65,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 85,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 65,
+        "df6be2f9fcf1": 90,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7safe_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "anchor73",
+      "model": "mb",
+      "weight": "090c78db71666a37e3af21ab24eadcee39ae2916b7a135515a832c50f8097167",
+      "safe": true,
+      "full_coverage": 392,
+      "dropped": 0,
+      "score": 101.60714285714286,
+      "fast": 89.46428571428571,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 124,
+        "TEST_FAILURE": 9,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 2
+      },
+      "http400": 0,
+      "peak": 15608,
+      "policy": "2f8d50d6f7d811f9bc5c7f9ba3090ac7bfde86f1d1964c7575cfc9aaacebba1b",
+      "ms95": 4446.23,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 51,
+          "fast": 46,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11488,
+          "truncated": 0,
+          "calls": 274,
+          "p95_ms": 2688.818
+        },
+        "math": {
+          "n": 56,
+          "correct": 30,
+          "fast": 19,
+          "changed": 21,
+          "gain": 13,
+          "regression": 2,
+          "empty": 0,
+          "tokens": 14144,
+          "truncated": 18,
+          "calls": 280,
+          "p95_ms": 3158.528
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 23,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21800,
+          "truncated": 1,
+          "calls": 330,
+          "p95_ms": 4947.816
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 195,
+          "p95_ms": 504.061
+        },
+        "code": {
+          "n": 56,
+          "correct": 47,
+          "fast": 47,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32212,
+          "truncated": 3,
+          "calls": 557,
+          "p95_ms": 5704.057
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 1,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 457,
+          "truncated": 0,
+          "calls": 126,
+          "p95_ms": 393.101
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 316,
+          "truncated": 0,
+          "calls": 128,
+          "p95_ms": 192.751
+        }
+      },
+      "missed_stable": {
+        "e6b7383d47e4": "code"
+      },
+      "matched": {
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "math": {
+          "won": 1
+        },
+        "code": {
+          "lost": 2
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 95,
+        "ae9cc91d9338": 65,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 85,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 65,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7vis_a": {
+      "seed": 6101,
+      "slot": 4,
+      "version": "flex71",
+      "model": "z7vis",
+      "weight": "5152caba66272ad37650eda59e322aaf9ef794994c39af5bb666aaecd28e1af0",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.42857142857143,
+      "fast": 89.10714285714286,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 125,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15686,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4495.29,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 50,
+          "fast": 45,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 10967,
+          "truncated": 0,
+          "calls": 276,
+          "p95_ms": 2337.117
+        },
+        "math": {
+          "n": 56,
+          "correct": 29,
+          "fast": 19,
+          "changed": 19,
+          "gain": 11,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13571,
+          "truncated": 21,
+          "calls": 266,
+          "p95_ms": 3355.016
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 22,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21798,
+          "truncated": 1,
+          "calls": 332,
+          "p95_ms": 4958.484
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 498.317
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32218,
+          "truncated": 4,
+          "calls": 555,
+          "p95_ms": 5659.63
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 132,
+          "p95_ms": 401.223
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 315,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 207.975
+        }
+      },
+      "missed_stable": {
+        "c6df8e683a37": "poem",
+        "05912865682b": "math",
+        "e1f77af6a8a9": "math"
+      },
+      "matched": {
+        "arc": {
+          "won": 2
+        },
+        "poem": {
+          "lost": 2
+        },
+        "math": {
+          "lost": 2,
+          "won": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 150,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 70,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 95,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 100,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    },
+    "z7vis_b": {
+      "seed": 6102,
+      "slot": 5,
+      "version": "flex71",
+      "model": "z7vis",
+      "weight": "5152caba66272ad37650eda59e322aaf9ef794994c39af5bb666aaecd28e1af0",
+      "safe": true,
+      "full_coverage": 0,
+      "dropped": 0,
+      "score": 101.07142857142857,
+      "fast": 89.10714285714286,
+      "error": {
+        "NEEDS_REVIEW": 50,
+        "WRONG_ANSWER": 126,
+        "TEST_FAILURE": 8,
+        "WRONG_CHOICE": 26,
+        "VERIFIER_REGRESSION": 1
+      },
+      "http400": 0,
+      "peak": 15546,
+      "policy": "312945823ba3dce41847fb43f5424e5872ae4423ceb6ec34b7e0eb2445570604",
+      "ms95": 4430.29,
+      "subjects": {
+        "poem": {
+          "n": 56,
+          "correct": 50,
+          "fast": 45,
+          "changed": 6,
+          "gain": 5,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 11053,
+          "truncated": 0,
+          "calls": 276,
+          "p95_ms": 2308.872
+        },
+        "math": {
+          "n": 56,
+          "correct": 28,
+          "fast": 19,
+          "changed": 18,
+          "gain": 10,
+          "regression": 1,
+          "empty": 0,
+          "tokens": 13923,
+          "truncated": 18,
+          "calls": 264,
+          "p95_ms": 3167.704
+        },
+        "arc": {
+          "n": 56,
+          "correct": 26,
+          "fast": 9,
+          "changed": 22,
+          "gain": 17,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 21770,
+          "truncated": 1,
+          "calls": 331,
+          "p95_ms": 4953.975
+        },
+        "cast": {
+          "n": 56,
+          "correct": 30,
+          "fast": 30,
+          "changed": 0,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 0,
+          "truncated": 0,
+          "calls": 192,
+          "p95_ms": 516.007
+        },
+        "code": {
+          "n": 56,
+          "correct": 48,
+          "fast": 47,
+          "changed": 1,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 32277,
+          "truncated": 3,
+          "calls": 555,
+          "p95_ms": 5681.653
+        },
+        "picture": {
+          "n": 56,
+          "correct": 34,
+          "fast": 34,
+          "changed": 2,
+          "gain": 0,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 462,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 386.339
+        },
+        "riddle": {
+          "n": 56,
+          "correct": 28,
+          "fast": 27,
+          "changed": 2,
+          "gain": 1,
+          "regression": 0,
+          "empty": 0,
+          "tokens": 315,
+          "truncated": 0,
+          "calls": 130,
+          "p95_ms": 204.609
+        }
+      },
+      "missed_stable": {
+        "0a857bda09a2": "math",
+        "c6df8e683a37": "poem",
+        "05912865682b": "math",
+        "8c9acb49fa80": "math"
+      },
+      "matched": {
+        "math": {
+          "lost": 3,
+          "won": 2
+        },
+        "arc": {
+          "won": 2,
+          "lost": 1
+        },
+        "poem": {
+          "lost": 1
+        },
+        "code": {
+          "lost": 1
+        }
+      },
+      "banks": {
+        "7070e664d314": 140,
+        "036d178f733b": 140,
+        "a2fc962ff57e": 130,
+        "73a63d3e2418": 130,
+        "aa78ab432d32": 85,
+        "60630203799d": 150,
+        "2651682696d4": 145,
+        "1314adc366c0": 80,
+        "a5d8fb94ba1e": 85,
+        "3ef17f78cd80": 120,
+        "ef513e1b8af5": 85,
+        "ae9cc91d9338": 70,
+        "d9ba2f8d1806": 85,
+        "b4ac4f94aafe": 85,
+        "f1106088633f": 95,
+        "69ae3d6b9d5d": 85,
+        "ed2405fae21c": 90,
+        "93265bc80c8c": 75,
+        "90aafef507e3": 95,
+        "00f10aab3c24": 105,
+        "0b7e65395947": 105,
+        "e3f7e364a0a5": 65,
+        "880544db0a69": 105,
+        "ed1c794f0859": 135,
+        "02a5588124a3": 75,
+        "df6be2f9fcf1": 90,
+        "5ebb036a384a": 100,
+        "5c9b470aac68": 80
+      },
+      "active": 4,
+      "inflight": 2
+    }
+  },
+  "paired": {
+    "base": {
+      "mean": 101.875,
+      "scores": [
+        101.7857,
+        101.9643
+      ],
+      "lost": 0,
+      "retained": 244,
+      "vs_mb": {
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "improved": 0,
+        "worse": 0,
+        "unchanged": 28
+      },
+      "beats_both": false,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.5,
+        "math": 29.5,
+        "arc": 24.5,
+        "cast": 30.0,
+        "code": 48.5,
+        "picture": 34.0,
+        "riddle": 28.0
+      }
+    },
+    "vh71": {
+      "mean": 103.035714,
+      "scores": [
+        103.2143,
+        102.8571
+      ],
+      "lost": 4,
+      "retained": 240,
+      "vs_mb": {
+        "delta": 1.16071,
+        "lo": -0.80357,
+        "hi": 3.21429,
+        "improved": 7,
+        "worse": 5,
+        "unchanged": 16
+      },
+      "beats_both": true,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 29.0,
+        "arc": 26.0,
+        "cast": 31.0,
+        "code": 49.0,
+        "picture": 34.0,
+        "riddle": 28.5
+      }
+    },
+    "z7ce": {
+      "mean": 101.964286,
+      "scores": [
+        101.7857,
+        102.1429
+      ],
+      "lost": 4,
+      "retained": 240,
+      "vs_mb": {
+        "delta": 0.08929,
+        "lo": -1.51786,
+        "hi": 1.69643,
+        "improved": 5,
+        "worse": 5,
+        "unchanged": 18
+      },
+      "beats_both": false,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 52.0,
+        "math": 28.0,
+        "arc": 26.0,
+        "cast": 30.0,
+        "code": 48.0,
+        "picture": 34.0,
+        "riddle": 28.5
+      }
+    },
+    "z7df": {
+      "mean": 103.303571,
+      "scores": [
+        103.3929,
+        103.2143
+      ],
+      "lost": 3,
+      "retained": 241,
+      "vs_mb": {
+        "delta": 1.42857,
+        "lo": -0.53571,
+        "hi": 3.57143,
+        "improved": 8,
+        "worse": 5,
+        "unchanged": 15
+      },
+      "beats_both": true,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 30.0,
+        "arc": 26.0,
+        "cast": 31.0,
+        "code": 48.5,
+        "picture": 34.0,
+        "riddle": 29.0
+      }
+    },
+    "z7dz": {
+      "mean": 103.125,
+      "scores": [
+        103.3929,
+        102.8571
+      ],
+      "lost": 3,
+      "retained": 241,
+      "vs_mb": {
+        "delta": 1.25,
+        "lo": -0.53571,
+        "hi": 3.21429,
+        "improved": 7,
+        "worse": 4,
+        "unchanged": 17
+      },
+      "beats_both": true,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 29.5,
+        "arc": 26.0,
+        "cast": 31.0,
+        "code": 48.5,
+        "picture": 34.0,
+        "riddle": 29.0
+      }
+    },
+    "z7ff": {
+      "mean": 103.392857,
+      "scores": [
+        103.9286,
+        102.8571
+      ],
+      "lost": 3,
+      "retained": 241,
+      "vs_mb": {
+        "delta": 1.51786,
+        "lo": -0.44643,
+        "hi": 3.57143,
+        "improved": 8,
+        "worse": 5,
+        "unchanged": 15
+      },
+      "beats_both": true,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 29.5,
+        "arc": 26.0,
+        "cast": 31.0,
+        "code": 49.0,
+        "picture": 34.0,
+        "riddle": 29.0
+      }
+    },
+    "z7fz": {
+      "mean": 102.767857,
+      "scores": [
+        103.0357,
+        102.5
+      ],
+      "lost": 4,
+      "retained": 240,
+      "vs_mb": {
+        "delta": 0.89286,
+        "lo": -0.89286,
+        "hi": 2.85714,
+        "improved": 6,
+        "worse": 5,
+        "unchanged": 17
+      },
+      "beats_both": true,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 28.5,
+        "arc": 26.0,
+        "cast": 31.0,
+        "code": 48.5,
+        "picture": 34.0,
+        "riddle": 29.0
+      }
+    },
+    "z7lang": {
+      "mean": 101.964286,
+      "scores": [
+        102.1429,
+        101.7857
+      ],
+      "lost": 4,
+      "retained": 240,
+      "vs_mb": {
+        "delta": 0.08929,
+        "lo": -1.42857,
+        "hi": 1.78571,
+        "improved": 4,
+        "worse": 6,
+        "unchanged": 18
+      },
+      "beats_both": false,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.0,
+        "math": 28.5,
+        "arc": 26.0,
+        "cast": 30.0,
+        "code": 48.0,
+        "picture": 34.0,
+        "riddle": 29.0
+      }
+    },
+    "z7mb": {
+      "mean": 101.875,
+      "scores": [
+        102.8571,
+        100.8929
+      ],
+      "lost": 3,
+      "retained": 241,
+      "vs_mb": {
+        "delta": 0.0,
+        "lo": -1.33929,
+        "hi": 1.42857,
+        "improved": 3,
+        "worse": 4,
+        "unchanged": 21
+      },
+      "beats_both": false,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 51.5,
+        "math": 29.0,
+        "arc": 26.5,
+        "cast": 30.0,
+        "code": 47.5,
+        "picture": 34.0,
+        "riddle": 28.0
+      }
+    },
+    "z7vis": {
+      "mean": 101.25,
+      "scores": [
+        101.4286,
+        101.0714
+      ],
+      "lost": 5,
+      "retained": 239,
+      "vs_mb": {
+        "delta": -0.625,
+        "lo": -2.23214,
+        "hi": 0.98214,
+        "improved": 3,
+        "worse": 7,
+        "unchanged": 18
+      },
+      "beats_both": false,
+      "candidate_gate": false,
+      "subject_avg": {
+        "poem": 50.0,
+        "math": 28.5,
+        "arc": 26.0,
+        "cast": 30.0,
+        "code": 48.0,
+        "picture": 34.0,
+        "riddle": 28.0
+      }
+    }
+  },
+  "comparisons": {
+    "z7mb_to_z7ce": {
+      "delta": 0.08929,
+      "lo": -1.60714,
+      "hi": 1.69643,
+      "improved": 6,
+      "worse": 5,
+      "unchanged": 17
+    },
+    "z7ce_to_z7lang": {
+      "delta": 0,
+      "lo": -1.07143,
+      "hi": 0.89286,
+      "improved": 3,
+      "worse": 2,
+      "unchanged": 23
+    },
+    "z7ce_to_z7vis": {
+      "delta": -0.71429,
+      "lo": -1.96429,
+      "hi": 0.35714,
+      "improved": 2,
+      "worse": 4,
+      "unchanged": 22
+    },
+    "z7ce_to_vh71": {
+      "delta": 1.07143,
+      "lo": -0.53571,
+      "hi": 2.85714,
+      "improved": 5,
+      "worse": 2,
+      "unchanged": 21
+    },
+    "z7lang_to_vh71": {
+      "delta": 1.07143,
+      "lo": -0.17857,
+      "hi": 2.67857,
+      "improved": 3,
+      "worse": 1,
+      "unchanged": 24
+    },
+    "z7vis_to_vh71": {
+      "delta": 1.78571,
+      "lo": 0.17857,
+      "hi": 4.10714,
+      "improved": 4,
+      "worse": 0,
+      "unchanged": 24
+    },
+    "z7ff_to_z7df": {
+      "delta": -0.08929,
+      "lo": -0.26786,
+      "hi": 0.0,
+      "improved": 0,
+      "worse": 1,
+      "unchanged": 27
+    },
+    "z7fz_to_z7dz": {
+      "delta": 0.35714,
+      "lo": 0.0,
+      "hi": 0.89286,
+      "improved": 2,
+      "worse": 0,
+      "unchanged": 26
+    },
+    "z7ff_to_z7fz": {
+      "delta": -0.625,
+      "lo": -1.51786,
+      "hi": 0.0,
+      "improved": 0,
+      "worse": 3,
+      "unchanged": 25
+    },
+    "z7df_to_z7dz": {
+      "delta": -0.17857,
+      "lo": -0.71429,
+      "hi": 0.35714,
+      "improved": 1,
+      "worse": 2,
+      "unchanged": 25
+    }
+  }
+}

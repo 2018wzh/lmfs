@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野里的小路上，有一串脚印走着走着变成了五个，再走又变回一个，这是什么？\n只输出最简答案。","target":"手推车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野上空飞过一群鸟，农夫抬头数了数说有三只，可鸟只有两只，为什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田埂上放着一顶草帽，太阳越晒它越凉，为什么？\n只输出最简答案。","target":"盖着水井","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田里种着一排排绿色的东西，农夫却从不给它浇水，它却越长越高，是什么？\n只输出最简答案。","target":"稻草人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野中间立着一根杆子，风吹它不动，人推它就转，这是什么？\n只输出最简答案。","target":"风车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田间小路上，一个人挑着担子走，担子前面重后面轻，他却走得很稳，为什么？\n只输出最简答案。","target":"担子没装东西","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野里有一口井，井水很深，可农夫说井里没有水，为什么？\n只输出最简答案。","target":"井是干的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田边的石头上长着一层绿，太阳晒了一天也不干，这是什么？\n只输出最简答案。","target":"青苔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野里有一头牛，它每天吃草却不长肉，为什么？\n只输出最简答案。","target":"木牛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田埂上有一排小洞，下雨时每个洞都冒水，太阳一出来就没了，这是什么？\n只输出最简答案。","target":"脚印","meta":{"family":"synthetic"}}

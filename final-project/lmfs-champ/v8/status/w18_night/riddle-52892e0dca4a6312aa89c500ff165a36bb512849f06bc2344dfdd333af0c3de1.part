@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅坐了四个人，为什么旁边明明还有空位却没人再坐？\n只输出最简答案。","target":"长椅只空出半个位","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人把一顶帽子扔上了树，为什么他一点也不着急？\n只输出最简答案。","target":"那是一顶草帽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园草坪上立着“请勿践踏”的牌子，为什么仍有人从上面走过？\n只输出最简答案。","target":"他是来种草的园丁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园湖里有十条鱼，钓走八条，为什么湖里还有十条？\n只输出最简答案。","target":"钓上来的鱼又放回去了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里两个人在下棋，为什么围观的人比下棋的人还急？\n只输出最简答案。","target":"棋盘上快输了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里的路灯白天不亮，晚上却亮了，为什么没人去修？\n只输出最简答案。","target":"白天本来就不该亮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人在跑步，跑了十圈却一步也没离开原地，为什么？\n只输出最简答案。","target":"他在跑步机上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的钟敲了十三下，为什么没有人觉得奇怪？\n只输出最简答案。","target":"那是报错的钟声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人对着一棵树喊了半天，树却没有任何反应，为什么？\n只输出最简答案。","target":"树不会说话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有人把垃圾扔进垃圾桶，垃圾桶却“吐”了出来，为什么？\n只输出最简答案。","target":"垃圾桶满了","meta":{"family":"synthetic"}}

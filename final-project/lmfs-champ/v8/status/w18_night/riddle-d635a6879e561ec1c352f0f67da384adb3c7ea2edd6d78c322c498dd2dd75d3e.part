@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n桌上一笔横放，下面压着半张纸；纸是白纸，笔画为一——打一字（办公用品）\n只输出最简答案。","target":"芝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茶放在几上，几在下面托；茶去草头，水在左边流——打一字（办公室饮品）\n只输出最简答案。","target":"机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一张口里含着一根线，线在口中绕三圈；问你话为何不答，只因线连着——打一字（办公设备）\n只输出最简答案。","target":"电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两扇门对开，中间夹一人；人字出头一寸，推门见光——打一字（办公室门窗）\n只输出最简答案。","target":"闪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一个方框里住着十字，十字伸出框外；问你几时下班，答曰框内无人——打一字（办公桌面物件）\n只输出最简答案。","target":"田","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上头一点水珠落，下面一横托着；横下两腿分开站，问是何物稳当——打一字（办公室家具）\n只输出最简答案。","target":"伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n左边木在案上立，右边寸在心中藏；问你这案有几寸，答曰三寸在木旁——打一字（办公室工具）\n只输出最简答案。","target":"村","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一团火在屋下烧，屋是有盖的房；问你锅里煮什么，答曰饭在火上焦——打一字（办公室茶水间）\n只输出最简答案。","target":"灾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上面日头照，下面一横长；横下一撇一捺撑，问你下午几点——打一字（办公室时间相关）\n只输出最简答案。","target":"早","meta":{"family":"synthetic"}}

@@ -1,0 +1,27 @@
+{
+  "source": "reports/w6_eval/epoch2_s060_details.jsonl",
+  "split": "dev",
+  "status": "raw_dev_metrics_only_gold_index_absent_locally",
+  "compliance": {
+    "calib_requests": 0,
+    "locked_holdout_requests": 0
+  },
+  "n_cast_rows": 56,
+  "two_tiles_raw": {
+    "n_samples": 56,
+    "accuracy": 0.39285714285714285,
+    "ece": 0.31593833808316996,
+    "mean_top1_prob": 0.6880893437498594,
+    "hiconf_08_count": 21,
+    "hiconf_08_err": 0.38095238095238093
+  },
+  "full_image_raw": {
+    "n_samples": 56,
+    "accuracy": 0.6071428571428571,
+    "ece": 0.20594738965082734,
+    "mean_top1_prob": 0.8099159856588672,
+    "hiconf_08_count": 35,
+    "hiconf_08_err": 0.22857142857142856
+  },
+  "note": "epoch2_s060_details.jsonl stores 9-class logprobs/probs and binary grades, not gold option indices for wrong items; local final-bench banks/01/cards.json does not match server bank-01-13. Export gold option indices from target5090 Dev bank to run fit_temperature()."
+}

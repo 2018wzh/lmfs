@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里有一头奶牛，每天都能挤出很多奶，但它从来不喝水，为什么？它喝的是什么？\n只输出最简答案。","target":"喝的是水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场主养了一只公鸡，每天早上都会打鸣，可有一天它没打鸣太阳也照样升起，为什么？\n只输出最简答案。","target":"公鸡不负责升太阳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里的稻草人站了一整天，鸟都不敢靠近，可它一滴汗也没出，为什么？\n只输出最简答案。","target":"稻草人不会出汗","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的小河里养着鱼，冬天河面结了厚冰，鱼在水下还能活，为什么？\n只输出最简答案。","target":"冰下有水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场主种了一片西瓜地，瓜熟了他却一个也没摘，为什么？\n只输出最简答案。","target":"西瓜长在别人地里","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里有一匹马跑得特别快，可它从来没赢过比赛，为什么？\n只输出最简答案。","target":"它没参加比赛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场仓库里堆满粮食，老鼠却饿死了，为什么？\n只输出最简答案。","target":"老鼠进不去仓库","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场的狗每晚都守在门口叫，可小偷还是没来偷东西，为什么？\n只输出最简答案。","target":"小偷没来","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里种了一棵树，年年开花却不结果，为什么？\n只输出最简答案。","target":"它是棵公树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场主买了十只羊，第二天数还是十只，可羊圈里只有九只，为什么？\n只输出最简答案。","target":"有一只在外面","meta":{"family":"synthetic"}}

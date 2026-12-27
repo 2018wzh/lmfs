@@ -1,0 +1,7 @@
+s2.tgz: OK
+{"n": 2764, "max_length": 1087, "kind": {"poem": 1310, "cast": 180, "picture": 230, "code": 309, "riddle": 130, "object": 205, "math": 220, "arc": 180}, "sha256": "95549fd9549351e1bd328f0e3cf03ad09436469c21ecef19162b4d6c3bde9d08"}
+NVIDIA L40, 17, 0
+train 2026-12-23T23:27:09+08:00
+merge 2026-12-23T23:47:35+08:00
+eval 2026-12-23T23:52:28+08:00
+S2 done exit=0 2026-12-23T23:57:42+08:00

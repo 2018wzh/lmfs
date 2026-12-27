@@ -1,0 +1,21 @@
+{
+  "n": 1440,
+  "tag": "a4",
+  "prefix": {
+    "[CODE]": 100,
+    "[GRID]": 357,
+    "[PICTURE]": 100,
+    "[POEM]": 176,
+    "[PROGRAM]": 357,
+    "[CAST]": 110,
+    "[MATH]": 51,
+    "[RIDDLE]": 80,
+    "[GUESS]": 18,
+    "[CHOICE]": 22,
+    "[ASK]": 32,
+    "[CALC]": 37
+  },
+  "new": 714,
+  "problems": 357,
+  "sha256": "7fa1e1e2a0e853b6e88b6461c071f25c419179937d7cf881700e50d60037f7ac"
+}

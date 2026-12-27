@@ -1,0 +1,358 @@
+{
+  "n_banks_checked": 52,
+  "total_emitted_rows": 2809,
+  "bank52_leakage_hits": 0,
+  "files": {
+    "v4_arc_prog.jsonl": {
+      "file": "v4_arc_prog.jsonl",
+      "rows": 596,
+      "prefix_counts": {
+        "[PROGRAM]": 596
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "color_mapping_swap": 60,
+        "connected_component_recolor": 45,
+        "counting_to_color": 63,
+        "diagonal_pattern_draw": 55,
+        "gravity_slide": 33,
+        "hollow_fill_border": 49,
+        "mask_overlay": 59,
+        "object_extraction_bbox": 14,
+        "row_col_sort_filter": 56,
+        "scaling_downsampling": 53,
+        "symmetry_mirror_complete": 63,
+        "tiling_repeat": 46
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {}
+    },
+    "v4_arc_grid.jsonl": {
+      "file": "v4_arc_grid.jsonl",
+      "rows": 296,
+      "prefix_counts": {
+        "[GRID]": 296
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "color_mapping_swap": 30,
+        "connected_component_recolor": 24,
+        "counting_to_color": 32,
+        "diagonal_pattern_draw": 28,
+        "gravity_slide": 18,
+        "hollow_fill_border": 23,
+        "mask_overlay": 28,
+        "object_extraction_bbox": 7,
+        "row_col_sort_filter": 27,
+        "scaling_downsampling": 26,
+        "symmetry_mirror_complete": 30,
+        "tiling_repeat": 23
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {}
+    },
+    "v4_riddle.jsonl": {
+      "file": "v4_riddle.jsonl",
+      "rows": 550,
+      "prefix_counts": {
+        "[RIDDLE]": 550
+      },
+      "unique_images": 0,
+      "archetype_or_family_counts": {
+        "字谜": 134,
+        "成语物谜": 169,
+        "歇后语": 105,
+        "脑筋急转弯": 142
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {}
+    },
+    "v4_math_diagrams.jsonl": {
+      "file": "v4_math_diagrams.jsonl",
+      "rows": 1164,
+      "prefix_counts": {
+        "[CALC]": 388,
+        "[CHOICE]": 388,
+        "[MATH]": 388
+      },
+      "unique_images": 388,
+      "archetype_or_family_counts": {
+        "circle_angles": 66,
+        "clock_angle": 120,
+        "colored_arrows_count": 111,
+        "concentric_ring_area": 126,
+        "coord_plane": 120,
+        "lines_angles": 57,
+        "nested_rect_shaded": 126,
+        "open_box_volume": 123,
+        "polyomino_grid": 63,
+        "right_triangle_pythagoras": 105,
+        "shaded_inside_rect": 120,
+        "triangle_angle": 27
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {}
+    },
+    "v4_picture_rebus.jsonl": {
+      "file": "v4_picture_rebus.jsonl",
+      "rows": 203,
+      "prefix_counts": {
+        "[PICTURE]": 203
+      },
+      "unique_images": 153,
+      "archetype_or_family_counts": {
+        "city_compass_puzzle": 39,
+        "layout_typo_idiom": 55,
+        "number_equation_idiom": 71,
+        "xiehouyu_panel": 38
+      },
+      "bank52_leakage_hits": 0,
+      "leakage_breakdown": {}
+    }
+  },
+  "stats": {
+    "pilot_off_stats.json": {
+      "factory": "synth_v4_arc",
+      "enable_thinking": false,
+      "concurrency": 4,
+      "model": "qwen4-35b-a3b",
+      "target_prog": 12,
+      "target_grid": 6,
+      "accepted_prog": 12,
+      "accepted_grid": 6,
+      "emitted_total": 18,
+      "attempts": 17,
+      "sandbox_pass_rate": 0.7059,
+      "unique_ast_skeletons": 12,
+      "elapsed_s": 12.8,
+      "prog_per_min": 56.24,
+      "rows_per_min": 84.36,
+      "bank52_leakage_hits_filtered": 0,
+      "family_counts": {
+        "color_mapping_swap": 2,
+        "counting_to_color": 1,
+        "diagonal_pattern_draw": 1,
+        "gravity_slide": 2,
+        "object_extraction_bbox": 1,
+        "row_col_sort_filter": 1,
+        "scaling_downsampling": 1,
+        "symmetry_mirror_complete": 1,
+        "tiling_repeat": 2
+      },
+      "reject_reasons": {
+        "identity_transform": 1,
+        "sandbox": 1,
+        "single_color_degenerate_output": 2
+      },
+      "prog_out": "pilot_off_prog.jsonl",
+      "grid_out": "pilot_off_grid.jsonl"
+    },
+    "pilot_on_stats.json": {
+      "factory": "synth_v4_arc",
+      "enable_thinking": true,
+      "concurrency": 4,
+      "model": "qwen4-35b-a3b",
+      "target_prog": 12,
+      "target_grid": 6,
+      "accepted_prog": 2,
+      "accepted_grid": 2,
+      "emitted_total": 4,
+      "attempts": 52,
+      "sandbox_pass_rate": 0.0385,
+      "unique_ast_skeletons": 2,
+      "elapsed_s": 186.01,
+      "prog_per_min": 0.65,
+      "rows_per_min": 1.29,
+      "bank52_leakage_hits_filtered": 0,
+      "family_counts": {
+        "color_mapping_swap": 1,
+        "connected_component_recolor": 1
+      },
+      "reject_reasons": {
+        "llm_or_json:JSONDecodeError": 45,
+        "llm_or_json:ValueError": 5
+      },
+      "prog_out": "pilot_on_prog.jsonl",
+      "grid_out": "pilot_on_grid.jsonl"
+    },
+    "v4_arc_stats.json": {
+      "factory": "synth_v4_arc",
+      "enable_thinking": false,
+      "concurrency": 4,
+      "model": "qwen4-35b-a3b",
+      "target_prog": 600,
+      "target_grid": 300,
+      "accepted_prog": 600,
+      "accepted_grid": 300,
+      "emitted_total": 900,
+      "attempts": 806,
+      "sandbox_pass_rate": 0.7444,
+      "unique_ast_skeletons": 600,
+      "elapsed_s": 609.38,
+      "prog_per_min": 59.08,
+      "rows_per_min": 88.61,
+      "bank52_leakage_hits_filtered": 0,
+      "family_counts": {
+        "color_mapping_swap": 60,
+        "connected_component_recolor": 45,
+        "counting_to_color": 63,
+        "diagonal_pattern_draw": 56,
+        "gravity_slide": 33,
+        "hollow_fill_border": 49,
+        "mask_overlay": 59,
+        "object_extraction_bbox": 14,
+        "row_col_sort_filter": 56,
+        "scaling_downsampling": 55,
+        "symmetry_mirror_complete": 63,
+        "tiling_repeat": 47
+      },
+      "reject_reasons": {
+        "duplicate_ast_skeleton": 40,
+        "identity_transform": 41,
+        "llm_or_json:JSONDecodeError": 4,
+        "llm_or_json:ValueError": 1,
+        "make_input_ast": 1,
+        "sandbox": 46,
+        "single_color_degenerate_output": 69,
+        "syntax_error": 2
+      },
+      "prog_out": "v4_arc_prog.jsonl",
+      "grid_out": "v4_arc_grid.jsonl"
+    },
+    "v4_riddle_stats.json": {
+      "factory": "synth_v4_riddle",
+      "target_count": 550,
+      "accepted": 550,
+      "candidates_generated": 4548,
+      "verified_calls": 2142,
+      "blind_verify_pass_rate": 0.2568,
+      "bank52_leakage_hits_filtered": 58,
+      "elapsed_s": 301.69,
+      "rows_per_min": 109.39,
+      "category_counts": {
+        "字谜": 134,
+        "成语物谜": 169,
+        "歇后语": 105,
+        "脑筋急转弯": 142
+      },
+      "reject_reasons": {
+        "bad_format": 90,
+        "bank52_leak": 58,
+        "blind_mismatch": 1592,
+        "char_in_question": 90,
+        "duplicate": 2159,
+        "gen_err:JSONDecodeError": 8,
+        "gen_err:ValueError": 1
+      },
+      "output": "v4_riddle.jsonl"
+    },
+    "v4_math_stats.json": {
+      "factory": "synth_v4_visual_math",
+      "tried": 500,
+      "exec_ok": 418,
+      "matched_diagrams": 388,
+      "emitted_rows": 1164,
+      "calc_match_rate": 0.776,
+      "exec_ok_rate": 0.836,
+      "elapsed_s": 253.19,
+      "archetype_rates": {
+        "right_triangle_pythagoras": {
+          "tried": 42,
+          "matched": 35,
+          "rate": 0.8333
+        },
+        "triangle_angle": {
+          "tried": 42,
+          "matched": 9,
+          "rate": 0.2143
+        },
+        "lines_angles": {
+          "tried": 42,
+          "matched": 19,
+          "rate": 0.4524
+        },
+        "nested_rect_shaded": {
+          "tried": 42,
+          "matched": 42,
+          "rate": 1.0
+        },
+        "concentric_ring_area": {
+          "tried": 42,
+          "matched": 42,
+          "rate": 1.0
+        },
+        "circle_angles": {
+          "tried": 42,
+          "matched": 22,
+          "rate": 0.5238
+        },
+        "polyomino_grid": {
+          "tried": 42,
+          "matched": 21,
+          "rate": 0.5
+        },
+        "colored_arrows_count": {
+          "tried": 42,
+          "matched": 37,
+          "rate": 0.881
+        },
+        "coord_plane": {
+          "tried": 41,
+          "matched": 40,
+          "rate": 0.9756
+        },
+        "open_box_volume": {
+          "tried": 41,
+          "matched": 41,
+          "rate": 1.0
+        },
+        "clock_angle": {
+          "tried": 41,
+          "matched": 40,
+          "rate": 0.9756
+        },
+        "shaded_inside_rect": {
+          "tried": 41,
+          "matched": 40,
+          "rate": 0.9756
+        }
+      },
+      "fail_reasons": {
+        "sandbox_fail": 82,
+        "value_mismatch": 30
+      },
+      "output": "v4_math_diagrams.jsonl"
+    },
+    "v4_picture_stats.json": {
+      "factory": "synth_v4_picture_rebus",
+      "tried": 257,
+      "matched": 153,
+      "emitted_rows": 203,
+      "solvability_rate": 0.5953,
+      "elapsed_s": 72.27,
+      "archetype_rates": {
+        "city_compass_puzzle": {
+          "tried": 41,
+          "matched": 26,
+          "rate": 0.6341
+        },
+        "layout_typo_idiom": {
+          "tried": 71,
+          "matched": 42,
+          "rate": 0.5915
+        },
+        "number_equation_idiom": {
+          "tried": 71,
+          "matched": 53,
+          "rate": 0.7465
+        },
+        "xiehouyu_panel": {
+          "tried": 74,
+          "matched": 32,
+          "rate": 0.4324
+        }
+      },
+      "output": "v4_picture_rebus.jsonl"
+    }
+  }
+}

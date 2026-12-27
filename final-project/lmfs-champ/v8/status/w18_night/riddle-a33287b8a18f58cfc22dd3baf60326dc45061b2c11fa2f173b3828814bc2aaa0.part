@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站候车厅里一排排坐着的人，打一常用物（三个字）\n只输出最简答案。","target":"候车椅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车到站前广播里反复念的那句话，打一交通设施（三个字）\n只输出最简答案。","target":"站台铃","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n旅人手中提着、装着换洗衣物和干粮的方形物，打一旅途用品（三个字）\n只输出最简答案。","target":"行李箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站售票窗口前弯弯曲曲排成的队伍，打一交通场所（四个字）\n只输出最简答案。","target":"售票大厅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车进站时车轮与钢轨摩擦发出的尖锐声响，打一动作（三个字）\n只输出最简答案。","target":"刹车声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台上供旅客上下车时踩踏的那一小块加高平台，打一设施（三个字）\n只输出最简答案。","target":"站台边","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n乘务员推着在车厢过道里来回售卖的饮水，打一物（三个字）\n只输出最简答案。","target":"开水车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站里供人查询车次时刻的那块大屏，打一设备（三个字）\n只输出最简答案。","target":"时刻表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n旅客进站前把包裹放上检查的传送带，打一安检设备（四个字）\n只输出最简答案。","target":"安检仪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n列车驶离站台时尾部亮起的两点红光，打一灯（三个字）\n只输出最简答案。","target":"尾灯","meta":{"family":"synthetic"}}

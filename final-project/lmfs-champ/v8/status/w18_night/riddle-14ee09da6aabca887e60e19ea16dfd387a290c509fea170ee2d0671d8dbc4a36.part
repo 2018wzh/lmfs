@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧院里灯全灭了，观众仍笑成一片，为什么？\n只输出最简答案。","target":"停电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧中人举剑刺向对手，对手却纹丝不动，为什么？\n只输出最简答案。","target":"演戏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n观众席上有人大喊“着火了”，剧场却没人跑，为什么？\n只输出最简答案。","target":"台词","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n散场后剧场门口排起长队，大家抢着干什么？\n只输出最简答案。","target":"打车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n舞台上挂着一块白布，演员却在布后演完了一整场，为什么？\n只输出最简答案。","target":"皮影","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里最安静的一排座位是哪里？\n只输出最简答案。","target":"后台","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员在台上唱了三个小时，观众嗓子却先哑了，为什么？\n只输出最简答案。","target":"喊好","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场卫生间里明明有空位，门口却有人一直站着等，为什么？\n只输出最简答案。","target":"排队","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧院空调坏了，观众却越看越凉快，为什么？\n只输出最简答案。","target":"恐怖片","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里所有人都抬头看天花板，台上演员也停了，为什么？\n只输出最简答案。","target":"掉灯","meta":{"family":"synthetic"}}

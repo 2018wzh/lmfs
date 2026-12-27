@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里切菜，刀落案板响，猜一厨房用品谐音：它能让饭菜变凉，却不是冰箱。\n只输出最简答案。","target":"筷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n灶台上煮汤，火候正好时，猜一食材谐音：它听起来像“报复”，却常被切成丝。\n只输出最简答案。","target":"豆腐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n洗碗池边放着一块它，猜一清洁用品谐音：它听起来像“喜事”，却能擦掉油污。\n只输出最简答案。","target":"洗洁精","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n橱柜里藏着它，猜一厨具谐音：它听起来像“添油”，却用来盛饭。\n只输出最简答案。","target":"甜筒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冰箱门上贴着一张它，猜一日常物品谐音：它听起来像“变纸”，却提醒你买菜。\n只输出最简答案。","target":"便签","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n炒菜时锅里冒出它，猜一厨房现象谐音：它听起来像“有烟”，却让人想开窗。\n只输出最简答案。","target":"油烟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n案板上放着一把它，猜一厨具谐音：它听起来像“菜刀”，却专门切水果。\n只输出最简答案。","target":"水果刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n餐桌旁摆着一只它，猜一餐具谐音：它听起来像“碗”，却用来喝汤。\n只输出最简答案。","target":"汤勺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房角落里放着一只它，猜一容器谐音：它听起来像“油桶”，却用来装垃圾。\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}

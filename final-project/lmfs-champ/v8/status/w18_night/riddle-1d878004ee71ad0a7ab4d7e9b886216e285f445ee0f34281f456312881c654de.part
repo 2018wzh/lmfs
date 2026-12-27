@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道旁一个“木”字，右边加“目”，念什么？\n只输出最简答案。","target":"相","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n马路中央一个“口”字，里面加“十”，念什么？\n只输出最简答案。","target":"田","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边一个“日”字，下面加“一”，念什么？\n只输出最简答案。","target":"旦","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n巷口一个“人”字，旁边加“木”，念什么？\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路边一个“土”字，上面加“土”，念什么？\n只输出最简答案。","target":"圭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道上一个“口”字，里面加“木”，念什么？\n只输出最简答案。","target":"困","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路旁一个“日”字，左边加“月”，念什么？\n只输出最简答案。","target":"明","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街头一个“女”字，旁边加“子”，念什么？\n只输出最简答案。","target":"好","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街角一个“山”字，上面加“山”，念什么？\n只输出最简答案。","target":"出","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路上一个“口”字，里面加“口”，念什么？\n只输出最简答案。","target":"回","meta":{"family":"synthetic"}}

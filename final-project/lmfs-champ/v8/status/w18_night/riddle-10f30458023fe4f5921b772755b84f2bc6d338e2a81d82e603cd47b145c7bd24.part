@@ -1,0 +1,5 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房书桌上摆着一件写字的工具，拿在手里像 LONG 一样长，谐音“肠”，猜一物。\n只输出最简答案。","target":"笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房抽屉里放着一把剪纸上用的工具，剪东西时“咔嚓”一声，谐音“咖”，猜一物。\n只输出最简答案。","target":"刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗台上摆着一盏照明用具，夜里点亮，谐音“哎”，猜一物。\n只输出最简答案。","target":"灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房椅子上搭着一块擦手的布，布的边缘像猫的尾巴，谐音“尾”，猜一物。\n只输出最简答案。","target":"巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房墙上挂着一只报时的器具，滴答滴答响个不停，谐音“哒”，猜一物。\n只输出最简答案。","target":"钟","meta":{"family":"synthetic"}}

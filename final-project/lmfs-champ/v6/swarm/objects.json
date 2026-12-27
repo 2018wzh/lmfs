@@ -1,0 +1,72 @@
+{
+  "guesser": {
+    "n": 96,
+    "outcomes": {
+      "unresolved": 51,
+      "loss": 35,
+      "win": 10
+    },
+    "mean_net": -6.51042,
+    "student_asks": 464,
+    "student_guesses": 289,
+    "guessers": 80,
+    "first_guess_turn_median": 9.0,
+    "lost_before_own_guess": 16,
+    "zero_guess_loss_rounds": {
+      "5": 3,
+      "6": 1,
+      "4": 2,
+      "9": 3,
+      "8": 4,
+      "3": 2,
+      "2": 1
+    },
+    "could_react_after_two_opponent_guesses": 11,
+    "opp_wins_immediately_after_ask": 22,
+    "degraded_games": 1
+  },
+  "asker": {
+    "n": 96,
+    "outcomes": {
+      "unresolved": 54,
+      "win": 40,
+      "loss": 2
+    },
+    "mean_net": 9.89583,
+    "student_asks": 599,
+    "student_guesses": 270,
+    "guessers": 96,
+    "first_guess_turn_median": 15.0,
+    "lost_before_own_guess": 0,
+    "zero_guess_loss_rounds": {},
+    "could_react_after_two_opponent_guesses": 0,
+    "opp_wins_immediately_after_ask": 0,
+    "degraded_games": 2
+  },
+  "both": {
+    "n": 192,
+    "outcomes": {
+      "unresolved": 105,
+      "loss": 37,
+      "win": 50
+    },
+    "mean_net": 1.69271,
+    "student_asks": 1063,
+    "student_guesses": 559,
+    "guessers": 176,
+    "first_guess_turn_median": 10.0,
+    "lost_before_own_guess": 16,
+    "zero_guess_loss_rounds": {
+      "5": 3,
+      "6": 1,
+      "4": 2,
+      "9": 3,
+      "8": 4,
+      "3": 2,
+      "2": 1
+    },
+    "could_react_after_two_opponent_guesses": 11,
+    "opp_wins_immediately_after_ask": 22,
+    "degraded_games": 3
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "task": "W9-C2_cast_help_value",
+  "split": "dev",
+  "temperature": 2.394996992501495,
+  "total_states": 504,
+  "overall_1w2_correct": 231,
+  "overall_1w2_acc": 0.458333,
+  "overall_3w2_correct": 233,
+  "overall_3w2_acc": 0.462302,
+  "overall_1w3_correct": 242,
+  "overall_1w3_acc": 0.480159,
+  "global_help_value": 0.021825,
+  "budgets": {
+    "frac_10": {
+      "k": 50,
+      "A_low_top1_conf": {
+        "selected": 50,
+        "final_correct": 233,
+        "final_acc": 0.462302,
+        "help_value": 0.04,
+        "rescues": 4,
+        "regressions_3tile": 2,
+        "net_gain": 2
+      },
+      "B_low_margin": {
+        "selected": 50,
+        "final_correct": 227,
+        "final_acc": 0.450397,
+        "help_value": -0.08,
+        "rescues": 3,
+        "regressions_3tile": 7,
+        "net_gain": -4
+      },
+      "C_3way_disagree_jsd": {
+        "selected": 50,
+        "final_correct": 237,
+        "final_acc": 0.470238,
+        "help_value": 0.12,
+        "rescues": 7,
+        "regressions_3tile": 1,
+        "net_gain": 6
+      },
+      "D_random_mean100": {
+        "selected": 50,
+        "final_correct": 232.47,
+        "final_acc": 0.46125,
+        "help_value": 0.0294,
+        "rescues": 3.31,
+        "regressions_3tile": 1.84,
+        "net_gain": 1.47
+      }
+    },
+    "frac_20": {
+      "k": 101,
+      "A_low_top1_conf": {
+        "selected": 101,
+        "final_correct": 234,
+        "final_acc": 0.464286,
+        "help_value": 0.029703,
+        "rescues": 9,
+        "regressions_3tile": 6,
+        "net_gain": 3
+      },
+      "B_low_margin": {
+        "selected": 101,
+        "final_correct": 235,
+        "final_acc": 0.46627,
+        "help_value": 0.039604,
+        "rescues": 12,
+        "regressions_3tile": 8,
+        "net_gain": 4
+      },
+      "C_3way_disagree_jsd": {
+        "selected": 101,
+        "final_correct": 237,
+        "final_acc": 0.470238,
+        "help_value": 0.059406,
+        "rescues": 9,
+        "regressions_3tile": 3,
+        "net_gain": 6
+      },
+      "D_random_mean100": {
+        "selected": 101,
+        "final_correct": 233.77,
+        "final_acc": 0.463829,
+        "help_value": 0.027426,
+        "rescues": 6.69,
+        "regressions_3tile": 3.92,
+        "net_gain": 2.77
+      }
+    },
+    "frac_30": {
+      "k": 151,
+      "A_low_top1_conf": {
+        "selected": 151,
+        "final_correct": 236,
+        "final_acc": 0.468254,
+        "help_value": 0.033113,
+        "rescues": 13,
+        "regressions_3tile": 8,
+        "net_gain": 5
+      },
+      "B_low_margin": {
+        "selected": 151,
+        "final_correct": 236,
+        "final_acc": 0.468254,
+        "help_value": 0.033113,
+        "rescues": 17,
+        "regressions_3tile": 12,
+        "net_gain": 5
+      },
+      "C_3way_disagree_jsd": {
+        "selected": 151,
+        "final_correct": 235,
+        "final_acc": 0.46627,
+        "help_value": 0.02649,
+        "rescues": 11,
+        "regressions_3tile": 7,
+        "net_gain": 4
+      },
+      "D_random_mean100": {
+        "selected": 151,
+        "final_correct": 234.86,
+        "final_acc": 0.465992,
+        "help_value": 0.025563,
+        "rescues": 9.82,
+        "regressions_3tile": 5.96,
+        "net_gain": 3.86
+      }
+    },
+    "per_bank_cap_2": {
+      "A_low_top1_conf": {
+        "selected": 56,
+        "final_correct": 230,
+        "final_acc": 0.456349,
+        "help_value": -0.017857,
+        "rescues": 4,
+        "regressions_3tile": 5,
+        "net_gain": -1
+      },
+      "B_low_margin": {
+        "selected": 56,
+        "final_correct": 227,
+        "final_acc": 0.450397,
+        "help_value": -0.071429,
+        "rescues": 4,
+        "regressions_3tile": 8,
+        "net_gain": -4
+      },
+      "C_3way_disagree_jsd": {
+        "selected": 56,
+        "final_correct": 236,
+        "final_acc": 0.468254,
+        "help_value": 0.089286,
+        "rescues": 7,
+        "regressions_3tile": 2,
+        "net_gain": 5
+      },
+      "D_random_mean100": {
+        "selected": 56.0,
+        "final_correct": 232.09,
+        "final_acc": 0.460496,
+        "help_value": 0.019464,
+        "rescues": 3.39,
+        "regressions_3tile": 2.3,
+        "net_gain": 1.09
+      }
+    }
+  },
+  "verdict": "AB_BETTER_OR_MIXED",
+  "peak_gpu4_mib": 25300,
+  "elapsed_s": 130.9,
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

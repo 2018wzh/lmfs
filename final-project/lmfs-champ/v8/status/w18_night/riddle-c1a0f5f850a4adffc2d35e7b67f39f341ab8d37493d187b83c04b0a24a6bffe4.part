@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车站广播找一名穿蓝衣的旅客，说此人把“云”落在了安检机上——候车厅里哪件物品最可能是他被叫去认领的？\n只输出最简答案。","target":"伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台售货亭招牌写着“禁止站立，只准坐下”，卖的是哪种日常小物？\n只输出最简答案。","target":"坐垫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n检票口旁贴着一张纸：“此处无羊”，其实是提醒旅客什么？\n只输出最简答案。","target":"让行","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车长椅上有人叹气说“我这一趟白跑了”，旁边人却递给他一顶帽子，帽子叫什么？\n只输出最简答案。","target":"白帽","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n站台地砖上写着一行字：“请勿在此处蒸馒头”，其实是在提醒不要做什么？\n只输出最简答案。","target":"争气","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n行李箱托运处贴了个字：“箱子里没有鬼”，工作人员管这种箱子叫？\n只输出最简答案。","target":"空箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n候车室里有人大喊“我要见站长”，结果跑来一只猫，这只猫被称为什么？\n只输出最简答案。","target":"站长猫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n月台上卖水果的摊子挂出“不卖梨”，顾客问为什么，摊主说“怕离”——他真正想卖的是什么？\n只输出最简答案。","target":"桃","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n出站口闸机提示“请勿停留”，可是一位老人站着不动，工作人员说他在“等车”——他等的是哪种车？\n只输出最简答案。","target":"轮椅","meta":{"family":"synthetic"}}

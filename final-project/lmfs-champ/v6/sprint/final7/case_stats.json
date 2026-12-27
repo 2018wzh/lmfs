@@ -1,0 +1,64 @@
+{
+  "scope": "Training prompts for list functions. 7 input mutations per implementation. Only mutants rejected by an existing label check count. Each generated case must pass syntax, domain and implementation checks before measuring mutation detection.",
+  "sha": "63a51b60ef1b85c6260c69f049f5433f2526b707c5d95424845b35cbed0d0cf9",
+  "by_arm": {
+    "normal": {
+      "tasks": 89,
+      "tokens": 10577,
+      "mutants": 458,
+      "raw": 231,
+      "accepted": 225,
+      "input_domain": 225,
+      "oracle_ok": 211,
+      "wrong_expected": 14,
+      "any_ok": 77,
+      "clean_batch": 67,
+      "kills": 222,
+      "discriminating": 69,
+      "unfinished": 12
+    },
+    "edge": {
+      "tasks": 89,
+      "tokens": 7819,
+      "mutants": 458,
+      "raw": 267,
+      "accepted": 258,
+      "input_domain": 258,
+      "oracle_ok": 240,
+      "wrong_expected": 18,
+      "any_ok": 88,
+      "clean_batch": 76,
+      "kills": 283,
+      "discriminating": 81
+    },
+    "contrast": {
+      "tasks": 89,
+      "tokens": 8705,
+      "mutants": 458,
+      "raw": 267,
+      "accepted": 259,
+      "input_domain": 259,
+      "oracle_ok": 220,
+      "wrong_expected": 39,
+      "any_ok": 88,
+      "clean_batch": 60,
+      "kills": 250,
+      "discriminating": 77
+    },
+    "audit": {
+      "tasks": 89,
+      "tokens": 65844,
+      "mutants": 458,
+      "raw": 264,
+      "accepted": 254,
+      "input_domain": 254,
+      "oracle_ok": 243,
+      "wrong_expected": 11,
+      "any_ok": 87,
+      "clean_batch": 78,
+      "kills": 332,
+      "discriminating": 85,
+      "unfinished": 1
+    }
+  }
+}

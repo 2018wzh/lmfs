@@ -1,0 +1,28 @@
+targets 96
+{"success": true, "tunnel_id": "RTX3090x2-via-n100-25180", "local_port": 25180, "remote_host": "127.0.0.1", "remote_port": 18080, "message": "Tunnel started: 127.0.0.1:25180 -> 127.0.0.1:18080"}
+{"success": true, "tunnel_id": "L40-via-wzh110-25181", "local_port": 25181, "remote_host": "127.0.0.1", "remote_port": 18575, "message": "Tunnel started: 127.0.0.1:25181 -> 127.0.0.1:18575"}
+completed 8 39
+completed 16 70
+completed 24 125
+completed 32 166
+completed 40 216
+completed 48 249
+completed 56 285
+completed 64 319
+completed 72 370
+completed 80 409
+completed 88 453
+completed 96 498
+completed 104 550
+completed 112 581
+completed 120 624
+completed 128 659
+completed 136 698
+completed 144 728
+completed 152 775
+completed 160 806
+completed 168 857
+completed 176 887
+completed 184 932
+completed 192 963
+{'scope': '48 synthetic targets. Aggressive proxy opponent only, both seats. Independent asynchronous draws. No course evaluation.', 'student': 'P305T', 'policy_sha256': '2628fc2e61c2f5a0c022c6e7534151e55333e71dc06d74f1abf0b1ee4e86ab40', 'games': 192, 'attempts': 192, 'teacher_peak': 2, 'session_seconds': 963, 'games_sha256': '9ded2d1f80dae6ec4eab1f88d1669ba23a907198e25201d21bbf2872b8fcfb5f', 'by_arm': {'current': {'outcomes': Counter({'unresolved': 49, 'loss': 35, 'win': 12}), 'mean_net': -5.9896, 'no_guess': 16, 'repeat': 0, 'median_first': 9.0, 'triggered': 0}, 'early': {'outcomes': Counter({'unresolved': 56, 'loss': 25, 'win': 15}), 'mean_net': -2.6042, 'no_guess': 7, 'repeat': 0, 'median_first': 5, 'triggered': 89}}, 'mean_paired_net': 3.3854166666666665, 'clustered95': [1.0416666666666667, 5.729166666666667]}

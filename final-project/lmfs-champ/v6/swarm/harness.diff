@@ -1,0 +1,567 @@
+--- a/harness/object_policy.py
++++ b/harness/object_policy.py
+@@ -648,7 +648,12 @@
+         turns = pair_pk_object_events(public_state)
+         active = public_state.get("active") if "active" in public_state else public_state.get("team")
+         turn = int(public_state.get("turn") or (len(turns) + 1))
+-        remaining = int(public_state.get("remaining") if public_state.get("remaining") is not None else max(0, 21 - turn))
++        # Public arena snapshots carry seconds in remaining. The simulator carries turns.
++        # Turn is shared by both players and starts at 1. Preview has turn 0.
++        if "phase" in public_state or "rev" in public_state:
++            remaining = max(0, 21 - max(1, turn))
++        else:
++            remaining = int(public_state.get("remaining") if public_state.get("remaining") is not None else max(0, 21 - turn))
+         public_prompt = str(public_state.get("prompt") or "")
+ 
+         wrong_norm = {
+--- a/harness/pk_server.py
++++ b/harness/pk_server.py
+@@ -2,6 +2,7 @@
+ from __future__ import annotations
+ 
+ import argparse
++import signal
+ import asyncio
+ import hashlib
+ import ipaddress
+@@ -18,6 +19,7 @@
+ from websockets.exceptions import ConnectionClosed
+ 
+ from harness.object_policy import object_state_version
++from harness import trace_log as audit
+ from harness.sandbox import SandboxPool
+ from harness.session import QuestionSession
+ from harness.solvers import BaseSolver, CastSolver, build_solver_registry, create_session_for_question
+@@ -175,6 +177,9 @@
+         if self.latest.get("rev") == rev and self._sent_rev != rev:
+             self._sent_rev = rev
+             await ws.send(json.dumps({"action": action, "value": value, "rev": rev}))
++            audit.emit("sent", rev=rev, action=action, value=value)
++        else:
++            audit.emit("suppressed", rev=rev, action=action, latest_rev=self.latest.get("rev"))
+ 
+     async def _close_current_session(self) -> None:
+         if self._decision_task is not None and not self._decision_task.done():
+@@ -264,6 +269,8 @@
+                         evidence.append(dict(source=src, value=c.answer, float_val=value,
+                                              ast_sig=src.lower(), guard_flag=None))
+                         seen.add((src, c.answer))
++            audit.emit("superseded",previous_generation=old.generation_id,hint_changed=bool(hint),
++                       carried_evidence=len(evidence))
+             self.session = None
+             old._purged = True
+             await old.cancel_all()
+@@ -271,6 +278,9 @@
+         if state.get("remaining") is not None:
+             state["remaining"] = max(0, state["remaining"] - (time.monotonic() - received))
+         session = self._ensure_session(state, key=key)
++        audit.bind(state,session.generation_id)
++        audit.emit("context",has_hint=bool(hint),remaining_ms=round(session.remaining_ms(),2),
++                   candidates=len(session.candidates),carried_evidence=len(evidence))
+         if evidence:
+             session.math_numeric_evidence = evidence
+         if session.safe_remaining_ms() <= 0:
+@@ -279,12 +289,14 @@
+             if (phase == "answer" and state.get("team") == state.get("active")
+                     and kind not in ("cast", "object") and best and best.valid
+                     and session.remaining_ms() > 0):
++                audit.emit("decision",reason="deadline_guard",choice=audit.capsule(best))
+                 await self._send(ws, rev, "answer", best.answer.strip()[:32000])
+             return
+ 
+         # Detect newly recorded opponent wrong answers in public events.
+         wrong, self._seen_events = _extract_opponent_wrong_answers(state, self._seen_events)
+         if wrong:
++            audit.emit("excluded",count=len(wrong))
+             await session.on_event("opponent_wrong", {"wrong_answers": wrong, "events": state.get("events", [])})
+ 
+         if phase == "preview":
+@@ -295,6 +307,8 @@
+             if self.wait:
+                 return
+             buzz = await session.on_event("buzz_open", state)
++            audit.emit("buzz_rule",initial=buzz,threshold=session.buzz_threshold,
++                       delay_cast=not buzz and kind=="cast",best=audit.capsule(session.best_candidate()))
+             if not buzz and state.get("kind") == "cast":
+                 # There is just one buzz snapshot. Yield briefly, then commit.
+                 await asyncio.sleep(min(0.8, session.safe_remaining_ms() / 2000))
+@@ -320,6 +334,7 @@
+                 tile = await cast_solver.choose_tile_async(session, state)
+             else:
+                 tile = CastSolver.choose_tile(state)
++            audit.emit("pick_rule",tile=tile,learned=bool(getattr(cast_solver,"cast_use_pick",False)))
+             await self._send(ws, rev, "pick", tile)
+             return
+ 
+@@ -344,15 +359,20 @@
+         if self.help_if_free and may_help(state):
+             if self.smart_help and kind in ("math", "cast", "poem", "picture") and session.best_candidate() is None:
+                 await session._await_fast_if_needed()
+-            if should_request_free_help(state, session, smart_help=self.smart_help):
++            ask_help = should_request_free_help(state, session, smart_help=self.smart_help)
++            audit.emit("help_rule",ask=ask_help,best=audit.capsule(session.best_candidate()),
++                       any_conflict=any(c.meta.get("conflict") for c in session.candidates))
++            if ask_help:
+                 await self._send(ws, rev, "help", None)
+                 return
+ 
+         state["remaining"] = max(0, session.remaining_ms() / 1000)
+         cand = await session.on_event("my_turn", state)
+         if session is not self.session or session.is_purged:
++            audit.emit("no_action",reason="superseded")
+             return
+         if cand is None or not cand.answer.strip():
++            audit.emit("no_action",reason="empty")
+             return
+ 
+         text = cand.answer.strip()
+@@ -364,8 +384,12 @@
+             action = "ask" if cand.meta.get("mode") == "ask" or state.get("object_mode") == "ask" else "answer"
+         else:
+             action = "answer"
++        audit.emit("decision",reason="valid_then_confidence_then_recency",choice=audit.capsule(cand),
++                   candidates=len(session.candidates),excluded=len(session.excluded_answers),
++                   remaining_ms=round(session.remaining_ms(),2))
+         await self._send(ws, rev, action, text[:32000])
+ 
++    @audit.record_play
+     async def play(self, ws: Any) -> None:
+         self.latest = {}
+         self._sent_rev = None
+@@ -373,6 +397,7 @@
+             async for raw_msg in ws:
+                 s = json.loads(raw_msg)
+                 if "error" in s:
++                    audit.emit("protocol_notice",stale=s["error"]=="stale")
+                     print("protocol_error", s["error"], flush=True)
+                     continue
+                 if self.latest and s["rev"] <= self.latest["rev"]:
+@@ -385,8 +410,10 @@
+                 phase = s.get("phase")
+                 rev = s["rev"]
+ 
++                audit.bind(s)
+                 if phase == "preview":
+                     await self._send(ws, rev, "received", None)
++                audit.snapshot(s)
+ 
+                 if prev_number is not None and s.get("number") != prev_number:
+                     await self._close_current_session()
+@@ -495,7 +522,7 @@
+         occupied = True
+         match_handler = MatchSessionHandler(
+             backend,
+-            sandbox=sandbox,
++            sandbox=audit.Checks(sandbox) if os.getenv("LMFS_TRACE_DIR") else sandbox,
+             solvers=solvers,
+             wait=getattr(args, "wait", False),
+             help_if_free=getattr(args, "help_if_free", False),
+@@ -589,9 +616,13 @@
+     args = parser.parse_args()
+     if args.host != "127.0.0.1" and not args.judge_ip:
+         parser.error("远程监听需指定 --judge-ip")
++    async def serve_until_stop():
++        if os.name=="posix":
++            asyncio.get_running_loop().add_signal_handler(signal.SIGTERM,asyncio.current_task().cancel)
++        await service(args)
+     try:
+-        asyncio.run(service(args))
+-    except KeyboardInterrupt:
++        asyncio.run(serve_until_stop())
++    except (KeyboardInterrupt,asyncio.CancelledError):
+         pass
+ 
+ 
+--- a/harness/session.py
++++ b/harness/session.py
+@@ -7,6 +7,7 @@
+ import math
+ import time
+ import uuid
++from harness import trace_log as audit
+ from dataclasses import dataclass, field
+ from typing import Any, Awaitable, Callable
+ 
+@@ -183,10 +184,14 @@
+         if tasks_to_await:
+             await asyncio.gather(*tasks_to_await, return_exceptions=True)
+ 
++        if request_ids or tasks_to_await:
++            audit.cleanup(self,"cancel",aborted=aborted,tasks=len(tasks_to_await))
+         return aborted
+ 
+     def purge(self) -> None:
+         """Rotate generation_id and clear all per-question state (strict zero cross-question leakage)."""
++        audit.cleanup(self,"purged",question=self.question_id,
++                   candidates=len(self.candidates),cancelled=len(self.aborted_request_ids))
+         self._purged = True
+         self.generation_id = uuid.uuid4().hex
+         self.numeric_first = self._verified = None
+@@ -350,13 +355,16 @@
+             return False
+         gid = self.generation_id if generation_id is None else generation_id
+         if not self.is_current(gid):
++            audit.emit("candidate_discarded",source=candidate.source,reason="old_generation")
+             return False
+         if protect_valid and not candidate.valid:
+             if any(c.valid and not self.is_excluded(c.answer) for c in self.candidates):
++                audit.emit("candidate_discarded",source=candidate.source,reason="invalid_replacement")
+                 return False
+         if candidate.source == "math_fast" and candidate.valid and self.numeric_first is None:
+             self.numeric_first = candidate
+         self.candidates.append(candidate)
++        audit.emit("candidate",entry=audit.capsule(candidate),excluded=self.is_excluded(candidate.answer))
+         return True
+ 
+     def exclude_answers(self, wrong_answers: list[str] | tuple[str, ...] | set[str]) -> list[Candidate]:
+@@ -369,6 +377,8 @@
+             updated = self.solver.rerank_with_exclusions(self)
+             if updated is not None:
+                 self.candidates.extend(updated)
++                for c in updated:
++                    audit.emit("rerank",entry=audit.capsule(c))
+         return self.ranked_candidates()
+ 
+     def ranked_candidates(self) -> list[Candidate]:
+@@ -449,13 +459,18 @@
+             before = self.verification_key()
+             cand = await asyncio.wait_for(self.solver.verify(self), self.safe_remaining_ms()/1000)
+         except asyncio.CancelledError:
++            audit.emit("verification",outcome="cancelled")
+             return None
+         except Exception as exc:
+             self.last_verify_error = type(exc).__name__
++            audit.emit("verification",outcome="error",exception=self.last_verify_error)
+             return None
+         if not self.is_current(gen_id) or cand is None or self.verification_key() != before:
++            audit.emit("verification",outcome="no_candidate" if cand is None else "stale_input")
+             return None
+         self.record_candidate(cand, generation_id=gen_id, protect_valid=True)
++        audit.emit("verification",outcome="ranked",selected=self.best_candidate() is cand,
++                   source=cand.source,valid=cand.valid)
+         if cand.valid and not cand.meta.get("retryable") and not self.is_excluded(cand.answer):
+             self._verified = self.verification_key()
+         return cand
+--- a/harness/trace_log.py
++++ b/harness/trace_log.py
+@@ -0,0 +1,234 @@
++"""Write the contestant's own observable reasoning trace, independently of the judge.
++
++A connection owns one stream. Tasks inherit their original context, so late events
++keep the revision and generation they started with. The solver never reads the log.
++"""
++from __future__ import annotations
++import asyncio
++import contextvars
++import functools
++import hashlib
++import json
++import math
++import os
++import queue
++import sys
++import threading
++import time
++import uuid
++from pathlib import Path
++
++_log = contextvars.ContextVar("match_log", default=None)
++_frame = contextvars.ContextVar("match_frame", default={})
++_SCALARS = ("mode","confidence","policy","rule","passed","total","stage_completed","valid_votes",
++            "agreement_3way","top2_stable","jsd","margin","fusion_reason","fused","tests_total",
++            "tests_passed","valid_candidates","candidates_count","replaced_c0","replace_reason",
++            "repaired","raw_ast_valid","submitted_ast_valid","verify_decision","numeric_evidence_count",
++            "retryable","conflict","missing_count","think_overflow","top_question_score","repair_triggered")
++def digest(text):
++    return hashlib.sha256(text.encode("utf8","replace")).hexdigest()
++
++def capsule(c):
++    if c is None or _log.get() is None:
++        return None
++    meta = c.meta or {}
++    evidence = {k:meta[k] for k in _SCALARS if k in meta}
++    for k in ("tests_used","per_shift_top1","label_scores","attempts","ops_attempted"):
++        if k in meta:
++            evidence[k] = meta[k]
++    if "clusters" in meta:
++        evidence["clusters"] = [{k:r[k] for k in ("value","sources","has_fast","distinct_asts","size",
++            "score","gold_pass","silver_pass","bronze_pass","contains_c0","rep_source","members","pass_mask") if k in r}
++            for r in meta["clusters"] if isinstance(r,dict)]
++    diag = meta.get("diagnostics",{})
++    if isinstance(diag,dict):
++        evidence.update({k:diag[k] for k in ("turn","remaining","yes_count","adaptive_aggressive",
++            "last_own_guess_turn","fallback_used","attempts","guess_trigger") if k in diag})
++    if isinstance(meta.get("origins"),dict):
++        scores = meta.get("scores",{})
++        evidence["options"] = [{"answer_hash":digest(txt),"sources":v,"score":scores.get(txt)}
++                               for txt,v in meta["origins"].items()]
++    return dict(answer=c.answer,source=c.source,valid=c.valid,confidence=c.confidence,evidence=evidence)
++
++class Recorder:
++    def __init__(self,folder,limit=4096):
++        self.key=uuid.uuid4().hex
++        self.folder=Path(folder)
++        self.path=self.folder/("trace-"+self.key+".jsonl")
++        self.start=time.monotonic_ns()
++        self.fifo=queue.Queue(maxsize=limit)
++        self.end=threading.Event()
++        self.failed=threading.Event()
++        self.check_lock=threading.Condition()
++        self.pending=0
++        self.unfinished=0
++        self.dropped=0
++        self.worker=threading.Thread(target=self._drain,daemon=True,name='match-evidence')
++        self.worker.start()
++
++    def put(self,event,frame,data):
++        if self.end.is_set() or self.failed.is_set():
++            self.dropped+=1
++            return
++        try:
++            self.fifo.put_nowait((time.monotonic_ns(),event,frame,data))
++        except queue.Full:
++            self.dropped+=1
++
++    def _drain(self):
++        try:
++            self.folder.mkdir(mode=0o700,parents=True,exist_ok=True)
++            fd=os.open(self.path,os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600)
++            with os.fdopen(fd,"w",encoding="utf8",buffering=1) as out:
++                n=0
++                while True:
++                    try: stamp,event,frame,data=self.fifo.get(timeout=.05)
++                    except queue.Empty:
++                        if self.end.is_set() and self.fifo.empty():break
++                        continue
++                    row=dict(seq=n,at_ms=round((stamp-self.start)/1e6,3),event=event,**frame,data=data)
++                    try:
++                        line=json.dumps(row,ensure_ascii=False,separators=(',',':'),allow_nan=False)
++                    except (ValueError,TypeError,OverflowError):
++                        self.dropped+=1
++                        line=json.dumps(dict(seq=n,event="serialization_failure",failed_event=event))
++                    print(line,file=out)
++                    n+=1
++                print(json.dumps(dict(event="sealed",seq=n,dropped=self.dropped,unfinished_checks=self.unfinished,
++                                      complete=self.dropped==0 and not self.unfinished,connection=self.key)),file=out)
++                out.flush()
++                os.fsync(out.fileno())
++        except Exception as exc:
++            self.failed.set()
++            print("TRACE_WRITE_FAILED",self.key,type(exc).__name__,file=sys.stderr,flush=True)
++
++    def _finish(self,phase,reason,timeout):
++        # A cancelled to_thread call may still have a running sandbox worker.
++        with self.check_lock:
++            self.check_lock.wait_for(lambda:self.pending==0,timeout=timeout)
++            self.unfinished=self.pending
++            if phase is not None:
++                self.put("closed",{},dict(last_phase=phase,reason=reason))
++            self.end.set()
++        self.worker.join(3)
++
++    async def close(self,phase=None,reason=None,timeout=3):
++        await asyncio.to_thread(self._finish,phase,reason,timeout)
++        if self.worker.is_alive() or self.failed.is_set() or self.dropped or self.unfinished:
++            print("TRACE_INCOMPLETE",self.key,self.dropped,file=sys.stderr,flush=True)
++            return False
++        return True
++
++def emit(event,**data):
++    sink=_log.get()
++    if sink is not None:sink.put(event,_frame.get(),data)
++
++def bind(state,gen=None):
++    if _log.get() is None:return
++    _frame.set({k:state.get(k) for k in ("rev","number","kind","turn","phase","team","active")}|{"generation":gen})
++
++def cleanup(session,event,**fields):
++    if _log.get() is None:return
++    prev=_frame.get()
++    subject={k:session.state.get(k) for k in ("rev","number","kind","turn","phase","team","active")}
++    subject["generation"]=session.generation_id
++    _log.get().put(event,subject,dict(trigger_rev=prev.get('rev'),trigger_number=prev.get('number'),**fields))
++
++def snapshot(state):
++    if _log.get() is None:return
++    history=[{k:e.get(k) for k in ("action","team","turn","rev")} for e in state.get("events") or () if isinstance(e,dict)]
++    emit("snapshot",budget_s=state.get("remaining"),hint=bool(state.get("hint")),inherited=state.get("inherited"),
++         tiles=list(state.get("tiles") or ()),used=(state.get("used") or {}).get(state.get('team')),
++         paused=bool(state.get("paused")),history=history)
++
++def record_play(fn):
++    @functools.wraps(fn)
++    async def wrap(self,ws):
++        folder=os.getenv("LMFS_TRACE_DIR")
++        if not folder:return await fn(self,ws)
++        trace=Recorder(folder)
++        key=_log.set(trace)
++        rev=_frame.set({})
++        reason="disconnected"
++        try:
++            emit("connected",connection=trace.key,wall_time_ns=time.time_ns(),schema=1,
++                 weight=os.getenv('LMFS_TRACE_WEIGHT'),policy=os.getenv('LMFS_TRACE_POLICY'))
++            result=await fn(self,ws)
++            if self.latest.get("phase") in ("finished","aborted"):reason=self.latest["phase"]
++            return result
++        except BaseException as exc:
++            reason=type(exc).__name__
++            raise
++        finally:
++            _frame.reset(rev)
++            _log.reset(key)
++            await trace.close(self.latest.get("phase") or "no_snapshot",reason)
++    return wrap
++
++def observe(fn):
++    """Only record public return values, not prompts, images, hidden states or server secrets."""
++    @functools.wraps(fn)
++    async def wrap(self,*args,**kwargs):
++        if _log.get() is None:return await fn(self,*args,**kwargs)
++        op=fn.__name__
++        req=args[0] if args else kwargs.get("request")
++        rid=getattr(req,"request_id",None) or uuid.uuid4().hex
++        prompt=getattr(req,"prompt",req)
++        prefix=prompt.partition("\n")[0] if isinstance(prompt,str) else ""
++        tag=prefix if prefix.startswith("[") and prefix.endswith("]") and len(prefix)<22 and prefix[1:-1].replace("_","").isalpha() and prefix.isascii() else None
++        emit("model_begin",op=op,request=rid,tag=tag,limit=getattr(req,"max_tokens",None),
++             temperature=getattr(req,"temperature",None),constrained=bool(getattr(req,"regex",None)))
++        try:
++            result=await fn(self,*args,**kwargs)
++        except BaseException as exc:
++            emit("model_end",op=op,request=rid,status="cancelled" if isinstance(exc,asyncio.CancelledError) else "error",
++                 exception=type(exc).__name__)
++            raise
++        extra={}
++        if op=="generate":
++            extra=dict(visible_text=result.text,finish=result.finish_reason,tokens=len(result.token_ids),ttft_ms=result.ttft_ms)
++        elif op=="score":
++            extra=dict(ids=list(result.token_ids),probabilities=list(result.probs),top=result.top1)
++        else:
++            extra=dict(scores=[v.total_logprob if math.isfinite(v.total_logprob) else None for v in result.sequences])
++        emit("model_end",op=op,request=rid,status="ok",elapsed_ms=result.elapsed_ms,**extra)
++        return result
++    return wrap
++
++class Checks:
++    """Runs on the existing sandbox threads. No contents of tasks or expected tests are copied."""
++    def __init__(self,inner):self.inner=inner
++    def __getattr__(self,name):
++        handler=getattr(self.inner,name)
++        if name not in ("verify_code","verify_code_matrix","run_arc_program","eval_arc_program_detailed","eval_math_calc"):
++            return handler
++        def capture(*args,**kwargs):
++            try:
++                result=handler(*args,**kwargs)
++            except Exception as exc:
++                emit("check",op=name,status="error",exception=type(exc).__name__)
++                raise
++            if _log.get() is not None:
++                try:
++                    rows=result if isinstance(result,list) else [result]
++                    sources=args[0] if name=="verify_code_matrix" else [args[0]]
++                    for i,r in enumerate(rows):
++                        if not isinstance(r,dict):continue
++                        out={k:r[k] for k in ("passed","total","status","elapsed_ms","error_type") if k in r}
++                        out['passes']=[bool(case.get("passed")) for case in r.get('cases',[])]
++                        if name=="eval_math_calc":out['value']=r.get("result")
++                        emit("check",op=name,index=i,code_hash=digest(sources[i]),**out)
++                except Exception as exc:
++                    emit("check_capture_failed",op=name,exception=type(exc).__name__)
++            return result
++        def call(*args,**kwargs):
++            sink=_log.get()
++            if sink is None:return handler(*args,**kwargs)
++            with sink.check_lock:
++                sink.pending+=1
++            try:return capture(*args,**kwargs)
++            finally:
++                with sink.check_lock:
++                    sink.pending-=1
++                    sink.check_lock.notify_all()
++        return call
+--- a/launch.py
++++ b/launch.py
+@@ -1,5 +1,6 @@
+ """Linux, one production agent by default or two local agents with --dev."""
+ import argparse
++import json
+ import ipaddress
+ import os
+ from pathlib import Path
+@@ -69,26 +70,34 @@
+     options = {'V6_ARC_RULES': '2', 'V6_BALANCED_CAST': '1', 'V6_CODE_TESTS': '1', 'V6_MATH_SINGLE': 'guard', 'V6_MATH_VIEWS': '1', 'V6_POEM_EARLY': '0', 'V6_POEM_REVERSE': '1', 'V6_POEM_WIDTH': '3', 'V6_VERSE_MODE': 'title'}
+     options['V6_POEM_TOKENIZER'] = str(MODEL)
+     os.environ.update(options)
+-    device=subprocess.check_output(['nvidia-smi','-i','0','--query-gpu=uuid','--format=csv,noheader'],text=True).strip()
+-    if device!='GPU-7680f438-f96d-00f7-766d-b0787597d204':
++    gpu=os.getenv('LMFS_L40_SLOT','0')
++    allowed={'0':'GPU-7680f438-f96d-00f7-766d-b0787597d204','1':'GPU-7ea835ed-bf5d-b1d1-ec4d-04d44effb0a2'}
++    if gpu not in allowed:raise RuntimeError("Unknown slot")
++    device=subprocess.check_output(['nvidia-smi','-i',gpu,'--query-gpu=uuid','--format=csv,noheader'],text=True).strip()
++    if device!=allowed[gpu]:
+         raise RuntimeError("Unassigned GPU")
+-    os.environ.update(CUDA_VISIBLE_DEVICES='0', CUDA_DEVICE_ORDER='PCI_BUS_ID',
++    os.environ.update(CUDA_VISIBLE_DEVICES=gpu, CUDA_DEVICE_ORDER='PCI_BUS_ID',
+                       PYTHONDONTWRITEBYTECODE='1', HF_HUB_OFFLINE='1', TRANSFORMERS_OFFLINE='1',
+                       PYTHONPATH=str(HERE), PYTHONUNBUFFERED='1', VLLM_NO_USAGE_STATS='1')
+-    if subprocess.check_output(['nvidia-smi','-i','0','--query-gpu=name','--format=csv,noheader'],text=True).strip() != 'NVIDIA L40':
++    if subprocess.check_output(['nvidia-smi','-i',gpu,'--query-gpu=name','--format=csv,noheader'],text=True).strip() != 'NVIDIA L40':
+         raise RuntimeError("Unexpected device")
+     used, util = map(int, subprocess.check_output([
+-        'nvidia-smi', '-i', '0', '--query-gpu=memory.used,utilization.gpu',
++        'nvidia-smi', '-i', gpu, '--query-gpu=memory.used,utilization.gpu',
+         '--format=csv,noheader,nounits'], text=True).split(','))
+-    if used > 50 or util:
+-        raise RuntimeError('GPU0 busy')
++    if used > 40 or util:
++        raise RuntimeError('GPU busy')
+     ports = [18101,18102] if args.dev else [int(os.getenv('PK_PORT','18101'))]
+     for port in [18084, *ports]:
+         with socket.socket() as sock:
+             sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+             sock.bind(('127.0.0.1' if port == 18084 else host, port))
+     out = ROOT / time.strftime('agent-%Y%m%d-%H%M%S')
+-    out.mkdir()
++    out.mkdir(mode=0o700)
++    trace = out / 'decision-traces'
++    trace.mkdir(mode=0o700)
++    metadata = json.loads((HERE/'candidate.json').read_text('utf8'))
++    os.environ.update(LMFS_TRACE_DIR=str(trace), LMFS_TRACE_WEIGHT=metadata['weights_sha256'],
++                      LMFS_TRACE_POLICY=metadata['policy'])
+     children = []
+ 
+     def start(name, cmd):
+--- a/serving/backend.py
++++ b/serving/backend.py
+@@ -13,6 +13,7 @@
+ from typing import Any
+ 
+ import httpx
++from harness.trace_log import observe
+ from contracts.prompt_protocol import PREFIXES, ANSWER_TRIGGER
+ 
+ IMAGE_MARKER = "<|vision_start|><|image_pad|><|vision_end|>\n"
+@@ -116,6 +117,7 @@
+         response.raise_for_status()
+         return response.json()
+ 
++    @observe
+     async def generate(self, request: GenerationRequest) -> GenerationResult:
+         rid = request.request_id
+         if rid in self._active:
+@@ -256,6 +258,7 @@
+             raise
+         return results
+ 
++    @observe
+     async def score(self, prompt, token_ids, image=None) -> ChoiceScores:
+         ids = tuple(token_ids)
+         if len(ids) < 2 or len(set(ids)) != len(ids):
+@@ -286,6 +289,7 @@
+                             probs[order[0]]-probs[order[1]],
+                             -sum(p*math.log(p) for p in probs if p), (time.perf_counter()-start)*1000)
+ 
++    @observe
+     async def score_continuation(self, prompts, continuations, image=None) -> SequenceScores:
+         if isinstance(prompts, str):
+             prompts = [prompts]

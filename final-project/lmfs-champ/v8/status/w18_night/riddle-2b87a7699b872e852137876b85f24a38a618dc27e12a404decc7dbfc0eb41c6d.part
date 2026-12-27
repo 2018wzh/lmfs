@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n像糖不是糖，有圆也有方，写字它能帮，越用越短长。打一校园物品\n只输出最简答案。","target":"橡皮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一张大嘴真古怪，专门吃纸不吃菜，喂它多少都吞下，吐出字来一排排。打一校园物品\n只输出最简答案。","target":"书包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n千条线，万条线，掉在水里看不见。打一校园自然现象\n只输出最简答案。","target":"雨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n白天一起走，晚上分开手，上边毛，下边毛，中间一颗黑葡萄。打一人的器官\n只输出最简答案。","target":"眼睛","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n红口袋，绿口袋，有人怕，有人爱。打一校园常见植物\n只输出最简答案。","target":"辣椒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n弯弯一座桥，架在半天腰，七色排得巧，一会儿不见了。打一校园自然现象\n只输出最简答案。","target":"彩虹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n有个娃娃真奇怪，身穿白衣绿裤带，脱了衣服露出肚，肚里藏着白珍珠。打一校园常见食物\n只输出最简答案。","target":"粽子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n耳朵长，尾巴短，红眼睛，白毛衫，三瓣嘴儿胆子小，蹦蹦跳跳人喜欢。打一校园常见动物\n只输出最简答案。","target":"兔子","meta":{"family":"synthetic"}}

@@ -1,0 +1,210 @@
+{
+  "tag": "w9h0a_v3_pool_audit",
+  "read_only": true,
+  "holdout_accessed": false,
+  "w8_v25_full_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/w8_v25_full",
+  "w8_v25_full_files": {
+    "arc.jsonl": {
+      "rows": 2785,
+      "tasks": {
+        "arc": 2785
+      }
+    },
+    "cast.jsonl": {
+      "rows": 4000,
+      "tasks": {
+        "cast": 4000
+      }
+    },
+    "code.jsonl": {
+      "rows": 3100,
+      "tasks": {
+        "code": 3100
+      }
+    },
+    "math.jsonl": {
+      "rows": 3100,
+      "tasks": {
+        "math": 3100
+      }
+    },
+    "object.jsonl": {
+      "rows": 1200,
+      "tasks": {
+        "object": 1200
+      }
+    },
+    "picture.jsonl": {
+      "rows": 1650,
+      "tasks": {
+        "picture": 1650
+      }
+    },
+    "poem.jsonl": {
+      "rows": 2100,
+      "tasks": {
+        "poem": 2100
+      }
+    },
+    "riddle.jsonl": {
+      "rows": 2050,
+      "tasks": {
+        "riddle": 2050
+      }
+    }
+  },
+  "task_counts": {
+    "cast": 4000,
+    "code": 3100,
+    "math": 3100,
+    "arc": 2785,
+    "poem": 2100,
+    "riddle": 2050,
+    "picture": 1650,
+    "object": 1200
+  },
+  "code_audit": {
+    "total_code_rows": 3100,
+    "unique_normalized_prompts": 3100,
+    "sample_keys": [
+      "id",
+      "image",
+      "kind",
+      "meta",
+      "prefix",
+      "prompt",
+      "target"
+    ],
+    "key_counts": {
+      "id": 3100,
+      "kind": 3100,
+      "prefix": 3100,
+      "image": 3100,
+      "prompt": 3100,
+      "target": 3100,
+      "meta": 3100
+    },
+    "rows_with_any_assert": 3100,
+    "rows_with_prompt_assert_line": 0,
+    "rows_with_non_prompt_assert": 3100,
+    "source_counts": {
+      "unknown": 3100
+    }
+  },
+  "datasets_top_level": [
+    {
+      "dir": "object_facts",
+      "jsonl_files": []
+    },
+    {
+      "dir": "v1",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    },
+    {
+      "dir": "v1_clean",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    },
+    {
+      "dir": "v1_clean_teammate",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    },
+    {
+      "dir": "v2_error_fix",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    },
+    {
+      "dir": "w8_v25_full",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    },
+    {
+      "dir": "w8_v2_clean",
+      "jsonl_files": [
+        "arc.jsonl",
+        "cast.jsonl",
+        "code.jsonl",
+        "math.jsonl",
+        "object.jsonl",
+        "picture.jsonl",
+        "poem.jsonl",
+        "riddle.jsonl"
+      ]
+    }
+  ],
+  "other_code_jsonl_pools": [
+    {
+      "path": "w8_v2_clean/code.jsonl",
+      "rows": 2974,
+      "size_bytes": 4636328
+    },
+    {
+      "path": "w8_v25_full/code.jsonl",
+      "rows": 3100,
+      "size_bytes": 4883409
+    },
+    {
+      "path": "v1_clean/code.jsonl",
+      "rows": 774,
+      "size_bytes": 1103991
+    },
+    {
+      "path": "v1_clean_teammate/code.jsonl",
+      "rows": 900,
+      "size_bytes": 1321730
+    },
+    {
+      "path": "v2_error_fix/code.jsonl",
+      "rows": 2200,
+      "size_bytes": 3445227
+    },
+    {
+      "path": "v1/code.jsonl",
+      "rows": 900,
+      "size_bytes": 1297092
+    }
+  ]
+}

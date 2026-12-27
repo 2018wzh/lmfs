@@ -1,0 +1,182 @@
+{
+  "files": 6,
+  "events": {
+    "connected": 6,
+    "snapshot": 998,
+    "sent": 374,
+    "context": 374,
+    "model_begin": 530,
+    "model_end": 530,
+    "candidate": 308,
+    "arc_budget": 12,
+    "arc_rules": 12,
+    "verification": 220,
+    "buzz_rule": 96,
+    "protocol_notice": 48,
+    "purged": 231,
+    "picture_check": 34,
+    "poem_recall": 9,
+    "help_rule": 124,
+    "decision": 168,
+    "excluded": 14,
+    "check": 88,
+    "math_branch": 48,
+    "math_selection": 12,
+    "pick_rule": 6,
+    "superseded": 135,
+    "cast_refresh": 9,
+    "closed": 6,
+    "sealed": 6
+  },
+  "kinds": {
+    "arc": {
+      "sent_received": 12,
+      "calls": 12,
+      "ok": 12,
+      "output_tokens": 423,
+      "completed_text": 12,
+      "candidate_recorded": 24,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6
+    },
+    "picture": {
+      "sent_received": 12,
+      "calls": 46,
+      "ok": 46,
+      "output_tokens": 137,
+      "completed_text": 34,
+      "candidate_recorded": 28,
+      "verify_ranked": 14,
+      "sent_buzz": 12,
+      "decisions": 9,
+      "sent_answer": 9,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 1,
+      "sent_help": 2
+    },
+    "poem": {
+      "sent_received": 12,
+      "calls": 54,
+      "ok": 54,
+      "output_tokens": 1968,
+      "completed_text": 54,
+      "candidate_recorded": 18,
+      "verify_no_candidate": 9,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 0,
+      "verify_ranked": 6
+    },
+    "riddle": {
+      "sent_received": 12,
+      "calls": 14,
+      "ok": 14,
+      "output_tokens": 36,
+      "completed_text": 14,
+      "candidate_recorded": 14,
+      "sent_buzz": 12,
+      "decisions": 8,
+      "sent_answer": 8,
+      "has_same_generation_fast": 8,
+      "changed_from_fast": 0
+    },
+    "math": {
+      "sent_received": 12,
+      "calls": 64,
+      "ok": 64,
+      "output_tokens": 2342,
+      "completed_text": 60,
+      "candidate_recorded": 28,
+      "checks": 36,
+      "verify_ranked": 12,
+      "sent_buzz": 12,
+      "decisions": 7,
+      "sent_answer": 7,
+      "has_same_generation_fast": 7,
+      "changed_from_fast": 0,
+      "sent_help": 3,
+      "verify_no_candidate": 4
+    },
+    "code": {
+      "sent_received": 12,
+      "calls": 129,
+      "ok": 129,
+      "output_tokens": 5509,
+      "completed_text": 129,
+      "candidate_recorded": 25,
+      "checks": 52,
+      "verify_ranked": 13,
+      "sent_buzz": 12,
+      "decisions": 6,
+      "sent_answer": 6,
+      "submitted_after_over_ten_calls": 1,
+      "submitted_after_exactly_nineteen_calls": 1,
+      "has_same_generation_fast": 6,
+      "changed_from_fast": 1
+    },
+    "cast": {
+      "sent_received": 12,
+      "calls": 63,
+      "ok": 63,
+      "candidate_recorded": 39,
+      "verify_ranked": 18,
+      "sent_buzz": 12,
+      "sent_pick": 6,
+      "sent_help": 3,
+      "decisions": 6,
+      "sent_answer": 6
+    },
+    "object": {
+      "sent_received": 12,
+      "calls": 148,
+      "ok": 148,
+      "output_tokens": 1117,
+      "completed_text": 148,
+      "candidate_recorded": 132,
+      "verify_no_candidate": 132,
+      "sent_buzz": 12,
+      "decisions": 120,
+      "sent_ask": 108,
+      "in_final_two": 12,
+      "guesses_in_final_two": 12,
+      "turn_counts_consistent": 120,
+      "sent_answer": 12
+    }
+  },
+  "submitted_sources": {
+    "poem": {
+      "poem_fast": 3,
+      "verse_title": 3
+    },
+    "riddle": {
+      "riddle_fast": 8
+    },
+    "math": {
+      "math_multi_calc:fast_plus_multi_calc_agree": 3,
+      "math_choice_fast": 4
+    },
+    "code": {
+      "code_fast": 5,
+      "code_codet_C0": 1
+    },
+    "cast": {
+      "cast_verify_excluded_rerank": 6
+    },
+    "object": {
+      "object_ask_adaptive_ef": 108,
+      "object_answer_adaptive_ef": 12
+    },
+    "arc": {
+      "arc_cpu_solver": 6
+    },
+    "picture": {
+      "picture_reguess": 1,
+      "picture_alt_review": 7,
+      "picture_verify_recheck": 1
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林里的小溪总是往低处流，可山脚下有一处水却天天往高处“流”，它是什么？\n只输出最简答案。","target":"炊烟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n护林员在林中捡到一个圆东西，白天不用，夜里才挂在腰间，它是什么？\n只输出最简答案。","target":"手电筒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n风吹过竹林沙沙响，像有人在读书，可竹林里其实没有书，那声音来自哪里？\n只输出最简答案。","target":"竹叶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山路上有一样东西，你越往前走它越短，停下它也不长，它是什么？\n只输出最简答案。","target":"影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n猎人进山前把一件东西挂在脖子上，进山后却从不看它，它是什么？\n只输出最简答案。","target":"哨子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林小屋门口有一物，晴天收起雨天张开，它是什么？\n只输出最简答案。","target":"雨伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间云雾缭绕时，有一样东西看不见却摸得着，走快点它就跟不上，它是什么？\n只输出最简答案。","target":"呼吸","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山民背篓里装着一个方方的东西，下雨天最怕它湿，晚上最想它亮，它是什么？\n只输出最简答案。","target":"火柴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中有棵树不长叶子只长“针”，冬天也不落叶，它是什么？\n只输出最简答案。","target":"松树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n登山者说山顶有样东西，你到得越晚它越少，它是什么？\n只输出最简答案。","target":"夕阳","meta":{"family":"synthetic"}}

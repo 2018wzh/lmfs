@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四方铁箱开个口，吞进原料吐出油，日夜不停转个够，生产线上好帮手（打一工厂设备）\n只输出最简答案。","target":"机器","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁臂弯弯力气大，抓起钢板轻如纱，不吃饭来不喝茶，专在车间搬东西（打一工厂设备）\n只输出最简答案。","target":"吊车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n头戴铁帽身穿甲，嘴里喷火吐火花，焊接钢板不留缝，工人手握它当家（打一工具）\n只输出最简答案。","target":"焊枪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小铁汉站成排，齿尖朝上等料来，木头铁片都能锯，工人推它来回摆（打一工具）\n只输出最简答案。","target":"锯子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁嘴一张咬得紧，拧紧螺丝不放松，工人手握转几圈，机器稳当不生风（打一工具）\n只输出最简答案。","target":"扳手","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆头铁身带长柄，敲敲打打不停声，钉进木板牢又稳，木工手里好帮工（打一工具）\n只输出最简答案。","target":"锤子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁尺长长刻度明，量完长短量水平，工人拿它比一比，尺寸不差分毫清（打一工具）\n只输出最简答案。","target":"尺子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n方方铁盒墙上挂，红黄绿来会说话，工人抬头看颜色，安全生产靠它查（打一工厂设施）\n只输出最简答案。","target":"指示灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n圆圆铁盘挂车间，指针一转报时间，工人抬头看钟点，下班回家不误班（打一工厂设施）\n只输出最简答案。","target":"时钟","meta":{"family":"synthetic"}}

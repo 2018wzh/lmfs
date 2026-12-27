@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台挂着一卷布，剪开一角便成巾。打一字。\n只输出最简答案。","target":"幅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n幕布落下，幕字去掉下面的巾，还剩什么？打一字。\n只输出最简答案。","target":"莫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员谢幕时双手合十举过头顶。打一字。\n只输出最简答案。","target":"拿","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n观众席上人人侧耳听戏，耳朵旁边有个人。打一字。\n只输出最简答案。","target":"附","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n戏台上一人独唱，票友在台下跟着哼。打一字。\n只输出最简答案。","target":"和","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n散场后椅子空着，木字旁边一个几。打一字。\n只输出最简答案。","target":"机","meta":{"family":"synthetic"}}

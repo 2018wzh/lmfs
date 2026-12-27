@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n办公室打印机卡纸了，大家轮流去查看，为什么只有新来的实习生一碰就好了？\n只输出最简答案。","target":"他没碰打印机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n会议室的钟停了，秘书看了一眼就说现在是下午三点，她怎么知道的？\n只输出最简答案。","target":"看窗外太阳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n同事让你帮忙把文件放进“D盘”，你却把文件放进了茶水间，为什么？\n只输出最简答案。","target":"D盘是水杯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n办公室里所有人都戴上了耳机，只有老板没戴，为什么？\n只输出最简答案。","target":"老板在洗手间","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上班时小王把手机放进冰箱，下班后拿出来发现电还满着，为什么？\n只输出最简答案。","target":"手机没开机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n同事说他“在公司种了一棵树”，第二天真的长高了，为什么？\n只输出最简答案。","target":"他种的是头发","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n老板要求大家把桌面清空，唯独小李的桌面越清越多，为什么？\n只输出最简答案。","target":"他在清购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n办公室里有人把键盘倒过来打了一天字，效率反而提高了，为什么？\n只输出最简答案。","target":"他在装键盘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小张每天准时下班，却总被说迟到，为什么？\n只输出最简答案。","target":"他上夜班","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n办公室停电了，大家却纷纷鼓掌，为什么？\n只输出最简答案。","target":"在拍蚊子","meta":{"family":"synthetic"}}

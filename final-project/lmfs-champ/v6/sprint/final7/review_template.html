@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>LMFS · V7 逐题复盘</title>
+<style>
+:root{--bg:#f4f6f6;--surface:#fff;--ink:#17282a;--soft:#50636b;--accent:#126359;--red:#a23734;--blue:#305b97;--edge:#d6dfe1;--muted:#eef2f1;--warm:#975e19;--strong:#16423e;color-scheme:light;font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums}
+@media(prefers-color-scheme:dark){:root{--bg:#132124;--surface:#1a2d31;--ink:#ebf1f0;--soft:#b2c6ca;--edge:#355055;--accent:#77e1c9;--red:#ffa69d;--blue:#a7c6ff;--warm:#ffcd8f;--muted:#243d40;--strong:#abecde;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0}
+main{max-width:1250px;margin:auto;padding:28px clamp(14px,3vw,40px) 55px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-bottom:20px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(24px,3vw,34px);letter-spacing:-.045em;line-height:1.28}
+h2{font-size:18px;font-weight:650}h3{font-size:15px;margin:16px 0 8px}
+small,.sub{font-size:13px;color:var(--soft)}
+.tag{font:600 12px ui-monospace,Consolas,monospace;letter-spacing:.12em;color:var(--accent);margin-bottom:8px}
+section,.summary{background:var(--surface);border:1px solid var(--edge);border-radius:14px;padding:18px 20px}
+button,select,input{font:inherit;color:inherit;min-width:0}
+button{cursor:pointer}
+input,select{width:100%;padding:8px 9px;border-radius:7px;border:1px solid var(--edge);background:var(--surface);height:42px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+label{font-size:13px;color:var(--soft);display:grid;gap:6px;min-width:0}
+label input,label select{font-size:14px;color:var(--ink)}
+.top{display:grid;gap:13px;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr) minmax(0,1.3fr);align-items:end}
+.scorebox{text-align:right;align-self:center}.score{font-size:35px;color:var(--strong);line-height:1.15;font-weight:680;letter-spacing:-.035em}
+.yes{color:var(--accent)}.no{color:var(--red)}.warn{color:var(--warm)}
+.sep{height:1px;background:var(--edge);margin:18px 0}
+.subjects{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;padding-top:12px}
+.subjects button{display:grid;text-align:left;gap:6px;background:none;border:1px solid transparent;padding:10px;border-radius:9px;min-width:0}
+.subjects button:hover,.item:hover{background:var(--muted)}
+.subjects button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 8%,var(--surface));border-color:var(--accent)}
+.subjects b{font-size:22px;line-height:1.2}.subjectName{font-size:14px;font-weight:600}
+.rail{display:block;height:6px;background:var(--edge);border-radius:5px;overflow:hidden}.mark{display:block;height:100%;background:var(--accent)}
+.meta,.line,.headline{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.meta{justify-content:flex-start;font-size:13px;color:var(--soft);gap:5px 20px;margin-top:12px}
+.headline{padding-top:22px;margin-bottom:12px}
+.layout{display:grid;grid-template-columns:minmax(300px, .86fr) minmax(0,1.64fr);gap:14px;align-items:start}
+.filter{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.items{margin:13px -5px 10px}.item{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:5px;width:100%;background:none;text-align:left;border:0;border-bottom:1px solid var(--edge);padding:10px 8px;min-height:45px}
+.item[aria-current=true]{background:color-mix(in srgb,var(--accent) 10%,var(--surface));box-shadow:inset 3px 0 var(--accent)}
+.mono,code{font-family:ui-monospace,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+.item .mono{font-weight:600}.grade{font-size:13px;font-weight:530}
+.flat{background:var(--muted);border:1px solid var(--edge);padding:6px 10px;border-radius:7px;font-size:13px}
+button:disabled{opacity:.48;cursor:default}
+.route{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 0;border-bottom:1px solid var(--edge)}
+.stage{background:var(--muted);border-radius:8px;padding:9px 12px;flex:1;min-width:104px}
+.stage .grade{display:block;font-size:17px;line-height:1.35;padding-top:3px}
+.route .arrow{color:var(--soft)}
+.line strong{color:var(--strong)}
+.notes{margin-top:12px;background:var(--muted);border-radius:8px;font-size:13px;padding:10px 13px;line-height:1.7;overflow-wrap:anywhere}
+.wrap{overflow:auto}
+table{font-size:13px;width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}
+td,th{padding:8px 7px;border-bottom:1px solid var(--edge)}th{font-size:12px;font-weight:500;color:var(--soft)}td.num{text-align:right}
+footer{font-size:13px;color:var(--soft);margin-top:19px;line-height:1.75}
+details{margin-top:14px;font-size:13px}summary{cursor:pointer;font-weight:580}
+#events{line-height:1.85;padding-left:17px;overflow-wrap:anywhere}
+#fail{padding:12px;white-space:pre-wrap}
+@media(max-width:880px){.layout{grid-template-columns:1fr}.subjects{grid-template-columns:repeat(4,minmax(0,1fr))}.top{grid-template-columns:1fr 1fr}.scorebox{text-align:left;grid-column:1/-1}.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}}
+@media(max-width:610px){.top,.items{grid-template-columns:1fr}.score{font-size:30px}.subjects{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.subjects button{padding:8px 5px}.subjects b{font-size:18px}section,.summary{padding:13px}.layout{grid-template-columns:minmax(0,1fr)}.route{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}.arrow{display:none}.stage{min-width:0;font-size:12px;padding:8px}.stage .grade{font-size:15px}.item{padding:9px 6px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="tag">LMFS &nbsp;/&nbsp; V7 &nbsp; · &nbsp; DEV 28</div><h1>逐题复盘</h1></div><p class="sub" id="scope"></p></header>
+<div class="summary">
+<div class="top">
+<label>候选与策略<select id="version"></select></label>
+<label>复测轮次<select id="run"></select></label>
+<div class="scorebox"><div class="score" id="score">—</div><div class="sub" id="delta"></div></div>
+</div>
+<div id="info" class="meta"></div><div class="sep"></div>
+<div class="line"><h2>七科首次独立作答</h2><small>各 56 题，与原 MB 同种子对照</small></div>
+<div class="subjects" id="subjects"></div>
+</div>
+<div class="headline"><h2 id="subject-title">题目对照</h2><small id="count" role="status"></small></div>
+<div class="layout">
+<section>
+<div class="filter"><label>对照结果<select id="mode"><option value="diff">与 MB 得分不同</option><option value="all">全部</option><option value="native">原生思考已触发</option><option value="zoom">收到第二张图并闭合</option><option value="unclosed">思考未正常收束</option><option value="gained">新增命中</option><option value="lost">失去命中</option><option value="rescued">复核改对</option><option value="regression">复核改错</option><option value="cut">有分支触顶</option><option value="review">待审</option></select></label>
+<label>匿名题号<input id="query" placeholder="输入编号片段" maxlength="12" autocomplete="off"></label></div>
+<div id="items" class="items"></div>
+<div class="line"><button class="flat" id="back">上一页</button><small id="page"></small><button class="flat" id="next">下一页</button></div>
+</section>
+<section id="detail" aria-live="polite">
+<div class="line"><h2 id="question"></h2><small id="bank"></small></div>
+<div id="route" class="route"></div>
+<div id="decision" class="notes"></div>
+<div id="cost" class="meta"></div>
+<h3>请求与验证</h3>
+<div class="wrap"><table><thead><tr><th>分支</th><th>视图</th><th>实际 / 上限</th><th>耗时 ms</th><th>结果</th><th>候选簇</th></tr></thead><tbody id="calls"></tbody></table></div>
+<details open><summary>可观测事件</summary><ul id="events"></ul></details>
+<details><summary>技术记录</summary><div class="notes mono" id="tech"></div></details>
+</section>
+</div>
+<footer>同一批开发题的重复测量，不能当作独立盲测。七科总分 160，代码和角色每题 15 分，其余每题 10 分，合计除以 28。未命中与待审均按零分统计。猜物与对局另列。<br>时长按实际调用记录，分支可能并发。候选簇从 1 编号，数值一致不代表该分支决定了提交。空白表示缺少此项观测。仅展示脱敏记录，不包含题目、答案、模型原文或内部推理。</footer>
+<div role="alert" class="no" id="fail"></div>
+</main>
+<script id="meta" type="application/json">@@META@@</script>
+<script id="records" type="application/json">@@RECORDS@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), db=JSON.parse(el("meta").textContent), raw=JSON.parse(el("records").textContent);
+const labels={poem:"诗经",math:"数学",arc:"ARC",cast:"角色",code:"代码",picture:"看图",riddle:"谜语"};
+const verdict={correct:"命中",wrong:"未命中",needs_review:"待审",pending:"待审",review:"待审"};
+const actions={selected:"采纳复核",rejected:"保留首答",ineligible:"无需复核",no_proposal:"没有新候选",not_requested:"未请求",timeout:"超时",error:"异常"};
+const methods={balance:"搬移守恒",median:"频数中位数",top_surface:"外露面（不含底面）",surface:"表面积",unit_squares:"数单位方格",domino:"骨牌覆盖",flip:"翻面求和"};
+const names={fast:"首答",repair:"再答",branch:"并行候选",calc:"计算",score:"选项打分",two_tiles:"两格识别",continuation:"续写打分"};
+const views={zoom:"放大",image:"原图",text:"文本",full:"原图"};
+Object.assign(names,{native:"原生思考",native_choice:"学生选区",native_continuation:"思考续推"});
+views.both="原图 + 局部";
+function nseg(x){return x.events.find(y=>y.event==="native_segment")}
+const ns={closed:"已闭合",no_unique_close:"无唯一结束标记",truncated:"被截断",missing_action:"动作缺失",invalid_action:"选区无效",empty_steps:"步骤为空",empty_answer:"终答为空",timeout:"超时",obsolete:"已过期"};
+const checks={valid:"通过",missing:"缺失",empty:"空",duplicate:"结构重复",invalid_number:"非数值",no_result:"未求出",exec_error:"运行失败",budget_exhausted:"预算用尽",completed:"已返回",returned:"已返回",ok:"已返回",truncated:"截断",novel:"新值",support:"支持",late:"晚到",cancelled:"取消",queued:"排队",expired:"到期",skipped:"跳过",reject_precision_loss:"精度风险",reject_redundant_degrees:"角度换算重复"};
+const eventNames={arc_rules:"ARC 规则",arc_public_check:"颜色约束",visual_view:"视图准备",short_review:"短答复核",math_selection:"计算选答",math_facts:"事实提取",exact_number:"数值精度",tie_review:"分歧复核",quantity_check:"独立数量校验",extra_math:"补充验算",poem_recall:"诗句回忆",math_vote:"候选投票",flex_budget:"预算分配"};
+const state={kind:"math",cache:new Map(),rows:[],selection:null,page:0,ticket:0,base:new Map()};
+const fill=(id,t)=>el(id).textContent=t;
+function node(t,v,c){const a=document.createElement(t);if(v!==null&&v!==undefined)a.textContent=v;if(c)a.className=c;return a}
+function option(sel,k,v){const a=node("option",v);a.value=k;el(sel).append(a)}
+function pct(v){return v==null?"—":Math.round(v*10)/10}
+function plus(v){return (v>=0?"+":"")+v.toFixed(2)}
+function grade(v){return node("span",verdict[v]??v,v==="correct"?"grade yes":v==="wrong"?"grade no":"grade warn")}
+function err(x){fill("fail","载入失败。请使用支持本地 gzip 解压的新版浏览器。 "+String(x))}
+async function unpack(k){
+ if(state.cache.has(k))return state.cache.get(k);
+ const bytes=Uint8Array.from(atob(raw[k]),x=>x.charCodeAt(0));
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+ const rows=JSON.parse(await new Response(stream).text());
+ if(rows.length!==392)throw Error("unexpected item count");
+ if(state.cache.size>=8)state.cache.delete(state.cache.keys().next().value);
+ state.cache.set(k,rows);return rows
+}
+function difference(x){return Number(x.final==="correct")-Number(state.base.get(x.id).final==="correct")}
+function drawSubjects(){
+ const root=el("subjects");root.replaceChildren();
+ for(const [k,title]of Object.entries(labels)){
+  const arr=state.rows.filter(x=>x.kind===k),n=arr.filter(x=>x.final==="correct").length;
+  const delta=arr.reduce((s,x)=>s+difference(x),0),b=node("button");
+  b.setAttribute("aria-pressed",String(k===state.kind));
+  const r=node("div",null,"line");r.append(node("span",title,"subjectName"),node("small",delta===0?"持平":(delta>0?"+":"")+delta,delta>0?"yes":delta<0?"no":"sub"));
+  const qty=node("div");qty.append(node("b",n),node("small"," / 56"));
+  const rail=node("span",null,"rail"),bar=node("span",null,"mark");bar.style.width=n/56*100+"%";rail.append(bar);
+  b.append(r,qty,rail);b.onclick=()=>{state.kind=k;el("query").value="";el("mode").value="all";drawSubjects();render(true)};
+  root.append(b)
+ }
+}
+function explain(e){
+ const key=e.event,n=eventNames[key]??key;
+ if(key==="native_route")return "原生路由 · "+(e.requested?"启动 · 上限 "+e.limit+" token":"跳过")+" · "+e.reason;
+ if(key==="native_action")return (e.policy==="free"?"模型自主动作":"受约束选区")+" · "+(e.region==="X"?"不取图":"区域 "+e.region)+(e.prefix_preserved?" · 已保留原生成前缀":"");
+ if(key==="native_resume")return (e.continued?"在原思考段内续推":"新思考段")+" · 输入图像 "+e.image_count+" 张";
+ if(key==="native_segment")return "原生思考 · "+(ns[e.state]??e.state)+(e.thought_tokens?" · 步骤 "+e.thought_tokens+"、终答 "+e.answer_tokens+" token":"")+(e.after_view?" · 双图续推完成":"");
+ if(key==="native_decision")return "原生候选 · "+({confirmed:"支持原答",new_proposal:"新提案待验证",selected:"入选",invalid:"输出不合法",no_executable_support:"缺少程序支持",supports_second:"支持备选",no_consensus:"未达成共识",keep_verified:"保留已有验证结果"}[e.decision]??e.decision);
+ if(key==="quantity_check"||key==="extra_math")return n+" · "+(methods[e.task??e.rule]??e.task??e.rule??"未识别")+" · "+({recomputed:"按观测量重算",confirmed:"与原答案一致",out_of_scope:"未触发",disagreement:"读数不一致",insufficient:"独立读数不足",missing:"无完整读数",unsupported:"条件不足"}[e.status]??(e.usable?"使用校验结果":e.status??"未采用"));
+ if(key==="arc_rules")return n+" · "+(e.certified?"通过示例约束 / "+e.rule_family:"未找到一致规则");
+ if(key==="visual_view")return n+" · "+(e.status==="prepared"?"已完成":e.status)+" "+(e.layout??"");
+ if(key==="arc_public_check")return n+" · "+(e.changed?"更换候选":"保留")+" · 有效票 "+e.valid_votes;
+ if(key==="short_review")return n+" · "+e.complete+" 路返回 · "+e.distinct+" 个不同候选";
+ if(key==="tie_review")return n+" · "+e.strategy+" · "+(e.accepted?"采纳":"弃权")+" / "+e.decision;
+ if(key==="math_facts")return n+" · "+(e.decision==="ineligible"?"条件不满足":e.decision??"未记录");
+ return n+" · "+(e.decision??e.rule??e.outcome??e.mode??"已记录")
+}
+function show(x){
+ el("detail").hidden=!x;if(!x)return;
+ const old=state.base.get(x.id);
+ fill("question",labels[x.kind]+"  /  "+x.id);
+ fill("bank","题组 "+x.bank+(old.stable?"  ·  MB 稳定命中":""));
+ const route=el("route");route.replaceChildren();
+ for(const [s,v] of [["原 MB 终答",old.final],["本轮首答",x.fast],["本轮终答",x.final]]){
+  if(route.children.length)route.append(node("span","→","arrow"));
+  const a=node("div",null,"stage");a.append(node("small",s),grade(v));route.append(a)
+ }
+ const meta=[actions[x.verify]??(x.changed?"答案变化":"答案相同"),x.last,x.accepted===false?"复核候选未选中":null];
+ if(x.steps?.mode)meta.push(x.steps.mode+" / "+x.steps.reason);
+ if(x.steps?.skipped?.length)meta.push("跳过槽位 "+x.steps.skipped.join("、"));
+ fill("decision",meta.filter(Boolean).join("  ·  "));
+ const c=el("cost");c.replaceChildren();
+ for(const a of ["首答 "+pct(x.fast_ms)+" ms","终答 "+pct(x.final_ms)+" ms","余量 "+pct(x.remaining)+" ms",x.calls_total+" 次返回",x.tokens_total+" token"])c.append(node("span",a));
+ const body=el("calls");body.replaceChildren();
+ x.calls.forEach((t,i)=>{
+   const r=node("tr"),first=t.slot==null?(names[t.stage]??t.stage??"请求 "+(i+1)):"CALC "+t.slot;
+   const outcome=(t.finish==="length"?"触顶 · ":"")+(t.action?(t.action==="X"?"跳过取图":"选区 "+t.action):ns[t.native_status]??checks[t.check??t.status]??t.check??t.status??"—");
+   const cl=t.cluster!=null?"#"+(t.cluster+1)+(t.agrees_with_final?" 一致":" 不同"):t.supports_cluster!=null?"支持 #"+(t.supports_cluster+1):"—";
+   [first,views[t.view]??"—",(t.tokens??"—")+" / "+(t.limit??"—"),pct(t.ms),outcome,cl].forEach((v,j)=>r.append(node("td",v,j===2||j===3?"num":j===4&&t.finish==="length"?"warn":"")));body.append(r)
+ });
+ const e=el("events");e.replaceChildren();
+ x.events.forEach(v=>e.append(node("li",pct(v.observed_ms)+" ms  ·  "+explain(v))));
+ if(!x.events.length)e.append(node("li",x.observed?"本题未触发额外校验。":"历史版本未保留完整事件，缺失项留空。"));
+ fill("tech",JSON.stringify({first:x.first,last:x.last,evidence:x.evidence,steps:x.steps,requests:x.calls},null,2));
+ el("tech").style.whiteSpace="pre-wrap";
+}
+function render(reset=false){
+ if(reset){state.page=0;state.selection=null}
+ const mode=el("mode").value,query=el("query").value.trim().toLowerCase();
+ const matches=x=>({all:true,native:!!nseg(x),zoom:nseg(x)?.after_view,unclosed:nseg(x)&&nseg(x).state!=="closed",diff:difference(x)!==0,gained:difference(x)>0,lost:difference(x)<0,rescued:x.fast!=="correct"&&x.final==="correct",regression:x.fast==="correct"&&x.final!=="correct",cut:x.cut_total>0,review:["needs_review","pending","review"].includes(x.final)})[mode];
+ const data=state.rows.filter(x=>(query||x.kind===state.kind)&&x.id.includes(query)&&matches(x));
+ const pages=Math.max(1,Math.ceil(data.length/10));state.page=Math.min(pages-1,state.page);
+ const slice=data.slice(10*state.page,10*state.page+10);
+ const current=slice.find(x=>x.id===state.selection)??slice[0];state.selection=current?.id;
+ fill("subject-title",query?"全科题号查询":labels[state.kind]+" · 题目对照");
+ fill("count","匹配 "+data.length+" 题");fill("page",(state.page+1)+" / "+pages);
+ const list=el("items");list.replaceChildren();
+ for(const x of slice){
+   const b=node("button",null,"item");b.setAttribute("aria-current",String(current===x));
+   const d=difference(x);
+   b.append(node("span",x.id,"mono"),node("span",d>0?"新增命中":d<0?"失去命中":verdict[x.final]??x.final,d>0?"grade yes":d<0?"grade no":"grade"));
+   b.onclick=()=>{state.selection=x.id;render()};list.append(b)
+ }
+ if(!data.length)list.append(node("p","此条件下没有记录。可选择全部题目。","sub"));
+ el("back").disabled=state.page===0;el("next").disabled=state.page+1>=pages;
+ show(current)
+}
+async function loadRun(){
+ const ticket=++state.ticket,key=el("run").value,k=el("version").value,info=db.runs[key];
+ const [rows,base1,base2]=await Promise.all([unpack(key),unpack("mb_tuning2"),unpack("mb_tuning")]);
+ if(ticket!==state.ticket)return;
+ const stable=new Set(base1.filter(x=>x.final==="correct").map(x=>x.id));const other=new Set(base2.filter(x=>x.final==="correct").map(x=>x.id));
+ const baseline=info.seed===6101?base1:base2;
+ state.base=new Map(baseline.map(x=>[x.id,{...x,stable:stable.has(x.id)&&other.has(x.id)}]));
+ state.rows=rows;
+ fill("score",info.score.toFixed(2)+" / 160");
+ fill("delta","对同种子 MB  "+plus(info.score-db.runs[info.seed===6101?"mb_tuning2":"mb_tuning"].score)+" 分");
+ const m=el("info");m.replaceChildren();
+ const fam=db.groups[k];
+ m.append(node("strong",fam.title));
+ const nat=rows.map(nseg).filter(Boolean);
+ if(nat.length)m.append(node("span","原生闭合 "+nat.filter(v=>v.state==="closed").length+"/"+nat.length+" · 双图续推 "+nat.filter(v=>v.after_view).length));
+ for(const a of ["权重 "+info.model,"本轮稳定题 "+info.retained+"/244","七科 P95 "+(info.p95/1000).toFixed(2)+" s","峰值 "+info.peak+" MiB","同配方 "+fam.tags.length+" 轮平均 "+fam.avg.toFixed(2),"运行 "+key])m.append(node("span",a));
+ drawSubjects();render(true)
+}
+function choose(){
+ const a=db.groups[el("version").value];el("run").replaceChildren();
+ a.tags.forEach(t=>option("run",t,db.runs[t].seed+" · 卡 "+db.runs[t].slot+" · "+db.runs[t].score.toFixed(2)+" 分"));
+ loadRun().catch(err)
+}
+el("back").onclick=()=>{state.page--;render()};el("next").onclick=()=>{state.page++;render()};
+el("version").onchange=choose;el("run").onchange=()=>loadRun().catch(err);
+el("mode").onchange=()=>render(true);el("query").oninput=()=>{if(el("query").value)el("mode").value="all";render(true)};
+fill("scope",Object.keys(raw).length+" 轮 · 每轮 392 题 · 本地脱敏记录");
+for(const [k,a]of Object.entries(db.groups))option("version",k,(k===db.focus?db.badge+" · ":"")+a.title+"  /  "+a.avg.toFixed(2));
+el("version").value=db.focus;choose();
+</script>
+</body>
+</html>

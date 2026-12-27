@@ -1,0 +1,7 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有一排向日葵，从左数第3棵到右数第3棵之间正好有5棵，这一排共有几棵向日葵？\n只输出最简答案。","target":"11","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的小路上，哥哥和弟弟同时从两端出发相向而行，走了1分钟两人相遇，相遇时谁离自己的出发点多走了1米？\n只输出最简答案。","target":"无法判断","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里的喷水池每天上午喷3次、下午喷4次，共喷了7天，池里一共喷了多少次？\n只输出最简答案。","target":"49","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的草坪上有3只鸟，猎人开了一枪没打中，过了一会儿草坪上还剩几只鸟？\n只输出最简答案。","target":"0","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园门口贴着一张纸写着“禁止入内”，小明却大摇大摆走了进去，为什么没人拦他？\n只输出最简答案。","target":"他是花园管理员","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里有8朵红花和6朵黄花，蝴蝶只停在红花上，红花全被停过，一共停了多少只蝴蝶？\n只输出最简答案。","target":"无法判断","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园长椅上坐着一对双胞胎，他们的妈妈来看他们，却能一眼分清谁是哥哥谁是弟弟，为什么？\n只输出最简答案。","target":"衣服不同","meta":{"family":"synthetic"}}

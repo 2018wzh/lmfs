@@ -1,0 +1,228 @@
+{
+  "bootstrap": {
+    "n_boot": 2000,
+    "seed": 42,
+    "clustered_by": "target_name"
+  },
+  "summaries": {
+    "v3_ef": {
+      "n": 192,
+      "w": 49,
+      "l": 48,
+      "u": 95,
+      "win_rate": 0.2552,
+      "mean_net_score": 0.1302,
+      "vs_asker": {
+        "n": 96,
+        "w": 47,
+        "l": 4,
+        "u": 45,
+        "win_rate": 0.4896,
+        "mean_net_score": 11.1979
+      },
+      "vs_guesser": {
+        "n": 96,
+        "w": 2,
+        "l": 44,
+        "u": 50,
+        "win_rate": 0.0208,
+        "mean_net_score": -10.9375
+      },
+      "loss_with_zero_guesses": 41,
+      "inappropriate_total": 72,
+      "student_ask_total": 1174,
+      "inappropriate_rate": 0.0613,
+      "avg_turn_wall_ms": 700.28,
+      "degraded_games": 0,
+      "degraded_turns": 0
+    },
+    "v3_aef": {
+      "n": 192,
+      "w": 58,
+      "l": 42,
+      "u": 92,
+      "win_rate": 0.3021,
+      "mean_net_score": 2.0833,
+      "vs_asker": {
+        "n": 96,
+        "w": 46,
+        "l": 4,
+        "u": 46,
+        "win_rate": 0.4792,
+        "mean_net_score": 10.9375
+      },
+      "vs_guesser": {
+        "n": 96,
+        "w": 12,
+        "l": 38,
+        "u": 46,
+        "win_rate": 0.125,
+        "mean_net_score": -6.7708
+      },
+      "loss_with_zero_guesses": 17,
+      "inappropriate_total": 60,
+      "student_ask_total": 930,
+      "inappropriate_rate": 0.0645,
+      "avg_turn_wall_ms": 694.97,
+      "degraded_games": 0,
+      "degraded_turns": 0
+    },
+    "v25_ef": {
+      "n": 192,
+      "w": 26,
+      "l": 34,
+      "u": 132,
+      "win_rate": 0.1354,
+      "mean_net_score": -1.0417,
+      "vs_asker": {
+        "n": 96,
+        "w": 23,
+        "l": 4,
+        "u": 69,
+        "win_rate": 0.2396,
+        "mean_net_score": 4.9479
+      },
+      "vs_guesser": {
+        "n": 96,
+        "w": 3,
+        "l": 30,
+        "u": 63,
+        "win_rate": 0.0312,
+        "mean_net_score": -7.0312
+      },
+      "loss_with_zero_guesses": 28,
+      "inappropriate_total": 25,
+      "student_ask_total": 1461,
+      "inappropriate_rate": 0.0171,
+      "avg_turn_wall_ms": 415.64,
+      "degraded_games": 0,
+      "degraded_turns": 0
+    },
+    "v25_aef": {
+      "n": 192,
+      "w": 32,
+      "l": 26,
+      "u": 134,
+      "win_rate": 0.1667,
+      "mean_net_score": 0.7812,
+      "vs_asker": {
+        "n": 96,
+        "w": 22,
+        "l": 2,
+        "u": 72,
+        "win_rate": 0.2292,
+        "mean_net_score": 5.2083
+      },
+      "vs_guesser": {
+        "n": 96,
+        "w": 10,
+        "l": 24,
+        "u": 62,
+        "win_rate": 0.1042,
+        "mean_net_score": -3.6458
+      },
+      "loss_with_zero_guesses": 10,
+      "inappropriate_total": 18,
+      "student_ask_total": 1230,
+      "inappropriate_rate": 0.0146,
+      "avg_turn_wall_ms": 499.24,
+      "degraded_games": 0,
+      "degraded_turns": 0
+    }
+  },
+  "paired": {
+    "v3_ef_vs_v25_ef": {
+      "label": "V3_EF_vs_V25_EF",
+      "n_pairs": 192,
+      "n_targets": 48,
+      "mean_net_delta": 1.1719,
+      "ci95_net_delta": [
+        -1.1719,
+        3.3854
+      ],
+      "win_rate_delta": 0.1198,
+      "better": 42,
+      "worse": 33,
+      "ties": 117,
+      "by_opponent": {
+        "asker": {
+          "n": 96,
+          "mean_net_delta": 6.25,
+          "win_rate_delta": 0.25
+        },
+        "guesser": {
+          "n": 96,
+          "mean_net_delta": -3.9062,
+          "win_rate_delta": -0.0104
+        }
+      }
+    },
+    "v3_aef_vs_v25_aef": {
+      "label": "V3_AEF_vs_V25_AEF",
+      "n_pairs": 192,
+      "n_targets": 48,
+      "mean_net_delta": 1.3021,
+      "ci95_net_delta": [
+        -1.6927,
+        4.0365
+      ],
+      "win_rate_delta": 0.1354,
+      "better": 44,
+      "worse": 31,
+      "ties": 117,
+      "by_opponent": {
+        "asker": {
+          "n": 96,
+          "mean_net_delta": 5.7292,
+          "win_rate_delta": 0.25
+        },
+        "guesser": {
+          "n": 96,
+          "mean_net_delta": -3.125,
+          "win_rate_delta": 0.0208
+        }
+      }
+    },
+    "v3_aef_vs_v3_ef": {
+      "label": "V3_AEF_vs_V3_EF",
+      "n_pairs": 192,
+      "n_targets": 48,
+      "mean_net_delta": 1.9531,
+      "ci95_net_delta": [
+        0.2604,
+        3.776
+      ],
+      "win_rate_delta": 0.0469,
+      "better": 21,
+      "worse": 12,
+      "ties": 159,
+      "by_opponent": {
+        "asker": {
+          "n": 96,
+          "mean_net_delta": -0.2604,
+          "win_rate_delta": -0.0104
+        },
+        "guesser": {
+          "n": 96,
+          "mean_net_delta": 4.1667,
+          "win_rate_delta": 0.1042
+        }
+      }
+    }
+  },
+  "gate_v3_c_composite": {
+    "delta_s_seven_raw": 5.53,
+    "delta_s_seven_with_codet_and_arc4s": 8.74,
+    "note": "Delta_total = Delta_S_seven + 2 * Delta_J_Object (R12 Gate V3-C composite proxy)",
+    "vs_v25_ef": {
+      "delta_j_object": 1.1719,
+      "delta_total_raw": 7.8738,
+      "delta_total_with_stack": 11.0838
+    },
+    "vs_v25_aef": {
+      "delta_j_object": 1.3021,
+      "delta_total_raw": 8.1342,
+      "delta_total_with_stack": 11.3442
+    }
+  }
+}

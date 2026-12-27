@@ -1,0 +1,45 @@
+{
+  "arms": {
+    "script": {
+      "rows": 512,
+      "images": 390,
+      "new_targets": 250,
+      "max": 118,
+      "mean": 78.392,
+      "train": "7eb7971c5d40c80bcd6b01beaf7748f33feef95756afe784bcb7431819140dc2",
+      "dataset": "16f2e109322c9a6b3e51033b4f4fd6f30be02cafffa532e84a7a3ff235b736c9"
+    },
+    "reader": {
+      "rows": 512,
+      "images": 390,
+      "new_targets": 250,
+      "max": 51,
+      "mean": 33.08,
+      "train": "de9a939675add4bb0b3faeb711e1d1d4aad7b17cbc7791ff7ec1f3650d958b0e",
+      "dataset": "cc86454946ef2355a333bb2c00768d081815b5dc949c59913bc6e7250c57446a"
+    }
+  },
+  "replay": {
+    "math": 80,
+    "code": 30,
+    "arc": 30,
+    "picture": 30,
+    "cast": 30,
+    "poem": 30,
+    "riddle": 20,
+    "object": 12
+  },
+  "images": "d59455dfb472006b3519cf806a60ea6aae5e98168f528c2e84f95f50aed2b8ed",
+  "teacher": "264c0450264b6b8c1c11e09305e253595b7e17057485532176813c52f106634a",
+  "families": {
+    "rows": 60,
+    "path": 62,
+    "border": 64,
+    "surface": 64
+  },
+  "pairs": 125,
+  "object_index": true,
+  "original_order": "0cdb2eaf328700bf97dc904e973b9e5105deda800e777db2a2f9a088c174ad1f",
+  "hidden_reused": false,
+  "bundle": "cf39c37be498146400217fdb659ed5015b891e6648ca745181b3b0156a9376f7"
+}

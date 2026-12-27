@@ -1,0 +1,386 @@
+{
+  "dev": {
+    "p305t_title": {
+      "math": {
+        "n": 56,
+        "generated": 280,
+        "output_tokens": 12163,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "calc": 224
+        },
+        "nonempty_fast": 56,
+        "detail": {
+          "conflict": 34,
+          "picked": 10,
+          "available": 16,
+          "split": 11,
+          "actual_1_1": 10,
+          "changed_without_flag": 6,
+          "changed_without_flag_wrong": 3,
+          "split_top": 6,
+          "kept_fast": 6,
+          "first_right": 1,
+          "cluster_top_right": 1
+        }
+      },
+      "riddle": {
+        "n": 56,
+        "generated": 56,
+        "output_tokens": 156,
+        "tagged": 0,
+        "stages": {
+          "fast": 56
+        },
+        "nonempty_fast": 56
+      },
+      "picture": {
+        "n": 56,
+        "generated": 56,
+        "output_tokens": 233,
+        "tagged": 0,
+        "stages": {
+          "fast": 56
+        },
+        "nonempty_fast": 56
+      },
+      "arc": {
+        "n": 56,
+        "generated": 132,
+        "output_tokens": 12193,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "program": 76
+        },
+        "nonempty_fast": 55,
+        "cpu": 18,
+        "program_path": 38
+      },
+      "cast": {
+        "n": 56,
+        "generated": 0,
+        "output_tokens": 0,
+        "tagged": 0,
+        "stages": {
+          "two_tiles": 168
+        },
+        "nonempty_fast": 56
+      },
+      "code": {
+        "n": 56,
+        "generated": 559,
+        "output_tokens": 34254,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "branch": 503
+        },
+        "nonempty_fast": 56,
+        "decisions": {
+          "none": 49,
+          "discriminating_tests_6": 2,
+          "discriminating_tests_4": 2,
+          "consensus_cluster_higher_score": 2,
+          "discriminating_tests_2": 1
+        }
+      },
+      "poem": {
+        "n": 56,
+        "generated": 254,
+        "output_tokens": 10887,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "branch": 195,
+          "continuation": 16,
+          "repair": 3
+        },
+        "nonempty_fast": 52,
+        "detail": {
+          "prefix_miss": 2,
+          "prefix_empty": 1,
+          "prefix_no_verifier": 1,
+          "prefix_only_fast": 0,
+          "suffix_miss": 1,
+          "suffix_empty": 0,
+          "suffix_no_verifier": 1,
+          "suffix_only_fast": 1
+        }
+      }
+    },
+    "p305t_title_rep": {
+      "math": {
+        "n": 56,
+        "generated": 280,
+        "output_tokens": 11502,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "calc": 224
+        },
+        "nonempty_fast": 56,
+        "detail": {
+          "conflict": 36,
+          "picked": 10,
+          "available": 17,
+          "split": 9,
+          "actual_1_1": 9,
+          "changed_without_flag": 8,
+          "changed_without_flag_wrong": 3,
+          "split_top": 3,
+          "kept_fast": 3,
+          "first_right": 0,
+          "cluster_top_right": 0
+        }
+      },
+      "riddle": {
+        "n": 56,
+        "generated": 56,
+        "output_tokens": 156,
+        "tagged": 0,
+        "stages": {
+          "fast": 56
+        },
+        "nonempty_fast": 56
+      },
+      "picture": {
+        "n": 56,
+        "generated": 56,
+        "output_tokens": 232,
+        "tagged": 0,
+        "stages": {
+          "fast": 56
+        },
+        "nonempty_fast": 56
+      },
+      "arc": {
+        "n": 56,
+        "generated": 132,
+        "output_tokens": 12203,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "program": 76
+        },
+        "nonempty_fast": 55,
+        "cpu": 18,
+        "program_path": 38
+      },
+      "cast": {
+        "n": 56,
+        "generated": 0,
+        "output_tokens": 0,
+        "tagged": 0,
+        "stages": {
+          "two_tiles": 168
+        },
+        "nonempty_fast": 56
+      },
+      "code": {
+        "n": 56,
+        "generated": 558,
+        "output_tokens": 34612,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "branch": 502
+        },
+        "nonempty_fast": 56,
+        "decisions": {
+          "none": 47,
+          "discriminating_tests_6": 1,
+          "discriminating_tests_2": 2,
+          "consensus_cluster_higher_score": 3,
+          "discriminating_tests_4": 2,
+          "discriminating_tests_3": 1
+        }
+      },
+      "poem": {
+        "n": 56,
+        "generated": 252,
+        "output_tokens": 10725,
+        "tagged": 0,
+        "stages": {
+          "fast": 56,
+          "branch": 193,
+          "continuation": 8,
+          "repair": 3
+        },
+        "nonempty_fast": 52,
+        "detail": {
+          "prefix_miss": 2,
+          "prefix_empty": 1,
+          "prefix_no_verifier": 1,
+          "prefix_only_fast": 0,
+          "suffix_miss": 1,
+          "suffix_empty": 0,
+          "suffix_no_verifier": 1,
+          "suffix_only_fast": 1
+        }
+      }
+    }
+  },
+  "matches": {
+    "live_p305t_title": {
+      "arc": {
+        "cards": 6,
+        "correct": 5,
+        "answer": 7,
+        "ask": 0,
+        "help": 0,
+        "wrong": 2,
+        "second_chance": 1,
+        "repeated_exact": 1,
+        "repeated_norm": 1
+      },
+      "picture": {
+        "cards": 6,
+        "correct": 2,
+        "answer": 10,
+        "ask": 0,
+        "help": 0,
+        "wrong": 8,
+        "second_chance": 4,
+        "repeated_exact": 4,
+        "repeated_norm": 4
+      },
+      "poem": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "riddle": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "math": {
+        "cards": 6,
+        "correct": 4,
+        "answer": 9,
+        "ask": 0,
+        "help": 3,
+        "wrong": 5,
+        "second_chance": 3,
+        "repeated_exact": 2,
+        "repeated_norm": 2
+      },
+      "code": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "cast": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 7,
+        "ask": 0,
+        "help": 2,
+        "wrong": 1,
+        "second_chance": 1,
+        "repeated_exact": 0,
+        "repeated_norm": 0
+      },
+      "object": {
+        "cards": 6,
+        "correct": 0,
+        "answer": 0,
+        "ask": 120,
+        "help": 0,
+        "wrong": 0,
+        "reached_turn20": 6,
+        "no": 115,
+        "yes": 5
+      }
+    },
+    "audit_title": {
+      "arc": {
+        "cards": 6,
+        "correct": 5,
+        "answer": 7,
+        "ask": 0,
+        "help": 0,
+        "wrong": 2,
+        "second_chance": 1,
+        "repeated_exact": 1,
+        "repeated_norm": 1
+      },
+      "picture": {
+        "cards": 6,
+        "correct": 2,
+        "answer": 10,
+        "ask": 0,
+        "help": 0,
+        "wrong": 8,
+        "second_chance": 4,
+        "repeated_exact": 4,
+        "repeated_norm": 4
+      },
+      "poem": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "riddle": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "math": {
+        "cards": 6,
+        "correct": 3,
+        "answer": 9,
+        "ask": 0,
+        "help": 3,
+        "wrong": 6,
+        "second_chance": 3,
+        "repeated_exact": 3,
+        "repeated_norm": 3
+      },
+      "code": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 0,
+        "wrong": 0
+      },
+      "cast": {
+        "cards": 6,
+        "correct": 6,
+        "answer": 6,
+        "ask": 0,
+        "help": 2,
+        "wrong": 0
+      },
+      "object": {
+        "cards": 6,
+        "correct": 0,
+        "answer": 0,
+        "ask": 120,
+        "help": 0,
+        "wrong": 0,
+        "reached_turn20": 6,
+        "no": 115,
+        "yes": 5
+      }
+    }
+  }
+}

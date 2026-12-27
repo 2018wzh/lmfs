@@ -1,0 +1,497 @@
+{
+  "run_dir": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15",
+  "pid": 1794973,
+  "ps": "PID    PPID STAT     ELAPSED CMD\n1794973       1 Ssl        03:24 /data/lmfs2026/wzhgjz/final_project/.venv-train-fla/bin/python -m torch.distributed.run --standalone --nproc-per-node=2 train/train_lora.py --model /data/lmfs2026/base-models/Qwen3.5-4B-Base --data /data/lmfs2026/wzhgjz/final_project/datasets/w8_v25_full --out /data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15 --mode v1 --lr 8e-5 --task-weights {\"poem\":1.5} --grad-accum 8 --epochs 2 --max-length 8192 --save-steps 375 --save-total-limit 3",
+  "checked_at_utc": "2026-12-22T12:35:25Z",
+  "checked_at_cst": "2026-12-22 20:35:25 CST",
+  "hyperparams": {
+    "model": "/data/lmfs2026/base-models/Qwen3.5-4B-Base",
+    "data": "/data/lmfs2026/wzhgjz/final_project/datasets/w8_v25_full",
+    "dataset_files": 8,
+    "dataset_rows": 19985,
+    "mode": "v1",
+    "lr": 8e-05,
+    "task_weights": {
+      "poem": 1.5
+    },
+    "grad_accum": 8,
+    "epochs": 2,
+    "total_steps": 2500,
+    "max_length": 8192,
+    "save_steps": 375,
+    "save_total_limit": 3,
+    "nproc_per_node": 2
+  },
+  "gpu_status_csv": [
+    "4, 17236 MiB, 32607 MiB, 54 %, 203.43 W",
+    "5, 17832 MiB, 32607 MiB, 27 %, 183.76 W"
+  ],
+  "errors": [],
+  "stats_steps_1_to_50": {
+    "observed_count": 50,
+    "max_step_observed": 71,
+    "all_loss_and_grad_norm_finite": true,
+    "no_sync_microsteps_values": [
+      7
+    ],
+    "step1_loss": 1.6255703493952751,
+    "step1_grad_norm": 11.708230972290039,
+    "step1_seconds": 7.586014045053162,
+    "last_step_in_window": 50,
+    "last_loss": 1.2383932899683714,
+    "last_grad_norm": 6.57299280166626,
+    "mean_loss_1_50": 1.24,
+    "min_loss_1_50": 0.5154,
+    "max_loss_1_50": 3.5135,
+    "mean_grad_norm_1_50": 10.4512,
+    "steady_s_per_step_2_50": 2.5687,
+    "min_s_per_step_2_50": 2.3576,
+    "max_s_per_step_2_50": 3.1195
+  },
+  "etas": {
+    "epoch_1_0": {
+      "target_step": 1250,
+      "remaining_steps": 1179,
+      "remaining_minutes": 50.48,
+      "eta_cst": "2026-12-22 21:25:53 CST"
+    },
+    "epoch_1_5": {
+      "target_step": 1875,
+      "remaining_steps": 1804,
+      "remaining_minutes": 77.23,
+      "eta_cst": "2026-12-22 21:52:38 CST"
+    },
+    "epoch_2_0": {
+      "target_step": 2500,
+      "remaining_steps": 2429,
+      "remaining_minutes": 103.99,
+      "eta_cst": "2026-12-22 22:19:24 CST"
+    }
+  },
+  "sample_steps": {
+    "first_5": [
+      {
+        "step": 1,
+        "loss": 1.6255703493952751,
+        "grad_norm": 11.708230972290039,
+        "seconds": 7.586014045053162,
+        "tokens": 2480,
+        "supervised_tokens": 788,
+        "samples": 8,
+        "image_batch": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "sample_ids": [
+          "v2_code_01683",
+          "cast_01554",
+          "arc_00709",
+          "v2_code_00126",
+          "riddle_00222",
+          "arc_00209",
+          "v2_code_00144",
+          "v2_poem_00056"
+        ],
+        "sample_token_counts": [
+          136,
+          172,
+          663,
+          147,
+          32,
+          911,
+          174,
+          245
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 8
+      },
+      {
+        "step": 2,
+        "loss": 2.076695032417774,
+        "grad_norm": 9.984692573547363,
+        "seconds": 2.394336425990332,
+        "tokens": 2711,
+        "supervised_tokens": 167,
+        "samples": 8,
+        "image_batch": [
+          true,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "sample_ids": [
+          "v2_math_00407",
+          "arc_01698",
+          "cast_01875",
+          "object_00213",
+          "v2_riddle_00255",
+          "v2_arc_00874",
+          "riddle_00999",
+          "cast_00599"
+        ],
+        "sample_token_counts": [
+          454,
+          1019,
+          180,
+          74,
+          52,
+          722,
+          36,
+          174
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 16
+      },
+      {
+        "step": 3,
+        "loss": 1.344968292862177,
+        "grad_norm": 10.31262493133545,
+        "seconds": 2.5909468220197596,
+        "tokens": 2355,
+        "supervised_tokens": 291,
+        "samples": 8,
+        "image_batch": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "sample_ids": [
+          "v2_arc_00499",
+          "object_00807",
+          "code_00082",
+          "v2_picture_00009",
+          "cast_00049",
+          "cast_00343",
+          "v2_cast_00142",
+          "arc_00521"
+        ],
+        "sample_token_counts": [
+          598,
+          75,
+          172,
+          216,
+          171,
+          177,
+          180,
+          766
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 24
+      },
+      {
+        "step": 4,
+        "loss": 2.0014298483729362,
+        "grad_norm": 19.755998611450195,
+        "seconds": 2.806498321995605,
+        "tokens": 1223,
+        "supervised_tokens": 146,
+        "samples": 8,
+        "image_batch": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "sample_ids": [
+          "v2_cast_00594",
+          "riddle_00278",
+          "v2_cast_01184",
+          "cast_01772",
+          "poem_00395",
+          "code_00500",
+          "math_00793",
+          "cast_01788"
+        ],
+        "sample_token_counts": [
+          165,
+          31,
+          175,
+          175,
+          141,
+          222,
+          137,
+          177
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 32
+      },
+      {
+        "step": 5,
+        "loss": 3.513537883758545,
+        "grad_norm": 22.1391544342041,
+        "seconds": 2.6331370650441386,
+        "tokens": 1147,
+        "supervised_tokens": 148,
+        "samples": 8,
+        "image_batch": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "sample_ids": [
+          "cast_02281",
+          "v2_object_00104",
+          "poem_01103",
+          "v2_riddle_00429",
+          "code_00345",
+          "v2_math_01259",
+          "poem_00672",
+          "poem_00135"
+        ],
+        "sample_token_counts": [
+          176,
+          118,
+          119,
+          45,
+          182,
+          171,
+          257,
+          79
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 40
+      }
+    ],
+    "last_5": [
+      {
+        "step": 67,
+        "loss": 1.0039406903088093,
+        "grad_norm": 8.681245803833008,
+        "seconds": 2.870483504026197,
+        "tokens": 3544,
+        "supervised_tokens": 383,
+        "samples": 8,
+        "image_batch": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "sample_ids": [
+          "cast_01940",
+          "v2_math_00915",
+          "cast_00218",
+          "arc_01128",
+          "v2_math_00898",
+          "v2_riddle_00027",
+          "picture_00884",
+          "v2_math_00291"
+        ],
+        "sample_token_counts": [
+          177,
+          443,
+          179,
+          1928,
+          234,
+          48,
+          167,
+          368
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 536
+      },
+      {
+        "step": 68,
+        "loss": 0.9240960516035557,
+        "grad_norm": 6.106894493103027,
+        "seconds": 2.6129615799873136,
+        "tokens": 1943,
+        "supervised_tokens": 425,
+        "samples": 8,
+        "image_batch": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "sample_ids": [
+          "v2_math_01193",
+          "v2_code_00650",
+          "v2_picture_00292",
+          "v2_math_01214",
+          "object_00163",
+          "object_00738",
+          "riddle_01444",
+          "v2_arc_00303"
+        ],
+        "sample_token_counts": [
+          291,
+          169,
+          157,
+          457,
+          77,
+          68,
+          32,
+          692
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 544
+      },
+      {
+        "step": 69,
+        "loss": 0.8450981061905622,
+        "grad_norm": 9.348466873168945,
+        "seconds": 2.348818789003417,
+        "tokens": 1288,
+        "supervised_tokens": 249,
+        "samples": 8,
+        "image_batch": [
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "sample_ids": [
+          "arc_01143",
+          "riddle_00817",
+          "riddle_00777",
+          "picture_00402",
+          "picture_00067",
+          "poem_01322",
+          "v2_code_00882",
+          "code_00124"
+        ],
+        "sample_token_counts": [
+          492,
+          42,
+          45,
+          93,
+          133,
+          103,
+          119,
+          261
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 552
+      },
+      {
+        "step": 70,
+        "loss": 1.1546871326863766,
+        "grad_norm": 9.498215675354004,
+        "seconds": 2.5831804540357552,
+        "tokens": 1514,
+        "supervised_tokens": 287,
+        "samples": 8,
+        "image_batch": [
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "sample_ids": [
+          "code_00360",
+          "v2_code_01659",
+          "poem_00201",
+          "code_00808",
+          "cast_02047",
+          "v2_cast_01265",
+          "v2_cast_00622",
+          "cast_00029"
+        ],
+        "sample_token_counts": [
+          227,
+          186,
+          165,
+          223,
+          178,
+          181,
+          176,
+          178
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 560
+      },
+      {
+        "step": 71,
+        "loss": 0.7990787625312805,
+        "grad_norm": 9.281205177307129,
+        "seconds": 2.468338542035781,
+        "tokens": 2316,
+        "supervised_tokens": 216,
+        "samples": 8,
+        "image_batch": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true
+        ],
+        "sample_ids": [
+          "cast_00364",
+          "arc_00228",
+          "cast_02465",
+          "v2_math_01091",
+          "poem_00677",
+          "cast_01212",
+          "v2_math_00109",
+          "v2_picture_00142"
+        ],
+        "sample_token_counts": [
+          180,
+          598,
+          174,
+          373,
+          289,
+          190,
+          297,
+          215
+        ],
+        "no_sync_microsteps": 7,
+        "epoch": 0,
+        "sampler_offset": 568
+      }
+    ]
+  }
+}

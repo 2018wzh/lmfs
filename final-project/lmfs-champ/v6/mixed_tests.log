@@ -1,0 +1,110 @@
+.............................F..............s..................F........ [ 69%]
+.F.............................                                          [100%]
+================================== FAILURES ===================================
+_________ test_math_numeric_evidence_survives_help_and_fuses_with_ad __________
+..\tests\test_official_pk_integration.py:713: in test_math_numeric_evidence_survives_help_and_fuses_with_ad
+    asyncio.run(scenario())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+..\tests\test_official_pk_integration.py:676: in scenario
+    assert len(handler.session.math_numeric_evidence) >= 2
+E   assert 0 >= 2
+E    +  where 0 = len([])
+E    +    where [] = <harness.session.QuestionSession object at 0x00000210D6CB95B0>.math_numeric_evidence
+E    +      where <harness.session.QuestionSession object at 0x00000210D6CB95B0> = <harness.pk_server.MatchSessionHandler object at 0x00000210D6CAE430>.session
+_________ test_deadline_and_300ms_margin_returns_fast_before_timeout __________
+..\tests\test_session_solvers.py:309: in test_deadline_and_300ms_margin_returns_fast_before_timeout
+    asyncio.run(run())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+..\tests\test_session_solvers.py:307: in run
+    assert len(backend.aborted_ids) >= 1
+E   assert 0 >= 1
+E    +  where 0 = len([])
+E    +    where [] = <test_session_solvers.FakeBackend object at 0x00000210D6CCF200>.aborted_ids
+____________________ test_w8_poem_length_error_3way_rerank ____________________
+..\tests\test_session_solvers.py:830: in test_w8_poem_length_error_3way_rerank
+    asyncio.run(run())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+..\tests\test_session_solvers.py:828: in run
+    assert b_fix.continuation_calls == 1
+E   assert 2 == 1
+E    +  where 2 = <test_session_solvers.test_w8_poem_length_error_3way_rerank.<locals>.ScoringPoemBackend object at 0x00000210D6B9DD10>.continuation_calls
+=========================== short test summary info ===========================
+FAILED ..\tests\test_official_pk_integration.py::test_math_numeric_evidence_survives_help_and_fuses_with_ad
+FAILED ..\tests\test_session_solvers.py::test_deadline_and_300ms_margin_returns_fast_before_timeout
+FAILED ..\tests\test_session_solvers.py::test_w8_poem_length_error_3way_rerank
+3 failed, 99 passed, 1 skipped in 56.67s
+Traceback (most recent call last):
+  File "D:\Python\313\Lib\shutil.py", line 631, in _rmtree_unsafe
+    os.rmdir(path)
+    ~~~~~~~~^^^^^^
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\wzh20\\AppData\\Local\\Temp\\lmfs-sandbox-3ws53tvf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\313\Lib\tempfile.py", line 909, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\wzh20\\AppData\\Local\\Temp\\lmfs-sandbox-3ws53tvf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Python\313\Lib\weakref.py", line 666, in _exitfunc
+    f()
+    ~^^
+  File "D:\Python\313\Lib\weakref.py", line 590, in __call__
+    return info.func(*info.args, **(info.kwargs or {}))
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\tempfile.py", line 939, in _cleanup
+    cls._rmtree(name, ignore_errors=ignore_errors)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "D:\Python\313\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\tempfile.py", line 924, in onexc
+    cls._rmtree(path, ignore_errors=ignore_errors,
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                repeated=(path == name))
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "D:\Python\313\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\313\Lib\shutil.py", line 631, in _rmtree_unsafe
+    os.rmdir(path)
+    ~~~~~~~~^^^^^^
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\wzh20\\AppData\\Local\\Temp\\lmfs-sandbox-3ws53tvf'

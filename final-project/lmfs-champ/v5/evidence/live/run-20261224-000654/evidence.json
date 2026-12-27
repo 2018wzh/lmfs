@@ -1,0 +1,24 @@
+{
+  "cards": 48,
+  "illegal": 0,
+  "timeouts": 0,
+  "no_buzz": 0,
+  "paid": 0,
+  "health": true,
+  "cast_submitted": 6,
+  "proxy_cast_correct": 6,
+  "summary": [
+    "SUMMARY W9-E3: {\"fast\": 18, \"A_k1\": 26, \"B_k1_raw\": 23, \"B_k1_fused\": 23, \"B_help\": 40, \"C_k4_no_help\": 27, \"C_k4_raw\": 27, \"C_k4_fused\": 29, \"C_help\": 30}",
+    "SUMMARY W9-G2: {\"fast_correct\": 6, \"final_correct\": 17, \"cpu_solved\": 9, \"prog_solved\": 1, \"d4_rescues\": 2, \"timeouts\": 40, \"answer_ready_p50_ms\": 461.62, \"verify_finished_p95_ms\": 4002.29}",
+    "SUMMARY W9-D3: {\"A\": 39, \"B\": 40, \"C\": 40, \"oracle_pass_at_6\": 49, \"rescues\": 1, \"regressions\": 0, \"gate_pass\": false}"
+  ],
+  "stale": 47,
+  "unexpected_errors": 0,
+  "role_gate": {
+    "orig_acc_ge_18_56": true,
+    "all_blank_acc_le_0_25": true,
+    "swapped_image_acc_le_0_25": true,
+    "all_pass": true
+  },
+  "model": "full2/merged"
+}

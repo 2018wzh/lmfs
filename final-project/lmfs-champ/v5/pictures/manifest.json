@@ -1,0 +1,33 @@
+{
+  "rejected": {},
+  "accepted_checks_hits": 0,
+  "source_index_sizes": [
+    2941,
+    1308,
+    2867
+  ],
+  "train": {
+    "n": 181,
+    "kinds": {
+      "picture": 181
+    },
+    "groups": 181,
+    "sha256": "6c2e512c87611b402c35fa411fb76e7ce769419c4e4cf7f2aaaad9a0460b98ae"
+  },
+  "dev": {
+    "n": 26,
+    "kinds": {
+      "picture": 26
+    },
+    "groups": 26,
+    "sha256": "9dda69d3856f69daf5d6fd25d27b8f18662aa412202fbde138f428876e8b2f03"
+  },
+  "check": {
+    "n": 24,
+    "kinds": {
+      "picture": 24
+    },
+    "groups": 24,
+    "sha256": "d62a178751cead265227038b8ad7bb7ec61f0bb223c09d0642850031dc740e8d"
+  }
+}

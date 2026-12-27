@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架一二层，上下相叠成何字？\n只输出最简答案。","target":"干","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n购物车中放一木，旁边站着一个人，合成何字？\n只输出最简答案。","target":"休","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冷柜里面藏两点，水边一物是什么字？\n只输出最简答案。","target":"冰","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n货架之下有十口，猜一字。\n只输出最简答案。","target":"古","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n推车两只轮，车中载一人，猜一字。\n只输出最简答案。","target":"仁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n购物袋口扎紧，袋中装一玉，猜一字。\n只输出最简答案。","target":"国","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市门口一棵树，树下有二人，猜一字。\n只输出最简答案。","target":"来","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n收银小票一米长，米字加一笔，猜一字。\n只输出最简答案。","target":"来","meta":{"family":"synthetic"}}

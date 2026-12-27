@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁匠铺的炉火烧得正旺，徒弟却嫌火太小，师傅说：“把最小的火放到最大，火就够大了。”徒弟一动没动，火真的变大了。这是为什么？\n只输出最简答案。","target":"让徒弟站近点","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖油的老翁说：“我这桶油一滴不漏，却叫漏勺。”这是为什么？\n只输出最简答案。","target":"漏勺是他外号","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n布庄掌柜挂出一匹布，风吹得来回摆动，他说这布会跳舞。可布一停，他就不说了。为什么？\n只输出最简答案。","target":"因为没风了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖豆腐的小贩挑担走过桥，担子一头轻一头重，桥却没歪，人也没摔。为什么？\n只输出最简答案。","target":"他走的是平地","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茶摊上客人问：“哪种茶最凉？”伙计端来一杯白开水。客人喝了说真凉。为什么？\n只输出最简答案。","target":"茶摊没茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖伞的摊主晴天生意最好，雨天却收摊。他说晴天伞最好卖。为什么？\n只输出最简答案。","target":"他卖遮阳伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n面摊老板说：“我下面从不放盐。”可客人吃着很咸。为什么？\n只输出最简答案。","target":"他自己放盐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n货郎摇着拨浪鼓走街串巷，鼓声一直响，人却停在原地。为什么？\n只输出最简答案。","target":"他在原地摇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n裁缝量布时总多剪一寸，却说来得正好。为什么？\n只输出最简答案。","target":"他说的是布边","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖灯笼的摊主在白天挂满灯笼，晚上却全收起来。他说晚上灯笼才最亮。为什么？\n只输出最简答案。","target":"晚上点灯","meta":{"family":"synthetic"}}

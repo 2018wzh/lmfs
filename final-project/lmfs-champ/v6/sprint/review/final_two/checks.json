@@ -1,0 +1,34 @@
+{
+  "arc": {
+    "source": "c5a00b1022b528501269ceb7dc42cec210017ecba66068d1ba953e6b513049eb",
+    "returncode": 0
+  },
+  "code": {
+    "source": "51a38c187cb3fb2064224e83da6bf078e361b54e11a28f9a0fe87f8423d17b7b",
+    "returncode": 0
+  },
+  "cast": {
+    "source": "88341c0eff16ac3e2814e0405343bbf36f868645e7258a52556ceee59f1f9551",
+    "returncode": 0
+  },
+  "math": {
+    "source": "373ebfd476e8d465c499c308cc6d0424cb70dd3f5f3b8ddf7ce2920c402189b4",
+    "returncode": 0
+  },
+  "picture": {
+    "source": "97312866ae24ee5721669b347938e95794ab24d6c11293d51eb7d4962e24536e",
+    "returncode": 0
+  },
+  "poem": {
+    "source": "23ad4ba4eb61888d7244759defc8dad20aae16b6eba6f1394fb29b6655ccdd81",
+    "returncode": 0
+  },
+  "riddle": {
+    "source": "3189246fbd4cc24c45998bce92b70c7019a0f11c378396f463d092ca8a661f28",
+    "returncode": 0
+  },
+  "verify_decisions": {
+    "source": "a9a2afd5e1d21c99c856cd362a18e99c88b1c158af08edb2a745d41f0f206524",
+    "returncode": 0
+  }
+}

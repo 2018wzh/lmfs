@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间小路湿又滑，走一步来叹一声。打一物\n只输出最简答案。","target":"泥","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山上砍柴汗直流，口渴难忍找水喝。打一物\n只输出最简答案。","target":"柴火","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n松林深处有客来，敲响柴门问主家。打一动作\n只输出最简答案。","target":"叩门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n晨雾弥漫看不清，一伸手来不见指。打一字\n只输出最简答案。","target":"迷","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n溪边石头滑溜溜，一不小心跌进水。打一物\n只输出最简答案。","target":"鹅卵石","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山顶望日云雾开，一览群山尽收眼。打一动作\n只输出最简答案。","target":"登山","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林中落叶铺满地，脚踏上去沙沙响。打一物\n只输出最简答案。","target":"枯叶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山坡草地放牛羊，牧童吹笛声悠扬。打一物\n只输出最简答案。","target":"牧笛","meta":{"family":"synthetic"}}

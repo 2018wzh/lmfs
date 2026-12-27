@@ -1,0 +1,240 @@
+...FF......FFFFFF.FF.................................................... [ 29%]
+........................................................................ [ 58%]
+........................................................................ [ 87%]
+...............................                                          [100%]
+================================== FAILURES ===================================
+______________ test_slow_programs_leave_grid_budget[grid0-0.35] _______________
+..\v6\sprint\tests\test_arc_batch.py:93: in test_slow_programs_leave_grid_budget
+    result = asyncio.run(s.solver.verify(s))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+_______________ test_slow_programs_leave_grid_budget[grid1-0.6] _______________
+..\v6\sprint\tests\test_arc_batch.py:93: in test_slow_programs_leave_grid_budget
+    result = asyncio.run(s.solver.verify(s))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+____________________________ test_relation_opt_in _____________________________
+..\v6\sprint\tests\test_arc_sprint.py:124: in test_relation_opt_in
+    assert asyncio.run(base.solver.verify(base)) is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+_______________ test_shared_cap_cancels_fourth_view_no_restarts _______________
+..\v6\sprint\tests\test_arc_sprint.py:138: in test_shared_cap_cancels_fourth_view_no_restarts
+    result = asyncio.run(s.solver.verify(s))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+____________________ test_external_cancel_propagates[True] ____________________
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+D:\Python\313\Lib\asyncio\locks.py:213: in wait
+    await fut
+E   asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+..\v6\sprint\tests\test_arc_sprint.py:160: in test_external_cancel_propagates
+    asyncio.run(run())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+..\v6\sprint\tests\test_arc_sprint.py:153: in run
+    await asyncio.wait_for(backend.blocked.wait(), timeout=1)
+D:\Python\313\Lib\asyncio\tasks.py:506: in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\timeouts.py:116: in __aexit__
+    raise TimeoutError from exc_val
+E   TimeoutError
+___________________ test_external_cancel_propagates[False] ____________________
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+D:\Python\313\Lib\asyncio\locks.py:213: in wait
+    await fut
+E   asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+..\v6\sprint\tests\test_arc_sprint.py:160: in test_external_cancel_propagates
+    asyncio.run(run())
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+..\v6\sprint\tests\test_arc_sprint.py:153: in run
+    await asyncio.wait_for(backend.blocked.wait(), timeout=1)
+D:\Python\313\Lib\asyncio\tasks.py:506: in wait_for
+    async with timeouts.timeout(timeout):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\timeouts.py:116: in __aexit__
+    raise TimeoutError from exc_val
+E   TimeoutError
+_______________ test_slow_siblings_do_not_lose_passing_program ________________
+..\v6\sprint\tests\test_arc_sprint.py:166: in test_slow_siblings_do_not_lose_passing_program
+    result = asyncio.run(s.solver.verify(s))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+____________________ test_program_consensus_and_rejection _____________________
+..\v6\sprint\tests\test_arc_sprint.py:173: in test_program_consensus_and_rejection
+    result = asyncio.run(s.solver.verify(s))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:265: in verify
+    cand = await _run_hook(self.program_search_fn)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+runtime\harness\solvers.py:258: in _run_hook
+    return await asyncio.wait_for(hook(session, pairs, test_inp), timeout=rem_s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\tasks.py:507: in wait_for
+    return await fut
+           ^^^^^^^^^
+runtime\harness\arc_search.py:478: in search_programs
+    if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+       ^^
+E   UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+______________________ test_d4_weak_vote_guard[1-False] _______________________
+..\v6\sprint\tests\test_arc_sprint.py:191: in test_d4_weak_vote_guard
+    assert s.best_candidate() is result and result.meta["valid_votes"] == valid
+                                            ^^^^^^^^^^^
+E   AttributeError: 'NoneType' object has no attribute 'meta'
+_______________________ test_d4_weak_vote_guard[2-True] _______________________
+..\v6\sprint\tests\test_arc_sprint.py:191: in test_d4_weak_vote_guard
+    assert s.best_candidate() is result and result.meta["valid_votes"] == valid
+E   AssertionError: assert (Candidate(answer='[[2, 0], [3, 1]]', confidence=0.6, valid=True, source='arc_fast_grid', completed_at=324204.0809926, meta={}) is None)
+E    +  where Candidate(answer='[[2, 0], [3, 1]]', confidence=0.6, valid=True, source='arc_fast_grid', completed_at=324204.0809926, meta={}) = best_candidate()
+E    +    where best_candidate = <harness.session.QuestionSession object at 0x000001D2BBA56850>.best_candidate
+=========================== short test summary info ===========================
+FAILED ..\v6\sprint\tests\test_arc_batch.py::test_slow_programs_leave_grid_budget[grid0-0.35]
+FAILED ..\v6\sprint\tests\test_arc_batch.py::test_slow_programs_leave_grid_budget[grid1-0.6]
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_relation_opt_in - UnboundL...
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_shared_cap_cancels_fourth_view_no_restarts
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_external_cancel_propagates[True]
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_external_cancel_propagates[False]
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_slow_siblings_do_not_lose_passing_program
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_program_consensus_and_rejection
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_d4_weak_vote_guard[1-False]
+FAILED ..\v6\sprint\tests\test_arc_sprint.py::test_d4_weak_vote_guard[2-True]
+10 failed, 237 passed in 50.47s

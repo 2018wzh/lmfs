@@ -1,0 +1,89 @@
+{
+  "snapshot": "local_bank_sha256",
+  "a": "full3_control",
+  "b": "full3",
+  "original": {
+    "final_points": 80.89285714285714,
+    "final_p95_ms": 3701.538350433111,
+    "review": 42,
+    "output_flags": {
+      "raw_empty": 0,
+      "think_overflow": 0,
+      "clean_empty": 0,
+      "final_empty": 11
+    },
+    "http_400_count": 0
+  },
+  "candidate": {
+    "final_points": 79.28571428571428,
+    "final_p95_ms": 3418.741647154093,
+    "review": 44,
+    "output_flags": {
+      "raw_empty": 0,
+      "think_overflow": 0,
+      "clean_empty": 0,
+      "final_empty": 11
+    },
+    "http_400_count": 0
+  },
+  "settings": {
+    "max_model_len": 8192,
+    "concurrency": 4,
+    "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+    "chat_template_hash": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+    "vllm_version": "0.35.0",
+    "dtype": "bfloat16"
+  },
+  "delta": -1.6071428571428572,
+  "cluster_95": [
+    -4.821428571428571,
+    1.6071428571428572
+  ],
+  "improved": 7,
+  "tied": 11,
+  "declined": 10,
+  "by_kind": {
+    "arc": {
+      "a": 16,
+      "b": 18,
+      "gained": 2,
+      "lost": 0
+    },
+    "picture": {
+      "a": 41,
+      "b": 38,
+      "gained": 0,
+      "lost": 3
+    },
+    "riddle": {
+      "a": 29,
+      "b": 30,
+      "gained": 1,
+      "lost": 0
+    },
+    "poem": {
+      "a": 8,
+      "b": 8,
+      "gained": 0,
+      "lost": 0
+    },
+    "math": {
+      "a": 29,
+      "b": 23,
+      "gained": 3,
+      "lost": 9
+    },
+    "code": {
+      "a": 41,
+      "b": 42,
+      "gained": 2,
+      "lost": 1
+    },
+    "cast": {
+      "a": 28,
+      "b": 28,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

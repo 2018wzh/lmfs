@@ -1,0 +1,19 @@
+{
+  "evidence/review7/reference": {
+    "picture": 6,
+    "arc": 1,
+    "code": 9,
+    "cast": 4,
+    "riddle": 4,
+    "math": 1,
+    "poem": 1
+  },
+  "evidence/review7/candidate": {
+    "picture": 6,
+    "code": 9,
+    "poem": 2,
+    "cast": 5,
+    "riddle": 4,
+    "math": 1
+  }
+}

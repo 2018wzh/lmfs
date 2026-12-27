@@ -1,0 +1,505 @@
+{
+  "scope": "Only the original frozen public Dev IDs. Post hoc scoring. No new model, no raw answer export, no execution of generated code. Candidate set is incomplete.",
+  "runs": {
+    "mb_tuning2": {
+      "arc": {
+        "items": 56,
+        "final": 24,
+        "fast": 9,
+        "lost_fast": 0,
+        "lift": 15,
+        "possible_with_free_rotation": 30,
+        "final_or_fast": 24,
+        "any_verified": 28
+      },
+      "picture": {
+        "items": 56,
+        "final": 34,
+        "fast": 34,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 34,
+        "any_verified": 35
+      },
+      "poem": {
+        "items": 56,
+        "final": 52,
+        "fast": 47,
+        "lost_fast": 0,
+        "lift": 5,
+        "final_or_fast": 52,
+        "any_verified": 52
+      },
+      "riddle": {
+        "items": 56,
+        "final": 28,
+        "fast": 27,
+        "lost_fast": 0,
+        "lift": 1,
+        "final_or_fast": 28,
+        "any_verified": 29
+      },
+      "math": {
+        "items": 56,
+        "final": 30,
+        "fast": 19,
+        "lost_fast": 1,
+        "lift": 12,
+        "near_int": 1,
+        "near_gain": 1,
+        "near_loss": 0,
+        "same_cluster_delta": 0,
+        "same_cluster_gain": 0,
+        "same_cluster_loss": 0,
+        "final_or_fast": 31,
+        "any_verified": 33,
+        "lost_other_cluster": 2,
+        "miss_rank_2": 1,
+        "miss_support_1": 2,
+        "miss_rank_3": 1
+      },
+      "code": {
+        "items": 56,
+        "final": 48,
+        "fast": 46,
+        "lost_fast": 0,
+        "lift": 2,
+        "final_or_fast": 48,
+        "any_verified": 49
+      }
+    },
+    "mb_tuning": {
+      "arc": {
+        "items": 56,
+        "final": 25,
+        "fast": 10,
+        "lost_fast": 0,
+        "lift": 15,
+        "possible_with_free_rotation": 30,
+        "final_or_fast": 25,
+        "any_verified": 29
+      },
+      "picture": {
+        "items": 56,
+        "final": 34,
+        "fast": 34,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 34,
+        "any_verified": 35
+      },
+      "poem": {
+        "items": 56,
+        "final": 51,
+        "fast": 46,
+        "lost_fast": 0,
+        "lift": 5,
+        "final_or_fast": 51,
+        "any_verified": 51
+      },
+      "riddle": {
+        "items": 56,
+        "final": 28,
+        "fast": 27,
+        "lost_fast": 0,
+        "lift": 1,
+        "final_or_fast": 28,
+        "any_verified": 29
+      },
+      "math": {
+        "items": 56,
+        "final": 29,
+        "fast": 19,
+        "lost_fast": 2,
+        "lift": 12,
+        "near_int": 1,
+        "near_gain": 1,
+        "near_loss": 0,
+        "same_cluster_delta": 0,
+        "same_cluster_gain": 0,
+        "same_cluster_loss": 0,
+        "final_or_fast": 31,
+        "any_verified": 37,
+        "lost_other_cluster": 6,
+        "miss_rank_3": 1,
+        "miss_support_1": 6,
+        "miss_rank_2": 5
+      },
+      "code": {
+        "items": 56,
+        "final": 49,
+        "fast": 47,
+        "lost_fast": 0,
+        "lift": 2,
+        "final_or_fast": 49,
+        "any_verified": 49
+      }
+    },
+    "shared_retest": {
+      "arc": {
+        "items": 56,
+        "final": 25,
+        "fast": 10,
+        "lost_fast": 0,
+        "lift": 15,
+        "possible_with_free_rotation": 30,
+        "final_or_fast": 25,
+        "any_verified": 29
+      },
+      "picture": {
+        "items": 56,
+        "final": 34,
+        "fast": 34,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 34,
+        "any_verified": 35
+      },
+      "poem": {
+        "items": 56,
+        "final": 51,
+        "fast": 46,
+        "lost_fast": 0,
+        "lift": 5,
+        "final_or_fast": 51,
+        "any_verified": 51
+      },
+      "riddle": {
+        "items": 56,
+        "final": 27,
+        "fast": 27,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 27,
+        "any_verified": 27
+      },
+      "math": {
+        "items": 56,
+        "final": 30,
+        "fast": 19,
+        "lost_fast": 1,
+        "lift": 12,
+        "near_int": 1,
+        "near_gain": 1,
+        "near_loss": 0,
+        "same_cluster_delta": 0,
+        "same_cluster_gain": 0,
+        "same_cluster_loss": 0,
+        "final_or_fast": 31,
+        "any_verified": 33,
+        "lost_other_cluster": 2,
+        "miss_rank_2": 1,
+        "miss_support_1": 2,
+        "miss_rank_3": 1
+      },
+      "code": {
+        "items": 56,
+        "final": 48,
+        "fast": 47,
+        "lost_fast": 0,
+        "lift": 1,
+        "final_or_fast": 48,
+        "any_verified": 49
+      }
+    },
+    "mb_shared_4": {
+      "arc": {
+        "items": 56,
+        "final": 25,
+        "fast": 10,
+        "lost_fast": 0,
+        "lift": 15,
+        "possible_with_free_rotation": 30,
+        "final_or_fast": 25,
+        "any_verified": 29
+      },
+      "picture": {
+        "items": 56,
+        "final": 34,
+        "fast": 34,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 34,
+        "any_verified": 35
+      },
+      "poem": {
+        "items": 56,
+        "final": 51,
+        "fast": 47,
+        "lost_fast": 0,
+        "lift": 4,
+        "final_or_fast": 51,
+        "any_verified": 51
+      },
+      "riddle": {
+        "items": 56,
+        "final": 28,
+        "fast": 28,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 28,
+        "any_verified": 28
+      },
+      "math": {
+        "items": 56,
+        "final": 29,
+        "fast": 19,
+        "lost_fast": 2,
+        "lift": 12,
+        "near_int": 2,
+        "near_gain": 2,
+        "near_loss": 0,
+        "same_cluster_delta": 1,
+        "same_cluster_gain": 1,
+        "same_cluster_loss": 0,
+        "final_or_fast": 31,
+        "any_verified": 37,
+        "lost_other_cluster": 6,
+        "miss_rank_3": 1,
+        "miss_support_1": 6,
+        "miss_rank_2": 5
+      },
+      "code": {
+        "items": 56,
+        "final": 48,
+        "fast": 48,
+        "lost_fast": 0,
+        "lift": 0,
+        "final_or_fast": 48,
+        "any_verified": 49
+      }
+    }
+  },
+  "exceptions": {
+    "picture": {
+      "bank-06-03": {
+        "mb_tuning2": "unselected_strict_match",
+        "mb_tuning": "unselected_strict_match",
+        "shared_retest": "unselected_strict_match",
+        "mb_shared_4": "unselected_strict_match"
+      }
+    },
+    "arc": {
+      "bank-18-02": {
+        "mb_tuning2": "logged_losing_vote",
+        "mb_tuning": "logged_losing_vote",
+        "shared_retest": "logged_losing_vote",
+        "mb_shared_4": "logged_losing_vote"
+      },
+      "bank-20-01": {
+        "mb_tuning2": "logged_losing_vote",
+        "mb_tuning": "logged_losing_vote",
+        "shared_retest": "logged_losing_vote",
+        "mb_shared_4": "logged_losing_vote"
+      },
+      "bank-30-02": {
+        "mb_tuning2": "unknown_direction"
+      },
+      "bank-40-02": {
+        "mb_tuning2": "logged_losing_vote",
+        "mb_tuning": "logged_losing_vote",
+        "shared_retest": "logged_losing_vote",
+        "mb_shared_4": "logged_losing_vote"
+      },
+      "bank-45-01": {
+        "mb_tuning2": "logged_losing_vote",
+        "mb_tuning": "logged_losing_vote",
+        "shared_retest": "logged_losing_vote",
+        "mb_shared_4": "logged_losing_vote"
+      },
+      "bank-49-02": {
+        "mb_tuning2": "unknown_direction",
+        "mb_tuning": "unknown_direction",
+        "shared_retest": "unknown_direction",
+        "mb_shared_4": "unknown_direction"
+      }
+    },
+    "riddle": {
+      "bank-20-08": {
+        "mb_tuning2": "unselected_strict_match",
+        "mb_tuning": "unselected_strict_match"
+      }
+    },
+    "math": {
+      "bank-20-09": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-23-10": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-30-10": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-37-10": {
+        "mb_tuning2": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "shared_retest": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-40-10": {
+        "mb_tuning2": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "shared_retest": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-42-10": {
+        "mb_tuning2": {
+          "near": true,
+          "flag": false,
+          "rescued_exact": true,
+          "lost_cluster": false
+        },
+        "mb_tuning": {
+          "near": true,
+          "flag": false,
+          "rescued_exact": true,
+          "lost_cluster": false
+        },
+        "shared_retest": {
+          "near": true,
+          "flag": false,
+          "rescued_exact": true,
+          "lost_cluster": false
+        },
+        "mb_shared_4": {
+          "near": true,
+          "flag": false,
+          "rescued_exact": true,
+          "lost_cluster": false
+        }
+      },
+      "bank-45-09": {
+        "mb_shared_4": {
+          "near": true,
+          "flag": true,
+          "rescued_exact": true,
+          "lost_cluster": false
+        }
+      },
+      "bank-45-10": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-46-09": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      },
+      "bank-49-09": {
+        "mb_tuning": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        },
+        "mb_shared_4": {
+          "near": false,
+          "flag": false,
+          "rescued_exact": false,
+          "lost_cluster": true
+        }
+      }
+    },
+    "code": {
+      "bank-24-12": {
+        "mb_shared_4": "exact_known_program"
+      },
+      "bank-45-11": {
+        "mb_tuning2": "exact_known_program",
+        "shared_retest": "exact_known_program"
+      }
+    }
+  },
+  "stable": {
+    "picture": {
+      "never_positive_observations": 88,
+      "positive_in_reserve": 4
+    },
+    "riddle": {
+      "never_positive_observations": 108,
+      "positive_in_reserve": 2
+    },
+    "math": {
+      "never_positive_observations": 100,
+      "positive_in_reserve": 16
+    },
+    "arc": {
+      "never_positive_observations": 124,
+      "positive_in_reserve": 16
+    },
+    "code": {
+      "never_positive_observations": 28
+    },
+    "poem": {
+      "never_positive_observations": 16
+    }
+  }
+}

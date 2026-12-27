@@ -1,0 +1,3 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园角落有一口老井，早上打上来的水比井里的凉，井水每天这样一升一降，这是什么？\n只输出最简答案。","target":"潮","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园里养了一群蜜蜂，飞进花丛就嗡嗡响，飞回蜂箱就安静，这是蜜蜂的什么？\n只输出最简答案。","target":"回巢","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n花园的小路上铺着鹅卵石，走上去咯吱咯吱响，这是什么路？\n只输出最简答案。","target":"石路","meta":{"family":"synthetic"}}

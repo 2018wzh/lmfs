@@ -1,0 +1,11 @@
+# Worker 14 — Campus Ass-4 & Final | 2026-12-25
+- Verified SSH alias `lmfs-ass4-wzhgjz` via ecnu-n100 → 172.23.166.144:33164 (ai, wzhgjz, course key).
+- Append-only config retains lmfs-ass4 and lmfs-ass4-via-n100 with wangzihao. Both supplied keys failed for that user via N100. Direct connection closed.
+- /ai/data absent, mkdir denied. /ai/lmfs2026/wangzihao absent.
+- Verified writable /ai/lmfs2026/wzhgjz/v8/ with loras/, reports/, data/ created.
+- Shared /ai/lmfs2026 disk 2.0 TiB, 164 GiB available (92% used). Root overlay 6.9 TiB, 2.1 TiB available.
+- Xeon Platinum 8558, 192 logical CPUs, 256 GiB RAM, no swap. 4 visible H800 PCIe GPUs (81,559 MiB each).
+- loras/w8cast.tar (96,081,920 bytes) local and remote SHA-256 1ef013d65213f38aa18713a6854d0520e78ed175968ef26672a5aeeb72ebc78e
+- Extracted to loras/cast_v2/ and verified all 3 files against w8cast.sha256.
+- cast_v2_r32_bf16.safetensors.zst SHA-256 660c189335553ff317645f76350db3aa8180c87db68474a833b08c856416a5f3
+- ai → L40 172.23.148.80:22 TCP connected within 3 s (Bash /dev/tcp exit 0, nc unavailable). No login.

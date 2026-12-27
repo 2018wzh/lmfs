@@ -1,0 +1,19 @@
+{
+  "rows": 768,
+  "source_sha256": "54de7be6938eca26dee3d1a4b18b9c19ad5ce8d098087ce604eaa2d2fb9b34e7",
+  "dataset_sha256": "44a64110a2f0d0ba280ad623780f8b800eaf42a95ca429aff7d1fd7ae6e121a4",
+  "by_kind": {
+    "picture": 90,
+    "poem": 89,
+    "cast": 89,
+    "math": 168,
+    "code": 89,
+    "arc": 89,
+    "riddle": 80,
+    "object": 74
+  },
+  "images": 347,
+  "text": 421,
+  "payload_sha256": "fd332b0cec1914ceb16a5455556f59a724a5f1bb5ee2825d75c70c3ca117d668",
+  "zip_sha256": "e8303536ab707fac9ac9972e5af653c970db099c8170be78d2059fa0ccbc4a17"
+}

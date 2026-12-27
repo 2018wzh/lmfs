@@ -1,0 +1,273 @@
+{
+  "scope": "Pair identification within a fixed family and grid shape. Each direction counts once. Relations can reflect layout, lettering or response form. Correct action on a changed cell cannot be inferred from high pair similarity.",
+  "samples": 250,
+  "pairs": 125,
+  "sha": "0537df8a32442ff87927adc2d156f53ff32e30f155e00a628d8d86cceb7586a8",
+  "measure": "Text is the pooled centered cosine. Vision is the cosine over the 120 within-image pair similarities.",
+  "summaries": {
+    "vision_13": {
+      "all": {
+        "n": 250,
+        "similarity": 0.997727,
+        "other": 0.76175,
+        "better": 1.0,
+        "top1": 1.0,
+        "ties": 0.0
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.993356,
+          "other": 0.778351,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.99975,
+          "other": 0.756095,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.999745,
+          "other": 0.751804,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.998245,
+          "other": 0.759951,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        }
+      }
+    },
+    "vision_27": {
+      "all": {
+        "n": 250,
+        "similarity": 0.907154,
+        "other": 0.386621,
+        "better": 0.966,
+        "top1": 0.908,
+        "ties": 0.0
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.793919,
+          "other": 0.359535,
+          "better": 0.929688,
+          "top1": 0.8125,
+          "ties": 0.0
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.951593,
+          "other": 0.41165,
+          "better": 0.978495,
+          "top1": 0.951613,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.957119,
+          "other": 0.412213,
+          "better": 0.977778,
+          "top1": 0.933333,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.930496,
+          "other": 0.365466,
+          "better": 0.979167,
+          "top1": 0.9375,
+          "ties": 0.0
+        }
+      }
+    },
+    "reader_20": {
+      "all": {
+        "n": 250,
+        "similarity": 0.779023,
+        "other": 0.450002,
+        "better": 0.996,
+        "top1": 0.988,
+        "ties": 0.0
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.825867,
+          "other": 0.656297,
+          "better": 0.984375,
+          "top1": 0.953125,
+          "ties": 0.0
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.77035,
+          "other": 0.390477,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.783903,
+          "other": 0.377955,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.736008,
+          "other": 0.368916,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        }
+      }
+    },
+    "reader_36": {
+      "all": {
+        "n": 250,
+        "similarity": 0.702535,
+        "other": 0.425091,
+        "better": 0.979333,
+        "top1": 0.948,
+        "ties": 0.000667
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.79277,
+          "other": 0.657066,
+          "better": 0.924479,
+          "top1": 0.828125,
+          "ties": 0.002604
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.672292,
+          "other": 0.343684,
+          "better": 0.997312,
+          "top1": 0.983871,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.695898,
+          "other": 0.359244,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.64782,
+          "other": 0.333712,
+          "better": 0.997396,
+          "top1": 0.984375,
+          "ties": 0.0
+        }
+      }
+    },
+    "script_20": {
+      "all": {
+        "n": 250,
+        "similarity": 0.966812,
+        "other": 0.91728,
+        "better": 0.995333,
+        "top1": 0.98,
+        "ties": 0.0
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.949936,
+          "other": 0.89902,
+          "better": 0.986979,
+          "top1": 0.953125,
+          "ties": 0.0
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.981099,
+          "other": 0.946284,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.973633,
+          "other": 0.903072,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.963455,
+          "other": 0.920764,
+          "better": 0.994792,
+          "top1": 0.96875,
+          "ties": 0.0
+        }
+      }
+    },
+    "script_36": {
+      "all": {
+        "n": 250,
+        "similarity": 0.93809,
+        "other": 0.890805,
+        "better": 0.983333,
+        "top1": 0.94,
+        "ties": 0.0
+      },
+      "by_kind": {
+        "border": {
+          "n": 64,
+          "similarity": 0.912186,
+          "other": 0.868075,
+          "better": 0.979167,
+          "top1": 0.890625,
+          "ties": 0.0
+        },
+        "path": {
+          "n": 62,
+          "similarity": 0.965899,
+          "other": 0.931521,
+          "better": 0.989247,
+          "top1": 0.967742,
+          "ties": 0.0
+        },
+        "rows": {
+          "n": 60,
+          "similarity": 0.95402,
+          "other": 0.88401,
+          "better": 1.0,
+          "top1": 1.0,
+          "ties": 0.0
+        },
+        "surface": {
+          "n": 64,
+          "similarity": 0.922119,
+          "other": 0.880463,
+          "better": 0.966146,
+          "top1": 0.90625,
+          "ties": 0.0
+        }
+      }
+    }
+  }
+}

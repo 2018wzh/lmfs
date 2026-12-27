@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里小明用铅笔写字，写着写着笔芯断了，他不用卷笔刀也不用小刀，怎么让笔芯重新露出来？\n只输出最简答案。","target":"换一支铅笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房书架上有三本书，第一本讲历史，第二本讲地理，第三本讲什么？\n只输出最简答案。","target":"讲价钱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一盏台灯，白天关上，晚上打开，可有一天白天它也亮着，为什么？\n只输出最简答案。","target":"有人在用","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里小明把一张纸对折了十次，纸上有多少条折痕？\n只输出最简答案。","target":"十道","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的时钟每到整点敲响，可小明说它一天只响一次，为什么？\n只输出最简答案。","target":"坏了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里的书从左往右排，小明从右往左找，他先找到哪本书？\n只输出最简答案。","target":"最右边那本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里有一盆花，小明每天浇水，花却枯了，为什么？\n只输出最简答案。","target":"浇太多","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房里小明关上门读书，可他说房间比外面还亮，为什么？\n只输出最简答案。","target":"开着台灯","meta":{"family":"synthetic"}}

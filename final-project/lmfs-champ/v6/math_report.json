@@ -1,0 +1,26 @@
+{
+  "b": {
+    "code": 2,
+    "wrong": 36,
+    "accepted_groups": 186,
+    "constant": 17,
+    "unsafe": 1,
+    "bad_translation": 1
+  },
+  "cf": {
+    "accepted_groups": 73,
+    "bad_direct": 90,
+    "code": 6,
+    "constant": 15,
+    "bad_translation": 120,
+    "wrong": 3
+  },
+  "a": {
+    "accepted_groups": 261,
+    "wrong": 36,
+    "constant": 9,
+    "truncated": 1
+  },
+  "eligible_rows": 593,
+  "unique_images": 448
+}

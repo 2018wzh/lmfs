@@ -1,0 +1,770 @@
+{
+  "v6grid_v4_arc_00497": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00401": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_a23d262848a29ae47e2fb369": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00095": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_09315031810f47f1d6f0f010": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_8a52386e7845624f75f058ea": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00273": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_8050d1565209b4ea61758225": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_932eb931de6b8f55678814e3": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_cdcaacfc57878f8dd79103c7": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_a9c5f431b1ea5ade73a32c00": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_eb0898b31e5e70d656517892": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00039": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_9da6fca9f9c928ad519426de": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_0930fa67c9130e7c90df4685": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00439": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00150": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_d3601360fdf04abeac11c2d1": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_61680eb327739b43008c6ed9": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00084": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00460": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00158": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00275": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00196": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_1a7951abf0cb934f71e8db09": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_c89f6b1c3dbc005975c05dfa": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00294": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00148": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_a2416ee0c86e08b6508c2c71": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_f0eb955b26c3a6d61b1f7cb6": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_7d8052a16f0d3d7cee27589a": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_a4d47fd42bb9ef249a7ac787": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00304": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_ca4c66d33cbfda42d3ca980a": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00399": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_bc6c83ba09cadbfab1439df5": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_eb243b558980ba4a0eca9623": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00200": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00544": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_536e42e0827bc567c334fa81": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00247": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_85f1da2edcbdbf90ad83e838": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_cc67012e92f777cff8e479e2": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00426": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_57b99c518525811c0ccf49e2": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_d87efee87661cc453b06227a": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_9c65f4852556a994d9c38924": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_fc092de29a0824e77f9e1fa3": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00022": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_7e32aa60e6a7ec887e38e454": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00560": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_6d4ab4615fa171e885687ee4": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00101": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00237": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_1b1c5c93e2d965862fe7833c": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00509": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00206": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00091": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00323": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00388": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00234": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00279": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00359": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00145": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00376": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00583": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_1f7115b2aa08c755ffb6b65b": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_8811d6a001208ac1b81ff889": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_ceaba6d4b97de1b18e8be8f9": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_79fbdcb797254f050f490e58": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00562": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_972fc9bd7ba247afc54b6cd8": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_a76e62efd1d29b753e009a72": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00467": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_8f936a22feea832b464f9e45": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_67b77ebbaa6a83af19cb9476": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_bc31270ac0a9122b281299f6": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00575": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00082": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00512": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_15742c3fc336075420b7a69b": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_350863da6f9ff2274b451a1f": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00318": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00283": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00425": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_e6f0ea34e156d24fad775944": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00402": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_a7718b245b03d6cfbfb246a4": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00538": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00315": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_30543ac44721b2b1e5387693": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_177ae08c093780b0118749bd": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_2225f52859941e018d414405": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_1f7b446eb49f21a884e5ac8e": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_38f9fe6a50be9497eb8d608c": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00111": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00571": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00363": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_4579a9888d05302b8d2f3c4a": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_6414c7343dbe0571db980784": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_255dd48dc182c2bdfb432b41": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00178": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00515": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_b3a7759af02ed8d6bb3485ab": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_a8f67c278496c52bd9ad5b25": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00586": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_440f91521e8bdd28777e64d1": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00162": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00284": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_6227a7d379360a28fbbff8b3": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00287": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00370": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_bae31e2bb67e08ec52bcd3b4": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00017": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_f73424685735e50e4c97831a": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_33c97a9074322d29f63e0334": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00036": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00459": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00341": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_d9b7c64de005dce58a052516": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_ed9e9a23dffee83cc9490568": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_d04a698f1d6ee98e80f4a820": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_07f9062bc4d8bc905a46b274": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_15f40e47f97e0cc869a04808": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_f041b9c87b14173a844542f1": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00241": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_cf0ab41bf91a48e5bf92cd15": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00018": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00290": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_9299eaf76934e4fc9698383e": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_5d378dbedb1bf9495e0b6a09": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00547": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_1715b3f4228db5c82831c485": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00107": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00207": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_3cb6793df5d2e741aa871e6a": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00276": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00161": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00536": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_3d30fda5d15a81ae2ecc6ee7": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_d3c51a6a4bd6a7f5c833f87b": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_b7961474d0b8486de7a21723": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00441": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_b6be89313fe164fd3fd9c4be": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00011": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00568": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00528": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_8728ef8eade3074a2eb7798d": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00217": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_e6046f7e6192cf5304da5824": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_23c5837b3f46ee02de57b9cf": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_3b5e0c83c4030c10272ba1d6": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00484": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_99e2ba644a4c71a981b1c210": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_898525fe5e067f69640e9004": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_90d912786603ec8fa4f487d9": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00269": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_dfeec79fc6585cc5b9def416": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00019": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_e2a011931e4eeb8a90571c38": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00465": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_be9cc55e72db08c61e84444b": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_9a1d2033ce66521194e758c3": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_6364c21e3367396f7e941a19": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_507b572e7c6b0f2cae3c1d97": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_1ff41cc239d15073a6dd1434": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_a45719fb45ecf51f5ae1fe2b": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00116": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00455": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00373": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "directpair_66f55c36b41fde1fab1f5768": {
+    "kind": "math",
+    "winner": "B"
+  },
+  "directpair_7daaa9d8f1ce3f420527015d": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00048": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00152": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00403": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00408": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_a0a09385cd3bffd87a72c8ed": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00072": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00390": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00180": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_95bf2799b534eba4d5f89e13": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00094": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00157": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00475": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00136": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00485": {
+    "kind": "arc",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00054": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "v6grid_v4_arc_00580": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_fe115eef859384f58862932a": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "directpair_2459f6caf49c9964f2cb31a2": {
+    "kind": "math",
+    "winner": "A"
+  },
+  "v6grid_v4_arc_00186": {
+    "kind": "arc",
+    "winner": "B"
+  },
+  "directpair_116d301ab5c6df77bf03834b": {
+    "kind": "math",
+    "winner": "B"
+  }
+}

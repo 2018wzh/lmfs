@@ -1,0 +1,97 @@
+{
+  "task": "W9-G_arc_dev56",
+  "split": "dev",
+  "total": 56,
+  "budget_s": 4.0,
+  "fast_correct": 8,
+  "fast_acc": 0.142857,
+  "peak_gpu4_mib": 25558,
+  "elapsed_s": 668.85,
+  "arms": {
+    "A": {
+      "config": {
+        "k": 3,
+        "enable_cpu_solver": false,
+        "enable_feedback_repair": false,
+        "d4_max_ops": 8
+      },
+      "correct": 15,
+      "total": 56,
+      "acc": 0.267857,
+      "cpu_solved_count": 0,
+      "program_solved_count": 5,
+      "d4_rescues": 3,
+      "timeouts": 0,
+      "p50_ms": 3753.34,
+      "p95_ms": 5329.1
+    },
+    "B": {
+      "config": {
+        "k": 3,
+        "enable_cpu_solver": true,
+        "enable_feedback_repair": false,
+        "d4_max_ops": 8
+      },
+      "correct": 18,
+      "total": 56,
+      "acc": 0.321429,
+      "cpu_solved_count": 8,
+      "program_solved_count": 2,
+      "d4_rescues": 1,
+      "timeouts": 0,
+      "p50_ms": 3752.85,
+      "p95_ms": 5328.8,
+      "vs_A": {
+        "rescues": 3,
+        "regressions": 0,
+        "net_gain": 3
+      }
+    },
+    "C": {
+      "config": {
+        "k": 8,
+        "enable_cpu_solver": true,
+        "enable_feedback_repair": false,
+        "d4_max_ops": 8
+      },
+      "correct": 18,
+      "total": 56,
+      "acc": 0.321429,
+      "cpu_solved_count": 8,
+      "program_solved_count": 2,
+      "d4_rescues": 1,
+      "timeouts": 0,
+      "p50_ms": 4011.0,
+      "p95_ms": 5328.53,
+      "vs_A": {
+        "rescues": 3,
+        "regressions": 0,
+        "net_gain": 3
+      }
+    },
+    "D": {
+      "config": {
+        "k": 4,
+        "enable_cpu_solver": true,
+        "enable_feedback_repair": true,
+        "d4_max_ops": 8
+      },
+      "correct": 18,
+      "total": 56,
+      "acc": 0.321429,
+      "cpu_solved_count": 8,
+      "program_solved_count": 2,
+      "d4_rescues": 1,
+      "timeouts": 0,
+      "p50_ms": 3862.44,
+      "p95_ms": 5330.28,
+      "vs_A": {
+        "rescues": 3,
+        "regressions": 0,
+        "net_gain": 3
+      }
+    }
+  },
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-24T21:53:50+08:00",
+  "bf16": "0e40a57cdb24ae5c5a63fca974e61fd41dbf526c91186f6a72d28309a3e08ef6",
+  "files": 7,
+  "bytes": 9098622905,
+  "manifest_sha256": "a2d26b8bd5e10d898bd169700de25f09626724996f058bddd3635dfbee8ca3c6",
+  "standalone_model": true,
+  "compatible": [
+    "sprint_mb4",
+    "sprint_best"
+  ]
+}

@@ -1,0 +1,6 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林小径旁，猴子摘桃后抓耳挠腮，忽然盯着自己泛红的脸颊发愣——它想到了哪种调味品？\n只输出最简答案。","target":"番茄酱（猴腮红→番茄酱）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n半山腰竹林里，竹笋破土而出，一节比一节高——这是什么交通工具？\n只输出最简答案。","target":"地铁（地下一节节→地铁）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山顶古寺钟声响，小和尚敲完钟去挑水，扁担压在肩上吱呀作响——这是什么文具？\n只输出最简答案。","target":"铅笔（扁担轻笔→铅笔）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n溪边石缝里螃蟹横着走，举着两只大钳子耀武扬威——这是什么厨房用具？\n只输出最简答案。","target":"剪刀（钳子剪→剪刀）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山雨欲来风满楼，树叶哗哗响，蚂蚁忙着搬家——这是什么电器？\n只输出最简答案。","target":"空调（空山调风→空调）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n密林深处蘑菇丛生，采菇人弯腰细看，发现一朵特别大的——这是什么家具？\n只输出最简答案。","target":"茶几（查菇/大菇→茶几）","meta":{"family":"synthetic"}}

@@ -1,0 +1,5 @@
+vllm ['-m', 'vllm.entrypoints.openai.api_server', '--model', '/sata/public/zhw/lmfs-v5/candidate_v5_A3/model', '--served-model-name', 'team-model', '--host', '127.0.0.1', '--port', '18084', '--dtype', 'bfloat16', '--max-model-len', '8192', '--gpu-memory-utilization', '0.80', '--no-enable-prefix-caching', '--mm-processor-cache-gb', '0', '--limit-mm-per-prompt', '{"image":1,"video":0}', '--chat-template', '/sata/public/zhw/lmfs-v5/candidate_v5_A3/serving/raw_image_template.jinja', '--chat-template-content-format', 'openai']
+probe  2 {'prompt_tokens': 5, 'total_tokens': 8, 'completion_tokens': 3, 'completion_tokens_details': None}
+18101 ['-m', 'harness.pk_server', '--host', '127.0.0.1', '--port', '18101', '--backend-url', 'http://127.0.0.1:18084/v1/', '--model', 'team-model', '--submit-margin-ms', '300', '--cast-temperature', '2.394996992501495', '--arc-search-budget-s', '4.0', '--object-policy', 'adaptive_ef', '--arc-cpu-solver', '--code-codet', '--cast-ensemble', '--smart-help', '--help-if-free', '--math-multi-calc']
+ready /sata/public/zhw/lmfs-v5/agent-20261224-011018
+cleanup [(2629799, 0), (2634273, -15)]

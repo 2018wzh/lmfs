@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田间戴笠立，风吹头不低。秋来金满身，粒粒归仓里。打一农作物\n只输出最简答案。","target":"稻","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n身穿绿衣裳，肚里水汪汪。生的子儿多，个个黑脸膛。打一水果\n只输出最简答案。","target":"西瓜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n头戴红缨帽，身穿绿战袍。立在田埂上，吓得雀儿跑。打一物\n只输出最简答案。","target":"稻草人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一根金箍棒，插在田中央。白天晒太阳，夜晚看月亮。打一农具\n只输出最简答案。","target":"锹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n青藤爬满地，黄花开满枝。结的果儿圆，炒熟香喷喷。打一农作物\n只输出最简答案。","target":"花生","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n远看一朵云，近看一团雪。风来它就散，雨来它就洁。打一田野物\n只输出最简答案。","target":"棉花","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n白肚皮，绿衣裳，呱呱叫，捉虫忙。打一动物\n只输出最简答案。","target":"青蛙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n生在土里长，头顶绿丝绦。拔出来一看，白胖胡子飘。打一蔬菜\n只输出最简答案。","target":"萝卜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n横躺田中央，两头系绳长。人踩它就转，转完禾苗亮。打一农具\n只输出最简答案。","target":"滚耙","meta":{"family":"synthetic"}}

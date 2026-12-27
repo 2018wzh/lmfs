@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "exit_code": 0,
+  "stdout": "67fbe10bc8f6b46d5913e556adee7e5d9b20e6eed23a1034cb19fda8c6640c0e  /tmp/mb_adapter_bf16.safetensors.zst\n1adae0d866e43af160e726a5bc555c31ed3c29ccb1ee54e624bf6c4681967d17  adapter_config.json\na4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715  chat_template.jinja\nd601e2fe0de1bc11852de3aa843f01a1677ca84f4dc743916c9ce4b8d30fb384  processor_config.json\n4f68e7b51b5d303c21b40bb94d2a54a1183cd242156214a8e040679c4351d66b  tokenizer_config.json\n87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4  tokenizer.json\n",
+  "stderr": "Warning: Permanently added '[120.224.203.37]:10052' (ED25519) to the list of known hosts.\n"
+}

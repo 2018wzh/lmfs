@@ -1,0 +1,40 @@
+{
+  "obj_a3_full": {
+    "total_games": 192,
+    "valid_games": 192,
+    "scoring_errors": 0,
+    "leakage_errors": 0,
+    "elapsed_s": 624.71,
+    "win": 58,
+    "unresolved": 98,
+    "loss": 36,
+    "mean_net_score": 2.865,
+    "loss_with_zero_guesses": 16,
+    "inappropriate_count": 60,
+    "degraded_rate": 0.0,
+    "p95_turn_wall_ms": 401.3
+  },
+  "obj_b4e2_full": {
+    "total_games": 192,
+    "valid_games": 192,
+    "scoring_errors": 0,
+    "leakage_errors": 0,
+    "elapsed_s": 629.58,
+    "unresolved": 101,
+    "win": 48,
+    "loss": 43,
+    "mean_net_score": 0.651,
+    "loss_with_zero_guesses": 19,
+    "inappropriate_count": 18,
+    "degraded_rate": 0.0,
+    "p95_turn_wall_ms": 412.25
+  },
+  "paired_B4E2_minus_A3": {
+    "complete_groups": 48,
+    "net_delta": -2.2135416666666665,
+    "ci95": [
+      -4.6875,
+      0.2604166666666667
+    ]
+  }
+}

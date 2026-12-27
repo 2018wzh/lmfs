@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"松亭","meta":{"family":"teacher","caption":"一张公交到站信息图，左侧显示到站时间为18:09，右侧表格列出山泉、松亭、梅岭、南园、东塔五个终点的发车时间。"},"image":"images/72d03f999b83715f239c1964aa88efa0b03bbfd460541160c6eefab56136e854.png"}

@@ -1,0 +1,51 @@
+{
+  "scope": "Wesnoth training only. Exactly two visible tiles. Always map choices back to canonical indices. Require full A-I top-20 coverage.",
+  "coverage": {
+    "9": 576
+  },
+  "results": {
+    "full": {
+      "n": 32,
+      "hit": 4,
+      "diff": 0,
+      "won": 0,
+      "lost": 0
+    },
+    "neutral": {
+      "n": 32,
+      "hit": 7,
+      "diff": 25,
+      "won": 5,
+      "lost": 2
+    },
+    "tile": {
+      "n": 32,
+      "hit": 8,
+      "diff": 11,
+      "won": 4,
+      "lost": 0
+    },
+    "debias": {
+      "n": 32,
+      "hit": 6,
+      "diff": 5,
+      "won": 2,
+      "lost": 0
+    },
+    "debias_tile": {
+      "n": 32,
+      "hit": 8,
+      "diff": 13,
+      "won": 4,
+      "lost": 0
+    },
+    "all_orders": {
+      "n": 32,
+      "hit": 4,
+      "diff": 3,
+      "won": 0,
+      "lost": 0
+    }
+  },
+  "sha": "2b27e0d80477f3c60e38e1d3f21f701c6da57456406dd782d594d287f62d6719"
+}

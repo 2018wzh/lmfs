@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂流水线上，一件产品经过十二道工序才算完成，可工人说它只经过了一道工序就出厂了，为什么？\n只输出最简答案。","target":"那是最后一道","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里食堂的汤锅能装一百碗汤，可炊事员只往锅里加了一碗水，锅就满了，为什么？\n只输出最简答案。","target":"锅里本来装满了汤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间里的风扇转得飞快，可工人站在它正前方却感觉不到风，为什么？\n只输出最简答案。","target":"风扇朝后吹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂仓库里堆着上千个纸箱，管理员说其中一个箱子里装着空气，他怎么知道的？\n只输出最简答案。","target":"箱子是空的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里发的工作服只有左袖没有右袖，工人却都说穿着很合适，为什么？\n只输出最简答案。","target":"那是背心","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂门口的钟每天都会慢五分钟，可全厂没人迟到，为什么？\n只输出最简答案。","target":"钟本来就快五分钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间的灯泡坏了一个，电工换了新灯泡后整个车间反而变暗了，为什么？\n只输出最简答案。","target":"原来坏的是关着的灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里养的看门狗从来不叫，可小偷还是不敢进厂，为什么？\n只输出最简答案。","target":"狗在睡觉时咬人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工人把一张纸放进碎纸机，拿出来还是一张完整的纸，为什么？\n只输出最简答案。","target":"纸没放进去","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里规定上班必须穿鞋，可有个工人光着脚上班却没被罚，为什么？\n只输出最简答案。","target":"他穿的是凉鞋","meta":{"family":"synthetic"}}

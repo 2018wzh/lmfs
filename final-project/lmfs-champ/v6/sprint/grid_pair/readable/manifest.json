@@ -1,0 +1,76 @@
+{
+  "arm": "readable",
+  "complete_groups": 154,
+  "dataset_sha256": "34742e9820f4def2e8c20a639bbc1c24c0736b881f6017280e54a355ed85a261",
+  "families": {
+    "angular": 84,
+    "percent": 48,
+    "route": 88,
+    "stack": 88
+  },
+  "gate": {
+    "checked": 768,
+    "evaluation_records": 0,
+    "object_index": true,
+    "rejected": 0
+  },
+  "gate_sha256": {
+    "contracts/leakage_index.json": "f2d6feac6d51c01df5cb5202733a6c4b9caf049f01f3d7acfdf52daa44afb2d1",
+    "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+    "contracts/validate_dataset.py": "3ec1bbfad02bf9e02bb779eec85aeb4b873fb597bdb31e29077c7e7cce6d2964",
+    "datasets/v4_raw/bank52_exclusion_hashes.json": "001f64aa124ab63c575468adab94e92368c56f61ee6e36f6074cb16482b116fa",
+    "v6/train_gate.py": "0d7d48ee2c94c826a9c4b3b652fdefa45bcfeccf1abb386a284044a887420b40"
+  },
+  "images": 440,
+  "input_sha256": {
+    "../new_geometry.py": "fa3dc5e647f589a9f2f798fbc48fb55c11e8967f09611a920bd6b2cb3cd28337",
+    "poetry/gen2_a/manifest.json": "748ee2d0f7ba40b0ed623a318f32859312463fadadc6851cf48618ae2ca7562a",
+    "poetry/gen2_a/train.jsonl": "397535cbec7c845af7984f895cf70308105d69545c25e1e193873675fa705b11",
+    "runtime/contracts/prompt_protocol.py": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+    "runtime/harness/sandbox.py": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8",
+    "short_math/build.py": "1d2cab30d6e5301554d37ef0fb802505dfdaa06973227ae7ca75e08c82cc877f",
+    "teaching_pair/prepare.py": "e46ca640300f87dcb1a26fb562d84f68ae83fe613f8a8585bf492fb771b418cd",
+    "teaching_pair/verify.py": "874c8d4bbfcfd18057a52b1193b031521efef9ba6d90d99498d1d683538e96b4"
+  },
+  "kinds": {
+    "arc": 66,
+    "cast": 66,
+    "code": 65,
+    "math": 308,
+    "object": 66,
+    "picture": 66,
+    "poem": 65,
+    "riddle": 66
+  },
+  "records_sha256": "ce9125cebfaa3f96ece4c47c5bf344eab4e75391cea9cd67126918293587c660",
+  "replay_sha256": "23bf7971380154ac9f819eda006aead38e5960d15bf5f017bf22aeefa8731564",
+  "rows": 768,
+  "screening": {
+    "angle_controls": 84,
+    "changed_checks_per_arm": 308,
+    "changed_targets": 224,
+    "complete_groups": 154,
+    "executions": 1848,
+    "invariant_checks_per_arm": 308,
+    "originals": 308,
+    "target_tokens": {
+      "matrix": {
+        "max": 149,
+        "mean": 64.104,
+        "min": 14,
+        "total": 19744
+      },
+      "readable": {
+        "max": 109,
+        "mean": 40.438,
+        "min": 14,
+        "total": 12455
+      }
+    },
+    "token_limit_including_eos": 160
+  },
+  "seed": "paired-calc-qwen4-v1",
+  "split": "train",
+  "tokenizer_sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+  "train_sha256": "29711067fa3358ce19391c70ab5b76c3f83e8c2b9dc49ac420e46f6de1b5f273"
+}

@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集上卖油郎的油葫芦漏油，他不用布塞也不用蜡封，却让油一滴不漏，靠的是什么？\n只输出最简答案。","target":"倒着提","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n布庄老板量布时，尺子突然断成两截，他却说正好，为什么？\n只输出最简答案。","target":"要量短布","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖伞的摊主在晴天把伞全收起来，雨天却一把不卖，为什么？\n只输出最简答案。","target":"雨天自己用","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁匠铺打出一把菜刀，不切菜也不切肉，却人人称好，它切什么？\n只输出最简答案。","target":"切时间","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n茶摊上客人嫌茶太烫，小二没吹也没兑凉水，客人立刻能喝，他做了什么？\n只输出最简答案。","target":"换了凉茶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖糖人的摊前围满孩子，糖人却一个也没少，为什么？\n只输出最简答案。","target":"都在看没买","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n米铺伙计称米时总把秤砣往高处提，米却不多不少，为什么？\n只输出最简答案。","target":"秤砣本来就高","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n灯笼铺的灯笼白天不点晚上点，可白天卖得比晚上多，为什么？\n只输出最简答案。","target":"白天买的人多","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n卖扇子的在冬天生意最好，却一把扇子也没卖出去，为什么？\n只输出最简答案。","target":"扇子自己用","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n集市上有人卖“看不见”的东西，买的人还抢着要，卖的是什么？\n只输出最简答案。","target":"空气","meta":{"family":"synthetic"}}

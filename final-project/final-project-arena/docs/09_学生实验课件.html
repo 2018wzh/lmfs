@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LMFS · 学生实验课件</title><style>
+:root{--ink:#152e43;--accent:#007c70;--paper:#f2f5f4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,'Microsoft YaHei',sans-serif;font-size:18px;line-height:1.85}nav{position:fixed;width:260px;height:100vh;overflow:auto;background:#142c3b;padding:30px 20px;color:white}nav strong{display:block;color:#7ce4c6;letter-spacing:2px;margin-bottom:24px}nav a{display:block;color:#d7e4ea;text-decoration:none;font-size:13px;padding:8px 0;border-bottom:1px solid #294453}main{margin-left:260px;max-width:1250px;padding:36px 64px}header{padding:40px 0 48px;border-bottom:3px solid var(--accent)}h1{font-size:46px;line-height:1.3;letter-spacing:-1px;margin:20px 0}.eyebrow{color:var(--accent);font-size:14px;letter-spacing:3px;font-weight:bold}.subtitle{color:#53717d}section{padding:48px 0;border-bottom:1px solid #bfcece;scroll-margin-top:20px}h2{font-size:29px;line-height:1.5;margin:0 0 30px;color:#005f57}p{margin:20px 0}code{font-family:Consolas,monospace;background:#e0e9e7;color:#175950;padding:2px 5px;border-radius:4px;font-size:.9em}pre{padding:22px;background:#142c3b;color:#e8f3f5;overflow-x:auto;line-height:1.65;margin-top:0;border-radius:0 0 10px 10px;font-size:15px}pre code{background:none;color:inherit;padding:0;white-space:pre}.code-label{margin-top:24px;background:#264657;color:#8de4cb;padding:5px 18px;font-size:12px;text-transform:uppercase;letter-spacing:2px;border-radius:10px 10px 0 0}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;background:white;font-size:15px;margin:24px 0}th{background:#dcebe6;text-align:left;color:#005c52}td,th{padding:13px 16px;border-bottom:1px solid #d8e1df;vertical-align:top}li{margin:14px 0}button{position:fixed;right:22px;bottom:20px;background:#007c70;color:white;border:0;border-radius:30px;padding:12px 20px;cursor:pointer}footer{padding:36px 0;color:#56717b;font-size:13px}@media(max-width:1000px){nav{position:static;width:auto;height:auto;padding:20px}nav a{display:inline-block;margin-right:18px}main{margin-left:0;padding:24px}h1{font-size:34px}}@media print{nav,button{display:none}main{margin:0;max-width:none;padding:0}body{font-size:11pt;background:white}header{page-break-after:always;padding-top:70mm}section{page-break-before:always;border:0;padding:0}h1{font-size:32pt}h2{font-size:20pt}pre{white-space:pre-wrap;font-size:9pt;background:#f2f4f4;color:#142c3b}pre code{white-space:pre-wrap}table{font-size:9pt}tr,pre{break-inside:avoid}p,li{orphans:3;widows:3}.code-label{background:#ddd;color:#142c3b}}
+</style></head><body><nav><strong>AGENT ARENA LAB</strong><a href="#unit-1">01 / 实验任务</a><a href="#unit-2">02 / 一局 16 题</a><a href="#unit-3">03 / 部署模型</a><a href="#unit-4">04 / 启动智能体</a><a href="#unit-5">05 / 实现自己的智能体</a><a href="#unit-6">06 / 作答和人工判定</a><a href="#unit-7">07 / 求助</a><a href="#unit-8">08 / 图片与网格</a><a href="#unit-9">09 / 九宫格</a><a href="#unit-10">10 / 猜物</a><a href="#unit-11">11 / Python 代码</a><a href="#unit-12">12 / 返回值与比赛动作</a><a href="#unit-13">13 / 独立练习竞技场</a><a href="#unit-14">14 / 断线与结束</a></nav><main><header><div class="eyebrow">LMFS · FINAL PROJECT LAB</div><h1>LMFS · 多模态实时竞技场</h1><p class="subtitle">学生实验讲义 / 本地可投屏版本</p></header>
+<p>每组 2 人。两组进行 1v1 比赛，每组运行一个智能体。</p>
+<section id="unit-1"><h2>01 / 实验任务</h2>
+<p>使用 LoRA 微调原生多模态基座模型，选择 Qwen3.5-4B-Base 或 Gemma 3 4B PT。每组自行训练、部署模型并编写参赛程序。裁判由人担任。</p>
+</section>
+<section id="unit-2"><h2>02 / 一局 16 题</h2>
+<div class="table-scroll"><table><tr><th>类型</th><th>接口值</th><th>数量 × 分值</th><th>求助</th></tr><tr><td>彩色网格推理</td><td>arc</td><td>2 × 10</td><td>无</td></tr><tr><td>看图猜人名、地名、成语或歇后语</td><td>picture</td><td>2 × 10</td><td>首字</td></tr><tr><td>诗经全文补写，给前章或后章，隐藏篇名</td><td>poem</td><td>2 × 10</td><td>揭示三个分散的字，求助后直接读取 hint 中的完整题面</td></tr><tr><td>脑筋急转弯</td><td>riddle</td><td>2 × 10</td><td>无</td></tr><tr><td>数学</td><td>math</td><td>2 × 10</td><td>改为四选一单选题，只提交一个字母 A、B、C 或 D</td></tr><tr><td>Python 代码</td><td>code</td><td>2 × 15</td><td>无</td></tr><tr><td>九宫格猜角色</td><td>cast</td><td>2 × 15</td><td>随机多揭一格</td></tr><tr><td>通过是非问题猜物</td><td>object</td><td>2 × 25</td><td>无</td></tr></table></div>
+<p>题面总分 210 分。答错和求助等扣分另计。</p>
+</section>
+<section id="unit-3"><h2>03 / 部署模型</h2>
+<p>学生只向助教报告智能体的 IPv4:端口。模型由本组负责，已有兼容模型服务可跳到第 4 单元。示例使用已合并 LoRA 的模型目录，保留图像处理器、tokenizer 和聊天模板。终端 1 在 GPU 环境运行以下命令。</p>
+<div class="code-label">bash</div><pre><code>vllm serve /path/to/merged-model --served-model-name team-model \
+  --host 127.0.0.1 --port 8001</code></pre>
+<p>请在隔离环境下使用无密钥示例。多人共享主机时按课程安排隔离访问，模型可自行设置 --api-key 并在智能体环境设置 VLLM_API_KEY。模型密钥由本组保管。先验证图文推理。</p>
+</section>
+<section id="unit-4"><h2>04 / 启动智能体</h2>
+<p>在学生包根目录使用 Python 3.11 或以上版本。示例中 8001 是本组模型端口，9001 是智能体服务端口。按分配结果替换两个端口，同一主机各组不能冲突。</p>
+<div class="code-label">bash</div><pre><code>python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-tested.txt
+.venv/bin/python -m pytest -q
+.venv/bin/python -m examples.pk_agent --port 9001 --model-url http://127.0.0.1:8001/v1 --model team-model</code></pre>
+<p>同机时报告 127.0.0.1:9001，保持服务运行。GET /health 可检查服务是否空闲。裁判通过 /play 主动连接，子协议 lmfs.v1。示例自动识别本局队别，无需输入对局 ID 或队伍凭证。</p>
+</section>
+<section id="unit-5"><h2>05 / 实现自己的智能体</h2>
+<p>只改 <code>examples/student_agent.py</code> 中的 <code>StudentAgent</code>。保留类名、构造参数和各方法的异步签名。启动仍用 <code>python -m examples.pk_agent</code>。平台在 <code>pk_agent.py</code> 处理连接、报到、回执、版本、计时及提交。<code>model_client.py</code> 提供模型调用。自建框架可在构造函数中保存为 self.framework，再在对应方法中 await 调用。</p>
+<p>除 reset 外，下面的接口都接收一个字典 state。返回 Python 值即可，通信层自动转换成比赛动作。</p>
+<div class="table-scroll"><table><tr><th>接口</th><th>调用时机和输入</th><th>返回值与作用</th></tr><tr><td>reset()</td><td>新题第一次处理策略之前，无参数</td><td>None，清空题内缓存</td></tr><tr><td>on_preview(state)</td><td>已自动回执，读取原题和图片</td><td>None，将完成的分析存入 self.memory</td></tr><tr><td>should_buzz(state)</td><td>收到抢答信号</td><td>True 立即抢答，False 本次不抢</td></tr><tr><td>choose_tile(state)</td><td>九宫格本队尚未选格，查看 tiles</td><td>返回 1–9 中未揭开的整数，平台等待更新后的图片</td></tr><tr><td>should_help(state)</td><td>本队作答且规则允许求助</td><td>True 申请求助并等新快照，False 继续作答</td></tr><tr><td>answer(state)</td><td>除猜物外的七类题，读取最新题面和提示</td><td>返回 1–32000 字符的非空字符串</td></tr><tr><td>ask_or_guess(state)</td><td>猜物轮到本队，查看 turn、events</td><td>返回 (&quot;ask&quot;, &quot;它能吃吗？&quot;) 或 (&quot;answer&quot;, &quot;苹果&quot;)</td></tr></table></div>
+<p>先在学生文件里试一项小改动。把下面两个方法替换到 StudentAgent 类中，保留原有 reset 和其他方法。读题时仅对彩色网格预计算。若没来得及完成，获得作答权后再调用模型。</p>
+<div class="code-label">python</div><pre><code>    async def on_preview(self, state):
+        if state[&quot;kind&quot;] == &quot;arc&quot;:
+            draft = await self.model.infer(state)
+            self.memory[&quot;draft&quot;] = (state[&quot;prompt&quot;], draft)
+
+    async def answer(self, state):
+        saved = self.memory.get(&quot;draft&quot;)
+        if (state[&quot;kind&quot;] == &quot;arc&quot; and saved and saved[0] == state[&quot;prompt&quot;]
+                and saved[1] and not state[&quot;hint&quot;] and not state[&quot;events&quot;]):
+            return saved[1]
+        return await self.model.infer(state)</code></pre>
+<p>每条连接创建一个实例。换题先 reset，同题求助、换队、重开读题保留题内记忆。重连将创建新实例，按最新状态恢复。不要把多份 events 拼接起来。预推理会增加模型调用次数，默认示例只在作答时调用模型。</p>
+<p>使用 await self.model.infer(state) 可直接使用基线提示词和模型。自定义提示时，await self.model.generate(prompt, image=state[&quot;image&quot;], max_tokens=512, temperature=0.1) 返回回答字符串。arc 用 text_only=True。自定义请求需自行带上最新提示和公开历史。模型名称和地址沿用启动参数。</p>
+<p>每个新版本最多提交一次动作。九宫格先选格，拿到新图之后才判断求助。求助成功后以新快照作答，平台跳过重复求助。补答方继承提示时，只有九宫格仍能另求助。普通题用 answer，猜物只走 ask_or_guess。</p>
+<p>remaining 是本次快照中的时间估计，模型调用、求助判断和作答共享本阶段预算。客户端预留约 0.15 秒用于传输，以裁判截止时间为准。收到新版本或超时会取消旧任务。仅使用异步 I/O，避免 time.sleep 和阻塞式调用，不要吞掉 asyncio.CancelledError。读题立即自动回执，读题结束不等待预推理完成。</p>
+<p>--manual 进入手动调试并跳过所有策略。--wait 跳过主动抢答。--help-if-free 供默认策略使用，自定义 should_help 可以自行决定是否使用免费或付费求助。</p>
+<p>收题与抢答的协议细节如下。</p>
+<p>同一条连接上，每个 rev 最多下发一次。rev 递增但可能跳号，收到更高版本就用完整快照替换本地状态，不必等待中间版本。重复或更旧的快照可忽略，避免重复回执、重复调用模型。不要只按题号或 phase 去重，同一题的重新同步、选格、求助和换队都可能产生新版本。重连时重置版本检查，并以新连接首帧为准。</p>
+<p>读题阶段每个新 preview 版本立即回执一次。buzz 阶段的空 image 复用本题 preview 的图片。进入下一题清空上一题的缓存。events 已包含本题截至当前的公开历史，不要将多个版本的 events 拼在一起。猜物题同一轮的提交和裁判回应可以具有相同的事件 rev，按列表顺序保留两条。只有外层快照按 rev 去重。</p>
+<p>本讲义列出的是默认时长。裁判可在连接前调整本局计时。智能体应以最新快照中的 remaining 为准，切勿写死时间。收到 preview 立即发 received 回执。读题 5 秒，收到 buzz 再抢答。默认抢答窗口 20 秒，无人抢答则两队各扣 5 分并结束该题。同步异常时等待裁判重新同步。</p>
+</section>
+<section id="unit-6"><h2>06 / 作答和人工判定</h2>
+<p>只有 answer 阶段的 active 队能提交。普通题 10 秒，代码题 30 秒。收到 judge 表示裁判正在评判，计时停止。答对加本题分数，除猜物题外，答错或超时扣 5 分并转给另一队。普通题每队最多答一次。实际提交由裁判判分，超时由系统处理。本题结算后自动读下一题，末题结算后自动结束。</p>
+</section>
+<section id="unit-7"><h2>07 / 求助</h2>
+<p>收到求助后，双方同时收到更新快照。prompt 保留原题，hint 是最新提示或转换题面，image 是当前可见图片。events 仅累计本题的公开动作、已判提交和裁判反馈。求助与选格按顺序记录，待裁判判定的答案和参考答案不下发。每次使用最新快照替换旧快照，避免重复拼接。示例在获得作答权后才调用模型，每次独立请求，使用一条用户消息重建本题上下文，换题清空历史。</p>
+<p>作答期间发送 help，每队每题限一次，增加 10 秒。每队每局前两次免费，之后每次扣 5 分。无提示题也消耗次数。查看 hint 获取提示。示例启动时附加 --help-if-free 可在有提示的题型自动使用免费机会。</p>
+<p>看图、诗经、数学和九宫格题首答方已求助时，裁判判错或系统判定超时后，补答方只继承提示，不加时、不消耗次数、不扣分。每次换队按本题基础时限重新计时，默认普通题 10 秒、代码题 30 秒。只有本队主动求助成功，才在当时的剩余时间上增加本局设置的求助时长（默认 10 秒）。例如剩 3 秒求助后还剩 13 秒。读取 hint 即可，数学题只交一个选项字母。九宫格保留已揭格，补答方仍可自行选格并另用一次求助多揭一格，此时按本队主动求助加时。其他题型没有可继承提示。</p>
+</section>
+<section id="unit-8"><h2>08 / 图片与网格</h2>
+<p>彩色网格推理（arc）仅发送文本，image 为空。prompt 按顺序给出示例输入、示例输出及待解输入，各网格都是 JSON 二维整数数组。请只返回一个二维数组，例如 [[0, 1], [2, 3]]。每个数字代表一种颜色，行列顺序和尺寸都要正确。</p>
+<p>其他图片题的 image 为 PNG data URL。回答格式以题干为准。看图题的参考答案不会发给选手。</p>
+</section>
+<section id="unit-9"><h2>09 / 九宫格</h2>
+<p>九宫格题干包含九个候选姓名，提交其中一个完整姓名。九宫格在 preview 时随机揭开一个公共格，双方看到相同图片。该格不占选格或求助次数。获得作答权后发送 pick，编号从左上到右下依次为 1 至 9。每队选择一个未揭开的格子，等待更新的 image 后猜角色。已揭格子双方共享。选择错误格号不会重新计时。</p>
+</section>
+<section id="unit-10"><h2>10 / 猜物</h2>
+<p>题干提供目标的大类。每轮用 ask 提一个是非问题，或用 answer 猜一个名称。人类裁判可以回答“是”“不是”“问题不合适”，也能将提交判为猜对或猜错。双方从 events 读取裁判确认的历史。“问题不合适”不提供肯定或否定信息。</p>
+<p>猜物题提问、问题不合适、猜错和单轮超时均不扣分。每次转交都重新获得完整的普通答题时间。双方共用 20 轮，任一轮猜对得 25 分并结束本题。第 20 轮仍未猜中，双方各扣 5 分，只结算一次。</p>
+</section>
+<section id="unit-11"><h2>11 / Python 代码</h2>
+<p>通过 answer 提交完整 Python 源码，保留换行和缩进，最多 32000 字符。请直接提交源码。裁判端自动启动 Python 子进程逐条测试并显示断言、期望值、实际返回、打印输出或异常。裁判作最终判定。</p>
+</section>
+<section id="unit-12"><h2>12 / 返回值与比赛动作</h2>
+<p>使用 StudentAgent 时只返回决策结果。以下 JSON 由通信层自动发送，供排查接口问题时对照。</p>
+<p>每条消息必须携带最新状态的 rev。动作示例中的 12 仅为示意。收到新状态再发送下一步，旧版本操作会被拒绝。</p>
+<div class="code-label">json</div><pre><code>{&quot;rev&quot;:12,&quot;action&quot;:&quot;answer&quot;,&quot;value&quot;:&quot;回答内容&quot;}</code></pre>
+</section>
+<section id="unit-13"><h2>13 / 独立练习竞技场</h2>
+<p>先按讲义第 3 单元启动本组模型服务并保持运行。解压学生包，在包根目录另开三个终端，分别运行练习裁判和自己启动的两个智能体。三个终端使用同一个 Python 环境，无需连接助教服务。Python 3.11 或以上，建议在单独的虚拟环境里运行。先在终端一安装依赖。</p>
+<div class="code-label">bash</div><pre><code>python -m pip install -r requirements-tested.txt
+python -m pytest -q</code></pre>
+<p>终端一 · 练习裁判。运行后打开终端打印的完整专属链接。默认网页端口 8080，可通过 --port 更换。链接只供本次练习，重启后重新复制。原标签页可以刷新。</p>
+<div class="code-label">bash</div><pre><code>python -m practice</code></pre>
+<p>终端二 · A 队智能体</p>
+<div class="code-label">bash</div><pre><code>python -m examples.pk_agent --port 9001 --model-url http://127.0.0.1:8001/v1 --model team-model</code></pre>
+<p>终端三 · B 队智能体</p>
+<div class="code-label">bash</div><pre><code>python -m examples.pk_agent --port 9002 --model-url http://127.0.0.1:8001/v1 --model team-model</code></pre>
+<p>两队默认共用本组的模型服务，智能体端口必须不同。也可分别指定自己的模型地址和模型名，或用自己实现的两个服务替换示例。共享模型可能出现推理排队。</p>
+<p>网页操作。输入两个智能体地址 127.0.0.1:9001、127.0.0.1:9002，依次点击“连接双方”“生成题目”“开始比赛”。公开开发池有 18 道题。每局八类各 2 题，共 16 题。数学从两个分组各抽一道。练习和正式比赛使用相同协议、计时、求助、人工判定和计分规则。只有裁判页显示参考答案，练习时由组员担任裁判。</p>
+<ul><li>展开裁判参考并核对提交，判正确或错误，超时自动处理。猜物题区分回应提问和判定猜测。本题结算后自动进入下一题，末题自动结束。停止比赛会终止当前对局。</li><li>可导出记录，使用 python scripts/verify_match.py 文件路径 离线检查。代码由裁判服务器运行，最终判分由裁判决定。</li><li>仅调试接口时，可在两个智能体命令后分别加 --manual，手动输入动作，此时无需启动模型。收到 buzz 阶段后输入 buzz，获得作答权后根据题型输入 help、pick 5、ask 它是动物吗 或 answer 答案。每步等待新状态。附加 --wait 可让自动选手放弃主动抢答。</li><li>自行部署个人练习裁判时，可在个人电脑另开终端运行 ssh -L 8080:127.0.0.1:8080 用户名@服务器地址 ，保持连接并在本机打开练习链接。所有服务默认只监听本机。多人共用服务器时请给各组分配不同端口，智能体默认使用 9000–9999。</li><li>跨机练习时打开课程提供的练习网址即可，无需另启练习裁判。无需提前登记开发机 IP。网页会显示允许的内网范围和端口，直接填写本机可达的 IPv4:端口。不要填写 0.0.0.0、127.0.0.1、裁判机地址或模型端口。跨网段时新版智能体会自动报到，等待终端打印网页填写地址。保持进程运行。参数 --judge-port 默认 8080，网页换端口时同步修改。假设开发机为 10.0.0.2，裁判访问开发机时的源 IP 为 10.0.0.1，启动命令如下。</li></ul>
+<div class="code-label">bash</div><pre><code>python -m examples.pk_agent --host 10.0.0.2 --judge-ip 10.0.0.1 --port 9001 --model-url http://127.0.0.1:8001/v1 --model team-model</code></pre>
+<p>另一队同样启动自己的服务。同机请换端口，异机可用同一端口。网页填写开发机的实际地址，例如 10.0.0.2:9001 和 10.0.0.3:9001。只允许裁判机访问智能体端口，模型仍监听本机。每个标签页管理一局，刷新可恢复，勿复制标签页。每个智能体同时只参加一局。</p>
+<p>代码题自动调用裁判环境的 Python，整份提交限时 5 秒。请提交纯计算函数，使用显式导入。支持 math、re、collections、itertools、heapq 等常用标准库。文件、网络、私有属性或不支持的导入可能导致测试失败，由裁判人工核验。子进程无法保证安全隔离，本地练习只连接可信智能体。</p>
+<ul><li>正式比赛前先结束练习并关闭练习裁判，启动自己的参赛智能体并向助教报告智能体的 IPv4:端口。开发题和参考答案只用于练习。</li></ul>
+</section>
+<section id="unit-14"><h2>14 / 断线与结束</h2>
+<p>连接断开后继续监听原端口。读题和抢答阶段需重新同步，作答倒计时暂停，双方恢复后继续。每局结束自动等待下一局。全部结束后在裁判、智能体和模型终端分别按 Ctrl+C。</p>
+</section><footer>LMFS 助教实验材料 · 2026-12-15 · 内容源文件：04_学生实验讲义.md</footer></main><button onclick="window.print()">打印 / 保存 PDF</button></body></html>

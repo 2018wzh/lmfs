@@ -1,0 +1,1412 @@
+{
+  "tag": "w7f_live_3match_rehearsal",
+  "split_policy": {
+    "dev_only": true,
+    "calib_count": 0,
+    "locked_holdout_count": 0
+  },
+  "model": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "cast_temperature": 2.394996992501495,
+  "arc_search_budget_s": 4.0,
+  "banks": [
+    "01",
+    "03",
+    "06"
+  ],
+  "matches_completed": 3,
+  "total_cards_completed": 48,
+  "total_paid_helps": 0,
+  "total_illegal_actions": 0,
+  "total_timeouts": 0,
+  "total_crashes": 0,
+  "total_visual_refresh_events": 0,
+  "total_opponent_buzz_cancels": 357,
+  "all_health_transitions_ok": true,
+  "vllm_startup_s": 39.17,
+  "gpu4_mib_after_cleanup": 2,
+  "matches": [
+    {
+      "match": 1,
+      "bank": "01",
+      "split": "dev",
+      "cards_completed": 16,
+      "elapsed_s": 125.27,
+      "final_score": {
+        "A": 5,
+        "B": 25
+      },
+      "used_help": {
+        "A": 0,
+        "B": 0
+      },
+      "paid_helps": 0,
+      "illegal_actions": 0,
+      "timeouts": 0,
+      "crashes": 0,
+      "visual_refresh_events": 0,
+      "opponent_buzz_cancels": 119,
+      "health_checks": {
+        "pre_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "pre_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "busy_A": [
+          409,
+          "busy",
+          "1"
+        ],
+        "busy_B": [
+          409,
+          "busy",
+          "1"
+        ],
+        "post_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "post_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "all_ok": true
+      },
+      "latency_ms": {
+        "count": 55,
+        "p50": 5416.0,
+        "p95": 6730.2,
+        "max": 6950.9
+      },
+      "by_kind": {
+        "arc": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 5003.6,
+          "max_ms": 5003.6
+        },
+        "cast": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 0.0,
+          "max_ms": 0.0
+        },
+        "code": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 4956.0,
+          "max_ms": 4956.0
+        },
+        "math": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 5383.2,
+          "max_ms": 5383.2
+        },
+        "object": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 5897.5,
+          "max_ms": 6950.9
+        },
+        "picture": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 2,
+          "unresolved": 0,
+          "p50_ms": 5010.8,
+          "max_ms": 5056.4
+        },
+        "poem": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 4984.3,
+          "max_ms": 4984.3
+        },
+        "riddle": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 4952.7,
+          "max_ms": 4953.2
+        }
+      },
+      "cards": [
+        {
+          "card": 1,
+          "kind": "arc",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5054.7,
+          "score_after": {
+            "A": 10,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 2,
+          "kind": "arc",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5005.6,
+          "score_after": {
+            "A": 20,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 3,
+          "kind": "picture",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5034.3,
+          "score_after": {
+            "A": 15,
+            "B": -5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 4,
+          "kind": "picture",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5107.3,
+          "score_after": {
+            "A": 10,
+            "B": -10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 5,
+          "kind": "poem",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5035.4,
+          "score_after": {
+            "A": 10,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 6,
+          "kind": "poem",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5005.5,
+          "score_after": {
+            "A": 20,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 7,
+          "kind": "riddle",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5003.5,
+          "score_after": {
+            "A": 15,
+            "B": -5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 8,
+          "kind": "riddle",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.3,
+          "score_after": {
+            "A": 15,
+            "B": 5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 9,
+          "kind": "math",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5341.2,
+          "score_after": {
+            "A": 15,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 10,
+          "kind": "math",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5433.8,
+          "score_after": {
+            "A": 25,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 11,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5009.4,
+          "score_after": {
+            "A": 25,
+            "B": 30
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 12,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5008.4,
+          "score_after": {
+            "A": 25,
+            "B": 45
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 13,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 0,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25021.8,
+          "score_after": {
+            "A": 20,
+            "B": 40
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 14,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 0,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25017.2,
+          "score_after": {
+            "A": 15,
+            "B": 35
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 15,
+          "kind": "object",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 20,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 6780.8,
+          "score_after": {
+            "A": 10,
+            "B": 30
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 16,
+          "kind": "object",
+          "outcome": "unresolved",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 20,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 7002.3,
+          "score_after": {
+            "A": 5,
+            "B": 25
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      ]
+    },
+    {
+      "match": 2,
+      "bank": "03",
+      "split": "dev",
+      "cards_completed": 16,
+      "elapsed_s": 130.76,
+      "final_score": {
+        "A": 20,
+        "B": 10
+      },
+      "used_help": {
+        "A": 0,
+        "B": 1
+      },
+      "paid_helps": 0,
+      "illegal_actions": 0,
+      "timeouts": 0,
+      "crashes": 0,
+      "visual_refresh_events": 0,
+      "opponent_buzz_cancels": 119,
+      "health_checks": {
+        "pre_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "pre_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "busy_A": [
+          409,
+          "busy",
+          "1"
+        ],
+        "busy_B": [
+          409,
+          "busy",
+          "1"
+        ],
+        "post_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "post_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "all_ok": true
+      },
+      "latency_ms": {
+        "count": 55,
+        "p50": 5569.2,
+        "p95": 7391.9,
+        "max": 9895.6
+      },
+      "by_kind": {
+        "arc": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 7422.3,
+          "max_ms": 9895.6
+        },
+        "cast": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 0.0,
+          "max_ms": 0.0
+        },
+        "code": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 4955.5,
+          "max_ms": 4955.5
+        },
+        "math": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 5333.8,
+          "max_ms": 5333.8
+        },
+        "object": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 5895.5,
+          "max_ms": 7391.9
+        },
+        "picture": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 5009.0,
+          "max_ms": 5037.8
+        },
+        "poem": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 5005.1,
+          "max_ms": 5005.1
+        },
+        "riddle": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 4953.7,
+          "max_ms": 4955.1
+        }
+      },
+      "cards": [
+        {
+          "card": 1,
+          "kind": "arc",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5056.1,
+          "score_after": {
+            "A": 0,
+            "B": 10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 2,
+          "kind": "arc",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 9946.7,
+          "score_after": {
+            "A": -5,
+            "B": 5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 3,
+          "kind": "picture",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5130.9,
+          "score_after": {
+            "A": -10,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 4,
+          "kind": "picture",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5063.6,
+          "score_after": {
+            "A": 0,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 5,
+          "kind": "poem",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5056.2,
+          "score_after": {
+            "A": 0,
+            "B": 10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 6,
+          "kind": "poem",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.3,
+          "score_after": {
+            "A": 10,
+            "B": 10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 7,
+          "kind": "riddle",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5006.3,
+          "score_after": {
+            "A": 5,
+            "B": 5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 8,
+          "kind": "riddle",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.5,
+          "score_after": {
+            "A": 15,
+            "B": 5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 9,
+          "kind": "math",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5075.5,
+          "score_after": {
+            "A": 15,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 10,
+          "kind": "math",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5384.4,
+          "score_after": {
+            "A": 25,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 11,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5008.6,
+          "score_after": {
+            "A": 40,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 12,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "B",
+          "buzz_team": "B",
+          "turns": 1,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5009.0,
+          "score_after": {
+            "A": 40,
+            "B": 30
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 13,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 0,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25029.6,
+          "score_after": {
+            "A": 35,
+            "B": 25
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 14,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 0,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25027.3,
+          "score_after": {
+            "A": 30,
+            "B": 20
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 15,
+          "kind": "object",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 20,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 7094.1,
+          "score_after": {
+            "A": 25,
+            "B": 15
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        },
+        {
+          "card": 16,
+          "kind": "object",
+          "outcome": "unresolved",
+          "winner": null,
+          "buzz_team": "B",
+          "turns": 20,
+          "helps": [
+            "B"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 7443.1,
+          "score_after": {
+            "A": 20,
+            "B": 10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 1
+          }
+        }
+      ]
+    },
+    {
+      "match": 3,
+      "bank": "06",
+      "split": "dev",
+      "cards_completed": 16,
+      "elapsed_s": 128.21,
+      "final_score": {
+        "A": 65,
+        "B": -35
+      },
+      "used_help": {
+        "A": 2,
+        "B": 0
+      },
+      "paid_helps": 0,
+      "illegal_actions": 0,
+      "timeouts": 0,
+      "crashes": 0,
+      "visual_refresh_events": 0,
+      "opponent_buzz_cancels": 119,
+      "health_checks": {
+        "pre_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "pre_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "busy_A": [
+          409,
+          "busy",
+          "1"
+        ],
+        "busy_B": [
+          409,
+          "busy",
+          "1"
+        ],
+        "post_A": [
+          200,
+          "ready",
+          "1"
+        ],
+        "post_B": [
+          200,
+          "ready",
+          "1"
+        ],
+        "all_ok": true
+      },
+      "latency_ms": {
+        "count": 55,
+        "p50": 5658.7,
+        "p95": 8428.8,
+        "max": 8979.5
+      },
+      "by_kind": {
+        "arc": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 6276.4,
+          "max_ms": 6276.4
+        },
+        "cast": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 0.0,
+          "max_ms": 0.0
+        },
+        "code": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 4955.8,
+          "max_ms": 4955.8
+        },
+        "math": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 5021.9,
+          "max_ms": 5088.5
+        },
+        "object": {
+          "cards": 2,
+          "correct": 0,
+          "wrong": 0,
+          "unresolved": 2,
+          "p50_ms": 6142.6,
+          "max_ms": 8979.5
+        },
+        "picture": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 4985.4,
+          "max_ms": 4986.5
+        },
+        "poem": {
+          "cards": 2,
+          "correct": 1,
+          "wrong": 1,
+          "unresolved": 0,
+          "p50_ms": 4970.2,
+          "max_ms": 4970.9
+        },
+        "riddle": {
+          "cards": 2,
+          "correct": 2,
+          "wrong": 0,
+          "unresolved": 0,
+          "p50_ms": 4953.8,
+          "max_ms": 4953.8
+        }
+      },
+      "cards": [
+        {
+          "card": 1,
+          "kind": "arc",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5229.2,
+          "score_after": {
+            "A": 10,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 2,
+          "kind": "arc",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 6327.3,
+          "score_after": {
+            "A": 20,
+            "B": 0
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 3,
+          "kind": "picture",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5038.0,
+          "score_after": {
+            "A": 15,
+            "B": -5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 4,
+          "kind": "picture",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5036.1,
+          "score_after": {
+            "A": 25,
+            "B": -5
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 5,
+          "kind": "poem",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5021.6,
+          "score_after": {
+            "A": 20,
+            "B": -10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 6,
+          "kind": "poem",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.4,
+          "score_after": {
+            "A": 30,
+            "B": -10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 7,
+          "kind": "riddle",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.8,
+          "score_after": {
+            "A": 40,
+            "B": -10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 8,
+          "kind": "riddle",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5004.1,
+          "score_after": {
+            "A": 50,
+            "B": -10
+          },
+          "used_after": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "card": 9,
+          "kind": "math",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 2,
+          "helps": [
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 2,
+          "elapsed_ms": 5139.0,
+          "score_after": {
+            "A": 45,
+            "B": -15
+          },
+          "used_after": {
+            "A": 1,
+            "B": 0
+          }
+        },
+        {
+          "card": 10,
+          "kind": "math",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5069.3,
+          "score_after": {
+            "A": 55,
+            "B": -15
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 11,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5009.3,
+          "score_after": {
+            "A": 70,
+            "B": -15
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 12,
+          "kind": "code",
+          "outcome": "correct",
+          "winner": "A",
+          "buzz_team": "A",
+          "turns": 1,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 5007.2,
+          "score_after": {
+            "A": 85,
+            "B": -15
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 13,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 0,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25025.3,
+          "score_after": {
+            "A": 80,
+            "B": -20
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 14,
+          "kind": "cast",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 0,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 25016.2,
+          "score_after": {
+            "A": 75,
+            "B": -25
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 15,
+          "kind": "object",
+          "outcome": "preview",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 20,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 6851.5,
+          "score_after": {
+            "A": 70,
+            "B": -30
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        },
+        {
+          "card": 16,
+          "kind": "object",
+          "outcome": "unresolved",
+          "winner": null,
+          "buzz_team": "A",
+          "turns": 20,
+          "helps": [
+            "A",
+            "A"
+          ],
+          "picks": [],
+          "wrong_submissions": 0,
+          "elapsed_ms": 9030.2,
+          "score_after": {
+            "A": 65,
+            "B": -35
+          },
+          "used_after": {
+            "A": 2,
+            "B": 0
+          }
+        }
+      ]
+    }
+  ]
+}

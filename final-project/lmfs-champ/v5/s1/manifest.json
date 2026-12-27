@@ -1,0 +1,36 @@
+{
+  "rejected": {},
+  "accepted_checks_hits": 0,
+  "source_index_sizes": [
+    2941,
+    1308,
+    2867
+  ],
+  "train": {
+    "n": 5408,
+    "kinds": {
+      "math": 1552,
+      "object": 440,
+      "poem": 1120,
+      "code": 129,
+      "arc": 1043,
+      "riddle": 426,
+      "cast": 384,
+      "picture": 314
+    },
+    "groups": 2125,
+    "sha256": "fdd25d2bbd96da0e63737b289740716697a864e7f5f81bd2b6e8e8364c1c2a17"
+  },
+  "dev": {
+    "n": 0,
+    "kinds": {},
+    "groups": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "check": {
+    "n": 0,
+    "kinds": {},
+    "groups": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

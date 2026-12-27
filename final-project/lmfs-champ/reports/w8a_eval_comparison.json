@@ -1,0 +1,374 @@
+{
+  "job": "W8-A-E",
+  "train_verification": {
+    "step": 1482,
+    "epoch": 2,
+    "lr": 7e-05,
+    "module_count": 200,
+    "trainable_params": 243793920,
+    "rank0_after": "2ed5a7660a3828e7d33c035639e49eb409d0fcc0628b15ef0a613f00b9b4529a",
+    "rank1_after": "2ed5a7660a3828e7d33c035639e49eb409d0fcc0628b15ef0a613f00b9b4529a",
+    "after_match": true,
+    "vision_grad_modules": [],
+    "fast_path_available": true
+  },
+  "merge_verification": {
+    "residual_lora_all": [],
+    "loading_errors_all": [],
+    "B_C_max_abs_logit_diff_all": 0.0,
+    "B_C_argmax_rate_all": 1.0
+  },
+  "best_v15_merged": "runs/w8a_v15_clean_lr7e5/merged_ep2_s060",
+  "best_v15_points": 73.04,
+  "datasets_listing": [
+    "object_facts",
+    "v1",
+    "v1_clean",
+    "v1_clean_report.json",
+    "v2_error_fix"
+  ],
+  "comparison": [
+    {
+      "name": "V1 Ep2 s=1.00",
+      "final_points": 65.54,
+      "fast_points": 63.39,
+      "final_accuracy": 0.4031,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 34,
+          "fast": 34,
+          "pts": 18.21
+        },
+        "cast": {
+          "final": 17,
+          "fast": 17,
+          "pts": 9.11
+        },
+        "math": {
+          "final": 17,
+          "fast": 15,
+          "pts": 6.07
+        },
+        "poem": {
+          "final": 40,
+          "fast": 39,
+          "pts": 14.29
+        },
+        "picture": {
+          "final": 17,
+          "fast": 17,
+          "pts": 6.07
+        },
+        "riddle": {
+          "final": 23,
+          "fast": 23,
+          "pts": 8.21
+        },
+        "arc": {
+          "final": 10,
+          "fast": 7,
+          "pts": 3.57
+        },
+        "object": {
+          "final": 0,
+          "fast": 0,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 27,
+      "cast_hiconf_08_err": 13,
+      "cast_hiconf_08_tot": 25,
+      "code_hits_set_pos": 7,
+      "rescued": 10,
+      "regressed": 4
+    },
+    {
+      "name": "V1 Ep2 s=0.60",
+      "final_points": 76.25,
+      "fast_points": 70.54,
+      "final_accuracy": 0.4617,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 43,
+          "fast": 43,
+          "pts": 23.04
+        },
+        "cast": {
+          "final": 22,
+          "fast": 22,
+          "pts": 11.79
+        },
+        "math": {
+          "final": 25,
+          "fast": 14,
+          "pts": 8.93
+        },
+        "poem": {
+          "final": 36,
+          "fast": 34,
+          "pts": 12.86
+        },
+        "picture": {
+          "final": 19,
+          "fast": 19,
+          "pts": 6.79
+        },
+        "riddle": {
+          "final": 26,
+          "fast": 26,
+          "pts": 9.29
+        },
+        "arc": {
+          "final": 10,
+          "fast": 7,
+          "pts": 3.57
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 34,
+      "cast_hiconf_08_err": 8,
+      "cast_hiconf_08_tot": 21,
+      "code_hits_set_pos": 0,
+      "rescued": 18,
+      "regressed": 2
+    },
+    {
+      "name": "V1.5 Ep1 s=1.00",
+      "final_points": 58.39,
+      "fast_points": 58.39,
+      "final_accuracy": 0.3469,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 31,
+          "fast": 31,
+          "pts": 16.61
+        },
+        "cast": {
+          "final": 24,
+          "fast": 24,
+          "pts": 12.86
+        },
+        "math": {
+          "final": 14,
+          "fast": 14,
+          "pts": 5.0
+        },
+        "poem": {
+          "final": 18,
+          "fast": 18,
+          "pts": 6.43
+        },
+        "picture": {
+          "final": 16,
+          "fast": 16,
+          "pts": 5.71
+        },
+        "riddle": {
+          "final": 26,
+          "fast": 26,
+          "pts": 9.29
+        },
+        "arc": {
+          "final": 7,
+          "fast": 7,
+          "pts": 2.5
+        },
+        "object": {
+          "final": 2,
+          "fast": 2,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 30,
+      "cast_hiconf_08_err": 7,
+      "cast_hiconf_08_tot": 16,
+      "code_hits_set_pos": 0,
+      "rescued": 4,
+      "regressed": 4
+    },
+    {
+      "name": "V1.5 Ep2 s=1.00",
+      "final_points": 65.36,
+      "fast_points": 63.93,
+      "final_accuracy": 0.398,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 33,
+          "fast": 33,
+          "pts": 17.68
+        },
+        "cast": {
+          "final": 21,
+          "fast": 21,
+          "pts": 11.25
+        },
+        "math": {
+          "final": 15,
+          "fast": 12,
+          "pts": 5.36
+        },
+        "poem": {
+          "final": 33,
+          "fast": 33,
+          "pts": 11.79
+        },
+        "picture": {
+          "final": 23,
+          "fast": 23,
+          "pts": 8.21
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 7,
+          "fast": 6,
+          "pts": 2.5
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 33,
+      "cast_hiconf_08_err": 13,
+      "cast_hiconf_08_tot": 28,
+      "code_hits_set_pos": 0,
+      "rescued": 7,
+      "regressed": 3
+    },
+    {
+      "name": "V1.5 Ep2 s=0.80",
+      "final_points": 70.89,
+      "fast_points": 67.32,
+      "final_accuracy": 0.4311,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 36,
+          "fast": 36,
+          "pts": 19.29
+        },
+        "cast": {
+          "final": 23,
+          "fast": 23,
+          "pts": 12.32
+        },
+        "math": {
+          "final": 24,
+          "fast": 15,
+          "pts": 8.57
+        },
+        "poem": {
+          "final": 32,
+          "fast": 31,
+          "pts": 11.43
+        },
+        "picture": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 6,
+          "fast": 6,
+          "pts": 2.14
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 34,
+      "cast_hiconf_08_err": 9,
+      "cast_hiconf_08_tot": 22,
+      "code_hits_set_pos": 0,
+      "rescued": 13,
+      "regressed": 3
+    },
+    {
+      "name": "V1.5 Ep2 s=0.60",
+      "final_points": 73.04,
+      "fast_points": 68.75,
+      "final_accuracy": 0.4388,
+      "calib_requests": 0,
+      "locked_holdout_requests": 0,
+      "http_400_count": 0,
+      "by_kind": {
+        "code": {
+          "final": 42,
+          "fast": 42,
+          "pts": 22.5
+        },
+        "cast": {
+          "final": 23,
+          "fast": 23,
+          "pts": 12.32
+        },
+        "math": {
+          "final": 23,
+          "fast": 15,
+          "pts": 8.21
+        },
+        "poem": {
+          "final": 29,
+          "fast": 26,
+          "pts": 10.36
+        },
+        "picture": {
+          "final": 23,
+          "fast": 23,
+          "pts": 8.21
+        },
+        "riddle": {
+          "final": 24,
+          "fast": 24,
+          "pts": 8.57
+        },
+        "arc": {
+          "final": 8,
+          "fast": 7,
+          "pts": 2.86
+        },
+        "object": {
+          "final": 1,
+          "fast": 1,
+          "pts": 0.0
+        }
+      },
+      "cast_full_image": 34,
+      "cast_hiconf_08_err": 7,
+      "cast_hiconf_08_tot": 18,
+      "code_hits_set_pos": 0,
+      "rescued": 15,
+      "regressed": 3
+    }
+  ]
+}

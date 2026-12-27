@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场清晨，公鸡喔喔叫，太阳还没露脸，打一农作物。\n只输出最简答案。","target":"豆角","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田里浇水不用桶，一根管子接龙头，打一农具。\n只输出最简答案。","target":"水管","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n母鸡下蛋咯咯叫，蛋壳里面藏营养，打一食物。\n只输出最简答案。","target":"鸡蛋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n草帽戴头遮太阳，收割庄稼离不了，打一农具。\n只输出最简答案。","target":"镰刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n池塘边上呱呱响，专吃害虫保庄稼，打一动物。\n只输出最简答案。","target":"青蛙","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n稻草扎成人模样，站在田里吓飞鸟，打一物。\n只输出最简答案。","target":"稻草人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农家院里挖个坑，存水浇菜又养鱼，打一设施。\n只输出最简答案。","target":"水塘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n秋收稻谷堆成山，脱去外壳白花花，打一粮食。\n只输出最简答案。","target":"大米","meta":{"family":"synthetic"}}

@@ -1,0 +1,262 @@
+{
+  "checkpoint": "/data/lmfs2026/base-models/Qwen3.5-4B-Base",
+  "cuda_visible_devices": "",
+  "cuda_count": 0,
+  "remote_cards": 850,
+  "by_kind": {
+    "arc": 106,
+    "picture": 106,
+    "poem": 106,
+    "riddle": 106,
+    "math": 108,
+    "code": 106,
+    "cast": 106,
+    "object": 106
+  },
+  "real_boundary_prompts": {
+    "math_choice": 108,
+    "cast": 106,
+    "pick": 106
+  },
+  "parser_anomalies": [],
+  "synthetic_multimodal": {
+    "cast": {
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "ids": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "expanded_prompt_tokens": 125,
+      "image_pad_tokens": 64,
+      "passed": true
+    },
+    "pick": {
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "ids": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "expanded_prompt_tokens": 104,
+      "image_pad_tokens": 64,
+      "passed": true
+    },
+    "math_choice": {
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "ids": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "expanded_prompt_tokens": 106,
+      "image_pad_tokens": 64,
+      "passed": true
+    }
+  },
+  "lora_index_counts": {
+    "language": 200,
+    "vit": 16,
+    "projector": 2
+  },
+  "tokenizer_class": "TokenizersBackend",
+  "processor_class": "Qwen3VLProcessor",
+  "tokenizer_length": 248077,
+  "token_ids": {
+    "AutoTokenizer": {
+      "[POEM]": [
+        58,
+        1977,
+        2629,
+        60
+      ],
+      "A": [
+        32
+      ],
+      "B": [
+        33
+      ],
+      "C": [
+        34
+      ],
+      "D": [
+        35
+      ],
+      "E": [
+        36
+      ],
+      "F": [
+        37
+      ],
+      "G": [
+        38
+      ],
+      "H": [
+        39
+      ],
+      "I": [
+        40
+      ],
+      "1": [
+        16
+      ],
+      "2": [
+        17
+      ],
+      "3": [
+        18
+      ],
+      "4": [
+        19
+      ],
+      "5": [
+        20
+      ],
+      "6": [
+        21
+      ],
+      "7": [
+        22
+      ],
+      "8": [
+        23
+      ],
+      "9": [
+        24
+      ],
+      " A": [
+        357
+      ],
+      " B": [
+        417
+      ],
+      " C": [
+        351
+      ],
+      " D": [
+        414
+      ],
+      " E": [
+        458
+      ],
+      " F": [
+        426
+      ],
+      " G": [
+        469
+      ],
+      " H": [
+        462
+      ],
+      " I": [
+        353
+      ],
+      " 1": [
+        220,
+        16
+      ],
+      " 2": [
+        220,
+        17
+      ],
+      " 3": [
+        220,
+        18
+      ],
+      " 4": [
+        220,
+        19
+      ],
+      " 5": [
+        220,
+        20
+      ],
+      " 6": [
+        220,
+        21
+      ],
+      " 7": [
+        220,
+        22
+      ],
+      " 8": [
+        220,
+        23
+      ],
+      " 9": [
+        220,
+        24
+      ]
+    }
+  },
+  "leakage_index": {
+    "prompt_hashes": 2941,
+    "image_hashes": 1308,
+    "ngram_rows": 1002,
+    "sources": [
+      "local",
+      "remote"
+    ]
+  },
+  "sync": {
+    "status": "passed",
+    "sha256": {
+      "contracts/build_split_manifest.py": "b8eb3b765b48f7bc4ecfb80f7c23617889795255bb87bf43bc2deaf718f84116",
+      "contracts/leakage_index.json": "8ee308d6303c53c3c6c6137ba49639436079ee973b180704608b88c8d12ec33b",
+      "contracts/lora_spec.py": "3a004ab5e8bb298ec3abbbb236b9b8f7fa66f77ba5ec7a0b04a0c2c813d7408e",
+      "contracts/prompt_protocol.py": "4ab216c074dd0197d54b05f7928b7ca8bbcb9d79317b3ffd84d701866106ad77",
+      "contracts/split_manifest.json": "166a7f93067eeb0ea26083f75edfd08020ca42cde0a1a1ed11551153ba275d2d",
+      "contracts/validate_dataset.py": "71d498385a6b3138a80bd2b3ca8a5f06033cf4e9d62dc08c751eefee5104748c",
+      "contracts/TEAMMATE_DATA_TASKS.md": "c578ba5007fb47d7bd09c4835608df56c7a0c376d63ca78abae034b962ed5e9c",
+      "TEAMMATE_DATA_TASKS.md": "c578ba5007fb47d7bd09c4835608df56c7a0c376d63ca78abae034b962ed5e9c"
+    },
+    "files": 8
+  },
+  "remote_validator_load": "passed",
+  "local_pytest": {
+    "command": "python -X utf8 -m pytest -q lmfs-champ/tests/test_contracts.py --tb=no",
+    "passed": 865,
+    "failed": 0,
+    "seconds": 4.71
+  },
+  "remote_manifest_rebuild": "passed, byte-identical",
+  "source_snapshot_note": "All 52 local/remote bank JSON files differ in both raw SHA256 and canonical JSON SHA256. Both frozen versions are covered by hash and n-gram admission checks."
+}

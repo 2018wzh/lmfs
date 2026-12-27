@@ -1,0 +1,118 @@
+{
+  "run_name": "w9_v3_incremental_lr2e5",
+  "started_at": "2026-12-23T05:29:38Z",
+  "finished_at": "2026-12-23T06:02:40Z",
+  "elapsed_seconds": 1982,
+  "elapsed_human": "33m02s",
+  "python_env": "/data/lmfs2026/wzhgjz/final_project/.venv-train-fla/bin/python",
+  "fla_version": "0.5.1",
+  "causal_conv1d_version": "1.7.0",
+  "fast_path_rank0": {
+    "is_fast_path_available": true,
+    "delta_modules": 24,
+    "fla_modules": 24,
+    "causal_conv_modules": 24
+  },
+  "fast_path_rank1": {
+    "is_fast_path_available": true,
+    "delta_modules": 24,
+    "fla_modules": 24,
+    "causal_conv_modules": 24
+  },
+  "loaded_lora_tensors": 400,
+  "init_adapter_from": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15/checkpoint-epoch-000002",
+  "dataset_hash": "e3e64a29c2ddf034de65f3c96a871798b6d78e14ffc516247bc89fecbd65f960",
+  "training_config_hash": "6f800dd50f9a8a933f029c3f09f86f19ad150d95618ed7b568a4efe3f976ce92",
+  "dataset": "/data/lmfs2026/wzhgjz/final_project/datasets/w9_v3/v3_train.jsonl",
+  "dataset_sha256": "80332bfca679ba69e9c674a14f62a4d8b1683e9e90078d619c382beac7f8fcac",
+  "lr": 2e-05,
+  "task_weights": {
+    "poem": 1.5
+  },
+  "epochs": 1,
+  "epoch_final": 1,
+  "sampler_offset_final": 0,
+  "world_size": 2,
+  "grad_accum": 8,
+  "max_length": 8192,
+  "save_steps": 137,
+  "save_total_limit": 3,
+  "steps_completed": 799,
+  "report_step": 799,
+  "non_finite_count": 0,
+  "physical_gpus": [
+    4,
+    5
+  ],
+  "peak_allocated_gib": [
+    15.43,
+    15.58
+  ],
+  "peak_reserved_gib": [
+    17.32,
+    17.35
+  ],
+  "loss_curve": {
+    "step_1": 0.725,
+    "first_50_mean": 0.5522,
+    "mid_50_mean": 0.5103,
+    "last_50_mean": 0.4608,
+    "overall_mean": 0.4695,
+    "step_last": 0.0047
+  },
+  "grad_norm_stats": {
+    "mean": 3.4127,
+    "median": 3.167,
+    "max": 13.7981
+  },
+  "speed": {
+    "mean_sec_per_step": 2.422,
+    "median_sec_per_step": 2.392,
+    "sum_step_seconds": 1939.8
+  },
+  "checkpoint_final": "/data/lmfs2026/wzhgjz/final_project/runs/w9_v3_incremental_lr2e5/checkpoint",
+  "checkpoints": [
+    "checkpoint",
+    "checkpoint-epoch-000001",
+    "checkpoint-step-000000411",
+    "checkpoint-step-000000548",
+    "checkpoint-step-000000685"
+  ],
+  "gpu_4_5_post_run": [
+    "4, 2 MiB, 0 %",
+    "5, 2 MiB, 0 %"
+  ],
+  "champion_v25_manifest_sha256": "19/19 OK",
+  "tail_steps": [
+    {
+      "step": 795,
+      "loss": 0.449,
+      "grad_norm": 2.1179,
+      "seconds": 2.647
+    },
+    {
+      "step": 796,
+      "loss": 0.5977,
+      "grad_norm": 2.6724,
+      "seconds": 2.178
+    },
+    {
+      "step": 797,
+      "loss": 0.4962,
+      "grad_norm": 3.3017,
+      "seconds": 2.405
+    },
+    {
+      "step": 798,
+      "loss": 0.3751,
+      "grad_norm": 2.8078,
+      "seconds": 2.369
+    },
+    {
+      "step": 799,
+      "loss": 0.0047,
+      "grad_norm": 2.3029,
+      "seconds": 1.138
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处藏一物，青翠层层叠叠铺，风吹叶响如低语，雨后清香满径途（打一植物）\n只输出最简答案。","target":"竹林","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n半山腰上一片红，秋来满树似灯笼，摘下一颗尝一口，酸甜滋味在心中（打一水果）\n只输出最简答案。","target":"柿子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间小路弯又长，石子铺面走成双，雨后泥泞踩上去，咯吱咯吱响叮当（打一传统物件）\n只输出最简答案。","target":"草鞋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山顶一棵老树桩，年轮圈圈记时光，砍下劈开成两半，家家灶里火正旺（打一物品）\n只输出最简答案。","target":"木柴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n溪边石上白花花，棒槌声声似敲打，衣裳浸水揉几遍，太阳晒干带回家（打一动作）\n只输出最简答案。","target":"洗衣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山腰一片小水塘，青蛙蹲在荷叶上，夏天夜里呱呱叫，月亮倒影在水中央（打一自然景观）\n只输出最简答案。","target":"池塘","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n林间小路通幽处，四方小亭立当中，行人歇脚喝口水，抬头望见白云空（打一建筑）\n只输出最简答案。","target":"凉亭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山坡之上种一行，春来发芽绿汪汪，秋收满筐金灿灿，磨成粉末做干粮（打一农作物）\n只输出最简答案。","target":"玉米","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n深山老林一条沟，清泉石上细细流，捧起一口尝一尝，凉到心底解烦愁（打一自然物）\n只输出最简答案。","target":"山泉","meta":{"family":"synthetic"}}

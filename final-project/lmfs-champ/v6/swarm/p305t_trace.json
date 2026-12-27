@@ -1,0 +1,441 @@
+{
+  "connections": 6,
+  "events": {
+    "request_ok": 560,
+    "visible_outputs": 491,
+    "explicit_tags": 0,
+    "submissions_with_decision": 170,
+    "connected": 6,
+    "snapshot": 1004,
+    "sent": 372,
+    "context": 374,
+    "model_begin": 564,
+    "model_end": 564,
+    "candidate": 291,
+    "verification": 227,
+    "buzz_rule": 96,
+    "help_rule": 147,
+    "decision": 170,
+    "purged": 231,
+    "protocol_notice": 46,
+    "check": 86,
+    "superseded": 135,
+    "excluded": 2,
+    "pick_rule": 7,
+    "closed": 6,
+    "sealed": 6,
+    "question_views": 96,
+    "request_cancelled": 4
+  },
+  "by_kind": {
+    "arc": {
+      "sent_received": 12,
+      "context": 31,
+      "model_end": 28,
+      "candidate": 24,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 7,
+      "check": 8
+    },
+    "picture": {
+      "sent_received": 12,
+      "context": 34,
+      "model_end": 12,
+      "candidate": 12,
+      "sent_buzz": 12,
+      "sent_answer": 10
+    },
+    "poem": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 50,
+      "candidate": 18,
+      "verification": 15,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "riddle": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 24,
+      "candidate": 24,
+      "verification": 12,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "math": {
+      "sent_received": 12,
+      "context": 36,
+      "model_end": 66,
+      "candidate": 30,
+      "check": 16,
+      "verification": 18,
+      "sent_buzz": 12,
+      "sent_help": 3,
+      "superseded": 6,
+      "sent_answer": 9
+    },
+    "code": {
+      "sent_received": 12,
+      "context": 30,
+      "model_end": 174,
+      "candidate": 12,
+      "check": 62,
+      "verification": 18,
+      "sent_buzz": 12,
+      "sent_answer": 6
+    },
+    "cast": {
+      "sent_received": 12,
+      "context": 40,
+      "model_end": 63,
+      "candidate": 40,
+      "verification": 21,
+      "sent_buzz": 10,
+      "superseded": 10,
+      "sent_pick": 7,
+      "sent_answer": 7,
+      "sent_help": 2
+    },
+    "object": {
+      "sent_received": 12,
+      "context": 143,
+      "model_end": 147,
+      "candidate": 131,
+      "verification": 131,
+      "sent_buzz": 12,
+      "superseded": 119,
+      "sent_ask": 108,
+      "sent_answer": 11
+    }
+  },
+  "same_answer": {
+    "picture": 4,
+    "math": 3,
+    "arc": 1,
+    "cast": 0
+  },
+  "second_chance": {
+    "picture": 4,
+    "math": 3,
+    "arc": 1,
+    "cast": 1
+  },
+  "objects": {
+    "cards": 6,
+    "guesses": 11,
+    "asked": 108,
+    "guessed_cards": 6,
+    "last_turn_guesses": 11,
+    "proxy_correct": 1
+  },
+  "match_summary": {
+    "tag": "p305t_trace2",
+    "parent_dev_score": 101.25,
+    "weights": "5a345e74bd48757a00ee4744506b5aa747b448ab3fca1f9ff129fc0830eb1ab3",
+    "cards": 48,
+    "illegal": 0,
+    "timeouts": 0,
+    "no_buzz": 0,
+    "paid": 0,
+    "health": true,
+    "cast_submitted": 6,
+    "ports_closed": true,
+    "stale": 46,
+    "other_protocol_errors": 0,
+    "actions": {
+      "attempts": {
+        "received": 96,
+        "buzz": 94,
+        "answer": 62,
+        "help": 5,
+        "pick": 7,
+        "ask": 108
+      },
+      "stale": {
+        "buzz": 46
+      }
+    },
+    "timings": {
+      "accepted_margin": {
+        "n": 170,
+        "minimum": 9745.434,
+        "median": 9887.423,
+        "p95": 19599.654,
+        "maximum": 28755.173
+      },
+      "ack_skew": {
+        "n": 48,
+        "minimum": 0.02,
+        "median": 0.05,
+        "p95": 0.79,
+        "maximum": 13.45
+      },
+      "arc_accepted_margin": {
+        "n": 7,
+        "minimum": 9999.137,
+        "median": 9999.191,
+        "p95": 9999.254,
+        "maximum": 9999.254
+      },
+      "buzz_open_to_winner": {
+        "n": 48,
+        "minimum": 0.91,
+        "median": 1.095,
+        "p95": 802.596,
+        "maximum": 805.076
+      },
+      "cast_accepted_margin": {
+        "n": 7,
+        "minimum": 9790.64,
+        "median": 9802.379,
+        "p95": 19599.654,
+        "maximum": 19599.654
+      },
+      "code_accepted_margin": {
+        "n": 6,
+        "minimum": 27967.159,
+        "median": 28573.434,
+        "p95": 28755.173,
+        "maximum": 28755.173
+      },
+      "last_view_to_action": {
+        "n": 170,
+        "minimum": 0.657,
+        "median": 113.2,
+        "p95": 243.186,
+        "maximum": 2032.837
+      },
+      "math_accepted_margin": {
+        "n": 9,
+        "minimum": 9921.363,
+        "median": 9998.883,
+        "p95": 19923.711,
+        "maximum": 19923.711
+      },
+      "object_accepted_margin": {
+        "n": 119,
+        "minimum": 9745.434,
+        "median": 9886.05,
+        "p95": 9933.782,
+        "maximum": 9950.019
+      },
+      "picture_accepted_margin": {
+        "n": 10,
+        "minimum": 9998.015,
+        "median": 9998.622,
+        "p95": 9999.197,
+        "maximum": 9999.197
+      },
+      "poem_accepted_margin": {
+        "n": 6,
+        "minimum": 9999.023,
+        "median": 9999.121,
+        "p95": 9999.29,
+        "maximum": 9999.29
+      },
+      "preview_to_ack": {
+        "n": 96,
+        "minimum": 0.38,
+        "median": 0.579,
+        "p95": 1.701,
+        "maximum": 13.873
+      },
+      "riddle_accepted_margin": {
+        "n": 6,
+        "minimum": 9999.269,
+        "median": 9999.301,
+        "p95": 9999.339,
+        "maximum": 9999.339
+      },
+      "send_to_ack": {
+        "n": 96,
+        "minimum": 0.206,
+        "median": 0.288,
+        "p95": 0.645,
+        "maximum": 13.615
+      },
+      "units": "ms",
+      "clock": "judge monotonic",
+      "scope": "3 Dev games. Two agents share a loopback backend. No external network."
+    },
+    "logdir": "agent-20261224-200506"
+  },
+  "profile": {
+    "files": 6,
+    "events": {
+      "connected": 6,
+      "snapshot": 1004,
+      "sent": 372,
+      "context": 374,
+      "model_begin": 564,
+      "model_end": 564,
+      "candidate": 291,
+      "verification": 227,
+      "buzz_rule": 96,
+      "help_rule": 147,
+      "decision": 170,
+      "purged": 231,
+      "protocol_notice": 46,
+      "check": 86,
+      "superseded": 135,
+      "excluded": 2,
+      "pick_rule": 7,
+      "closed": 6,
+      "sealed": 6
+    },
+    "kinds": {
+      "arc": {
+        "sent_received": 12,
+        "calls": 28,
+        "ok": 24,
+        "output_tokens": 1266,
+        "completed_text": 24,
+        "candidate_recorded": 24,
+        "verify_ranked": 12,
+        "sent_buzz": 12,
+        "decisions": 7,
+        "sent_answer": 7,
+        "checks": 8,
+        "cancelled": 4
+      },
+      "picture": {
+        "sent_received": 12,
+        "calls": 12,
+        "ok": 12,
+        "output_tokens": 58,
+        "completed_text": 12,
+        "candidate_recorded": 12,
+        "sent_buzz": 12,
+        "decisions": 10,
+        "sent_answer": 10,
+        "has_same_generation_fast": 10,
+        "changed_from_fast": 0
+      },
+      "poem": {
+        "sent_received": 12,
+        "calls": 50,
+        "ok": 50,
+        "output_tokens": 1800,
+        "completed_text": 50,
+        "candidate_recorded": 18,
+        "verify_no_candidate": 9,
+        "sent_buzz": 12,
+        "verify_ranked": 6,
+        "decisions": 6,
+        "sent_answer": 6,
+        "has_same_generation_fast": 6,
+        "changed_from_fast": 0
+      },
+      "riddle": {
+        "sent_received": 12,
+        "calls": 24,
+        "ok": 24,
+        "output_tokens": 60,
+        "completed_text": 24,
+        "candidate_recorded": 24,
+        "verify_ranked": 12,
+        "sent_buzz": 12,
+        "decisions": 6,
+        "sent_answer": 6,
+        "has_same_generation_fast": 6,
+        "changed_from_fast": 0
+      },
+      "math": {
+        "sent_received": 12,
+        "calls": 66,
+        "ok": 66,
+        "output_tokens": 860,
+        "completed_text": 60,
+        "candidate_recorded": 30,
+        "checks": 16,
+        "verify_ranked": 12,
+        "sent_buzz": 12,
+        "sent_help": 3,
+        "verify_no_candidate": 6,
+        "decisions": 9,
+        "sent_answer": 9,
+        "has_same_generation_fast": 9,
+        "changed_from_fast": 0
+      },
+      "code": {
+        "sent_received": 12,
+        "calls": 174,
+        "ok": 174,
+        "output_tokens": 8186,
+        "completed_text": 174,
+        "candidate_recorded": 12,
+        "checks": 62,
+        "verify_no_candidate": 18,
+        "sent_buzz": 12,
+        "decisions": 6,
+        "sent_answer": 6,
+        "submitted_after_over_ten_calls": 6,
+        "submitted_after_exactly_nineteen_calls": 6,
+        "has_same_generation_fast": 6,
+        "changed_from_fast": 0
+      },
+      "cast": {
+        "sent_received": 12,
+        "calls": 63,
+        "ok": 63,
+        "candidate_recorded": 40,
+        "verify_ranked": 19,
+        "sent_buzz": 10,
+        "sent_pick": 7,
+        "verify_no_candidate": 2,
+        "decisions": 7,
+        "sent_answer": 7,
+        "sent_help": 2
+      },
+      "object": {
+        "sent_received": 12,
+        "calls": 147,
+        "ok": 147,
+        "output_tokens": 969,
+        "completed_text": 147,
+        "candidate_recorded": 131,
+        "verify_no_candidate": 131,
+        "sent_buzz": 12,
+        "decisions": 119,
+        "sent_ask": 108,
+        "in_final_two": 11,
+        "guesses_in_final_two": 11,
+        "turn_counts_consistent": 119,
+        "sent_answer": 11
+      }
+    },
+    "submitted_sources": {
+      "arc": {
+        "arc_cpu_solver": 5,
+        "arc_d4_vote_4": 2
+      },
+      "picture": {
+        "picture_fast": 10
+      },
+      "poem": {
+        "verse_title": 3,
+        "poem_fast": 3
+      },
+      "math": {
+        "math_choice_fast": 6,
+        "math_multi_calc:single_calc:agree_boost": 2,
+        "math_multi_calc:fast_plus_multi_calc_agree": 1
+      },
+      "code": {
+        "code_fast": 6
+      },
+      "cast": {
+        "cast_verify_excluded_rerank": 7
+      },
+      "object": {
+        "object_ask_adaptive_ef": 108,
+        "object_answer_adaptive_ef": 11
+      },
+      "riddle": {
+        "riddle_verify_retry": 6
+      }
+    }
+  }
+}

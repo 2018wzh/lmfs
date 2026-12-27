@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n早读课上，同桌把‘书’念成了‘输’，老师提醒他别把课堂变成什么场？\n只输出最简答案。","target":"赌场","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n食堂阿姨舀汤时问：‘还要不要？’同学答‘不要’，阿姨却给了——打一校园常见食物。\n只输出最简答案。","target":"豆包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n图书馆门口贴着‘保持安静’，有人却大声朗读，管理员说：‘你这是把图书馆当什么了？’打一场所。\n只输出最简答案。","target":"闹市","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n数学老师在黑板上画了个圆，问：‘这是什么？’同学答：‘——’打一校园设施。\n只输出最简答案。","target":"操场","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n体育课跑步，同学说：‘我跑不动了。’老师答：‘那就——’打一水果。\n只输出最简答案。","target":"慢跑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n化学课做实验，试管冒烟了，同学喊：‘快——’打一校园动作。\n只输出最简答案。","target":"逃课","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n音乐课唱《茉莉花》，同学把‘花’唱成了‘话’，老师说：‘别把歌变成什么？’打一校园活动。\n只输出最简答案。","target":"讲话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n美术课画太阳，同学把太阳画成了方的，老师说：‘你这太阳真——’打一校园物品。\n只输出最简答案。","target":"方框","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n放学时下雨，同学说：‘我没带伞。’另一人说：‘那我们——’打一校园行为。\n只输出最简答案。","target":"淋雨","meta":{"family":"synthetic"}}

@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边小卖部里，什么伞下雨天不能出门用，晴天也不能出门用？\n只输出最简答案。","target":"降落伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n沙滩上有人捡到一个空瓶子，瓶子没盖也没破，为什么海水一滴也装不进去？\n只输出最简答案。","target":"瓶子里装满空气","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n涨潮时，海边一排木桩都露在水面上，退潮后反而一根也看不见了，为什么？\n只输出最简答案。","target":"木桩全被沙子埋了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边渔夫说他的船从来不沾水，可每天都能出海，这是怎么回事？\n只输出最简答案。","target":"船放在船上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边有人卖冰棍，太阳越晒生意越好，可他自己一根也没吃到，为什么？\n只输出最简答案。","target":"冰块化了才叫冰棍","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n沙滩上有一串脚印，从海水边一直走到伞下就没了，伞下却没有人，为什么？\n只输出最简答案。","target":"脚印是退潮时留下的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边灯塔每晚都亮，可附近船只一次也没看见过它的光，为什么？\n只输出最简答案。","target":"灯塔照着的是无人海域","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边一只海鸥站在木桩上一动不动，浪来了也不飞，为什么？\n只输出最简答案。","target":"它是木桩上的雕塑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n海边有人用网捞鱼，网眼比鱼大得多，却一条也没漏掉，为什么？\n只输出最简答案。","target":"他捞的是鲸鱼","meta":{"family":"synthetic"}}

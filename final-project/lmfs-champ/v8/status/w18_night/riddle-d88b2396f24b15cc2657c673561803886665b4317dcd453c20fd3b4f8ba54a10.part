@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园湖边一老翁，长竿垂线不钓龙，专等水中摆尾客，一拎一放乐无穷。\n只输出最简答案。","target":"钓鱼","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅两人坐，中间隔着一条河，两头说话听不见，一阵微风从头过。\n只输出最简答案。","target":"跷跷板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园草地一圆盘，脚踩转轮上云端，忽高忽低随人转，孩子笑得合不拢。\n只输出最简答案。","target":"旋转木马","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一座小亭四根柱，顶上圆伞遮太阳，雨天躲进不湿衣，晴天坐着看花香。\n只输出最简答案。","target":"凉亭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一条长凳背靠背，两人坐住各一边，你用力来我翘起，一上一下笑开颜。\n只输出最简答案。","target":"跷跷板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园路边一铁箱，肚里能装废纸张，张嘴等你来投喂，环保卫士人人夸。\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n两脚一蹬前后摆，双手扶住不放开，公园小道人穿梭，不烧油来不用电。\n只输出最简答案。","target":"自行车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一根细绳手中牵，纸鸢借风上青天，线儿一松它就跑，线儿一紧它盘旋。\n只输出最简答案。","target":"风筝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园空地一群娃，脚踢圆球你追他，一队攻来一队守，进球欢呼乐哈哈。\n只输出最简答案。","target":"踢足球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一排小桩立路边，头顶圆灯亮闪闪，白天歇着晚上燃，照得行人脚步安。\n只输出最简答案。","target":"路灯","meta":{"family":"synthetic"}}

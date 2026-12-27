@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么商品越买越多，用起来却越来越少？\n只输出最简答案。","target":"牙膏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架上的什么东西，人人都能看见，却永远买不到它本身？\n只输出最简答案。","target":"价格标签","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n在超市里，什么东西你越往里装，它反而越轻？\n只输出最简答案。","target":"购物袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市收银台前，什么队伍越排人越少，却不是队伍？\n只输出最简答案。","target":"打折商品","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里哪种商品，买了不能吃，丢了还能用？\n只输出最简答案。","target":"垃圾袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么东西，白天看不见，晚上才发光，而且一按就灭？\n只输出最简答案。","target":"日光灯开关","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市冰柜里什么东西，越冷越硬，越热越软，却不能吃？\n只输出最简答案。","target":"黄油","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么门，你推它它开，你拉它它也开，却不收费？\n只输出最简答案。","target":"自动门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么东西，你越用它越短，用完就扔？\n只输出最简答案。","target":"购物小票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么商品，买的时候按斤称，用的时候按张算？\n只输出最简答案。","target":"卫生纸","meta":{"family":"synthetic"}}

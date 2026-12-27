@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山路上一个人背着空竹篓走了十里，竹篓却越来越重，里面什么都没装，为什么？\n只输出最简答案。","target":"竹篓淋了雨吸了水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山林小屋里只有一盏灯、一根蜡烛和一个手电筒，天黑了要照明，应该先点哪个？\n只输出最简答案。","target":"火柴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山里人养了一群羊，剪了毛的比没剪毛的跑得快，为什么？\n只输出最简答案。","target":"没毛的羊跑起来不费力，轻","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山间小溪里的石头被水冲了千年还在原地，为什么没被冲走？\n只输出最简答案。","target":"它太大太重，水冲不动","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：爬山的人背包里有水有干粮，走了半天却越来越渴，为什么？\n只输出最简答案。","target":"他只带没喝，干粮越吃越渴","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山林里的蘑菇下雨后长得快，晴天反而长得慢，为什么？\n只输出最简答案。","target":"下雨天它喝得到水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山腰一户人家装了门铃，客人按了没人应，主人却在屋里听得一清二楚，为什么？\n只输出最简答案。","target":"主人在屋里，只是不想开门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山路上有块路牌写着“前方危险”，可所有人都照走不误，为什么？\n只输出最简答案。","target":"那是下山的路，回家必经","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n编号196：山林里的鸟窝搭在树杈上，风吹雨打都不掉，为什么？\n只输出最简答案。","target":"鸟用树枝和草缠得很牢","meta":{"family":"synthetic"}}

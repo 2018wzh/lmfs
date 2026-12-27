@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n校园里天天见，翻开它就有新发现，一页一页带你走遍世界，猜一学习用品。\n只输出最简答案。","target":"书","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n它有一排尖尖的牙，咬住纸页不松口，写字前先让它咬一口，猜一文具。\n只输出最简答案。","target":"铅笔刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n小小身影桌上站，肚子里装满黑墨水，一笔一画靠它传，猜一文具。\n只输出最简答案。","target":"钢笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n黑板上它来擦，一擦字迹全不见，擦完拍拍手又干净，猜一校具。\n只输出最简答案。","target":"黑板擦","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n上课时它叮当响，告诉同学快回座位，猜一校园用品。\n只输出最简答案。","target":"上课铃","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n它把光线聚成束，老师在讲台上用它写字，停电时它来帮忙，猜一校园电器。\n只输出最简答案。","target":"投影仪","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n四条腿儿站得稳，上课时它伴我坐，猜一教室家具。\n只输出最简答案。","target":"课桌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n它背在身上沉甸甸，里面装满书本和笔，上学放学都靠它，猜一用品。\n只输出最简答案。","target":"书包","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n它挂在墙上圆又圆，指针不停转圈圈，提醒我们别迟到，猜一校园物品。\n只输出最简答案。","target":"钟","meta":{"family":"synthetic"}}

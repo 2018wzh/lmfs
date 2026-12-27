@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+/final-project/archives/v9/tmp/w68work/ruff/
+
+# Windows junctions to canonical datasets and archives
+/final-project/lmfs-champ/datasets
+/final-project/lmfs-champ/v8/tmp_mb
+/final-project/lmfs-champ/v8/data
+/final-project/lmfs-champ/v8/data_gen_v2
+/final-project/lmfs-champ/v8/data_prep
+/final-project/lmfs-champ/v8/data_v9_gpt_cot
+/final-project/lmfs-champ/v8/data_v9_strong
+/final-project/lmfs-champ/v8/data_v10_sft
+
+# Weights, encoded data and local bundles
+*.safetensors
+*.safetensors.zst
+*.safetensors.zst.part
+*.pt
+*.bin
+*.gguf
+*.u32le
+*.tar
+/final-project/lmfs-champ/v8/loras_from_5090/
+/final-project/lmfs-champ/v8/loras_from_l40/
+/final-project/archives/v8/work/tmp_mb/
+/final-project/datasets/v8_data_prep/
+/final-project/datasets/v8_data_gen_v2/w20_images/
+/final-project/lmfs-champ/v8/status/*.zip
+/final-project/lmfs-champ/v8/status/*.tar
+/final-project/lmfs-champ/v8/status/w26part*

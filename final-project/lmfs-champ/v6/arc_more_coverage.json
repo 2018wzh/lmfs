@@ -1,0 +1,44 @@
+{
+  "b2": {
+    "counts": {
+      "total": 18,
+      "tried": 18,
+      "correct": 18
+    },
+    "increment_by_rule": {
+      "dilate_correct": 1,
+      "color_overlay_correct": 1,
+      "conditional_correct": 1,
+      "axis_parity_correct": 1,
+      "bridge_correct": 1,
+      "overlay_opposite_correct": 1,
+      "paint_correct": 6,
+      "map_correct": 2,
+      "column_correct": 2,
+      "legend_correct": 1,
+      "cycle_correct": 1
+    },
+    "p95_pair_of_calls_ms": 21.22
+  },
+  "dev": {
+    "counts": {
+      "total": 56,
+      "old_tried": 9,
+      "old_correct": 9,
+      "tried": 18,
+      "correct": 17
+    },
+    "increment_by_rule": {
+      "wrap_correct": 1,
+      "extract_correct": 1,
+      "lines_correct": 1,
+      "source_correct": 1,
+      "mask_correct": 2,
+      "repeat_correct": 1,
+      "line_wrong": 1,
+      "paint_correct": 1
+    },
+    "p95_pair_of_calls_ms": 12.7
+  },
+  "sha256": "3a7ff13a4cc24014461a51e672bfdbef397e28d6846f6fbdf58662e55cc5e0f7"
+}

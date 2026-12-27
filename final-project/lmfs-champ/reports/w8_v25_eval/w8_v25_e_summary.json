@@ -1,0 +1,299 @@
+{
+  "job": "W8-V2.5-E",
+  "train_run": "runs/w8_v25_full_lr8e5_poem15",
+  "train_verified": {
+    "step": 2500,
+    "epoch": 2,
+    "lr": 8e-05,
+    "module_count": 200,
+    "rank0_eq_rank1_after": true,
+    "after_hash": "d60787cb636341e79157c247628e87c7b918eee568d608c40c8f1d02e7ccfccb",
+    "fast_path_available": true
+  },
+  "winner_legacy": "merged_ep2_s080",
+  "kept_merged_dirs": [
+    "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+    "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s050"
+  ],
+  "comparison_table": [
+    {
+      "label": "W8-V2 ep2_s050 (legacy)",
+      "fast_points": 69.46,
+      "final_points": 74.46,
+      "net": 5.0,
+      "rescued": 19,
+      "regressed": 5,
+      "riddle": 24,
+      "poem": 23,
+      "picture": 25,
+      "math": 27,
+      "code": 43,
+      "arc": 9,
+      "cast": 24,
+      "cast_full": 35,
+      "object": 1,
+      "p50_ms": 238.0,
+      "p95_ms": 1732.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep2_s080 (legacy)",
+      "fast_points": 71.79,
+      "final_points": 76.79,
+      "net": 5.0,
+      "rescued": 14,
+      "regressed": 0,
+      "riddle": 26,
+      "poem": 36,
+      "picture": 23,
+      "math": 28,
+      "code": 40,
+      "arc": 9,
+      "cast": 22,
+      "cast_full": 34,
+      "object": 1,
+      "p50_ms": 216.0,
+      "p95_ms": 2311.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep2_s065 (legacy)",
+      "fast_points": 70.0,
+      "final_points": 74.29,
+      "net": 4.29,
+      "rescued": 14,
+      "regressed": 2,
+      "riddle": 26,
+      "poem": 33,
+      "picture": 22,
+      "math": 25,
+      "code": 40,
+      "arc": 9,
+      "cast": 22,
+      "cast_full": 37,
+      "object": 1,
+      "p50_ms": 221.0,
+      "p95_ms": 2333.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep2_s050 (legacy)",
+      "fast_points": 71.61,
+      "final_points": 74.82,
+      "net": 3.21,
+      "rescued": 12,
+      "regressed": 3,
+      "riddle": 26,
+      "poem": 30,
+      "picture": 20,
+      "math": 24,
+      "code": 43,
+      "arc": 9,
+      "cast": 24,
+      "cast_full": 34,
+      "object": 1,
+      "p50_ms": 228.0,
+      "p95_ms": 2141.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep1_s065 (legacy)",
+      "fast_points": 65.71,
+      "final_points": 69.64,
+      "net": 3.93,
+      "rescued": 13,
+      "regressed": 2,
+      "riddle": 28,
+      "poem": 12,
+      "picture": 23,
+      "math": 25,
+      "code": 43,
+      "arc": 8,
+      "cast": 23,
+      "cast_full": 35,
+      "object": 1,
+      "p50_ms": 236.0,
+      "p95_ms": 2510.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep15_s065 (legacy)",
+      "fast_points": 68.93,
+      "final_points": 72.86,
+      "net": 3.93,
+      "rescued": 13,
+      "regressed": 2,
+      "riddle": 26,
+      "poem": 30,
+      "picture": 22,
+      "math": 25,
+      "code": 41,
+      "arc": 8,
+      "cast": 21,
+      "cast_full": 35,
+      "object": 1,
+      "p50_ms": 226.0,
+      "p95_ms": 2545.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    },
+    {
+      "label": "W8-V2.5 ep2_s080 + W8-H/Guards",
+      "fast_points": 71.79,
+      "final_points": 77.14,
+      "net": 5.36,
+      "rescued": 15,
+      "regressed": 0,
+      "riddle": 26,
+      "poem": 36,
+      "picture": 23,
+      "math": 28,
+      "code": 40,
+      "arc": 10,
+      "cast": 22,
+      "cast_full": 34,
+      "object": 2,
+      "p50_ms": 216.0,
+      "p95_ms": 2304.0,
+      "http_400": 0,
+      "backend_error": 0,
+      "calib": 0,
+      "holdout": 0
+    }
+  ],
+  "w7b_arc_ep2_s080": {
+    "arm_A_fast": "8/56 (14.29%)",
+    "arm_B_final": "9/56 (16.07%)",
+    "arm_C_3way_diverse": {
+      "correct": 10,
+      "accuracy": 0.1786,
+      "p50_ms": 1044.99,
+      "p95_ms": 1700.96,
+      "vs_fast_net": 2,
+      "vs_final_net": 1,
+      "regressions": 0
+    },
+    "arm_D_12s": {
+      "correct": 12,
+      "accuracy": 0.2143,
+      "p50_ms": 2730.39,
+      "p95_ms": 10646.15,
+      "vs_fast_net": 4,
+      "vs_final_net": 3,
+      "regressions": 0
+    },
+    "arm_D_4s_cap": {
+      "correct": 12,
+      "accuracy": 0.2143,
+      "p50_ms": 2730.39,
+      "p95_ms": 4000.0,
+      "d4_rescues": [
+        [
+          "bank-30-01",
+          2069.89
+        ],
+        [
+          "bank-37-02",
+          1127.41
+        ]
+      ]
+    },
+    "raw_dup_rate_token_slot": 0.0893,
+    "valid_ast_rate": 0.9821
+  },
+  "cast_controls_ep2_s080": {
+    "original_2tile": {
+      "correct": 22,
+      "accuracy": 0.3929,
+      "mean_top1_prob": 0.6811,
+      "letter_hist": {
+        "A": 8,
+        "B": 4,
+        "C": 10,
+        "D": 5,
+        "E": 6,
+        "F": 7,
+        "G": 3,
+        "H": 3,
+        "I": 10
+      }
+    },
+    "control1_option_shuffle": {
+      "correct": 25,
+      "accuracy": 0.4464,
+      "mean_top1_prob": 0.6895,
+      "character_consistency_count": 47,
+      "character_consistency_rate": 0.8393,
+      "letter_hist": {
+        "A": 2,
+        "B": 6,
+        "C": 3,
+        "D": 11,
+        "E": 9,
+        "F": 6,
+        "G": 6,
+        "H": 7,
+        "I": 6
+      }
+    },
+    "control2_all_blank": {
+      "correct": 4,
+      "accuracy": 0.0714,
+      "mean_top1_prob": 0.221,
+      "letter_hist": {
+        "A": 11,
+        "B": 6,
+        "C": 14,
+        "D": 4,
+        "E": 3,
+        "F": 2,
+        "G": 6,
+        "H": 9,
+        "I": 1
+      }
+    },
+    "control3_swapped_wrong_image": {
+      "correct": 4,
+      "accuracy": 0.0714,
+      "mean_top1_prob": 0.5908,
+      "letter_hist": {
+        "A": 3,
+        "B": 5,
+        "C": 7,
+        "D": 8,
+        "E": 5,
+        "F": 9,
+        "G": 4,
+        "H": 8,
+        "I": 7
+      }
+    }
+  },
+  "gpu_final_state": {
+    "gpu4": "2 MiB, 0%, P8, 0 procs",
+    "gpu5": "2 MiB, 0%, P8, 0 procs"
+  },
+  "compliance": {
+    "calib_requests": 0,
+    "locked_holdout_requests": 0,
+    "http_400": 0,
+    "backend_error": 0
+  }
+}

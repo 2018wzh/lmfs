@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市货架上什么蛋最贵，却没人舍得退？\n只输出最简答案。","target":"买单","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么门只进不出，顾客还抢着走？\n只输出最简答案。","target":"收银台","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么秤从来不称重量，只称人心？\n只输出最简答案。","target":"公平秤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么菜越买越少，结账时却成了数字？\n只输出最简答案。","target":"积分","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么队越排越长，却没人想插队？\n只输出最简答案。","target":"收银队","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么袋装得下所有商品，却装不下自己？\n只输出最简答案。","target":"购物袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么镜子照不出人，却能让人省钱？\n只输出最简答案。","target":"价签","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么灯不照明，只负责让商品变好看？\n只输出最简答案。","target":"冷柜灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市里什么门一推开就关不上，顾客却最愿意进？\n只输出最简答案。","target":"入口","meta":{"family":"synthetic"}}

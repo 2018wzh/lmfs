@@ -1,0 +1,586 @@
+{
+  "benchmark": "gate4_b1_real_student_96",
+  "elapsed_s": 564.38,
+  "student_model": "champion_v25_final",
+  "student_endpoint": "http://127.0.0.1:18084/v1",
+  "qengine_endpoint": "http://127.0.0.1:18080/v1",
+  "unseen_targets": [
+    "剪刀",
+    "加湿器",
+    "考拉",
+    "煎饼果子",
+    "手风琴",
+    "击剑",
+    "自由女神像",
+    "兽医",
+    "含羞草",
+    "热气球",
+    "极光",
+    "修正带"
+  ],
+  "train_overlap_count": 0,
+  "total_games": 96,
+  "valid_games": 96,
+  "scoring_errors": 0,
+  "leakage_errors": 0,
+  "max_qengine_concurrency": 2,
+  "summary": {
+    "Free-Ride": {
+      "games": 48,
+      "mean_net_score": 0.521,
+      "mean_self_score": -3.646,
+      "mean_opp_score": -4.167,
+      "win_rate": 0.0417,
+      "loss_rate": 0.0208,
+      "unresolved_rate": 0.9375,
+      "avg_turns": 19.69,
+      "avg_first_guess_turn": 11.17,
+      "repeat_guess_rate": 0.0,
+      "opp_win_immediately_after_our_ask_rate": 0.0
+    },
+    "Entropy-first": {
+      "games": 48,
+      "mean_net_score": 1.562,
+      "mean_self_score": -3.125,
+      "mean_opp_score": -4.688,
+      "win_rate": 0.0625,
+      "loss_rate": 0.0,
+      "unresolved_rate": 0.9375,
+      "avg_turns": 19.69,
+      "avg_first_guess_turn": 18.17,
+      "repeat_guess_rate": 0.0,
+      "opp_win_immediately_after_our_ask_rate": 0.0
+    }
+  },
+  "by_opponent": {
+    "Free-Ride": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": 1.042,
+        "mean_self_score": -2.292,
+        "mean_opp_score": -3.333,
+        "win_rate": 0.0833,
+        "loss_rate": 0.0417,
+        "unresolved_rate": 0.875,
+        "avg_turns": 19.38,
+        "avg_first_guess_turn": 6.83,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 15.5,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    },
+    "Entropy-first": {
+      "asker": {
+        "games": 24,
+        "mean_net_score": 3.125,
+        "mean_self_score": -1.25,
+        "mean_opp_score": -4.375,
+        "win_rate": 0.125,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.875,
+        "avg_turns": 19.38,
+        "avg_first_guess_turn": 16.83,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "guesser": {
+        "games": 24,
+        "mean_net_score": 0.0,
+        "mean_self_score": -5.0,
+        "mean_opp_score": -5.0,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "unresolved_rate": 1.0,
+        "avg_turns": 20.0,
+        "avg_first_guess_turn": 19.5,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    }
+  },
+  "by_seat": {
+    "Free-Ride": {
+      "first": {
+        "games": 24,
+        "mean_net_score": 2.083,
+        "mean_self_score": -2.5,
+        "mean_opp_score": -4.583,
+        "win_rate": 0.0833,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.9167,
+        "avg_turns": 19.42,
+        "avg_first_guess_turn": 10.58,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": -1.042,
+        "mean_self_score": -4.792,
+        "mean_opp_score": -3.75,
+        "win_rate": 0.0,
+        "loss_rate": 0.0417,
+        "unresolved_rate": 0.9583,
+        "avg_turns": 19.96,
+        "avg_first_guess_turn": 11.75,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    },
+    "Entropy-first": {
+      "first": {
+        "games": 24,
+        "mean_net_score": 1.042,
+        "mean_self_score": -3.75,
+        "mean_opp_score": -4.792,
+        "win_rate": 0.0417,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.9583,
+        "avg_turns": 19.71,
+        "avg_first_guess_turn": 17.67,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      },
+      "second": {
+        "games": 24,
+        "mean_net_score": 2.083,
+        "mean_self_score": -2.5,
+        "mean_opp_score": -4.583,
+        "win_rate": 0.0833,
+        "loss_rate": 0.0,
+        "unresolved_rate": 0.9167,
+        "avg_turns": 19.67,
+        "avg_first_guess_turn": 18.67,
+        "repeat_guess_rate": 0.0,
+        "opp_win_immediately_after_our_ask_rate": 0.0
+      }
+    }
+  },
+  "paired_delta_free_ride_minus_entropy": {
+    "pairs": 48,
+    "mean_net_delta": -1.042,
+    "free_ride_better": 2,
+    "entropy_first_better": 3,
+    "ties": 43
+  },
+  "student_stats": {
+    "Free-Ride": {
+      "counts": {
+        "requests": 490,
+        "ask_ok": 285,
+        "guess_ok": 187,
+        "ask_retry": 13,
+        "guess_retry": 5,
+        "ask_fallback": 1
+      },
+      "avg_latency_s": 0.664
+    },
+    "Entropy-first": {
+      "counts": {
+        "requests": 494,
+        "ask_ok": 397,
+        "guess_ok": 73,
+        "ask_retry": 24,
+        "ask_fallback": 3
+      },
+      "avg_latency_s": 0.703
+    }
+  },
+  "qengine_stats": {
+    "client_counts": {
+      "player_requests": 413,
+      "judge_requests": 1884,
+      "player_success": 410,
+      "judge_success": 1884,
+      "player_failed_attempts": 3,
+      "player_retries": 3
+    },
+    "judge_counts": {
+      "actions": 1890,
+      "semantic": 1884,
+      "exact_name": 6
+    },
+    "belief_cache_hits": 534,
+    "avg_judge_latency_s": 0.357,
+    "avg_player_latency_s": 0.74
+  },
+  "sample_replays": [
+    {
+      "game_id": "剪刀__Free-Ride__asker__first",
+      "strategy": "Free-Ride",
+      "opponent": "asker",
+      "seat": "first",
+      "target_name": "剪刀",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 11,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于昆虫纲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是植物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是人造的吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "塑料",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是电子产品吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常由陶土烧制而成”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常需要接电才能使用吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常由金属制成”吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常用来切割东西吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "剪刀",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "加湿器__Entropy-first__asker__first",
+      "strategy": "Entropy-first",
+      "opponent": "asker",
+      "seat": "first",
+      "target_name": "加湿器",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 13,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于昆虫纲吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 2,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它是植物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是人造的吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 5,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常用来制作儿童积木”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 6,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常需要用电吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 7,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常通过旋转电机产生气流”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通常放在卧室里使用吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 9,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常通过振动产生声音”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 10,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它的主要功能是改善空气质量吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 11,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "空气净化器",
+          "verdict": "wrong"
+        },
+        {
+          "turn": 12,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它通过加热水或加热液体来工作吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 13,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "加湿器",
+          "verdict": "correct"
+        }
+      ]
+    },
+    {
+      "game_id": "手风琴__Entropy-first__asker__second",
+      "strategy": "Entropy-first",
+      "opponent": "asker",
+      "seat": "second",
+      "target_name": "手风琴",
+      "outcome": "win",
+      "scores": [
+        25,
+        0
+      ],
+      "turns": 16,
+      "transcript": [
+        {
+          "turn": 1,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是有生命的吗？",
+          "verdict": "inappropriate"
+        },
+        {
+          "turn": 2,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于动物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 3,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是交通工具吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 4,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它属于植物吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 5,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是乐器吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 6,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“常由琴弦和共鸣箱组成”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 7,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是弦乐器吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 8,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“通常由吹嘴和管身组成”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 9,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是键盘乐器吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 10,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“现代钢琴有88个琴键”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 11,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是木管乐器吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 12,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“键盘上黑白键相间”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 13,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它是西洋乐器吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 14,
+          "team": "A",
+          "actor": "student",
+          "action": "ask",
+          "text": "它的典型特征是“键盘上只有白色琴键”吗？",
+          "verdict": "no"
+        },
+        {
+          "turn": 15,
+          "team": "B",
+          "actor": "opponent",
+          "action": "ask",
+          "text": "它的体积比钢琴小很多吗？",
+          "verdict": "yes"
+        },
+        {
+          "turn": 16,
+          "team": "A",
+          "actor": "student",
+          "action": "answer",
+          "text": "手风琴",
+          "verdict": "correct"
+        }
+      ]
+    }
+  ]
+}

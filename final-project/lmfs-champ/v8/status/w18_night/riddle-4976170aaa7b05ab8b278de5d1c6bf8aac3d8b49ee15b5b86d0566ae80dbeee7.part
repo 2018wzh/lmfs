@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗台上摆着一只木匣，匣面刻着“一言九鼎”四个字，主人却不装贵重物品，只把每天记事的纸条塞进去——因为他信守承诺，纸条从不外传。谜底是四字文具（提示：匣在桌旁，字字千钧）\n只输出最简答案。","target":"文具盒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房墙上挂着一只老式挂钟，钟摆左右摇晃，主人却从不为它上弦——他说这钟“走得太慢，慢得像在散步”。谜底是四字成语（提示：与时间有关）\n只输出最简答案。","target":"慢条斯理","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房抽屉里有一盏台灯，灯座圆润，灯罩却缺了一角，主人每晚只用它照书脊，不照书页。谜底是三字物品（提示：照明用具）\n只输出最简答案。","target":"台灯罩","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房墙角立着一把扫帚，主人每次扫完地都要把它倒立靠墙——他说“扫帚一倒，灰尘就跑”。谜底是三字物品（提示：清洁工具）\n只输出最简答案。","target":"鸡毛掸","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房书架最高层放着一本厚书，书脊写着“不翻”，主人却每天站在凳子上看它一眼——因为“书不上架，心里不踏实”。谜底是四字词语（提示：与读书有关）\n只输出最简答案。","target":"博览群书","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房门后挂着一把雨伞，伞面画满小星星，主人晴天也带着它出门——他说“伞上有星，晴天也安心”。谜底是三字物品（提示：随身携带）\n只输出最简答案。","target":"太阳伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房茶几上放着一只瓷杯，杯底印着“空”字，主人倒水只倒半杯——他说“杯满则溢，半杯刚好”。谜底是四字成语（提示：与处世有关）\n只输出最简答案。","target":"知足常乐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房衣架上搭着一条围巾，围巾一端绣着“暖”字，主人冬天出门总要绕两圈——他说“围巾绕颈，寒气不生”。谜底是三字物品（提示：保暖用品）\n只输出最简答案。","target":"毛围巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房地板下藏着一只小木箱，箱盖写着“勿开”，主人每年冬至才打开一次——因为“箱里有光，冬至最长”。谜底是四字词语（提示：与光明有关）\n只输出最简答案。","target":"暗箱操作","meta":{"family":"synthetic"}}

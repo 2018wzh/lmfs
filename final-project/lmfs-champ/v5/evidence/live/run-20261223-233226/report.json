@@ -1,0 +1,873 @@
+[
+  {
+    "bank": "01",
+    "sha256": "fa81e7ef0e8987d97459f173af6db7f3d57b05514d971b9b3f8f27b6a443f91b",
+    "cards": [
+      {
+        "number": 1,
+        "kind": "arc",
+        "counts": {
+          "start": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.021
+      },
+      {
+        "number": 2,
+        "kind": "arc",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.022
+      },
+      {
+        "number": 3,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.043
+      },
+      {
+        "number": 4,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.018
+      },
+      {
+        "number": 5,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.04
+      },
+      {
+        "number": 6,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.039
+      },
+      {
+        "number": 7,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.02
+      },
+      {
+        "number": 8,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.022
+      },
+      {
+        "number": 9,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.445
+      },
+      {
+        "number": 10,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.384
+      },
+      {
+        "number": 11,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.855
+      },
+      {
+        "number": 12,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.837
+      },
+      {
+        "number": 13,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 1,
+          "help": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [
+          "A"
+        ],
+        "tiles": [
+          [
+            9
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            5,
+            3
+          ]
+        ],
+        "elapsed_s": 5.41
+      },
+      {
+        "number": 14,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [
+          [
+            2
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        "elapsed_s": 6.011
+      },
+      {
+        "number": 15,
+        "kind": "object",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 8.394
+      },
+      {
+        "number": 16,
+        "kind": "object",
+        "counts": {
+          "next": 2,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 7.61
+      }
+    ],
+    "counts": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 16,
+      "answer": 17,
+      "correct": 11,
+      "next": 16,
+      "wrong": 6,
+      "pick": 2,
+      "help": 1,
+      "ask": 40,
+      "no": 40
+    },
+    "used": {
+      "A": 1,
+      "B": 0
+    },
+    "health_ok": true,
+    "illegal": 0,
+    "paid": 0,
+    "proxy_score": {
+      "A": 50,
+      "B": 30
+    }
+  },
+  {
+    "bank": "03",
+    "sha256": "9ab900593abb14f833ed254edea5a1e6f95db93afbced69abb61a4c2d517c4ec",
+    "cards": [
+      {
+        "number": 1,
+        "kind": "arc",
+        "counts": {
+          "start": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.023
+      },
+      {
+        "number": 2,
+        "kind": "arc",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 10.891
+      },
+      {
+        "number": 3,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.046
+      },
+      {
+        "number": 4,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.022
+      },
+      {
+        "number": 5,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "no_buzz": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 25.002
+      },
+      {
+        "number": 6,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.893
+      },
+      {
+        "number": 7,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.042
+      },
+      {
+        "number": 8,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.021
+      },
+      {
+        "number": 9,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "help": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [
+          "B"
+        ],
+        "tiles": [],
+        "elapsed_s": 5.165
+      },
+      {
+        "number": 10,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.345
+      },
+      {
+        "number": 11,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.374
+      },
+      {
+        "number": 12,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.102
+      },
+      {
+        "number": 13,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 1,
+          "help": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [
+          "A"
+        ],
+        "tiles": [
+          [
+            5
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            5,
+            2,
+            9
+          ]
+        ],
+        "elapsed_s": 6.212
+      },
+      {
+        "number": 14,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 1,
+          "help": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [
+          "B"
+        ],
+        "tiles": [
+          [
+            8
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            5,
+            3
+          ]
+        ],
+        "elapsed_s": 6.21
+      },
+      {
+        "number": 15,
+        "kind": "object",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 7.593
+      },
+      {
+        "number": 16,
+        "kind": "object",
+        "counts": {
+          "next": 2,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 8.976
+      }
+    ],
+    "counts": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 15,
+      "answer": 16,
+      "correct": 10,
+      "next": 16,
+      "wrong": 6,
+      "no_buzz": 1,
+      "help": 3,
+      "pick": 2,
+      "ask": 40,
+      "no": 40
+    },
+    "used": {
+      "A": 1,
+      "B": 2
+    },
+    "health_ok": true,
+    "illegal": 0,
+    "paid": 0,
+    "proxy_score": {
+      "A": 10,
+      "B": 50
+    }
+  },
+  {
+    "bank": "06",
+    "sha256": "f8bc761b9fe95a17069c65f790a2d16bff17d146b2d641d70cd24e5d14867207",
+    "cards": [
+      {
+        "number": 1,
+        "kind": "arc",
+        "counts": {
+          "start": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.486
+      },
+      {
+        "number": 2,
+        "kind": "arc",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 13.039
+      },
+      {
+        "number": 3,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.005
+      },
+      {
+        "number": 4,
+        "kind": "picture",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.031
+      },
+      {
+        "number": 5,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.025
+      },
+      {
+        "number": 6,
+        "kind": "poem",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.025
+      },
+      {
+        "number": 7,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.014
+      },
+      {
+        "number": 8,
+        "kind": "riddle",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.004
+      },
+      {
+        "number": 9,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "help": 1,
+          "answer": 2,
+          "wrong": 2
+        },
+        "helps": [
+          "A"
+        ],
+        "tiles": [],
+        "elapsed_s": 5.164
+      },
+      {
+        "number": 10,
+        "kind": "math",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 5.366
+      },
+      {
+        "number": 11,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.204
+      },
+      {
+        "number": 12,
+        "kind": "code",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 6.388
+      },
+      {
+        "number": 13,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 2,
+          "help": 1,
+          "answer": 2,
+          "wrong": 1,
+          "correct": 1
+        },
+        "helps": [
+          "B"
+        ],
+        "tiles": [
+          [
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            5,
+            3
+          ],
+          [
+            6,
+            5,
+            3,
+            2
+          ]
+        ],
+        "elapsed_s": 6.415
+      },
+      {
+        "number": 14,
+        "kind": "cast",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "pick": 1,
+          "help": 1,
+          "answer": 1,
+          "correct": 1
+        },
+        "helps": [
+          "A"
+        ],
+        "tiles": [
+          [
+            1
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            5,
+            8
+          ]
+        ],
+        "elapsed_s": 6.205
+      },
+      {
+        "number": 15,
+        "kind": "object",
+        "counts": {
+          "next": 1,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 8.429
+      },
+      {
+        "number": 16,
+        "kind": "object",
+        "counts": {
+          "next": 2,
+          "buzz_open": 1,
+          "buzz": 1,
+          "ask": 20,
+          "no": 20
+        },
+        "helps": [],
+        "tiles": [],
+        "elapsed_s": 8.558
+      }
+    ],
+    "counts": {
+      "join": 2,
+      "start": 1,
+      "buzz_open": 16,
+      "buzz": 16,
+      "answer": 20,
+      "correct": 9,
+      "next": 16,
+      "wrong": 11,
+      "help": 3,
+      "pick": 3,
+      "ask": 40,
+      "no": 40
+    },
+    "used": {
+      "A": 2,
+      "B": 1
+    },
+    "health_ok": true,
+    "illegal": 0,
+    "paid": 0,
+    "proxy_score": {
+      "A": 20,
+      "B": 15
+    }
+  }
+]

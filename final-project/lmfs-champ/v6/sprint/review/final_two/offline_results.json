@@ -1,0 +1,566 @@
+{
+  "candidates": {
+    "mb_shared_4": {
+      "contribution": 5.178571428571429,
+      "observed_first_final_reserve_only": 106.60714285714286,
+      "values": {
+        "arc": {
+          "hits": 25,
+          "missed_fast": 0,
+          "verified_unused": 4
+        },
+        "code": {
+          "hits": 48,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "math": {
+          "hits": 29,
+          "missed_fast": 2,
+          "verified_unused": 6
+        },
+        "picture": {
+          "hits": 34,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "poem": {
+          "hits": 51,
+          "missed_fast": 0,
+          "verified_unused": 0
+        },
+        "riddle": {
+          "hits": 28,
+          "missed_fast": 0,
+          "verified_unused": 0
+        }
+      }
+    },
+    "mb_tuning": {
+      "contribution": 5.0,
+      "observed_first_final_reserve_only": 106.96428571428571,
+      "values": {
+        "arc": {
+          "hits": 25,
+          "missed_fast": 0,
+          "verified_unused": 4
+        },
+        "code": {
+          "hits": 49,
+          "missed_fast": 0,
+          "verified_unused": 0
+        },
+        "math": {
+          "hits": 29,
+          "missed_fast": 2,
+          "verified_unused": 6
+        },
+        "picture": {
+          "hits": 34,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "poem": {
+          "hits": 51,
+          "missed_fast": 0,
+          "verified_unused": 0
+        },
+        "riddle": {
+          "hits": 28,
+          "missed_fast": 0,
+          "verified_unused": 1
+        }
+      }
+    },
+    "mb_tuning2": {
+      "contribution": 3.75,
+      "observed_first_final_reserve_only": 105.53571428571429,
+      "values": {
+        "arc": {
+          "hits": 24,
+          "missed_fast": 0,
+          "verified_unused": 4
+        },
+        "code": {
+          "hits": 48,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "math": {
+          "hits": 30,
+          "missed_fast": 1,
+          "verified_unused": 2
+        },
+        "picture": {
+          "hits": 34,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "poem": {
+          "hits": 52,
+          "missed_fast": 0,
+          "verified_unused": 0
+        },
+        "riddle": {
+          "hits": 28,
+          "missed_fast": 0,
+          "verified_unused": 1
+        }
+      }
+    },
+    "shared_retest": {
+      "contribution": 3.392857142857143,
+      "observed_first_final_reserve_only": 104.82142857142857,
+      "values": {
+        "arc": {
+          "hits": 25,
+          "missed_fast": 0,
+          "verified_unused": 4
+        },
+        "code": {
+          "hits": 48,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "math": {
+          "hits": 30,
+          "missed_fast": 1,
+          "verified_unused": 2
+        },
+        "picture": {
+          "hits": 34,
+          "missed_fast": 0,
+          "verified_unused": 1
+        },
+        "poem": {
+          "hits": 51,
+          "missed_fast": 0,
+          "verified_unused": 0
+        },
+        "riddle": {
+          "hits": 27,
+          "missed_fast": 0,
+          "verified_unused": 0
+        }
+      }
+    }
+  },
+  "combinations": [
+    {
+      "cluster95_descriptive": [
+        0,
+        2.142857142857143
+      ],
+      "label": "arc + near_integer_diagnostic",
+      "mean_best": 1.0714285714285714,
+      "n_donor_banks": 3,
+      "runs": {
+        "mb_shared_4": {
+          "gain": 4,
+          "loss": 0,
+          "n_change": 5,
+          "per_bank": 1.4285714285714286,
+          "raw": 40
+        },
+        "mb_tuning": {
+          "gain": 3,
+          "loss": 0,
+          "n_change": 4,
+          "per_bank": 1.0714285714285714,
+          "raw": 30
+        },
+        "mb_tuning2": {
+          "gain": 3,
+          "loss": 0,
+          "n_change": 4,
+          "per_bank": 1.0714285714285714,
+          "raw": 30
+        },
+        "shared_retest": {
+          "gain": 3,
+          "loss": 0,
+          "n_change": 4,
+          "per_bank": 1.0714285714285714,
+          "raw": 30
+        }
+      }
+    },
+    {
+      "cluster95_descriptive": [
+        0.35714285714285715,
+        3.2142857142857144
+      ],
+      "label": "all_with_cast",
+      "mean_best": 1.6071428571428572,
+      "n_donor_banks": 4,
+      "runs": {
+        "mb_shared_4": {
+          "gain": 5,
+          "loss": 0,
+          "n_change": 7,
+          "per_bank": 1.9642857142857142,
+          "raw": 55
+        },
+        "mb_tuning": {
+          "gain": 4,
+          "loss": 0,
+          "n_change": 6,
+          "per_bank": 1.6071428571428572,
+          "raw": 45
+        },
+        "mb_tuning2": {
+          "gain": 4,
+          "loss": 0,
+          "n_change": 6,
+          "per_bank": 1.6071428571428572,
+          "raw": 45
+        },
+        "shared_retest": {
+          "gain": 4,
+          "loss": 0,
+          "n_change": 6,
+          "per_bank": 1.6071428571428572,
+          "raw": 45
+        }
+      }
+    }
+  ],
+  "donor": [
+    {
+      "pair": [
+        "mb_full",
+        "L-fast_arc"
+      ],
+      "per_kind": {
+        "arc": {
+          "donor_fast": 1,
+          "donor_verify": 0,
+          "gain": 1,
+          "loss": 1
+        },
+        "cast": {
+          "donor_fast": 4,
+          "donor_verify": 0,
+          "gain": 4,
+          "loss": 6
+        },
+        "code": {
+          "donor_fast": 1,
+          "donor_verify": 0,
+          "gain": 1,
+          "loss": 6
+        },
+        "math": {
+          "donor_fast": 3,
+          "donor_verify": 0,
+          "gain": 3,
+          "loss": 7
+        },
+        "picture": {
+          "donor_fast": 8,
+          "donor_verify": 1,
+          "gain": 9,
+          "loss": 1
+        },
+        "poem": {
+          "donor_fast": 3,
+          "donor_verify": 1,
+          "gain": 4,
+          "loss": 2
+        },
+        "riddle": {
+          "donor_fast": 6,
+          "donor_verify": 0,
+          "gain": 6,
+          "loss": 5
+        }
+      }
+    },
+    {
+      "pair": [
+        "mb_repeat",
+        "L-fast_arc_rep"
+      ],
+      "per_kind": {
+        "arc": {
+          "donor_fast": 1,
+          "donor_verify": 0,
+          "gain": 1,
+          "loss": 2
+        },
+        "cast": {
+          "donor_fast": 3,
+          "donor_verify": 0,
+          "gain": 3,
+          "loss": 6
+        },
+        "code": {
+          "donor_fast": 2,
+          "donor_verify": 0,
+          "gain": 2,
+          "loss": 5
+        },
+        "math": {
+          "donor_fast": 5,
+          "donor_verify": 1,
+          "gain": 6,
+          "loss": 3
+        },
+        "picture": {
+          "donor_fast": 8,
+          "donor_verify": 1,
+          "gain": 9,
+          "loss": 1
+        },
+        "poem": {
+          "donor_fast": 3,
+          "donor_verify": 1,
+          "gain": 4,
+          "loss": 2
+        },
+        "riddle": {
+          "donor_fast": 6,
+          "donor_verify": 0,
+          "gain": 6,
+          "loss": 6
+        }
+      }
+    },
+    {
+      "pair": [
+        "mb_shared_4",
+        "L-shared_p305"
+      ],
+      "per_kind": {
+        "arc": {
+          "donor_fast": 0,
+          "donor_verify": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "cast": {
+          "donor_fast": 4,
+          "donor_verify": 0,
+          "gain": 4,
+          "loss": 5
+        },
+        "code": {
+          "donor_fast": 2,
+          "donor_verify": 0,
+          "gain": 2,
+          "loss": 8
+        },
+        "math": {
+          "donor_fast": 3,
+          "donor_verify": 0,
+          "gain": 3,
+          "loss": 7
+        },
+        "picture": {
+          "donor_fast": 8,
+          "donor_verify": 1,
+          "gain": 9,
+          "loss": 1
+        },
+        "poem": {
+          "donor_fast": 3,
+          "donor_verify": 1,
+          "gain": 4,
+          "loss": 2
+        },
+        "riddle": {
+          "donor_fast": 6,
+          "donor_verify": 0,
+          "gain": 6,
+          "loss": 6
+        }
+      }
+    },
+    {
+      "pair": [
+        "mb_shared_2",
+        "L-shared_p305_2"
+      ],
+      "per_kind": {
+        "arc": {
+          "donor_fast": 0,
+          "donor_verify": 0,
+          "gain": 0,
+          "loss": 4
+        },
+        "cast": {
+          "donor_fast": 4,
+          "donor_verify": 0,
+          "gain": 4,
+          "loss": 5
+        },
+        "code": {
+          "donor_fast": 2,
+          "donor_verify": 0,
+          "gain": 2,
+          "loss": 7
+        },
+        "math": {
+          "donor_fast": 3,
+          "donor_verify": 1,
+          "gain": 4,
+          "loss": 7
+        },
+        "picture": {
+          "donor_fast": 8,
+          "donor_verify": 1,
+          "gain": 9,
+          "loss": 1
+        },
+        "poem": {
+          "donor_fast": 3,
+          "donor_verify": 1,
+          "gain": 4,
+          "loss": 2
+        },
+        "riddle": {
+          "donor_fast": 6,
+          "donor_verify": 0,
+          "gain": 6,
+          "loss": 5
+        }
+      }
+    }
+  ],
+  "effects": {
+    "arc": {
+      "active": 29,
+      "all": {
+        "gain": 23,
+        "same": 35
+      },
+      "alt": {
+        "gain": 15,
+        "same": 31
+      },
+      "current": {
+        "mb_shared_4": {
+          "gain": 2,
+          "same": 1
+        },
+        "mb_tuning": {
+          "gain": 2,
+          "same": 1
+        },
+        "mb_tuning2": {
+          "gain": 2,
+          "same": 1
+        },
+        "shared_retest": {
+          "gain": 2,
+          "same": 1
+        }
+      },
+      "gain_ids": [
+        "bank-18-02",
+        "bank-20-01",
+        "bank-30-01"
+      ],
+      "ids": 5,
+      "loss_ids": []
+    },
+    "cast": {
+      "active": 30,
+      "all": {
+        "gain": 34,
+        "loss": 4,
+        "same": 22
+      },
+      "alt": {
+        "gain": 30,
+        "loss": 4,
+        "same": 18
+      },
+      "current": {
+        "mb_shared_4": {
+          "gain": 1,
+          "same": 1
+        },
+        "mb_tuning": {
+          "gain": 1,
+          "same": 1
+        },
+        "mb_tuning2": {
+          "gain": 1,
+          "same": 1
+        },
+        "shared_retest": {
+          "gain": 1,
+          "same": 1
+        }
+      },
+      "gain_ids": [
+        "bank-32-13",
+        "bank-11-13",
+        "bank-37-13",
+        "bank-31-14",
+        "bank-24-14",
+        "bank-27-13"
+      ],
+      "ids": 13,
+      "loss_ids": [
+        "bank-19-14",
+        "bank-23-14"
+      ]
+    },
+    "round_probe": {
+      "active": 25,
+      "all": {
+        "gain": 26,
+        "same": 1
+      },
+      "alt": {
+        "gain": 21,
+        "same": 1
+      },
+      "current": {
+        "mb_shared_4": {
+          "gain": 2
+        },
+        "mb_tuning": {
+          "gain": 1
+        },
+        "mb_tuning2": {
+          "gain": 1
+        },
+        "shared_retest": {
+          "gain": 1
+        }
+      },
+      "gain_ids": [
+        "bank-42-10",
+        "bank-45-09"
+      ],
+      "ids": 3,
+      "loss_ids": []
+    }
+  },
+  "note": "Post-hoc signals only. Same frozen Dev 28, 35 saved runs, four delivery settings. Not new scores. No input to solver.",
+  "stable_by_kind": {
+    "arc": 31,
+    "cast": 26,
+    "code": 7,
+    "math": 26,
+    "picture": 22,
+    "poem": 4,
+    "riddle": 27
+  },
+  "steady_misses_across_all": {
+    "by_kind": {
+      "arc": 31,
+      "cast": 21,
+      "code": 5,
+      "math": 19,
+      "picture": 12,
+      "poem": 1,
+      "riddle": 20
+    },
+    "n": 109,
+    "points": 43.57142857142857
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "fresh training-side diagnostic only. 96 unseen drawings using known task families. No use for student training or model selection on target answers.",
+  "labels_sha256": "6580249bab26f8807a07b1035139458f3f787a9d3074266b76915625a20acb36",
+  "arms": {
+    "0": {
+      "correct": 23,
+      "by_family": {
+        "angular": 23,
+        "percent": 0,
+        "stack": 0,
+        "route": 0
+      },
+      "both_correct": 11,
+      "n": 96,
+      "pairs": 48,
+      "finish": {
+        "stop": 96
+      },
+      "mean_tokens": 3.97,
+      "mean_thinking": 0,
+      "p50_ms": 176.73,
+      "p95_ms": 260.49
+    },
+    "320": {
+      "correct": 41,
+      "by_family": {
+        "angular": 24,
+        "percent": 3,
+        "stack": 13,
+        "route": 1
+      },
+      "both_correct": 18,
+      "n": 96,
+      "pairs": 48,
+      "finish": {
+        "stop": 89,
+        "length": 7
+      },
+      "mean_tokens": 279.12,
+      "mean_thinking": 269.19,
+      "p50_ms": 746.31,
+      "p95_ms": 883.22
+    },
+    "-1": {
+      "correct": 89,
+      "by_family": {
+        "angular": 21,
+        "percent": 20,
+        "stack": 24,
+        "route": 24
+      },
+      "both_correct": 42,
+      "n": 96,
+      "pairs": 48,
+      "finish": {
+        "stop": 96
+      },
+      "mean_tokens": 65.51,
+      "mean_thinking": 0,
+      "p50_ms": 245.3,
+      "p95_ms": 398.84
+    },
+    "-2": {
+      "correct": 50,
+      "by_family": {
+        "angular": 22,
+        "percent": 4,
+        "stack": 24,
+        "route": 0
+      },
+      "both_correct": 24,
+      "n": 96,
+      "pairs": 48,
+      "finish": {
+        "stop": 57,
+        "length": 39
+      },
+      "mean_tokens": 109.54,
+      "mean_thinking": 0,
+      "p50_ms": 373.38,
+      "p95_ms": 535.65
+    },
+    "adaptive": {
+      "correct": 91,
+      "by_family": {
+        "angular": 23,
+        "percent": 20,
+        "stack": 24,
+        "route": 24
+      },
+      "both_correct": 44,
+      "n": 96,
+      "pairs": 48,
+      "finish": {
+        "stop": 96
+      },
+      "mean_tokens": 60.93,
+      "mean_thinking": 0,
+      "p50_ms": 245.44,
+      "p95_ms": 398.84
+    }
+  }
+}

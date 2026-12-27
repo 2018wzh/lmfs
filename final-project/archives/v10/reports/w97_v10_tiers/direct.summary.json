@@ -1,0 +1,35 @@
+{
+  "dev": 28,
+  "calib": 0,
+  "holdout": 0,
+  "seed": 6101,
+  "n": 392,
+  "p95_ms": 3236.6482242941856,
+  "scored_p95_ms": 3236.6482242941856,
+  "strict": {
+    "counts": {
+      "arc": 11,
+      "picture": 39,
+      "poem": 47,
+      "riddle": 31,
+      "math": 16,
+      "code": 0,
+      "cast": 35
+    },
+    "weighted": 70.17857142857143,
+    "review": 42
+  },
+  "clean": {
+    "counts": {
+      "arc": 11,
+      "picture": 39,
+      "poem": 47,
+      "riddle": 31,
+      "math": 16,
+      "code": 0,
+      "cast": 35
+    },
+    "weighted": 70.17857142857143,
+    "review": 42
+  }
+}

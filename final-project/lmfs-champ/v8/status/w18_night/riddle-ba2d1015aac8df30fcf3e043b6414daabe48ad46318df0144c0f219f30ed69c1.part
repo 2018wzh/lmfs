@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场跑道一圈400米，小明跑了三圈却只前进了200米，为什么？\n只输出最简答案。","target":"跑的是弯道","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场看台上坐满了人，却没有一个人在看比赛，为什么？\n只输出最简答案。","target":"在等散场","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上的足球运动员踢了一脚球，球没动，为什么？\n只输出最简答案。","target":"踢的是自己的脚","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边的记分牌上写着0比0，观众却欢呼起来，为什么？\n只输出最简答案。","target":"比赛刚开始","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场的篮球架下站着一个高个子，他却不敢投篮，为什么？\n只输出最简答案。","target":"没带球","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场游泳馆里，救生员救了十个人，自己却没湿，为什么？\n只输出最简答案。","target":"他在看监控","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上的裁判吹了三次哨，运动员都没停，为什么？\n只输出最简答案。","target":"比赛已结束","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场的跳远沙坑里，有人跳了三次都没留脚印，为什么？\n只输出最简答案。","target":"跳的是影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场边的小卖部卖了一整天饮料，一瓶都没出去，为什么？\n只输出最简答案。","target":"卖的是空瓶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场的跑道上，有个人跑了第一却哭了，为什么？\n只输出最简答案。","target":"他被罚下场","meta":{"family":"synthetic"}}

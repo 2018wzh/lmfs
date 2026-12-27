@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野里有一排稻草人，无论风吹雨打，它们白天黑夜都站在同一处，从不换位置，为什么？\n只输出最简答案。","target":"它们是稻草做的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田埂上放着一个竹篮，篮子没有盖子，可里面的空气怎么也装不满，为什么？\n只输出最简答案。","target":"篮子本来就是空的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫在田里种下一颗种子，浇水施肥，可它永远不会发芽，这是为什么？\n只输出最简答案。","target":"它是一颗煮熟的种子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野上空飞过一群鸟，没有一只扇翅膀，它们为什么没有掉下来？\n只输出最简答案。","target":"它们是纸飞机形状的风筝","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田边的小溪一直往低处流，可它从来没有流干过，为什么？\n只输出最简答案。","target":"有地下水不断补充","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田野里立着一块界碑，两边的人都说是自己家的，可它谁也不属于，为什么？\n只输出最简答案。","target":"它是公用的田埂标志","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田里有一口井，井口比井底大，可无论下多大的雨，井水都不会溢出来，为什么？\n只输出最简答案。","target":"井底有排水孔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫在田里干活时戴着一顶草帽，帽子下面却一点也晒不到太阳，为什么？\n只输出最简答案。","target":"草帽遮住了头顶","meta":{"family":"synthetic"}}

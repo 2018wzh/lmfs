@@ -1,0 +1,24 @@
+{
+  "direct": {
+    "n": 220,
+    "invalid": 14,
+    "different": 101,
+    "center": 57,
+    "pick": 58,
+    "rescued": 12,
+    "lost": 11,
+    "stable_center": 43,
+    "stable_pick": 36
+  },
+  "why": {
+    "n": 220,
+    "invalid": 1,
+    "different": 97,
+    "center": 57,
+    "pick": 59,
+    "rescued": 11,
+    "lost": 9,
+    "stable_center": 43,
+    "stable_pick": 42
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "slot": 5,
+  "gpu": "GPU-15a61bfa-4f8b-031c-7d60-812ac363d7c8",
+  "tag": "gb",
+  "argv": [
+    "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/sprint7/../../.venv-vllm/bin/python",
+    "-m",
+    "vllm.entrypoints.openai.api_server",
+    "--model",
+    "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/sprint7/gb/model",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18955",
+    "--dtype",
+    "bfloat16",
+    "--max-model-len",
+    "8192",
+    "--gpu-memory-utilization",
+    "0.502468",
+    "--no-enable-prefix-caching",
+    "--mm-processor-cache-gb",
+    "0",
+    "--limit-mm-per-prompt",
+    "{\"image\":1,\"video\":0}",
+    "--chat-template",
+    "/data/lmfs2026/wzhgjz/final_project/v6_review_1224/payload/slot5/serving/raw_image_template.jinja",
+    "--chat-template-content-format",
+    "openai",
+    "--max-num-seqs",
+    "4",
+    "--max-num-batched-tokens",
+    "4096",
+    "--enable-chunked-prefill"
+  ],
+  "parameters": {
+    "total_mib": 32607,
+    "nominal_budget_mib": 16384,
+    "quota_bytes": 20000000000,
+    "fraction": 0.502468,
+    "max_sequences": 4,
+    "max_batch_tokens": 4096,
+    "context": 8192
+  },
+  "samples": 368,
+  "initial_mib": 2,
+  "peak_mib": 15608,
+  "cases": [
+    {
+      "scenario": "cancel",
+      "probes": 5,
+      "running_after": 0.0,
+      "next_max_ms": 63.057020015548915
+    },
+    {
+      "scenario": "text48",
+      "n": 1,
+      "batches": 4,
+      "median_ms": 309.5,
+      "maximum_ms": 311.11,
+      "ttft_median_ms": 31.97,
+      "aggregate_tps": 155.09,
+      "long_tokens": null
+    },
+    {
+      "scenario": "text48",
+      "n": 2,
+      "batches": 4,
+      "median_ms": 334.72,
+      "maximum_ms": 335.81,
+      "ttft_median_ms": 32.79,
+      "aggregate_tps": 286.81,
+      "long_tokens": null
+    },
+    {
+      "scenario": "text48",
+      "n": 4,
+      "batches": 4,
+      "median_ms": 369.43,
+      "maximum_ms": 370.6,
+      "ttft_median_ms": 61.7,
+      "aggregate_tps": 519.72,
+      "long_tokens": null
+    },
+    {
+      "scenario": "image_score",
+      "n": 1,
+      "batches": 4,
+      "median_ms": 53.59,
+      "maximum_ms": 55.97,
+      "ttft_median_ms": null,
+      "aggregate_tps": null,
+      "long_tokens": null
+    },
+    {
+      "scenario": "image_score",
+      "n": 2,
+      "batches": 4,
+      "median_ms": 90.23,
+      "maximum_ms": 93.2,
+      "ttft_median_ms": null,
+      "aggregate_tps": null,
+      "long_tokens": null
+    },
+    {
+      "scenario": "image_score",
+      "n": 4,
+      "batches": 4,
+      "median_ms": 99.6,
+      "maximum_ms": 101.25,
+      "ttft_median_ms": null,
+      "aggregate_tps": null,
+      "long_tokens": null
+    },
+    {
+      "scenario": "text192",
+      "n": 1,
+      "batches": 4,
+      "median_ms": 1162.07,
+      "maximum_ms": 1165.36,
+      "ttft_median_ms": 29.99,
+      "aggregate_tps": 165.22,
+      "long_tokens": null
+    },
+    {
+      "scenario": "text192",
+      "n": 2,
+      "batches": 4,
+      "median_ms": 1259.5,
+      "maximum_ms": 1260.9,
+      "ttft_median_ms": 33.07,
+      "aggregate_tps": 304.88,
+      "long_tokens": null
+    },
+    {
+      "scenario": "text192",
+      "n": 4,
+      "batches": 4,
+      "median_ms": 1313.3,
+      "maximum_ms": 1313.85,
+      "ttft_median_ms": 61.01,
+      "aggregate_tps": 584.78,
+      "long_tokens": null
+    },
+    {
+      "scenario": "long_prefill",
+      "n": 1,
+      "batches": 2,
+      "median_ms": 317.33,
+      "maximum_ms": 319.23,
+      "ttft_median_ms": 251.64,
+      "aggregate_tps": 37.82,
+      "long_tokens": 5879
+    },
+    {
+      "scenario": "long_prefill",
+      "n": 2,
+      "batches": 2,
+      "median_ms": 543.31,
+      "maximum_ms": 545.21,
+      "ttft_median_ms": 403.13,
+      "aggregate_tps": 44.17,
+      "long_tokens": 5879
+    },
+    {
+      "scenario": "long_prefill",
+      "n": 4,
+      "batches": 2,
+      "median_ms": 1015.76,
+      "maximum_ms": 1017.4,
+      "ttft_median_ms": 657.38,
+      "aggregate_tps": 47.26,
+      "long_tokens": 5879
+    },
+    {
+      "scenario": "finish",
+      "preemptions": 0.0,
+      "errors_400": 0
+    }
+  ]
+}

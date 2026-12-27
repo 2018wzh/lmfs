@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂编号三十四，开工之前先点灯，灯灭之后人离去，留下一字在厂中。\n只输出最简答案。","target":"丁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间里头一条线，线头接着田一边，工人下班田里走，留下此字在眼前。\n只输出最简答案。","target":"细","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里来了一个人，站在门边不出声，问他为何不进去，他说门里有木横。\n只输出最简答案。","target":"闲","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n工厂编号三十四，三十四口人齐心，一口咬住厂字边，猜一字在车间。\n只输出最简答案。","target":"压","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n机器旁边有个人，人靠机器不出声，机器一停人就走，只剩一字在厂门。\n只输出最简答案。","target":"位","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里堆土三尺高，土上长出一棵苗，工人浇水不施肥，苗儿长得比人高。\n只输出最简答案。","target":"圭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n车间墙上挂张弓，弓弦一断落厂中，工人拾起看一看，原来是个字在胸。\n只输出最简答案。","target":"强","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里来了两个人，一前一后不出声，前面那人背着米，后面那人提着灯。\n只输出最简答案。","target":"粉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厂里有个木头人，木头人儿会说话，说他心里有口田，猜一字在车间。\n只输出最简答案。","target":"困","meta":{"family":"synthetic"}}

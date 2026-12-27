@@ -1,0 +1,7 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台化妆台上，一支铅笔掉进面霜罐，演员只好用什么写字？\n只输出最简答案。","target":"眉笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n幕间休息时观众排队买饮料，结果只剩空杯，大家喝的是什么？\n只输出最简答案。","target":"可乐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n戏班道具箱里少了件乐器，班主急得直跺脚，他缺的是什么？\n只输出最简答案。","target":"鼓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员在台上忘词，急得满头大汗，台下观众送上来的是什么？\n只输出最简答案。","target":"纸巾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员排练太投入，把道具电话摔了，导演说这叫什么？\n只输出最简答案。","target":"摔电话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演到动情处演员流下眼泪，灯光师顺手递上的是什么？\n只输出最简答案。","target":"手帕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n散场后观众饿了，剧场旁小店卖的是什么？\n只输出最简答案。","target":"夜宵","meta":{"family":"synthetic"}}

@@ -1,0 +1,98 @@
+{
+  "candidate": "B4E2",
+  "reference": "A3",
+  "summary": {
+    "A3": {
+      "score": 81.96428571428571,
+      "correct": 195,
+      "kinds": {
+        "arc": 19,
+        "picture": 41,
+        "riddle": 27,
+        "poem": 8,
+        "math": 31,
+        "code": 41,
+        "cast": 28
+      },
+      "p95": 3950.248222798109,
+      "empty": 12,
+      "review": 44,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "eligible": true,
+      "folder": "arc_only",
+      "sha": "00137dda7a4a5583609b544f8980f95344c3c15f612d9c98aa820f9736b2b1fb"
+    },
+    "B4E1": {
+      "score": 88.57142857142857,
+      "correct": 212,
+      "kinds": {
+        "arc": 15,
+        "picture": 42,
+        "riddle": 29,
+        "poem": 28,
+        "math": 26,
+        "code": 42,
+        "cast": 30
+      },
+      "p95": 3783.7758250534534,
+      "empty": 9,
+      "review": 41,
+      "ci": [
+        2.142857142857143,
+        10.892857142857142
+      ],
+      "eligible": true,
+      "folder": "b4_run/e1",
+      "sha": "e4cdd79c8f70c402b6b2c9222069ff435debd94cd6ab65619659b807c12438c4"
+    },
+    "B4E2": {
+      "score": 90.35714285714286,
+      "correct": 216,
+      "kinds": {
+        "arc": 17,
+        "picture": 42,
+        "riddle": 28,
+        "poem": 32,
+        "math": 23,
+        "code": 44,
+        "cast": 30
+      },
+      "p95": 3818.4020332992077,
+      "empty": 7,
+      "review": 42,
+      "ci": [
+        3.75,
+        13.035714285714286
+      ],
+      "eligible": true,
+      "folder": "b4_run/e2",
+      "sha": "bc989a30fbbf2a37a76c66cdb9be6d1d7694be99ab1b57a4a3897316b91c3135"
+    },
+    "B5": {
+      "score": 79.10714285714286,
+      "correct": 187,
+      "kinds": {
+        "arc": 18,
+        "picture": 37,
+        "riddle": 29,
+        "poem": 7,
+        "math": 27,
+        "code": 41,
+        "cast": 28
+      },
+      "p95": 3408.7351076304913,
+      "empty": 13,
+      "review": 46,
+      "ci": [
+        -8.571428571428571,
+        2.857142857142857
+      ],
+      "eligible": true,
+      "folder": "b5_run",
+      "sha": "b96f182290960360b5ac15f0c6bfa6a8210fdf1ac98979ffb6007afe7556df30"
+    }
+  }
+}

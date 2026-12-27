@@ -1,0 +1,33 @@
+{
+  "rejected": {
+    "object/frozen_match": 21,
+    "code/signature": 13
+  },
+  "accepted_checks_hits": 0,
+  "source_index_sizes": [
+    2941,
+    1308,
+    2867
+  ],
+  "train": {
+    "n": 488,
+    "kinds": {
+      "object": 229,
+      "code": 259
+    },
+    "groups": 43,
+    "sha256": "ec9160bb15be2f00b9b72a80fa5a55bedab65d85b3a53bd74f3f1723601075c1"
+  },
+  "dev": {
+    "n": 0,
+    "kinds": {},
+    "groups": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "check": {
+    "n": 0,
+    "kinds": {},
+    "groups": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

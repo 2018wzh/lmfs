@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场上有人喊“投中了”，其实是夸什么生活用品结实？\n只输出最简答案。","target":"篮筐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跑道上选手说“我跑第一”，其实在说家里哪种电器？\n只输出最简答案。","target":"电风扇","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n足球门前守门员喊“别踢了”，其实是提醒什么事？\n只输出最简答案。","target":"别踢被子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n游泳池边有人喊“水太深”，其实在说哪种文具？\n只输出最简答案。","target":"墨水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n跳高架旁说“再高一点”，其实在说哪种家具？\n只输出最简答案。","target":"高凳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n接力赛中喊“快接住”，其实是说哪种厨房用品？\n只输出最简答案。","target":"碟子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n体育场看台上说“人真多”，其实在说哪种水果？\n只输出最简答案。","target":"桃","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n篮球场边有人说“投篮准”，其实在夸哪种调味品？\n只输出最简答案。","target":"盐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n田径场终点有人喊“冲线了”，其实在说哪种布料？\n只输出最简答案。","target":"棉线","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n运动场洗手间有人说“排队等”，其实在说哪种出行方式？\n只输出最简答案。","target":"等车","meta":{"family":"synthetic"}}

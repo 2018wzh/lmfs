@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爸爸在客厅用遥控器把电视机关了，可电视画面还在动，为什么？\n只输出最简答案。","target":"放的是录像","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈把菜切好了却不做饭，反而把菜倒进垃圾袋，为什么？\n只输出最简答案。","target":"在择菜扔烂叶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里水龙头明明关紧了，水表却还会慢慢转，为什么？\n只输出最简答案。","target":"水管漏水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n弟弟把闹钟调到六点，闹钟响了六次，他却一次也没醒，为什么？\n只输出最简答案。","target":"是贪睡功能","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冰箱门关得严严实实，里面的灯却一直亮着，为什么？\n只输出最简答案。","target":"门没关严","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n爷爷把眼镜摘下来擦了三遍，看东西还是模糊，为什么？\n只输出最简答案。","target":"眼镜片花了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n家里的钟挂在墙上，却比手机慢了一小时，为什么？\n只输出最简答案。","target":"钟没电停过","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n妈妈洗好的碗放进柜子，第二天拿出来还有水，为什么？\n只输出最简答案。","target":"没沥干","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n哥哥躺在床上玩手机，屏幕突然黑了，他却说手机没坏，为什么？\n只输出最简答案。","target":"自动锁屏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n阳台上晾了一天的衣服还是湿的，为什么？\n只输出最简答案。","target":"下雨了","meta":{"family":"synthetic"}}

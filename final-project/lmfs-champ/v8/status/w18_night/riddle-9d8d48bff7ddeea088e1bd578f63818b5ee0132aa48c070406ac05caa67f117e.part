@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市中一角有圆盘，转来转去不停闲，磨出白粉做面食，家家户户离不开。打一工具\n只输出最简答案。","target":"石磨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n铁匠铺里叮当响，一双巧手拿一对，一上一下敲不停，打出一件件兵器。打一工具\n只输出最简答案。","target":"铁锤","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n裁缝摊前一把尺，量来量去不离手，长短宽窄都靠它，做衣做裙少不了。打一工具\n只输出最简答案。","target":"尺子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市上有人挑担卖，两头挂着小木桶，走街串巷喊声高，清水送到家门口。打一职业\n只输出最简答案。","target":"挑水夫","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n摊前摆着一木架，架上挂满各色布，风吹布动飘起来，客人来了挑着买。打一物\n只输出最简答案。","target":"布架","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市中有个圆肚子，肚里装着热汤水，三只脚儿站地上，火在肚下煮东西。打一器物\n只输出最简答案。","target":"鼎","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一人坐在摊子后，面前摆着算盘珠，买卖账目他来算，一分一厘不错漏。打一职业\n只输出最简答案。","target":"账房","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n市集西边有口井，井上有架转不停，绳子一放桶下去，提上来时水满盈。打一设施\n只输出最简答案。","target":"水井","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n一物圆圆挂门前，白天收起夜里亮，风吹不灭火不熄，照亮市集人来往。打一物\n只输出最简答案。","target":"灯笼","meta":{"family":"synthetic"}}

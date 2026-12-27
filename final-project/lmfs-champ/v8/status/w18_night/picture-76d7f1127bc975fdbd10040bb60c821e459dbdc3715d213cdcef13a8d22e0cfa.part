@@ -1,0 +1,1 @@
+{"kind":"picture","prefix":"[PICTURE]","prompt":"[PICTURE]\n旅客到站时，恰好同一分钟发车的班次也能赶上。右表未按时间排序，在当天还能赶上的班次中，最早发车的终点是哪儿？只写两个字。\n只输出最简答案。","target":"西塔","meta":{"family":"teacher","caption":"一张公交到站信息图，左侧显示到站时间20:52，右侧表格列出西桥、竹林、西塔、曲廊、竹亭五个终点的发车时间。"},"image":"images/0a2acf8108b6cbca1c7ebaa3feb2789b13c1238184c3773acf30a92d0a7b56cb.png"}

@@ -1,0 +1,89 @@
+{
+  "snapshot": "local_bank_sha256",
+  "a": "/sata/public/zhw/lmfs-v6/p305t_anchor",
+  "b": "/sata/public/zhw/lmfs-v6/p305t_title",
+  "original": {
+    "final_points": 98.57142857142857,
+    "final_p95_ms": 4449.675377458334,
+    "review": 45,
+    "output_flags": {
+      "raw_empty": 0,
+      "think_overflow": 0,
+      "clean_empty": 0,
+      "final_empty": 1
+    },
+    "http_400_count": 0
+  },
+  "candidate": {
+    "final_points": 101.25,
+    "final_p95_ms": 4736.744619905949,
+    "review": 44,
+    "output_flags": {
+      "raw_empty": 0,
+      "think_overflow": 0,
+      "clean_empty": 0,
+      "final_empty": 1
+    },
+    "http_400_count": 0
+  },
+  "settings": {
+    "max_model_len": 8192,
+    "concurrency": 4,
+    "prompt_protocol_version": "0a804d5648cae2dc8429df2682b38631ef6207494ed1f31c8b8a2de7f2362473",
+    "chat_template_hash": "8e9a9b2e8ddb21243f9e22b985855b370cbad7b2f33367e73d4403ec3611b0fa",
+    "vllm_version": "0.35.0",
+    "dtype": "bfloat16"
+  },
+  "delta": 2.6785714285714284,
+  "cluster_95": [
+    0.17857142857142858,
+    5.535714285714286
+  ],
+  "improved": 7,
+  "tied": 19,
+  "declined": 2,
+  "by_kind": {
+    "arc": {
+      "a": 22,
+      "b": 22,
+      "gained": 0,
+      "lost": 0
+    },
+    "picture": {
+      "a": 39,
+      "b": 40,
+      "gained": 1,
+      "lost": 0
+    },
+    "riddle": {
+      "a": 28,
+      "b": 28,
+      "gained": 0,
+      "lost": 0
+    },
+    "poem": {
+      "a": 52,
+      "b": 53,
+      "gained": 1,
+      "lost": 0
+    },
+    "math": {
+      "a": 27,
+      "b": 28,
+      "gained": 3,
+      "lost": 2
+    },
+    "code": {
+      "a": 44,
+      "b": 47,
+      "gained": 3,
+      "lost": 0
+    },
+    "cast": {
+      "a": 28,
+      "b": 28,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

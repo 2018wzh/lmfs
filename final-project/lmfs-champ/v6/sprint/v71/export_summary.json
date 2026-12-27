@@ -1,0 +1,34 @@
+{
+  "teacher_alias": "qwen4-35b-a3b",
+  "engine": "qengine-vision:1.7.4",
+  "window_start": "2026-12-24T23:25:14+08:00",
+  "devices_ready": "2026-12-24T23:25:20+08:00",
+  "restart_initiated": "2026-12-24T23:27:19+08:00",
+  "healthy_at": "2026-12-24T23:28:40+08:00",
+  "health_check_after": "2026-12-24T23:47:44+08:00",
+  "recovery_window_s": 206,
+  "restored_original_container": true,
+  "isolated_network": true,
+  "weight_mount": "read-only",
+  "idle_checks": 4,
+  "authorization": "teacher maintenance and feature export",
+  "visual_input_checks": 347,
+  "text_input_checks": 421,
+  "unchanged_visual_embedding_probe": true,
+  "captured_language_blocks": 40,
+  "repeatability_and_position_probe": true,
+  "service_tests": {
+    "time": "2026-12-24T23:29:08+08:00",
+    "text": {
+      "pass": true,
+      "finish": "stop",
+      "tokens": 3
+    },
+    "image": {
+      "pass": true,
+      "finish": "stop",
+      "tokens": 2
+    }
+  },
+  "source": "Host checks, capture runner log and synthetic health checks; no teacher arguments or raw vectors packaged"
+}

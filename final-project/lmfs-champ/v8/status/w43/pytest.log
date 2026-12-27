@@ -1,0 +1,109 @@
+........................................................................ [ 46%]
+...............................................................F........ [ 92%]
+............                                                             [100%]
+================================== FAILURES ===================================
+_________________________ test_arc_stagger_and_dedup __________________________
+
+    def test_arc_stagger_and_dedup():
+        from unittest.mock import Mock
+        requests = []
+        async def generate(req):
+            requests.append((v9.time.monotonic(), req.max_tokens))
+            return NS(text="def transform(grid):\n    return grid")
+        sandbox = NS(run_arc_program=Mock(return_value=dict(status="done", passed=0)))
+        s = NS(state={"prompt":"grid"}, solver=NS(sandbox=sandbox), generation_id=0,
+               is_current=lambda gen:True, safe_remaining_ms=lambda:2000, call_generate=generate)
+        search = arc_search.ArcProgramSearch()
+>       assert asyncio.run(search.search_programs(s, [([[1]],[[2]])], [[3]])) is None
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_w40_v9.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+D:\Python\313\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+D:\Python\313\Lib\asyncio\base_events.py:719: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <harness.arc_search.ArcProgramSearch object at 0x000001D27E56BB60>
+session = namespace(state={'prompt': 'grid'}, solver=namespace(sandbox=namespace(run_arc_program=<Mock id='2003560177952'>)), ge...a> at 0x000001D27D80F740>, call_generate=<function test_arc_stagger_and_dedup.<locals>.generate at 0x000001D27D80F880>)
+pairs = [([[1]], [[2]])], test_input = [[3]]
+
+    async def search_programs(
+        self,
+        session: QuestionSession,
+        pairs: TrainPairs,
+        test_input: Grid,
+    ) -> Candidate | None:
+        """Generate up to k candidate transform(grid) programs and cluster passing test outputs."""
+        if not pairs:
+            return None
+        budget_ms = _remaining_s(session) * 1000
+        if budget_ms < self.min_budget_ms:
+            return None
+    
+        # Tier 0: the optional relations share the same 180 ms rule budget.
+        if self.enable_cpu_solver:
+            cpu_budget = min(self.cpu_budget_ms, budget_ms)
+            solver = solve_arc_cpu
+            if os.getenv("V7_ARC_EXTRA") == "1":
+                if os.getenv("V81_RELATION")=="1":
+                    from harness.arc_consistency import solve_arc_cpu as solver
+                elif os.getenv("V74_OBJECTS")=="1":
+                    from harness.arc_objects import solve_arc_cpu as solver
+                else:
+                    from harness.arc_relations import solve_arc_cpu as solver
+                cpu_budget = min(180, budget_ms)
+            elif os.getenv("V6_ARC_RULES") == "2":
+                from harness.arc_more import solve_arc_cpu as solver
+                cpu_budget = min(180, budget_ms)
+            elif os.getenv("V6_ARC_RULES") == "1":
+                from harness.arc_v6 import solve_arc_cpu as solver
+                cpu_budget = min(180, budget_ms)
+            cpu_res = None
+            if on("ARC_DSL_V2"):
+                from harness.arc_dsl_v8 import solve_arc_cpu as v8_solver
+                cpu_budget=min(180,budget_ms)
+                started_cpu=time.monotonic()
+                cpu_res=await asyncio.to_thread(v8_solver,pairs,test_input,budget_ms=min(100,cpu_budget))
+                cpu_budget=max(0,min(cpu_budget,180)-int(1000*(time.monotonic()-started_cpu)))
+            if cpu_res is None and cpu_budget:
+                cpu_res = await asyncio.to_thread(solver, pairs, test_input, budget_ms=cpu_budget)
+            elif cpu_res:
+                solver=v8_solver
+            audit.emit("arc_rules", engine=solver.__module__, limit_ms=cpu_budget,
+                       rule=cpu_res.get("rule") if cpu_res else None)
+            if cpu_res is not None:
+                try:
+                    out_grid = _validate_grid(cpu_res["output"])
+                    official = pp.grid_to_official_json(out_grid)
+                    return Candidate(
+                        answer=official,
+                        confidence=0.96,
+                        valid=True,
+                        source="arc_cpu_solver",
+                        completed_at=time.monotonic(),
+                        meta=dict(cpu_res),
+                    )
+                except (KeyError, ValueError, TypeError):
+                    pass
+    
+        sandbox = getattr(session.solver, "sandbox", None)
+        if sandbox is None:
+            return None
+        if _remaining_s(session) * 1000 < self.min_budget_ms:
+            return None
+    
+>       if v9.trial("ARC_COLOR_TTA") and _remaining_s(session) <= 6.8:
+           ^^
+E       UnboundLocalError: cannot access local variable 'v9' where it is not associated with a value
+
+runtime\harness\arc_search.py:478: UnboundLocalError
+=========================== short test summary info ===========================
+FAILED tests/test_w40_v9.py::test_arc_stagger_and_dedup - UnboundLocalError: ...
+1 failed, 155 passed in 38.79s

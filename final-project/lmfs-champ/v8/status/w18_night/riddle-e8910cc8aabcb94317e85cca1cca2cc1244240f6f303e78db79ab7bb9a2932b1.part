@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台挂着一面圆镜，演员上台前总要照它——打一生活用品（两字）\n只输出最简答案。","target":"镜子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n散场后观众从剧场大门涌出，像潮水退去——打一成语（四字）\n只输出最简答案。","target":"一哄而散","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n舞台两侧拉开幕布的机关——打一生活用品（两字）\n只输出最简答案。","target":"拉链","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里人人都盯着它，幕一拉开它就开始走——打一计时器物（两字）\n只输出最简答案。","target":"手表","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员上场前在脸上涂抹的油彩——打一食品（两字）\n只输出最简答案。","target":"面粉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场观众席上一排排坐着的木家伙——打一生活用品（两字）\n只输出最简答案。","target":"椅子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n幕间休息时观众手里捧着的解渴之物——打一食品（两字）\n只输出最简答案。","target":"西瓜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口检票时撕下的小纸片——打一生活用品（两字）\n只输出最简答案。","target":"票夹","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n演员谢幕时台下响成一片——打一生活用品（两字）\n只输出最简答案。","target":"掌声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场屋顶上照着整个舞台的灯——打一生活用品（两字）\n只输出最简答案。","target":"台灯","meta":{"family":"synthetic"}}

@@ -1,0 +1,40 @@
+--- a/runtime_v10\harness\arc_search.py
++++ b/runtime_v10\harness\arc_search.py
+@@ -445,6 +445,9 @@
+             "\n请简洁编写无副作用的 transform(grid) 函数，仅输出代码。",
+         )
+ 
++        pure = v10.enabled("ARC_PURE_PROGRAM")
++        if pure:
++            hints += ("\n仔细检查输出尺寸与边界索引，仅输出完整 transform(grid) 函数。",)
+         total_pairs = len(pairs)
+         diagnostics = [
+             {"idx": i, "status": "cancelled", "passed": 0, "total": total_pairs}
+@@ -462,6 +465,8 @@
+                 if answers or not session.is_current(gen_id) or _remaining_s(session) <= .05:
+                     return
+             req = GenerationRequest(base_prompt + hints[idx], max_tokens=128 if stagger and not idx else 256)
++            if pure:
++                req = GenerationRequest(req.prompt, max_tokens=256, temperature=(0.0, 0.25, 0.5, 0.7)[idx])
+             res = await session.call_generate(req)
+             if not session.is_current(gen_id):
+                 return
+--- a/runtime_v10\harness\solvers.py
++++ b/runtime_v10\harness\solvers.py
+@@ -247,6 +247,8 @@
+                 grid_cost = 2 * _grid_budget(pairs, test_inp)
+                 reserve = rem_s * min(0.60, max(0.35, grid_cost / (256 + grid_cost)))
+                 rem_s -= reserve
++                if v10.enabled("ARC_PURE_PROGRAM"):
++                    rem_s = min(rem_s, 2.8)
+                 deadline = min(deadline, time.monotonic() + rem_s)
+                 audit.emit("arc_budget", program_ms=round(1000 * rem_s), d4_reserve_ms=round(1000 * reserve))
+             if rem_s <= 0.05:
+@@ -1584,6 +1586,7 @@
+         from harness.arc_search import ArcProgramSearch
+ 
+         engine = ArcProgramSearch(
++            k=4 if v10.enabled("ARC_PURE_PROGRAM") else 3,
+             enable_feedback_repair=arc_feedback_repair,
+         )
+         if arc_program_search_fn is None:

@@ -1,0 +1,95 @@
+{
+  "scope": "Training examples only, second-pass cost excludes generation of the initial draft. Gated repair is a replay statistic.",
+  "sha": "6eb20c3d0f9c8f31e57ffbb690df36d45841550bae7d65cb433f186b35ae8656",
+  "groups": {
+    "CODE_feedback": {
+      "n": 89,
+      "before": 81,
+      "after": 87,
+      "won": 6,
+      "lost": 0,
+      "only_repair_on_failure": 87,
+      "mean_tokens": 161.66,
+      "mean_thinking": 119.35,
+      "status": {
+        "hit": 87,
+        "tests_failed": 2
+      }
+    },
+    "CODE_from_scratch": {
+      "n": 89,
+      "before": 81,
+      "after": 87,
+      "won": 7,
+      "lost": 1,
+      "only_repair_on_failure": 88,
+      "mean_tokens": 187.09,
+      "mean_thinking": 138.27,
+      "status": {
+        "hit": 87,
+        "static_reject": 1,
+        "tests_failed": 1
+      }
+    },
+    "CODE_self": {
+      "n": 89,
+      "before": 81,
+      "after": 88,
+      "won": 7,
+      "lost": 0,
+      "only_repair_on_failure": 88,
+      "mean_tokens": 285.3,
+      "mean_thinking": 240.89,
+      "status": {
+        "hit": 88,
+        "tests_failed": 1
+      }
+    },
+    "PROGRAM_feedback": {
+      "n": 60,
+      "before": 4,
+      "after": 11,
+      "won": 7,
+      "lost": 0,
+      "only_repair_on_failure": 11,
+      "mean_tokens": 1191.57,
+      "mean_thinking": 1018.77,
+      "status": {
+        "examples_failed": 47,
+        "hit": 11,
+        "unseen_failed": 2
+      }
+    },
+    "PROGRAM_from_scratch": {
+      "n": 60,
+      "before": 4,
+      "after": 8,
+      "won": 6,
+      "lost": 2,
+      "only_repair_on_failure": 9,
+      "mean_tokens": 1228.78,
+      "mean_thinking": 1044.28,
+      "status": {
+        "examples_failed": 48,
+        "hit": 8,
+        "length": 2,
+        "static_reject": 2
+      }
+    },
+    "PROGRAM_self": {
+      "n": 60,
+      "before": 4,
+      "after": 10,
+      "won": 6,
+      "lost": 0,
+      "only_repair_on_failure": 10,
+      "mean_tokens": 1197.68,
+      "mean_thinking": 1027.95,
+      "status": {
+        "examples_failed": 49,
+        "hit": 10,
+        "unseen_failed": 1
+      }
+    }
+  }
+}

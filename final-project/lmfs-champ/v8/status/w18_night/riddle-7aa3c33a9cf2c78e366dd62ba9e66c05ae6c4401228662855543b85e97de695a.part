@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场演出时，演员在台上表演一场雨，台下观众却没被淋湿，为什么？\n只输出最简答案。","target":"那是人工降雨","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里所有人都看见幕布落下，却没人说演出结束，为什么？\n只输出最简答案。","target":"演出刚开始","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台有一件衣服越洗越脏，演员却抢着穿，为什么？\n只输出最简答案。","target":"戏服","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场观众席上有人一直笑，台上却没有喜剧，为什么？\n只输出最简答案。","target":"在看喜剧片","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口贴着一张纸，谁看了都转身就走，为什么？\n只输出最简答案。","target":"散场通知","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里最安静的时刻，所有人都抬头看一样东西，是什么？\n只输出最简答案。","target":"熄灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里有一扇门，演员天天进出却从不用钥匙，为什么？\n只输出最简答案。","target":"舞台侧门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里有人拿着票进场，却找不到自己的座位，为什么？\n只输出最简答案。","target":"票是站票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里一盏灯坏了，全场反而更亮，为什么？\n只输出最简答案。","target":"应急灯亮了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场散场后地上干干净净，观众却都说丢了一样东西，丢了什么？\n只输出最简答案。","target":"笑声","meta":{"family":"synthetic"}}

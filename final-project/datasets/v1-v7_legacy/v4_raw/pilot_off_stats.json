@@ -1,0 +1,36 @@
+{
+  "factory": "synth_v4_arc",
+  "enable_thinking": false,
+  "concurrency": 4,
+  "model": "qwen4-35b-a3b",
+  "target_prog": 12,
+  "target_grid": 6,
+  "accepted_prog": 12,
+  "accepted_grid": 6,
+  "emitted_total": 18,
+  "attempts": 17,
+  "sandbox_pass_rate": 0.7059,
+  "unique_ast_skeletons": 12,
+  "elapsed_s": 12.8,
+  "prog_per_min": 56.24,
+  "rows_per_min": 84.36,
+  "bank52_leakage_hits_filtered": 0,
+  "family_counts": {
+    "color_mapping_swap": 2,
+    "counting_to_color": 1,
+    "diagonal_pattern_draw": 1,
+    "gravity_slide": 2,
+    "object_extraction_bbox": 1,
+    "row_col_sort_filter": 1,
+    "scaling_downsampling": 1,
+    "symmetry_mirror_complete": 1,
+    "tiling_repeat": 2
+  },
+  "reject_reasons": {
+    "identity_transform": 1,
+    "sandbox": 1,
+    "single_color_degenerate_output": 2
+  },
+  "prog_out": "pilot_off_prog.jsonl",
+  "grid_out": "pilot_off_grid.jsonl"
+}

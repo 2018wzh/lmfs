@@ -1,0 +1,340 @@
+{
+  "p0_direct": {
+    "total": {
+      "fast": 18,
+      "chosen": 21,
+      "previous": 25,
+      "current": 20,
+      "k1": 24,
+      "all_available": 32,
+      "incomplete": 0,
+      "changed_by_confidence": 4,
+      "old_rescued": 6,
+      "old_lost": 2
+    },
+    "decisions": {
+      "single_calc:agree_boost": {
+        "n": 14,
+        "fast": 12,
+        "current": 12,
+        "chosen": 12
+      },
+      "single_calc:retain_fast_conflict": {
+        "n": 15,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "fast_plus_multi_calc_agree": {
+        "n": 3,
+        "fast": 2,
+        "current": 2,
+        "chosen": 2
+      },
+      "calc_majority": {
+        "n": 7,
+        "fast": 0,
+        "current": 2,
+        "chosen": 2
+      },
+      "split_2_2_top": {
+        "n": 4,
+        "fast": 1,
+        "current": 0,
+        "chosen": 1
+      },
+      "high_disagreement_keep_fast": {
+        "n": 7,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_keep_fast": {
+        "n": 4,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "multi_calc_consensus": {
+        "n": 1,
+        "fast": 0,
+        "current": 1,
+        "chosen": 1
+      },
+      "fast_fallback_no_calc": {
+        "n": 1,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      }
+    }
+  },
+  "ref_a3_k4": {
+    "total": {
+      "fast": 18,
+      "chosen": 27,
+      "previous": 31,
+      "current": 26,
+      "k1": 30,
+      "all_available": 39,
+      "incomplete": 0,
+      "changed_by_confidence": 6,
+      "old_rescued": 7,
+      "old_lost": 3
+    },
+    "decisions": {
+      "single_calc:agree_boost": {
+        "n": 8,
+        "fast": 8,
+        "current": 8,
+        "chosen": 8
+      },
+      "single_calc:retain_fast_conflict": {
+        "n": 9,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "high_disagreement_keep_fast": {
+        "n": 5,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_keep_fast": {
+        "n": 1,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      },
+      "fast_plus_multi_calc_agree": {
+        "n": 6,
+        "fast": 6,
+        "current": 6,
+        "chosen": 6
+      },
+      "split_2_2_top": {
+        "n": 6,
+        "fast": 2,
+        "current": 1,
+        "chosen": 2
+      },
+      "calc_majority": {
+        "n": 8,
+        "fast": 0,
+        "current": 5,
+        "chosen": 5
+      },
+      "fast_fallback_no_calc": {
+        "n": 8,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      },
+      "multi_calc_consensus": {
+        "n": 5,
+        "fast": 0,
+        "current": 4,
+        "chosen": 4
+      }
+    }
+  },
+  "ref_b4_k4": {
+    "total": {
+      "fast": 18,
+      "chosen": 18,
+      "previous": 25,
+      "current": 19,
+      "k1": 24,
+      "all_available": 31,
+      "incomplete": 0,
+      "changed_by_confidence": 9,
+      "old_rescued": 9,
+      "old_lost": 2
+    },
+    "decisions": {
+      "fast_plus_multi_calc_agree": {
+        "n": 3,
+        "fast": 3,
+        "current": 3,
+        "chosen": 3
+      },
+      "single_calc:retain_fast_conflict": {
+        "n": 15,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "single_calc:agree_boost": {
+        "n": 12,
+        "fast": 10,
+        "current": 10,
+        "chosen": 10
+      },
+      "calc_majority": {
+        "n": 4,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_top": {
+        "n": 9,
+        "fast": 1,
+        "current": 2,
+        "chosen": 1
+      },
+      "high_disagreement_keep_fast": {
+        "n": 9,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "fast_fallback_no_calc": {
+        "n": 2,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_keep_fast": {
+        "n": 2,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      }
+    }
+  },
+  "m0_k4": {
+    "total": {
+      "fast": 19,
+      "chosen": 21,
+      "previous": 26,
+      "current": 25,
+      "k1": 26,
+      "all_available": 31,
+      "incomplete": 0,
+      "changed_by_confidence": 7,
+      "old_rescued": 7,
+      "old_lost": 2
+    },
+    "decisions": {
+      "fast_plus_multi_calc_agree": {
+        "n": 5,
+        "fast": 5,
+        "current": 5,
+        "chosen": 5
+      },
+      "single_calc:retain_fast_conflict": {
+        "n": 9,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_top": {
+        "n": 7,
+        "fast": 0,
+        "current": 4,
+        "chosen": 0
+      },
+      "single_calc:agree_boost": {
+        "n": 9,
+        "fast": 9,
+        "current": 9,
+        "chosen": 9
+      },
+      "split_2_2_keep_fast": {
+        "n": 4,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "calc_majority": {
+        "n": 8,
+        "fast": 1,
+        "current": 4,
+        "chosen": 4
+      },
+      "high_disagreement_keep_fast": {
+        "n": 5,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      },
+      "fast_fallback_no_calc": {
+        "n": 6,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      },
+      "multi_calc_consensus": {
+        "n": 3,
+        "fast": 2,
+        "current": 1,
+        "chosen": 1
+      }
+    }
+  },
+  "m1_k4": {
+    "total": {
+      "fast": 18,
+      "chosen": 25,
+      "previous": 26,
+      "current": 24,
+      "k1": 25,
+      "all_available": 33,
+      "incomplete": 0,
+      "changed_by_confidence": 7,
+      "old_rescued": 3,
+      "old_lost": 2
+    },
+    "decisions": {
+      "fast_plus_multi_calc_agree": {
+        "n": 10,
+        "fast": 8,
+        "current": 8,
+        "chosen": 8
+      },
+      "multi_calc_consensus": {
+        "n": 8,
+        "fast": 2,
+        "current": 5,
+        "chosen": 5
+      },
+      "single_calc:retain_fast_conflict": {
+        "n": 12,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "single_calc:agree_boost": {
+        "n": 4,
+        "fast": 4,
+        "current": 4,
+        "chosen": 4
+      },
+      "high_disagreement_keep_fast": {
+        "n": 5,
+        "fast": 0,
+        "current": 0,
+        "chosen": 0
+      },
+      "split_2_2_keep_fast": {
+        "n": 1,
+        "fast": 1,
+        "current": 1,
+        "chosen": 1
+      },
+      "split_2_2_top": {
+        "n": 7,
+        "fast": 1,
+        "current": 0,
+        "chosen": 1
+      },
+      "calc_majority": {
+        "n": 9,
+        "fast": 1,
+        "current": 5,
+        "chosen": 5
+      }
+    }
+  }
+}

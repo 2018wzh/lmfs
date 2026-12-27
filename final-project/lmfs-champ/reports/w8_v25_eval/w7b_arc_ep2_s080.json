@@ -1,0 +1,4027 @@
+{
+  "split": "dev",
+  "total_questions": 56,
+  "arms": {
+    "A_ep2_fast": {
+      "correct": 8,
+      "accuracy": 0.14285714285714285
+    },
+    "B_ep2_final": {
+      "correct": 9,
+      "accuracy": 0.16071428571428573
+    },
+    "C_3way_diverse_search": {
+      "correct": 10,
+      "accuracy": 0.17857142857142858,
+      "pure_search_correct": 4,
+      "vs_ep2_fast": {
+        "rescues": 2,
+        "regressions": 0,
+        "net": 2
+      },
+      "vs_ep2_final": {
+        "rescues": 1,
+        "regressions": 0,
+        "net": 1
+      },
+      "p50_ms": 1038.69,
+      "p95_ms": 1721.21
+    },
+    "D_C_plus_progressive_d4": {
+      "correct": 12,
+      "accuracy": 0.21428571428571427,
+      "pure_d_correct": 12,
+      "vs_ep2_fast": {
+        "rescues": 4,
+        "regressions": 0,
+        "net": 4
+      },
+      "vs_ep2_final": {
+        "rescues": 3,
+        "regressions": 0,
+        "net": 3
+      },
+      "vs_C": {
+        "rescues": 2,
+        "regressions": 0,
+        "net": 2
+      },
+      "p50_ms": 2646.44,
+      "p95_ms": 12673.11,
+      "d4_invoked_count": 52
+    }
+  },
+  "diversity_and_verification": {
+    "r5_baseline_dup_rate": 0.6923,
+    "raw_program_count": 168,
+    "raw_unique_program_count_sum": 153,
+    "raw_dup_rate_token_slot": 0.0893,
+    "raw_pairwise_dup_rate": 0.1012,
+    "questions_with_any_raw_dup": 13,
+    "questions_with_any_raw_dup_rate": 0.2321,
+    "mean_unique_ast_per_question": 2.6786,
+    "valid_ast_program_rate": 0.9821,
+    "program_full_train_pass_count": 9,
+    "program_full_train_pass_rate": 0.0536,
+    "question_any_pass_count": 4,
+    "question_any_pass_rate": 0.0714,
+    "mean_test_output_clusters_when_passing": 1,
+    "multi_cluster_questions": 0
+  },
+  "per_question": [
+    {
+      "id": "bank-01-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "correct",
+      "c_grade": "correct",
+      "c_source": "program_search_consensus",
+      "c_ms": 209.29,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "program_search_consensus",
+      "d_ms": 209.29,
+      "any_passing_program": true,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 1,
+      "clusters": {
+        "[[8, 8, 4, 9, 6, 1], [2, 8, 2, 7, 4, 4], [7, 9, 7, 3, 2, 8], [9, 6, 5, 1, 2, 5], [7, 8, 8, 6, 2, 7]]": 1
+      },
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 181.7572099971585,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[8, 8, 4, 9, 6, 1], [2, 8, 2, 7, 4, 4], [7, 9, 7, 3, 2, 8], [9, 6, 5, 1, 2, 5], [7, 8, 8, 6, 2, 7]]"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 198.96567304385826,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 192.54045496927574,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": false
+      }
+    },
+    {
+      "id": "bank-01-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 280.79,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1935.76,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 201.84009696822613,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 201.22803701087832,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 273.6097450251691,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 6,
+        "vote_counts": {
+          "[[3, 7, 9, 9, 4, 6], [4, 9, 2, 9, 1, 6], [6, 7, 7, 1, 4, 9], [6, 1, 3, 3, 9, 8], [5, 2, 4, 8, 6, 3]]": 1,
+          "[[8, 4, 9, 9, 7, 6], [3, 1, 9, 2, 9, 4], [6, 4, 1, 7, 7, 9], [6, 9, 3, 3, 1, 8], [3, 4, 6, 6, 5, 6]]": 1,
+          "[[3, 7, 9, 9, 4, 6], [4, 9, 9, 2, 1, 6], [6, 7, 7, 1, 4, 9], [6, 1, 3, 3, 9, 8], [5, 2, 4, 8, 3, 6]]": 1,
+          "[[5, 8, 4, 3, 1], [2, 7, 3, 4, 2], [4, 1, 9, 6, 7], [3, 6, 9, 6, 9]]": 1,
+          "[[3, 6, 8, 4, 2, 5], [8, 4, 3, 3, 1, 6], [9, 9, 1, 7, 7, 6], [6, 1, 9, 9, 9, 4], [4, 4, 9, 2, 7, 3]]": 1,
+          "[[3, 6, 3, 2, 2], [8, 9, 1, 1, 6], [6, 1, 9, 7, 3], [6, 4, 9, 9, 4]]": 1
+        },
+        "elapsed_ms": 1654.956072976347
+      }
+    },
+    {
+      "id": "bank-03-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "correct",
+      "c_grade": "correct",
+      "c_source": "program_search_consensus",
+      "c_ms": 232.11,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "program_search_consensus",
+      "d_ms": 232.11,
+      "any_passing_program": true,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 1,
+      "clusters": {
+        "[[9, 8, 5, 9, 1, 9, 9, 1, 9, 5, 8, 9], [7, 7, 2, 4, 9, 8, 8, 9, 4, 2, 7, 7], [1, 1, 7, 6, 7, 3, 3, 7, 6, 7, 1, 1]]": 2
+      },
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 221.9456450548023,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 199.3381209904328,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 8, 5, 9, 1, 9, 9, 1, 9, 5, 8, 9], [7, 7, 2, 4, 9, 8, 8, 9, 4, 2, 7, 7], [1, 1, 7, 6, 7, 3, 3, 7, 6, 7, 1, 1]]"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 165.50139000173658,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 8, 5, 9, 1, 9, 9, 1, 9, 5, 8, 9], [7, 7, 2, 4, 9, 8, 8, 9, 4, 2, 7, 7], [1, 1, 7, 6, 7, 3, 3, 7, 6, 7, 1, 1]]"
+        }
+      ],
+      "d4": {
+        "invoked": false
+      }
+    },
+    {
+      "id": "bank-03-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 330.49,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2188.14,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 318.0488009820692,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 322.5377830094658,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 245.7434039679356,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[8, 6, 4, 5, 3, 5], [9, 0, 0, 0, 9, 9], [4, 0, 0, 0, 5, 7], [9, 0, 0, 0, 1, 7], [5, 1, 8, 7, 3, 7]]": 1,
+          "[[8, 6, 4, 5, 3, 5], [9, 0, 0, 0, 0, 9], [4, 7, 4, 9, 5, 7], [9, 0, 0, 0, 0, 7], [5, 1, 8, 7, 3, 7]]": 2,
+          "[[8, 6, 4, 5, 3, 5], [9, 6, 3, 2, 9, 9], [4, 7, 4, 9, 5, 7], [9, 0, 0, 0, 0, 7], [5, 1, 8, 7, 3, 7]]": 1,
+          "[[8, 6, 4, 5, 3, 5], [9, 0, 0, 2, 9, 0], [4, 0, 0, 9, 5, 0], [9, 0, 0, 3, 1, 0], [5, 1, 8, 7, 3, 7]]": 1,
+          "[[8, 6, 4, 5, 3, 5], [9, 6, 3, 2, 0, 9], [4, 7, 4, 9, 0, 7], [9, 8, 4, 3, 0, 7], [5, 1, 8, 7, 3, 7]]": 1,
+          "[[8, 6, 4, 5, 3, 5], [9, 0, 0, 2, 9, 9], [4, 0, 0, 9, 5, 7], [9, 0, 0, 3, 1, 7], [5, 1, 8, 7, 3, 7]]": 1,
+          "[[8, 6, 4, 5, 3, 5], [9, 6, 3, 0, 0, 9], [4, 7, 4, 0, 0, 7], [9, 8, 4, 0, 0, 7], [5, 1, 8, 7, 3, 7]]": 1
+        },
+        "elapsed_ms": 1857.637248991523
+      }
+    },
+    {
+      "id": "bank-06-01",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "correct",
+      "c_grade": "correct",
+      "c_source": "program_search_consensus",
+      "c_ms": 161.65,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "program_search_consensus",
+      "d_ms": 161.65,
+      "any_passing_program": true,
+      "unique_raw_count": 1,
+      "unique_ast_count": 1,
+      "cluster_count": 1,
+      "clusters": {
+        "[[9, 1, 3, 6, 6, 5], [2, 8, 7, 8, 4, 3], [4, 2, 4, 7, 9, 9], [4, 2, 3, 5, 2, 5], [1, 7, 7, 7, 9, 1]]": 3
+      },
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 147.24851003848016,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 1, 3, 6, 6, 5], [2, 8, 7, 8, 4, 3], [4, 2, 4, 7, 9, 9], [4, 2, 3, 5, 2, 5], [1, 7, 7, 7, 9, 1]]"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 152.94709504814819,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 1, 3, 6, 6, 5], [2, 8, 7, 8, 4, 3], [4, 2, 4, 7, 9, 9], [4, 2, 3, 5, 2, 5], [1, 7, 7, 7, 9, 1]]"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 152.37032098229975,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 1, 3, 6, 6, 5], [2, 8, 7, 8, 4, 3], [4, 2, 4, 7, 9, 9], [4, 2, 3, 5, 2, 5], [1, 7, 7, 7, 9, 1]]"
+        }
+      ],
+      "d4": {
+        "invoked": false
+      }
+    },
+    {
+      "id": "bank-06-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1084.2,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2730.39,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1072.5767869735137,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 235.05550296977162,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 267.7747570560314,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 7,
+        "vote_counts": {
+          "[[6, 2, 6, 5, 3, 4], [7, 6, 7, 3, 3, 4], [9, 2, 2, 7, 6, 7], [3, 4, 3, 1, 1, 1], [8, 8, 8, 2, 6, 1]]": 1,
+          "[[1, 6, 7, 2, 8, 8, 2, 1, 1, 1, 4, 3, 7, 6, 6, 7, 2, 9, 4, 4, 3, 3, 6, 7, 4, 6, 3, 5, 2, 6]]": 1,
+          "[[2, 5, 3, 6, 6, 4], [7, 6, 3, 3, 4, 4], [2, 9, 7, 6, 6, 7], [4, 3, 1, 1, 1, 2], [8, 8, 2, 7, 6, 1]]": 1,
+          "[[4, 4, 3, 3, 6, 7], [8, 6, 6, 7, 2, 9], [6, 1, 1, 1, 4, 3], [1, 6, 7, 2, 8, 8]]": 1,
+          "[[2, 3, 8, 7, 6], [1, 8, 1, 6, 2], [6, 1, 2, 3, 5], [4, 6, 1, 3, 3], [4, 4, 6, 4, 6]]": 1,
+          "[[1, 6, 1, 1, 8, 8], [5, 1, 6, 2, 4, 3], [1, 6, 3, 7, 2, 9], [4, 4, 3, 5, 2, 6]]": 1,
+          "[[1, 6, 1, 1, 4, 8], [7, 1, 6, 7, 6, 3], [4, 4, 3, 3, 2, 7], [4, 6, 3, 5, 2, 6]]": 1
+        },
+        "elapsed_ms": 1646.1705139954574
+      }
+    },
+    {
+      "id": "bank-08-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 891.12,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 1351.03,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 323.2536920113489,
+          "first_failure": null,
+          "error": "NameError name 'row' is not defined"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 328.07331200456247,
+          "first_failure": null,
+          "error": "NameError name 'row' is not defined"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 877.8458140441217,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[5, 7, 7, 6, 2, 2], [9, 1, 6, 9, 6, 5], [3, 1, 3, 1, 4, 3], [2, 5, 4, 3, 2, 6], [1, 7, 7, 2, 8, 5]]": 2
+        },
+        "elapsed_ms": 459.8923349985853
+      }
+    },
+    {
+      "id": "bank-08-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 282.11,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1808.87,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 198.80774797638878,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 270.31993301352486,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 172.84122796263546,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[4, 9, 1, 4, 9], [6, 1, 9, 8, 7], [9, 6, 9, 8, 5], [2, 7, 4, 9, 4]]": 1,
+          "[[6, 4, 9, 9, 1, 4], [6, 9, 6, 1, 7, 8], [9, 8, 1, 5, 2, 9], [9, 5, 9, 4, 6, 8], [2, 7, 4, 9, 3, 2]]": 1,
+          "[[9, 9, 1, 4, 9, 4], [6, 9, 6, 6, 1, 9], [9, 5, 4, 8, 6, 8], [9, 4, 9, 2, 3, 2]]": 1,
+          "[[9, 4, 4], [6, 9, 7], [9, 6, 1], [6, 9, 8], [2, 4, 2]]": 1,
+          "[[6, 3, 4, 4, 5, 2], [9, 6, 5, 8, 6, 9], [7, 1, 9, 1, 9, 9], [4, 9, 9, 1, 4, 9]]": 1,
+          "[[2, 3, 9, 4, 7, 2], [8, 6, 9, 8, 5, 9], [9, 1, 4, 1, 6, 2], [4, 9, 6, 1, 4, 9]]": 1,
+          "[[2, 3, 9, 4, 7, 2], [8, 6, 4, 1, 5, 9], [9, 1, 5, 8, 6, 9], [4, 9, 6, 9, 9, 6], [7, 8, 9, 1, 4, 9]]": 1,
+          "[[2, 3, 4, 9, 7, 9], [8, 6, 5, 8, 9, 1], [7, 8, 6, 1, 6, 1], [4, 9, 9, 1, 4, 4]]": 1
+        },
+        "elapsed_ms": 1526.7421309836209
+      }
+    },
+    {
+      "id": "bank-11-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1137.71,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 5445.21,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1124.3245549849235,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 306.3385380082764,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1056.5711079980247,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 6,
+        "vote_counts": {
+          "[[6, 6, 6, 0], [6, 6, 0, 0], [6, 1, 0, 0], [1, 1, 2, 2]]": 1,
+          "[[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 3], [0, 0, 3, 3]]": 1
+        },
+        "elapsed_ms": 4307.483807031531
+      }
+    },
+    {
+      "id": "bank-11-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1072.3,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2931.26,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1047.7837310172617,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1059.2251470079646,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 324.02618404012173,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[2, 1, 0, 1, 2, 1], [2, 2, 1, 2, 2, 2], [1, 2, 2, 3, 2, 1], [0, 1, 1, 2, 1, 0], [1, 1, 0, 1, 0, 1]]": 1,
+          "[[4, 3, 2, 1, 0, 1], [5, 4, 3, 2, 1, 2], [6, 5, 4, 3, 2, 3], [7, 6, 5, 4, 3, 4], [8, 7, 6, 5, 4, 5]]": 1,
+          "[[6, 6, 5, 5, 4, 5], [5, 5, 4, 4, 3, 4], [4, 4, 3, 3, 2, 3], [3, 3, 2, 2, 1, 2], [2, 2, 1, 1, 0, 1]]": 1,
+          "[[2, 1, 0, 1, 1, 0], [2, 2, 1, 2, 2, 1], [1, 2, 2, 3, 2, 3], [0, 1, 1, 2, 1, 2], [1, 1, 0, 1, 0, 1]]": 1,
+          "[[4, 3, 2, 1, 0, 1], [5, 4, 3, 2, 1, 2], [4, 3, 2, 1, 0, 1], [5, 4, 3, 2, 1, 0], [6, 5, 4, 3, 2, 1]]": 1,
+          "[[4, 3, 2, 1, 0, 1], [3, 2, 2, 2, 1, 2], [4, 3, 1, 2, 2, 3], [5, 4, 0, 1, 1, 2], [5, 4, 1, 1, 0, 1]]": 1,
+          "[[4, 3, 2, 1, 2, 3], [3, 2, 1, 0, 1, 2], [4, 3, 2, 1, 2, 3], [5, 4, 3, 2, 3, 4], [6, 5, 4, 3, 4, 5]]": 1,
+          "[[0, 1, 2, 1, 0, 1], [1, 2, 2, 2, 1, 2], [2, 2, 1, 2, 2, 3], [1, 1, 0, 1, 1, 2], [0, 1, 1, 1, 0, 1]]": 1
+        },
+        "elapsed_ms": 1858.9455549954437
+      }
+    },
+    {
+      "id": "bank-12-01",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 683.64,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_2",
+      "d_ms": 1142.15,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 480.10107199661434,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 669.7894359822385,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 439.5478530204855,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 0, 0, 9, 0, 0], [9, 9, 9, 9, 9, 9], [0, 0, 0, 9, 0, 0], [0, 0, 0, 9, 0, 0], [0, 0, 0, 9, 0, 0]]": 2
+        },
+        "elapsed_ms": 458.49398599239066
+      }
+    },
+    {
+      "id": "bank-12-02",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 1003.15,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_2",
+      "d_ms": 1462.26,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 983.0720919999294,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 987.2673359932378,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 362.34332498861477,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [5, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0]]": 2
+        },
+        "elapsed_ms": 459.09651002148166
+      }
+    },
+    {
+      "id": "bank-18-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1032.39,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1771.15,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1018.6696790042333,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 327.3132359609008,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 274.5452710078098,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 9], [0, 0, 0], [0, 9, 0]]": 1,
+          "[[0, 0, 9], [9, 0, 0], [0, 0, 9]]": 1,
+          "[[0, 9, 0], [9, 0, 0], [0, 9, 0]]": 1,
+          "[[0, 0, 0], [0, 0, 9], [0, 0, 0]]": 1,
+          "[[0, 0, 0], [0, 9, 0], [0, 0, 9]]": 2,
+          "[[0, 0, 9], [9, 0, 0], [0, 9, 0]]": 1,
+          "[[9, 0, 9], [9, 0, 9], [0, 0, 0]]": 1
+        },
+        "elapsed_ms": 738.7499320320785
+      }
+    },
+    {
+      "id": "bank-18-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1122.0,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 8836.16,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 679.6964990207925,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1105.812744004652,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1082.8002010239288,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [2, 2, 2, 2, 2, 2, 2, 2, 8, 2, 2, 2], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]]": 6,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [2, 2, 2, 2, 2, 2, 2, 2, 8, 3, 2, 2], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0]]": 2
+        },
+        "elapsed_ms": 7714.149639010429
+      }
+    },
+    {
+      "id": "bank-19-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 756.48,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 7292.15,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 586.8287510238588,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 592.4498329986818,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 741.8513489537872,
+          "first_failure": null,
+          "error": "TypeError '<' not supported between instances of 'tuple' and 'int'"
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 0], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0]]": 1,
+          "[[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [0, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0]]": 1,
+          "[[0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0]]": 1,
+          "[[0, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4], [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0]]": 1,
+          "[[0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0], [4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 0]]": 1,
+          "[[0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 0], [4, 0, 4, 4, 4, 4, 4, 4, 4, 0, 4], [4, 4, 0, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 0, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 0, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 4], [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0]]": 1
+        },
+        "elapsed_ms": 6535.651304991916
+      }
+    },
+    {
+      "id": "bank-19-02",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 146.58,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_2",
+      "d_ms": 551.46,
+      "any_passing_program": false,
+      "unique_raw_count": 1,
+      "unique_ast_count": 1,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 132.63728300807998,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 136.19816198479384,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 135.6172069790773,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[5, 5, 9, 9], [5, 5, 5, 5], [5, 5, 9, 9], [5, 5, 9, 9], [5, 5, 5, 5], [5, 5, 9, 9]]": 2
+        },
+        "elapsed_ms": 404.8704000306316
+      }
+    },
+    {
+      "id": "bank-20-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 981.17,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2065.92,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 599.7621979913674,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 592.5519110169262,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 966.3287269650027,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0], [0, 0, 0, 9, 0], [0, 0, 0, 0, 0]]": 3,
+          "[[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 9, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 9], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 9], [0, 0, 0, 0, 0], [0, 0, 0, 0, 1]]": 1
+        },
+        "elapsed_ms": 1084.742567036301
+      }
+    },
+    {
+      "id": "bank-20-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1700.96,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 7254.54,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1026.3766440330073,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 552.9659659950994,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "raw": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    filtered = [[0] * w for _ in grid]\n    for i, r in enumerate(grid):\n        for j, v in enumerate(r):\n            ns = [grid[i + a][j + b] for a, b in [(1, 1), (1, -1), (-1, 1), (-1, -1)] if 0 <= i + a < h and 0 <= j + b < w and grid[i + a][j + b]]\n            filtered[i][j] = v if v else ns[0] if ns and len(set(ns)) == 1 else 0\n    h = len(filtered)\n    w = len(filtered[0])\n    out = [r[:] for r in filtered]\n    for i in range(h):\n        for j in range(w):\n            if not filtered[i][j]:\n                continue\n            y, x = (i + 1, j + 1)\n            while 0 <= y < h and 0 <= x < w and (not filtered[y][x]):\n                out[y][",
+          "finish_reason": "length",
+          "prompt_tokens": 599,
+          "elapsed_ms": 1686.6989670088515,
+          "status": "rejected",
+          "ast_error": "SyntaxError '[' was never closed (<unknown>, line 18)",
+          "passed": 0,
+          "total": 3
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 6, 6, 6, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 3,
+          "[[0, 6, 6, 6, 6, 5, 5, 5, 5, 5], [0, 6, 5, 5, 6, 5, 5, 5, 5, 5], [0, 6, 5, 5, 5, 5, 5, 5, 5, 5], [0, 6, 5, 5, 5, 5, 5, 5, 5, 5], [0, 6, 5, 5, 5, 5, 5, 5, 5, 5], [0, 6, 5, 5, 5, 5, 5, 5, 5, 5], [0, 6, 5, 5, 5, 5, 5, 5, 5, 5], [0, 6, 5, 5, 6, 5, 5, 5, 5, 5], [0, 6, 6, 6, 6, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[5, 5, 6, 6, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 5, 0, 0, 0, 0, 0], [0, 6, 5, 5, 6, 0, 0, 0, 0, 0], [0, 6, 6, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [0, 5, 5, 5, 5, 0, 0, 0, 0, 0], [5, 0, 5, 5, 5, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 5553.569028968923
+      }
+    },
+    {
+      "id": "bank-22-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1161.69,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 9045.86,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 740.6530630541965,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1145.0132639729418,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 435.35090901423246,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 2, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 6, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 2, 2, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 6, 6, 6, 6, 6, 0, 0], [0, 6, 2, 6, 0, 6, 2, 2, 6, 6, 0, 0], [0, 6, 6, 6, 0, 6, 2, 2, 6, 6, 0, 0], [0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 6, 6, 6, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 0, 0, 0, 0], [0, 0, 0, 0, 0, 6, 2, 2, 6, 6, 0, 0], [0, 0, 0, 0, 0, 6, 2, 2, 6, 6, 0, 0], [0, 0, 0, 0, 0, 6, 2, 2, 6, 6, 0, 0], [0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 7884.147343982477
+      }
+    },
+    {
+      "id": "bank-22-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 356.83,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2166.92,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 267.8179800277576,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 273.70632597012445,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 344.849007029552,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[2, 9, 2, 9, 2, 2], [9, 1, 9, 1, 9, 9], [1, 2, 1, 1, 2, 1], [1, 2, 1, 1, 2, 1], [9, 1, 9, 1, 9, 9], [2, 9, 2, 9, 2, 2]]": 1,
+          "[[2, 9, 9, 2, 2, 2], [9, 9, 1, 1, 9, 9], [1, 2, 2, 1, 1, 1], [1, 2, 2, 1, 1, 1], [9, 9, 1, 1, 9, 9], [2, 9, 9, 2, 2, 2]]": 1,
+          "[[2, 2, 2, 1, 1, 1], [9, 9, 1, 1, 9, 9], [2, 2, 9, 9, 2, 2], [2, 2, 9, 9, 2, 2], [9, 9, 1, 1, 9, 9], [2, 2, 2, 1, 1, 1]]": 1,
+          "[[1, 1, 1, 9, 9, 9], [9, 1, 9, 9, 1, 9], [2, 9, 2, 2, 9, 2], [9, 1, 9, 9, 1, 9], [1, 1, 1, 9, 9, 9]]": 1,
+          "[[2, 1, 1, 2], [1, 9, 9, 1], [9, 2, 2, 9], [9, 2, 2, 9], [1, 9, 9, 1], [2, 1, 1, 2]]": 2,
+          "[[2, 2, 9, 9, 2, 2], [9, 9, 1, 1, 9, 9], [1, 1, 2, 2, 1, 1], [1, 1, 2, 2, 1, 1], [9, 9, 1, 1, 9, 9], [2, 2, 9, 9, 2, 2]]": 1,
+          "[[2, 9, 2], [9, 1, 9], [1, 2, 1], [1, 2, 1], [9, 1, 9], [2, 9, 2]]": 1
+        },
+        "elapsed_ms": 1810.0706079858355
+      }
+    },
+    {
+      "id": "bank-23-01",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 369.56,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_8",
+      "d_ms": 4557.51,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 351.1394180241041,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 357.30666999006644,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 343.23701402172446,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 5, 1, 5, 1, 5], [0, 0, 6, 1, 6, 1, 6, 1], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 1, 8, 1], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 1, 4, 1, 4], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 5, 1, 5, 1, 5], [0, 6, 1, 6, 1, 6, 1, 6], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 8, 1, 8, 1, 8], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 1, 4, 1, 4], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 5, 1, 5, 1, 5, 1, 5], [1, 6, 1, 6, 1, 6, 1, 6], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 8, 1, 8, 1, 8], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 1, 4, 1, 4], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 5, 1, 8, 5, 1], [0, 0, 6, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 6, 4, 8], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [5, 0, 0, 5, 0, 0, 5, 0], [0, 0, 6, 0, 0, 6, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [1, 8, 0, 1, 8, 0, 1, 8], [4, 0, 1, 4, 0, 1, 4, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 6, 1, 6, 1], [0, 0, 6, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 6, 8, 6], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 6, 5, 6, 5, 0], [0, 0, 6, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 8, 0, 8, 0, 8], [0, 0, 0, 0, 1, 0, 1, 0], [0, 0, 0, 0, 4, 0, 4, 0], [0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 4187.936019035988
+      }
+    },
+    {
+      "id": "bank-23-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1221.25,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 1404.14,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1204.2909860028885,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1077.2445219918154,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1185.632959997747,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[2, 2, 2], [2, 2, 2], [2, 2, 2]]": 2
+        },
+        "elapsed_ms": 182.87057703128085
+      }
+    },
+    {
+      "id": "bank-24-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 956.83,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 6625.41,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 940.4687930364162,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 789.2986580263823,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 290.0507250451483,
+          "first_failure": null,
+          "error": "TypeError 'int' object is not subscriptable"
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 1, 4, 4, 4, 0, 0, 0, 0], [0, 0, 4, 4, 4, 5, 0, 0, 0, 5], [8, 0, 8, 4, 4, 4, 0, 0, 0, 0], [9, 0, 9, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 4, 4, 4, 4, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 4, 4, 4, 5, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 1, 4, 4, 4, 0, 0, 0, 0], [0, 0, 1, 4, 4, 5, 0, 0, 0, 5], [8, 0, 8, 4, 4, 4, 0, 0, 0, 0], [9, 0, 9, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 4, 2, 4, 7, 0, 0, 0, 0], [0, 0, 4, 4, 4, 4, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 9, 4, 2, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 4, 2, 2, 7, 0, 0, 0, 0], [0, 0, 4, 4, 4, 4, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 1, 2, 4, 4, 0, 0, 0, 0], [0, 0, 4, 4, 4, 4, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 2, 0, 7, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 4, 2, 4, 7, 0, 0, 0, 0], [0, 0, 4, 4, 4, 4, 0, 0, 0, 5], [8, 0, 4, 4, 4, 4, 0, 0, 0, 0], [9, 0, 4, 4, 4, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 2, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 5668.557367986068
+      }
+    },
+    {
+      "id": "bank-24-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1791.4,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 3208.23,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 1,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "raw": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    filtered = [[0] * w for _ in grid]\n    for i, r in enumerate(grid):\n        for j, v in enumerate(r):\n            ns = [grid[i + a][j + b] for a, b in [(0, 1), (0, -1), (1, 0), (-1, 0)] if 0 <= i + a < h and 0 <= j + b < w and grid[i + a][j + b]]\n            filtered[i][j] = v if v and ns else 0\n    h = len(filtered)\n    w = len(filtered[0])\n    out = [[0] * w for _ in filtered]\n    for i, r in enumerate(filtered):\n        for j, v in enumerate(r):\n            ns = [filtered[i + a][j + b] for a, b in [(0, 1), (0, -1), (1, 0), (-1, 0)] if 0 <= i + a < h and 0 <= j + b < w and filtered[i +",
+          "finish_reason": "length",
+          "prompt_tokens": 852,
+          "elapsed_ms": 1781.35005797958,
+          "status": "rejected",
+          "ast_error": "SyntaxError '[' was never closed (<unknown>, line 14)",
+          "passed": 0,
+          "total": 3
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "raw": "def transform(grid):\n    h = len(grid)\n    w = len(grid[0])\n    filtered = [[0] * w for _ in grid]\n    for i, r in enumerate(grid):\n        for j, v in enumerate(r):\n            ns = [grid[i + a][j + b] for a, b in [(1, 1), (1, -1), (-1, 1), (-1, -1)] if 0 <= i + a < h and 0 <= j + b < w and grid[i + a][j + b]]\n            filtered[i][j] = v if v and ns else 0\n    h = len(filtered)\n    w = len(filtered[0])\n    out = [[0] * w for _ in filtered]\n    for i, r in enumerate(filtered):\n        for j, v in enumerate(r):\n            ns = [filtered[i + a][j + b] for a, b in [(1, 1), (1, -1), (-1, 1), (-1, -1)] if 0 <= i + a < h and 0 <= j + b < w and filtered[i +",
+          "finish_reason": "length",
+          "prompt_tokens": 875,
+          "elapsed_ms": 1781.5889900084585,
+          "status": "rejected",
+          "ast_error": "SyntaxError '[' was never closed (<unknown>, line 14)",
+          "passed": 0,
+          "total": 3
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 779.6346750110388,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2
+        },
+        "elapsed_ms": 1416.8150890036486
+      }
+    },
+    {
+      "id": "bank-25-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1044.99,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2448.97,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 6,
+          "elapsed_ms": 392.7230950212106,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 6,
+          "elapsed_ms": 1029.9163339659572,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 6,
+          "elapsed_ms": 385.4566339869052,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[7, 9], [7, 9], [7, 9], [7, 9], [7, 9], [4, 8], [4, 8], [4, 8], [4, 8]]": 1,
+          "[[7, 9], [7, 9], [7, 9], [7, 9], [7, 9], [4, 2], [4, 2], [4, 2], [4, 2]]": 1,
+          "[[4, 8], [4, 8], [4, 8], [4, 8], [4, 8], [4, 8], [4, 8], [4, 8], [4, 8], [4, 8]]": 1,
+          "[[8, 4, 2, 7, 9]]": 1,
+          "[[4, 7, 8, 2, 9], [4, 7, 8, 2, 9], [4, 7, 8, 2, 9]]": 4
+        },
+        "elapsed_ms": 1403.958112001419
+      }
+    },
+    {
+      "id": "bank-25-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1086.85,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 2506.34,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 995.546240999829,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1067.2781190369278,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 549.4952360168099,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 0, 0], [0, 0, 0, 0, 0, 0, 6, 6, 0, 0], [0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2
+        },
+        "elapsed_ms": 1419.4787629530765
+      }
+    },
+    {
+      "id": "bank-26-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 639.46,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1361.35,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 357.7708480297588,
+          "first_failure": null,
+          "error": "TypeError unsupported operand type(s) for +: 'generator' and 'bool'"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 596.7806139960885,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 626.4389169518836,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[2, 6, 4], [2, 6, 4], [2, 6, 4]]": 2,
+          "[[6, 5, 9], [6, 5, 9], [6, 5, 9]]": 2,
+          "[[1, 2, 6], [1, 2, 6], [1, 2, 6]]": 2,
+          "[[2, 1, 5], [2, 1, 5], [2, 1, 5]]": 2
+        },
+        "elapsed_ms": 721.8794630025513
+      }
+    },
+    {
+      "id": "bank-26-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1124.68,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2388.01,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 5,
+          "elapsed_ms": 1103.8556519779377,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 5,
+          "elapsed_ms": 1108.4971819655038,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 5,
+          "elapsed_ms": 435.91866601491347,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[6, 6, 7, 8], [6, 6, 7, 8], [6, 0, 7, 7], [6, 0, 7, 0]]": 1,
+          "[[7, 6, 6, 6], [6, 7, 6, 6], [6, 6, 0, 7], [7, 8, 6, 6]]": 1,
+          "[[6, 8, 8, 6], [9, 7, 0, 6], [9, 6, 0, 7], [9, 7, 0, 6]]": 1,
+          "[[7, 6, 6, 8], [6, 6, 0, 8], [6, 9, 0, 7], [6, 0, 0, 7]]": 1,
+          "[[8, 6, 0, 0], [8, 6, 6, 0], [7, 9, 6, 6], [6, 6, 6, 6]]": 1,
+          "[[7, 6, 6, 6], [6, 6, 9, 6], [6, 0, 9, 7], [6, 7, 0, 7]]": 1,
+          "[[7, 6, 6, 6], [6, 9, 6, 0], [6, 6, 6, 6], [6, 6, 6, 7]]": 1,
+          "[[7, 7, 9, 0], [7, 9, 0, 9], [8, 0, 6, 6], [8, 6, 6, 6]]": 1
+        },
+        "elapsed_ms": 1263.310473994352
+      }
+    },
+    {
+      "id": "bank-27-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 602.92,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1914.62,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 364.5211959956214,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 408.9282199856825,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 588.5844270233065,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[8, 0, 8, 8, 8, 0], [8, 8, 8, 8, 8, 8], [8, 0, 0, 8, 0, 0]]": 1,
+          "[[8, 8, 8, 0, 8, 0], [0, 8, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 8, 0, 0, 0], [8, 8, 8, 0, 0, 0], [8, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 8, 0, 8, 0], [0, 8, 8, 8, 8, 8], [8, 0, 8, 8, 8, 0]]": 1,
+          "[[0, 0, 8, 0, 0, 0], [8, 8, 0, 8, 8, 8], [8, 0, 0, 8, 0, 8]]": 1,
+          "[[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [8, 0, 8, 8, 0, 8]]": 1,
+          "[[0, 8, 8, 0, 8, 8], [8, 0, 8, 8, 0, 8], [8, 0, 0, 8, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0], [8, 0, 8, 8, 0, 8], [8, 8, 8, 8, 8, 8]]": 1
+        },
+        "elapsed_ms": 1311.6848120116629
+      }
+    },
+    {
+      "id": "bank-27-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 708.45,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1579.48,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 320.6589290057309,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 695.8072249544784,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 418.0430010310374,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[5, 1, 5], [5, 1, 5], [5, 1, 5]]": 1,
+          "[[5, 1, 5], [1, 5, 1], [5, 1, 5]]": 2,
+          "[[1, 1, 5], [5, 1, 1], [1, 1, 5]]": 2,
+          "[[5, 5, 5], [5, 5, 1], [1, 5, 5]]": 1,
+          "[[1, 1, 1], [5, 1, 5], [1, 1, 1]]": 1,
+          "[[5, 1, 5], [1, 1, 1], [5, 1, 5]]": 1
+        },
+        "elapsed_ms": 871.013960975688
+      }
+    },
+    {
+      "id": "bank-30-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1491.28,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_8",
+      "d_ms": 2069.89,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 468.95829000277445,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1475.9027800173499,
+          "first_failure": null,
+          "error": "TypeError 'int' object is not subscriptable"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 677.4985649972223,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[9, 9], [9, 9]]": 2,
+          "[[8, 8], [8, 8]]": 6
+        },
+        "elapsed_ms": 578.5959400236607
+      }
+    },
+    {
+      "id": "bank-30-02",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 1180.23,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_8",
+      "d_ms": 6686.8,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 529.0708370157517,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1164.314515015576,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 514.967490977142,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [6, 6, 6, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [4, 4, 4, 4, 4, 4, 4, 6, 7, 7], [4, 4, 4, 4, 4, 4, 4, 6, 7, 7], [6, 6, 6, 6, 6, 6, 6, 6, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7]]": 2,
+          "[[6, 7, 7, 4, 4, 6, 7, 7, 4, 4], [6, 7, 7, 4, 4, 6, 7, 7, 4, 4], [6, 6, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4], [7, 7, 7, 4, 4, 6, 7, 7, 4, 4]]": 1,
+          "[[4, 6, 7, 7, 4, 4, 6, 7, 4, 4], [6, 6, 7, 7, 4, 4, 6, 7, 4, 4], [7, 7, 7, 7, 4, 4, 6, 7, 4, 4], [7, 7, 7, 7, 4, 4, 6, 7, 4, 4], [4, 4, 4, 4, 4, 4, 6, 7, 4, 4], [4, 4, 4, 4, 4, 4, 6, 7, 4, 4], [6, 6, 6, 6, 6, 6, 6, 7, 4, 4], [7, 7, 7, 7, 7, 7, 7, 7, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 2,
+          "[[4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [6, 6, 6, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [4, 4, 4, 4, 4, 4, 6, 7, 7, 7], [4, 4, 4, 4, 4, 4, 6, 7, 7, 7], [6, 6, 6, 6, 6, 6, 6, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7]]": 1,
+          "[[6, 6, 6, 7, 7, 7, 7, 7, 7, 7], [7, 7, 6, 7, 7, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [6, 6, 6, 6, 6, 6, 6, 6, 6, 6], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [4, 4, 6, 7, 7, 4, 4, 6, 7, 7], [6, 6, 6, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [7, 7, 7, 7, 7, 4, 4, 6, 7, 7], [4, 4, 4, 4, 4, 4, 4, 6, 7, 7], [4, 4, 4, 4, 4, 6, 6, 6, 7, 7], [6, 6, 6, 6, 6, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7], [7, 7, 7, 7, 7, 7, 7, 7, 7, 7]]": 1
+        },
+        "elapsed_ms": 5506.547294033226
+      }
+    },
+    {
+      "id": "bank-31-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1147.11,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 6803.71,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1054.666549025569,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1128.6534069804475,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 335.9001050121151,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 1, 1, 0, 6, 6, 0, 0, 6], [0, 6, 6, 0, 0, 0, 6, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 2, 2, 0, 0, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 6, 6, 0, 1, 1, 0, 0, 6], [0, 6, 6, 0, 0, 0, 1, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 2, 2, 0, 0, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 6, 6, 0, 6, 6, 0, 0, 6], [0, 6, 6, 0, 0, 0, 6, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 2, 2, 0, 0, 1, 0, 0], [2, 0, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 2], [0, 0, 0, 0, 0, 0, 0, 0, 0, 2], [0, 0, 2, 2, 0, 2, 2, 0, 0, 2], [0, 2, 2, 0, 0, 0, 2, 0, 0, 2], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 2, 2, 0, 0, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 6, 6, 0, 6, 6, 0, 0, 1], [0, 6, 6, 0, 0, 0, 6, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 6, 6, 0, 0, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 6], [0, 0, 6, 6, 0, 1, 1, 0, 0, 6], [0, 6, 6, 0, 0, 0, 1, 0, 0, 6], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0, 0, 0, 0, 0], [2, 0, 0, 6, 6, 0, 0, 2, 0, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 6, 1, 0, 6, 6, 0, 0, 1], [0, 6, 6, 0, 0, 0, 6, 0, 0, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 1, 1, 0, 0, 2, 0, 0], [1, 0, 0, 0, 0, 0, 0, 2, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 5656.583344039973
+      }
+    },
+    {
+      "id": "bank-31-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 389.72,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 1479.84,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 378.1107719987631,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 290.1496840058826,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 326.83131500380114,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 7,
+        "vote_counts": {
+          "[[0, 5, 0, 0], [5, 5, 0, 6], [0, 0, 1, 1], [3, 0, 1, 1]]": 1,
+          "[[5, 6], [3, 0]]": 2,
+          "[[5, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 5, 0, 6], [5, 5, 6, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [3, 3, 1, 1]]": 1,
+          "[[0, 5, 0, 6], [5, 5, 6, 0], [0, 0, 1, 1], [3, 3, 1, 0]]": 1,
+          "[[5, 6], [0, 0], [3, 1]]": 1
+        },
+        "elapsed_ms": 1090.110694989562
+      }
+    },
+    {
+      "id": "bank-32-01",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "wrong",
+      "c_grade": "correct",
+      "c_source": "no_passing_program",
+      "c_ms": 954.85,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_8",
+      "d_ms": 4438.11,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 316.82126998202875,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 941.5728020248935,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 146.5072570135817,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [4, 4, 4, 4, 4], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [4, 4, 4, 4, 4]]": 3,
+          "[[8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6], [1, 1, 1, 1, 1], [4, 4, 4, 4, 4], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6], [1, 1, 1, 1, 1], [4, 4, 4, 4, 4], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6]]": 1,
+          "[[8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [8, 6, 1, 5, 4], [8, 6, 1, 5, 4], [8, 6, 1, 5, 4], [8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [8, 8, 8, 8, 8], [6, 6, 6, 6, 6], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [4, 4, 4, 4, 4]]": 1,
+          "[[8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [4, 4, 4, 4, 4], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [4, 4, 4, 4, 4]]": 1,
+          "[[8, 8, 8, 8, 8], [5, 5, 5, 5, 5], [8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [1, 1, 1, 1, 1], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [5, 5, 5, 5, 5], [1, 1, 1, 1, 1], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [5, 5, 5, 5, 5]]": 1,
+          "[[8, 6, 1, 5, 4], [7, 7, 7, 7, 7], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [4, 4, 4, 4, 4], [1, 1, 1, 1, 1], [5, 5, 5, 5, 5], [6, 6, 6, 6, 6], [8, 8, 8, 8, 8], [4, 4, 4, 4, 4]]": 1
+        },
+        "elapsed_ms": 3483.244511007797
+      }
+    },
+    {
+      "id": "bank-32-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1721.21,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 8992.66,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1048.6565049504861,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1086.3335780450143,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1698.1041289982386,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]]": 1,
+          "[[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[5, 5, 5, 5, 5, 5, 5, 5, 5, 8, 5], [8, 8, 8, 8, 8, 8, 8, 8, 8, 5, 8], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0]]": 1,
+          "[[5, 5, 5, 5, 8, 5, 5, 5, 5, 8, 5], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [5, 5, 5, 5, 8, 5, 5, 5, 5, 8, 5], [0, 0, 0, 0, 5, 0, 0, 0, 0, 5, 0], [5, 5, 5, 5, 8, 5, 5, 5, 5, 8, 5], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [3, 3, 3, 3, 5, 3, 3, 3, 3, 5, 3], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0]]": 1,
+          "[[0, 0, 0, 5, 8, 0, 0, 0, 0, 8, 5], [0, 0, 0, 0, 8, 0, 0, 0, 0, 8, 0], [0, 0, 0, 0, 8, 5, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 5, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0], [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 7271.433202957269
+      }
+    },
+    {
+      "id": "bank-35-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1106.68,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 6761.7,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1090.1700719841756,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 345.6657149945386,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 422.385559999384,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 0, 4, 4, 4, 4, 4, 4], [0, 3, 3, 0, 0, 4, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 6, 0, 0], [0, 0, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 3, 4, 4, 4, 4, 4, 4], [0, 3, 3, 0, 0, 4, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 4, 4, 4, 4, 4, 4, 4], [0, 3, 3, 4, 4, 4, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [0, 3, 3, 3, 3, 4, 4, 4, 4, 4], [0, 3, 3, 3, 3, 4, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 4, 4, 4, 4, 4, 4], [0, 3, 3, 0, 4, 4, 4, 4, 4, 4], [0, 3, 3, 0, 0, 0, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 3, 4, 4, 4, 4, 4, 4], [0, 3, 3, 3, 4, 4, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 6, 0, 0, 0], [0, 6, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 0, 4, 0, 0, 0, 0, 4], [0, 3, 3, 0, 0, 4, 0, 0, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [3, 3, 3, 3, 0, 0, 0, 0, 0, 0], [0, 3, 3, 0, 4, 4, 4, 4, 4, 4], [0, 3, 3, 0, 0, 0, 4, 4, 4, 0], [0, 0, 0, 0, 0, 0, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 4, 4, 0, 0], [0, 6, 6, 6, 6, 6, 6, 0, 0, 0], [0, 0, 6, 6, 6, 6, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0], [0, 0, 0, 6, 6, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 5654.987415007781
+      }
+    },
+    {
+      "id": "bank-35-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 714.08,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 6820.35,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 694.6557640330866,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 702.0656040403992,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 222.08346700062975,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 5,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 6106.259919994045
+      }
+    },
+    {
+      "id": "bank-37-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 447.98,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 4864.76,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 435.868296015542,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 351.14647302543744,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 281.20603901334107,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [7, 7, 7, 3, 1, 1, 1, 3, 2, 2, 2], [7, 7, 7, 3, 1, 1, 1, 3, 2, 2, 2], [7, 7, 7, 3, 1, 1, 1, 3, 2, 2, 2]]": 1,
+          "[[6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6]]": 1,
+          "[[7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [6, 6, 6, 3, 1, 1, 1, 3, 2, 2, 2], [6, 6, 6, 3, 1, 1, 1, 3, 2, 2, 2], [6, 6, 6, 3, 1, 1, 1, 3, 2, 2, 2]]": 1,
+          "[[6, 6, 6, 3, 6, 6, 6, 3, 2, 2, 2], [6, 6, 6, 3, 6, 6, 6, 3, 2, 2, 2], [6, 6, 6, 3, 6, 6, 6, 3, 2, 2, 2], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6], [1, 1, 1, 3, 1, 1, 1, 3, 6, 6, 6]]": 1,
+          "[[6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [1, 1, 1, 3, 7, 7, 7, 3, 6, 6, 6], [1, 1, 1, 3, 7, 7, 7, 3, 6, 6, 6], [1, 1, 1, 3, 7, 7, 7, 3, 6, 6, 6]]": 1,
+          "[[7, 7, 7, 3, 1, 1, 1, 3, 6, 6, 6], [7, 7, 7, 3, 1, 1, 1, 3, 6, 6, 6], [7, 7, 7, 3, 1, 1, 1, 3, 6, 6, 6], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7], [6, 6, 6, 3, 2, 2, 2, 3, 7, 7, 7]]": 1,
+          "[[1, 1, 1, 3, 6, 6, 6, 3, 6, 6, 6], [1, 1, 1, 3, 6, 6, 6, 3, 6, 6, 6], [1, 1, 1, 3, 6, 6, 6, 3, 6, 6, 6], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [6, 6, 6, 3, 1, 1, 1, 3, 7, 7, 7], [6, 6, 6, 3, 1, 1, 1, 3, 7, 7, 7], [6, 6, 6, 3, 1, 1, 1, 3, 7, 7, 7]]": 1,
+          "[[7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [7, 7, 7, 3, 2, 2, 2, 3, 6, 6, 6], [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], [1, 1, 1, 3, 6, 6, 6, 3, 2, 2, 2], [1, 1, 1, 3, 6, 6, 6, 3, 2, 2, 2], [1, 1, 1, 3, 6, 6, 6, 3, 2, 2, 2]]": 1
+        },
+        "elapsed_ms": 4416.759346961044
+      }
+    },
+    {
+      "id": "bank-37-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 656.61,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "d4_vote_8",
+      "d_ms": 1127.41,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 376.3438499881886,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 564.908750995528,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 644.1038210177794,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 1], [1, 8]]": 4,
+          "[[0, 0, 1], [0, 1, 8]]": 1,
+          "[[1, 0], [1, 8]]": 1,
+          "[[0, 1], [1, 0]]": 1,
+          "[[1, 1], [0, 8]]": 1
+        },
+        "elapsed_ms": 470.78912798315287
+      }
+    },
+    {
+      "id": "bank-38-01",
+      "ep2_fast_grade": "correct",
+      "ep2_final_grade": "correct",
+      "c_pure_grade": "correct",
+      "c_grade": "correct",
+      "c_source": "program_search_consensus",
+      "c_ms": 257.92,
+      "d_pure_grade": "correct",
+      "d_grade": "correct",
+      "d_source": "program_search_consensus",
+      "d_ms": 257.92,
+      "any_passing_program": true,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 1,
+      "clusters": {
+        "[[9, 0, 0, 0, 0, 0, 0, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 9, 0, 0, 0, 0, 9, 9], [9, 9, 0, 0, 0, 0, 9, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 0, 0, 0, 0, 0, 0, 9]]": 3
+      },
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 246.1028280085884,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 0, 0, 0, 0, 0, 0, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 9, 0, 0, 0, 0, 9, 9], [9, 9, 0, 0, 0, 0, 9, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 0, 0, 0, 0, 0, 0, 9]]"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 239.87912404118106,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 0, 0, 0, 0, 0, 0, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 9, 0, 0, 0, 0, 9, 9], [9, 9, 0, 0, 0, 0, 9, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 0, 0, 0, 0, 0, 0, 9]]"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "done",
+          "passed": 3,
+          "total": 3,
+          "elapsed_ms": 244.79578802129254,
+          "first_failure": null,
+          "error": null,
+          "test_output": "[[9, 0, 0, 0, 0, 0, 0, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 9, 0, 0, 0, 0, 9, 9], [9, 9, 0, 0, 0, 0, 9, 9], [0, 0, 0, 9, 9, 0, 0, 0], [9, 0, 0, 0, 0, 0, 0, 9]]"
+        }
+      ],
+      "d4": {
+        "invoked": false
+      }
+    },
+    {
+      "id": "bank-38-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 336.75,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2562.48,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 296.3163150125183,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 326.07340801041573,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 288.79146702820435,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[3, 0, 0, 6, 6, 0], [0, 0, 1, 5, 0, 0], [0, 0, 6, 3, 0, 0], [5, 0, 0, 1, 1, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]]": 1,
+          "[[3, 3, 0, 0, 6, 6], [3, 3, 0, 0, 6, 6], [0, 0, 1, 5, 0, 0], [0, 0, 6, 3, 0, 0], [5, 5, 0, 0, 1, 1], [5, 5, 0, 0, 1, 1]]": 2,
+          "[[5, 5, 0, 0, 1, 1], [5, 5, 0, 0, 1, 1], [0, 0, 6, 3, 0, 0], [0, 0, 1, 5, 0, 0], [1, 1, 0, 0, 6, 6], [1, 1, 0, 0, 6, 6]]": 1,
+          "[[6, 6, 0, 0, 3, 3], [6, 6, 0, 0, 3, 3], [0, 0, 0, 0, 0, 0], [0, 0, 5, 1, 0, 0], [1, 1, 3, 6, 5, 5], [1, 1, 0, 0, 5, 5]]": 1,
+          "[[3, 3, 0, 0, 6, 6], [3, 3, 0, 0, 6, 6], [0, 0, 0, 0, 0, 0], [0, 0, 1, 5, 0, 0], [5, 5, 6, 3, 1, 1], [5, 5, 0, 0, 1, 1]]": 1,
+          "[[3, 0, 0, 6, 6, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [5, 1, 5, 1, 1, 0], [5, 6, 3, 1, 1, 0], [0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 6, 6], [0, 0, 0, 0, 6, 6], [0, 0, 0, 0, 0, 0], [0, 0, 1, 5, 0, 0], [0, 0, 6, 3, 1, 1], [0, 0, 0, 0, 1, 1]]": 1
+        },
+        "elapsed_ms": 2225.7194360136054
+      }
+    },
+    {
+      "id": "bank-40-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 595.07,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_4",
+      "d_ms": 3427.62,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 579.9347700085491,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 479.7150870435871,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 526.5739619499072,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 4,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v"
+        ],
+        "valid_votes": 4,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 4, 0, 0, 0, 4], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 0, 0, 0, 4], [4, 0, 0, 4, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [4, 0, 0, 4, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 3,
+          "[[0, 0, 0, 0, 0, 4, 0, 0, 0, 4], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 0, 0, 0, 4], [4, 0, 0, 4, 0, 0, 0, 0, 0, 0], [0, 0, 7, 0, 0, 0, 0, 0, 0, 0], [0, 0, 7, 0, 0, 0, 0, 0, 0, 0], [4, 0, 0, 4, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 2832.5396020081826
+      }
+    },
+    {
+      "id": "bank-40-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1064.3,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 1198.58,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1047.8287930018269,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 313.9998029801063,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 464.0962260309607,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[1, 1, 1, 1, 0]]": 2
+        },
+        "elapsed_ms": 134.25646297400817
+      }
+    },
+    {
+      "id": "bank-42-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1298.88,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2164.73,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1280.4009389947169,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 738.8855859753676,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1238.7413629912771,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[7, 7, 8], [7, 8, 8], [7, 8, 8]]": 1,
+          "[[8, 8, 8], [8, 7, 8], [7, 7, 7]]": 1,
+          "[[0, 7, 8], [7, 7, 8], [8, 7, 8]]": 1,
+          "[[7, 8, 8], [7, 7, 8], [7, 7, 8]]": 1,
+          "[[7, 7, 7], [8, 8, 7], [8, 8, 8]]": 1,
+          "[[7, 7, 8], [7, 8, 8], [8, 8, 8]]": 2,
+          "[[7, 7, 7], [8, 8, 8], [8, 8, 8]]": 1
+        },
+        "elapsed_ms": 865.8302709809504
+      }
+    },
+    {
+      "id": "bank-42-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1072.0,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 2257.09,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 328.60326598165557,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1055.5847139912657,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 449.5275229564868,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 1, 1], [0, 0, 0, 1]]": 1,
+          "[[1, 1, 1, 1], [0, 1, 1, 1], [1, 0, 0, 0], [0, 0, 1, 0]]": 1,
+          "[[0, 0, 1, 1], [1, 0, 0, 0], [1, 0, 0, 1], [1, 0, 0, 0]]": 1,
+          "[[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]": 1,
+          "[[0, 1, 0, 1], [1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0], [1, 0, 0, 0], [0, 0, 0, 0], [0, 0, 1, 0]]": 1,
+          "[[0, 0, 0, 0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0]]": 1,
+          "[[0, 0, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0], [0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 1185.0732740131207
+      }
+    },
+    {
+      "id": "bank-43-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1197.2,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 13204.68,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 491.1424519959837,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 489.5173090044409,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 1178.650126035791,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 7,
+        "vote_counts": {
+          "[[2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2]]": 1,
+          "[[1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]": 1,
+          "[[2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]": 1,
+          "[[4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4], [4]]": 1,
+          "[[2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2], [2]]": 1,
+          "[[1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1], [1]]": 2
+        },
+        "elapsed_ms": 12007.466593000572
+      }
+    },
+    {
+      "id": "bank-43-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1173.33,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 3825.54,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 759.9449150147848,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 759.1492139617912,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1154.3573269736953,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[1, 2, 3, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0], [0, 2, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 5, 0, 1, 0], [0, 5, 0, 4, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 5, 0, 5, 0], [0, 5, 0, 5, 0, 0, 0, 0, 5, 0, 3, 0, 0, 0, 0, 0, 5, 0, 5, 1], [0, 5, 0, 5, 0, 0, 3, 0, 5, 0, 5, 0, 0, 2, 0, 4, 5, 0, 5, 5], [0, 5, 0, 5, 0, 0, 5, 0, 5, 0, 5, 0, 0, 5, 0, 5, 5, 0, 5, 5], [0, 2, 0, 4, 0, 0, 3, 0, 3, 0, 3, 0, 0, 2, 0, 4, 1, 0, 1, 1]]": 2
+        },
+        "elapsed_ms": 2652.192178007681
+      }
+    },
+    {
+      "id": "bank-45-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1314.88,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 12673.11,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 587.0951829710975,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 513.8343709986657,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1290.0852729799226,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 5,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 2, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 8, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 3, 0, 3, 0, 3, 0, 3, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 11358.21160802152
+      }
+    },
+    {
+      "id": "bank-45-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1237.7,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 9396.44,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1031.4296719734557,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 574.2153429891914,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1213.6001359904185,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 8,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [4, 2, 7, 7, 7, 0, 0, 2, 7, 7, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [6, 6, 6, 6, 6, 6, 6, 0, 6, 6, 6, 6], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 2, 7, 7, 7, 7, 7, 2, 0, 0, 7, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0]]": 1,
+          "[[0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [4, 2, 7, 7, 7, 0, 0, 2, 7, 7, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 7, 0], [0, 2, 7, 7, 7, 7, 7, 7, 0, 0, 7, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 0]]": 1,
+          "[[0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [4, 2, 7, 7, 2, 0, 0, 2, 7, 7, 2, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 2, 7, 7, 7, 7, 7, 2, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1,
+          "[[0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [4, 2, 7, 7, 2, 0, 0, 2, 7, 7, 2, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 4, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [6, 6, 6, 6, 6, 6, 6, 0, 6, 6, 6, 6], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 2, 7, 7, 7, 7, 7, 2, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 4,
+          "[[0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7, 0], [4, 2, 7, 7, 7, 0, 0, 2, 7, 7, 2, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 4, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [6, 6, 6, 6, 6, 6, 6, 0, 6, 6, 6, 6], [0, 7, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0], [0, 2, 7, 7, 7, 7, 7, 2, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 1
+        },
+        "elapsed_ms": 8158.717042999342
+      }
+    },
+    {
+      "id": "bank-46-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1161.01,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 3451.14,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 899.832334020175,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 599.8534900136292,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1140.072042006068,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 1, 1, 1, 1, 1, 0, 0, 3, 3, 3, 3, 0], [0, 1, 0, 0, 0, 1, 0, 0, 3, 0, 0, 3, 0], [0, 1, 1, 0, 0, 1, 0, 0, 3, 0, 0, 3, 0], [0, 0, 1, 1, 1, 1, 0, 0, 3, 3, 3, 3, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 5, 0, 0], [0, 0, 2, 0, 0, 0, 0, 5, 0, 0, 0, 5, 0], [0, 2, 0, 2, 0, 0, 0, 5, 0, 0, 0, 0, 5], [0, 0, 2, 0, 0, 0, 0, 0, 5, 5, 5, 5, 5], [0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0], [5, 4, 6, 7, 8, 0, 0, 0, 0, 2, 0, 2, 0], [9, 8, 3, 1, 2, 0, 0, 0, 0, 0, 2, 0, 0]]": 2
+        },
+        "elapsed_ms": 2290.112115035299
+      }
+    },
+    {
+      "id": "bank-46-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1522.52,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 9221.38,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 1501.6817499999888,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 1482.1540199918672,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 2,
+          "elapsed_ms": 1326.0298520326614,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 7,
+        "vote_counts": {
+          "[[1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 8, 8, 8, 4, 4, 4, 4, 6, 6, 6], [4, 4, 3, 4, 8, 4, 4, 4, 8, 4, 4, 4, 4, 6, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 1, 4, 4, 4, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 8, 4, 4, 4, 8, 4, 4, 4, 1, 4, 4], [4, 4, 4, 4, 4, 8, 8, 8, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 9, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 9, 4, 4, 4, 6, 4, 4, 4], [4, 3, 4, 4, 1, 4, 4, 4, 4, 4, 6, 6, 6, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[1, 4, 4, 4, 1], [4, 4, 4, 4, 4], [4, 4, 4, 8, 8], [8, 4, 4, 8, 4], [8, 4, 8, 4, 4], [4, 8, 4, 4, 4], [8, 4, 4, 4, 4], [8, 4, 4, 4, 4], [8, 4, 4, 4, 1], [4, 4, 4, 8, 8], [4, 4, 4, 4, 4], [4, 4, 4, 9, 4], [4, 4, 4, 9, 4], [1, 4, 4, 4, 6], [4, 4, 4, 4, 4]]": 1,
+          "[[4, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 8, 8, 8, 4, 4, 4, 4, 6, 6, 6], [4, 4, 3, 4, 8, 4, 4, 4, 8, 4, 4, 4, 4, 6, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 1, 4, 4, 4, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 3, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 8, 4, 4, 4, 8, 4, 4, 4, 1, 4, 4], [4, 4, 4, 4, 4, 8, 8, 8, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 9, 4, 4, 4, 4, 4, 4, 4], [4, 3, 4, 4, 4, 4, 4, 9, 4, 4, 4, 6, 4, 4, 4], [4, 3, 4, 4, 1, 4, 4, 4, 4, 4, 6, 6, 6, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [4, 1, 1, 1, 4], [1, 1, 1, 1, 1]]": 1,
+          "[[4, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4], [4, 4, 4, 8, 4, 8, 4, 4, 4, 4, 4, 4], [1, 4, 4, 4, 4, 4, 8, 4, 4, 1, 4, 4], [1, 4, 8, 8, 8, 8, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [3, 4, 4, 4, 4, 9, 4, 4, 4, 4, 4, 4], [3, 4, 4, 4, 4, 9, 4, 4, 6, 4, 4, 4], [3, 4, 1, 4, 4, 4, 4, 6, 6, 6, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1,
+          "[[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]]": 1
+        },
+        "elapsed_ms": 7698.849119013175
+      }
+    },
+    {
+      "id": "bank-47-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 771.12,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 12780.83,
+      "any_passing_program": false,
+      "unique_raw_count": 2,
+      "unique_ast_count": 2,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 743.8320489600301,
+          "first_failure": null,
+          "error": "NameError name 'r' is not defined"
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 736.2769760075025,
+          "first_failure": null,
+          "error": "NameError name 'r' is not defined"
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 748.6927469726652,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 1,
+        "vote_counts": {
+          "[[3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]]": 1
+        },
+        "elapsed_ms": 12009.683409007266
+      }
+    },
+    {
+      "id": "bank-47-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1161.18,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 3292.8,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1100.2786500030197,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 825.6750480504707,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1141.619783011265,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 0, 0, 0], [0, 0, 0, 0, 0, 0, 4, 4, 4, 0, 2, 0, 0], [0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]": 2
+        },
+        "elapsed_ms": 2131.6106769954786
+      }
+    },
+    {
+      "id": "bank-49-01",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1750.56,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_8",
+      "d_ms": 10646.15,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1656.14394901786,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1559.9887320422567,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 4,
+          "elapsed_ms": 1716.045921028126,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 8,
+        "ops_attempted": [
+          "id",
+          "flip_h",
+          "rot180",
+          "flip_v",
+          "rot90",
+          "rot270",
+          "transpose",
+          "anti_transpose"
+        ],
+        "valid_votes": 6,
+        "vote_counts": {
+          "[[4, 4, 7, 7], [4, 4, 7, 2], [8, 8, 8, 1], [8, 8, 8, 9], [8, 8, 8, 9], [8, 8, 8, 1], [8, 8, 8, 2], [8, 8, 8, 7], [8, 8, 8, 6], [8, 8, 8, 6], [6, 6, 5, 1], [4, 7, 7, 9], [7, 4, 9, 7], [7, 9, 4, 7], [9, 7, 7, 4], [4, 3, 4, 4], [3, 4, 4, 4]]": 1,
+          "[[4, 4, 3, 3], [4, 4, 3, 1], [4, 4, 3, 3], [3, 4, 4, 4], [4, 3, 4, 4], [5, 1, 4, 4], [5, 1, 4, 4], [6, 6, 4, 4], [6, 1, 4, 4], [4, 7, 4, 4], [4, 7, 4, 4], [8, 2, 4, 4], [8, 2, 4, 4], [8, 2, 4, 4], [8, 7, 4, 4], [8, 6, 4, 4], [8, 6, 4, 4], [8, 5, 4, 4], [5, 1, 4, 4], [4, 3, 4, 4], [3, 4, 4, 4], [3, 1, 4, 4], [3, 4, 4, 4], [4, 3, 4, 4], [3, 4, 4, 4]]": 1,
+          "[[2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [2, 2, 4, 6, 2, 2, 2], [2, 2, 6, 4, 2, 2, 2], [4, 7, 7, 9, 9, 7, 7], [7, 7, 9, 7, 7, 4, 4]]": 1,
+          "[[6, 6, 6, 9, 3, 2, 2, 2, 9, 1, 7, 2, 2, 2, 2, 7, 9, 1, 7, 2, 7, 2, 6, 9, 9, 7], [6, 6, 1, 1, 7, 9, 9, 9, 1, 5, 3, 6, 6, 6, 6, 3, 1, 5, 3, 7, 3, 7, 1, 7, 7, 9], [4, 4, 7, 2, 9, 7, 7, 7, 7, 3, 3, 4, 4, 4, 4, 3, 2, 3, 3, 6, 1, 1, 9, 7, 7, 7], [4, 4, 7, 7, 7, 2, 2, 2, 2, 7, 7, 6, 6, 6, 6, 7, 7, 7, 7, 1, 6, 5, 1, 4, 4, 7]]": 1,
+          "[[8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8]]": 1,
+          "[[8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8], [8, 8, 8]]": 1
+        },
+        "elapsed_ms": 8895.573878020514
+      }
+    },
+    {
+      "id": "bank-49-02",
+      "ep2_fast_grade": "wrong",
+      "ep2_final_grade": "wrong",
+      "c_pure_grade": "wrong",
+      "c_grade": "wrong",
+      "c_source": "no_passing_program",
+      "c_ms": 1623.86,
+      "d_pure_grade": "wrong",
+      "d_grade": "wrong",
+      "d_source": "d4_vote_2",
+      "d_ms": 3044.29,
+      "any_passing_program": false,
+      "unique_raw_count": 3,
+      "unique_ast_count": 3,
+      "cluster_count": 0,
+      "clusters": {},
+      "arms": [
+        {
+          "arm": "P0_greedy_direct",
+          "temperature": 0.0,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1064.9546009954065,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P1_t035_objects_colors_spatial",
+          "temperature": 0.35,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1602.6470209471881,
+          "first_failure": 0,
+          "error": null
+        },
+        {
+          "arm": "P2_t065_alt_compositional",
+          "temperature": 0.65,
+          "status": "failed",
+          "passed": 0,
+          "total": 3,
+          "elapsed_ms": 1010.6180389993824,
+          "first_failure": 0,
+          "error": null
+        }
+      ],
+      "d4": {
+        "invoked": true,
+        "stage_completed": 2,
+        "ops_attempted": [
+          "id",
+          "flip_h"
+        ],
+        "valid_votes": 2,
+        "vote_counts": {
+          "[[1, 1, 0, 0, 0, 0, 0, 0, 0, 0], [9, 9, 1, 1, 0, 0, 0, 0, 0, 0], [0, 9, 9, 1, 0, 0, 0, 0, 0, 0], [0, 0, 9, 9, 9, 0, 0, 0, 0, 5], [0, 0, 0, 0, 9, 9, 9, 0, 0, 5], [0, 0, 0, 0, 0, 0, 0, 5, 0, 5], [3, 0, 0, 0, 0, 0, 0, 0, 0, 5], [3, 3, 0, 0, 0, 0, 5, 5, 0, 5], [3, 3, 3, 0, 0, 5, 5, 5, 0, 5], [3, 3, 3, 3, 5, 5, 5, 5, 0, 5]]": 2
+        },
+        "elapsed_ms": 1420.4202329856344
+      }
+    }
+  ],
+  "model": "runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "server_startup_s": 40.19,
+  "total_requests": 740,
+  "bench_elapsed_s": 288.78,
+  "final_gpu_mib": 2
+}

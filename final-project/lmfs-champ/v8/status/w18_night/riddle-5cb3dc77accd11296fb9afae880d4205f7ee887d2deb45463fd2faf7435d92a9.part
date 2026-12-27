@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里切菜不小心伤了手，贴块什么最安心？——打一厨房用品谐音\n只输出最简答案。","target":"创可贴（谐音“窗可贴”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n锅里水开了咕嘟响，妈妈喊你关什么？——打一厨房动作谐音\n只输出最简答案。","target":"关火（谐音“管伙”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n灶台上油瓶倒了，赶紧拿什么擦？——打一厨房用品谐音\n只输出最简答案。","target":"抹布（谐音“莫不”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n洗碗池里碗太多，摞起来像什么？——打一厨房状态谐音\n只输出最简答案。","target":"堆成山（谐音“对成衫”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n蒸笼里的包子熟了，掀盖冒什么？——打一厨房现象谐音\n只输出最简答案。","target":"热气（谐音“惹气”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冰箱里冻的饺子拿出来，硬得像什么？——打一厨房物品谐音\n只输出最简答案。","target":"冰块（谐音“兵快”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房角落的米缸空了，妈妈说什么？——打一厨房话语谐音\n只输出最简答案。","target":"没米了（谐音“没迷了”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n炒菜时盐放多了，尝一口什么感觉？——打一厨房味道谐音\n只输出最简答案。","target":"咸（谐音“闲”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n抽油烟机嗡嗡响，像在说什么？——打一厨房电器谐音\n只输出最简答案。","target":"吸风（谐音“西风”）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n案板上剁肉咚咚响，邻居以为什么？——打一厨房声音谐音\n只输出最简答案。","target":"切菜（谐音“窃财”）","meta":{"family":"synthetic"}}

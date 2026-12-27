@@ -1,0 +1,5 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房桌上放一盏灯，灯字去掉火字旁，剩下什么字\n只输出最简答案。","target":"丁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房角落一把琴，琴字去掉两个王，剩下什么字\n只输出最简答案。","target":"今","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房窗外一棵树，树字去掉木字旁，剩下什么字\n只输出最简答案。","target":"对","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房桌上一个杯，杯字去掉木字旁，剩下什么字\n只输出最简答案。","target":"不","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房地上一个箱，箱字去掉竹字头，剩下什么字\n只输出最简答案。","target":"相","meta":{"family":"synthetic"}}

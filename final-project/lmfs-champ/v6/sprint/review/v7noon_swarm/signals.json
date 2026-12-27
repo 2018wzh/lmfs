@@ -1,0 +1,1952 @@
+{
+ "00e83911d03a": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "位置方向",
+    "求和计数",
+    "颜色",
+    "格阵坐标",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "位置方向",
+    "求和计数",
+    "颜色",
+    "格阵坐标",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "032150515918": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "方程关系",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "方程关系",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "05912865682b": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "求和计数",
+    "位置方向",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "求和计数",
+    "位置方向",
+    "算式",
+    "图像局部"
+   ],
+   "end": "length",
+   "rejected_suffix_match": false,
+   "restart": 0
+  }
+ },
+ "07a4f263c179": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "尺度单位",
+    "格阵坐标",
+    "算式",
+    "求和计数",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "尺度单位",
+    "格阵坐标",
+    "算式",
+    "求和计数"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "0823e55ab55a": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "089609e81ceb": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "人物姓名",
+    "成语俗语",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "人物姓名",
+    "成语俗语",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "0a857bda09a2": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "尺度单位",
+    "面积体积",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "10ca815dd943": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "字形部件",
+    "语音双关",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "字形部件",
+    "语音双关",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "13702b22abfe": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "面积体积",
+    "颜色",
+    "位置方向",
+    "比例分数",
+    "算式",
+    "方程关系",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "14537c16fbae": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "17acf7041267": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "19f582db4795": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "颜色",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "颜色",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "257b08796447": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "268b9992ec86": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "旋转翻折",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "旋转翻折",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "28df35360095": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "2991edb724e6": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "算式",
+    "回查修正",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "算式",
+    "回查修正",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "2a04ae0cbf9d": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "2b469264f47b": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "尺度单位",
+    "面积体积",
+    "图像局部",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "尺度单位",
+    "面积体积",
+    "图像局部",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "3e60e9efff70": {
+  "a": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "4055680114f4": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "4194ae71d663": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "图像局部"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "图像局部"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "4252d93d4b57": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "成语俗语"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "成语俗语"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  }
+ },
+ "435ba604faf5": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "人物姓名",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "人物姓名",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "454315e1d2f5": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "事件顺序",
+    "旋转翻折",
+    "几何角度",
+    "总结用语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "事件顺序",
+    "旋转翻折",
+    "几何角度",
+    "总结用语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "47c763210efe": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "48abcd6edbb7": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "48af8079e51b": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "字数格式",
+    "成语俗语",
+    "颜色",
+    "位置方向",
+    "推测备选",
+    "回查修正",
+    "总结用语"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "字数格式",
+    "成语俗语",
+    "颜色",
+    "位置方向",
+    "推测备选",
+    "回查修正",
+    "总结用语"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  }
+ },
+ "4c58d241b84f": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "4db0f2736e49": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "尺度单位",
+    "几何角度",
+    "算式",
+    "距离步数",
+    "面积体积",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "尺度单位",
+    "几何角度",
+    "算式",
+    "距离步数",
+    "面积体积",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "4ea02bb006dc": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "颜色",
+    "格阵坐标"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "成语俗语",
+    "颜色",
+    "格阵坐标"
+   ],
+   "end": "length",
+   "rejected_suffix_match": false,
+   "restart": 1
+  }
+ },
+ "4ee52d297ff9": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "总结用语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "总结用语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "5663e2fd4180": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "字形部件",
+    "总结用语",
+    "面积体积",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "字形部件",
+    "总结用语",
+    "面积体积",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "58f31834a7e9": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "593d73d8f22f": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "5ef57e65a666": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "求和计数",
+    "颜色",
+    "格阵坐标",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "求和计数",
+    "颜色",
+    "格阵坐标",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "62c348ee8b4e": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "格阵坐标",
+    "求和计数",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "格阵坐标",
+    "求和计数",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "649e167e0be6": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "格阵坐标",
+    "算式",
+    "回查修正",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "格阵坐标",
+    "算式",
+    "回查修正",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "64ccf24bf38f": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "65be152dcde2": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "几何角度",
+    "求和计数",
+    "比例分数"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "几何角度",
+    "求和计数",
+    "算式"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": true,
+   "restart": 1
+  }
+ },
+ "6b7bd9ecf3c1": {
+  "a": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "71a6cb5d8eed": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "算式",
+    "颜色",
+    "求和计数"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "算式",
+    "颜色",
+    "求和计数"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "72ab09273412": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "界限比较",
+    "字形部件",
+    "总结用语",
+    "求和计数",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "界限比较",
+    "字形部件",
+    "总结用语",
+    "求和计数",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "73b533d79a2a": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "76411d37e577": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "76db5d66c9dd": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "78fc725791d4": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "颜色",
+    "位置方向",
+    "格阵坐标",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "颜色",
+    "位置方向",
+    "格阵坐标",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "7d4e2f4b386c": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "7d55754f7c68": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "81466d993d39": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "88a2ca96e899": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向",
+    "回查修正",
+    "界限比较"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向",
+    "回查修正",
+    "界限比较"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "88c630c6ec87": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "8c9acb49fa80": {
+  "b": {
+   "close": 0,
+   "cues": [
+    "求和计数",
+    "尺度单位",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "8e0a57f24df5": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向",
+    "格阵坐标"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "位置方向",
+    "格阵坐标"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "8f13752309e9": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "面积体积",
+    "格阵坐标",
+    "连通路径",
+    "尺度单位",
+    "求和计数",
+    "位置方向",
+    "距离步数"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "面积体积",
+    "格阵坐标",
+    "连通路径",
+    "尺度单位",
+    "求和计数",
+    "位置方向",
+    "距离步数"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "8f8607529dd4": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "9792345de59c": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "字形部件",
+    "成语俗语",
+    "位置方向",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "字形部件",
+    "成语俗语",
+    "位置方向"
+   ],
+   "end": "stop",
+   "rejected_suffix_match": false,
+   "restart": 1
+  }
+ },
+ "9a158e0480b6": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "颜色",
+    "位置方向",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "字形部件",
+    "颜色",
+    "位置方向",
+    "人物姓名"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "9b98c620c1a3": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "总结用语",
+    "推测备选"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "总结用语",
+    "推测备选"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "9bc050d1f82e": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "颜色",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "颜色",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "9e408877ee35": {
+  "a": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "9f508166230e": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "a1f449851c34": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "a32adc314338": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "a559b29180e1": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "回查修正",
+    "总结用语",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "回查修正",
+    "总结用语",
+    "字形部件"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "a8d3773038da": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "ad06c6220c2d": {
+  "a": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "b05ba91dfc48": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "距离步数",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "位置方向",
+    "距离步数",
+    "成语俗语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "b0e58e8b1b8c": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "求和计数",
+    "算式",
+    "旋转翻折"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "求和计数",
+    "算式",
+    "旋转翻折"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "b26152e5d04a": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "距离步数",
+    "格阵坐标",
+    "位置方向",
+    "算式",
+    "连通路径"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "b818a4365195": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "字数格式",
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "总结用语"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "字数格式",
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "总结用语"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "be1b65e846a1": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "c13d0c8dbedd": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "几何角度",
+    "比例分数",
+    "旋转翻折",
+    "方程关系",
+    "算式",
+    "位置方向",
+    "推测备选"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "几何角度",
+    "比例分数",
+    "旋转翻折",
+    "方程关系",
+    "算式",
+    "位置方向",
+    "推测备选"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "c27ce47fd6ed": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "连通路径",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "格阵坐标",
+    "连通路径",
+    "算式"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "c4c28580e6d6": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "语音双关"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "语音双关"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "c6a399d76a4a": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "人物姓名",
+    "字形部件",
+    "回查修正"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "d630d477b889": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "字形部件",
+    "位置方向",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "字形部件",
+    "位置方向",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "d7f7c12cffff": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "界限比较"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "人物姓名",
+    "位置方向",
+    "界限比较"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "db9b6ec7db8b": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "求和计数",
+    "位置方向",
+    "格阵坐标",
+    "颜色",
+    "算式",
+    "连通路径",
+    "距离步数"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "求和计数",
+    "位置方向",
+    "格阵坐标",
+    "颜色",
+    "算式",
+    "连通路径",
+    "距离步数"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "dce43172be1b": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "连通路径",
+    "旋转翻折"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "连通路径",
+    "旋转翻折"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "e0ab11c99405": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "颜色",
+    "字形部件",
+    "位置方向",
+    "人物姓名",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "颜色",
+    "字形部件",
+    "位置方向",
+    "人物姓名",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "e0e96cfbab0b": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "e1f77af6a8a9": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "求和计数",
+    "人物姓名",
+    "比例分数",
+    "算式",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "方程关系",
+    "回查修正"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "e3020d701b56": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "总结用语",
+    "推测备选"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "总结用语",
+    "推测备选"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "e69ceea5c48f": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "e96ebcfa7181": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "eb98562436c2": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "推测备选",
+    "总结用语",
+    "事件顺序"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "字数格式",
+    "推测备选",
+    "总结用语",
+    "事件顺序"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "f23ada4a6f98": {
+  "a": {
+   "close": 1,
+   "cues": [
+    "求和计数",
+    "旋转翻折",
+    "几何角度",
+    "方程关系"
+   ],
+   "end": "stop",
+   "restart": 0
+  },
+  "b": {
+   "close": 1,
+   "cues": [
+    "求和计数",
+    "旋转翻折",
+    "几何角度",
+    "方程关系"
+   ],
+   "end": "stop",
+   "restart": 0
+  }
+ },
+ "f39da7d25013": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "面积体积",
+    "位置方向",
+    "求和计数",
+    "旋转翻折",
+    "算式",
+    "推测备选",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "面积体积",
+    "位置方向",
+    "求和计数",
+    "旋转翻折",
+    "算式",
+    "推测备选",
+    "比例分数"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "f4344131537b": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "位置方向",
+    "面积体积",
+    "尺度单位",
+    "图像局部",
+    "连通路径"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "求和计数",
+    "位置方向",
+    "面积体积",
+    "尺度单位",
+    "图像局部",
+    "连通路径"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "f639dbaea241": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "成语俗语",
+    "位置方向"
+   ],
+   "end": "length",
+   "restart": 1
+  }
+ },
+ "fcee22b303db": {
+  "a": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "连通路径",
+    "求和计数",
+    "面积体积",
+    "算式"
+   ],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [
+    "格阵坐标",
+    "连通路径",
+    "求和计数",
+    "算式",
+    "面积体积"
+   ],
+   "end": "length",
+   "restart": 0
+  }
+ },
+ "ff5da64f3019": {
+  "a": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  },
+  "b": {
+   "close": 0,
+   "cues": [],
+   "end": "length",
+   "restart": 0
+  }
+ }
+}

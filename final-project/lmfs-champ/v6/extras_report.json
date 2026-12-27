@@ -1,0 +1,23 @@
+{
+  "riddle": {
+    "n": 426,
+    "direct": 326,
+    "alt": 297,
+    "union": 357,
+    "paraphrase_recovered": 145
+  },
+  "picture": {
+    "n": 181,
+    "clue_then_answer": 137,
+    "direct": 141,
+    "only_clue": 24,
+    "consistent": 89
+  },
+  "code": {
+    "n": 388,
+    "passes_training_tests": 340,
+    "asserts": 682,
+    "confirmed_asserts": 643,
+    "tasks_with_2plus": 187
+  }
+}

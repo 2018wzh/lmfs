@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道十字路口的红绿灯，红灯亮时所有车都停，绿灯亮时所有车都走，什么灯亮时车既不走也不停？\n只输出最简答案。","target":"黄灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街边理发店门口的红白蓝转灯，白天转晚上也转，它最怕什么？\n只输出最简答案。","target":"停电","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n人行道上的盲道，谁走上去最不需要看路？\n只输出最简答案。","target":"盲人","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街上一个邮筒，投进去的信当天不会被取走，为什么？\n只输出最简答案。","target":"邮筒没开口","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n路边一棵大树，夏天大家都在它下面躲太阳，可它自己却晒着太阳，为什么？\n只输出最简答案。","target":"树不会走","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街上的公用电话亭，有个人进去打了十分钟电话却一分钱没花，为什么？\n只输出最简答案。","target":"打的报警电话","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街道两旁的垃圾桶，一个写着可回收，一个写着不可回收，人站在中间该往哪扔？\n只输出最简答案。","target":"手里没垃圾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街上有人卖冰棍，天越热卖得越多，天越冷卖得越少，可下雨天他却最开心，为什么？\n只输出最简答案。","target":"他卖雨伞","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n斑马线上，行人过马路从来不怕车撞，为什么？\n只输出最简答案。","target":"红灯车停","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n街上有个乞丐，别人给他一元他不要，给他十元他就收，为什么？\n只输出最简答案。","target":"他只要十元","meta":{"family":"synthetic"}}

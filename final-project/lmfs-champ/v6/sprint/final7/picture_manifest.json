@@ -1,0 +1,20 @@
+{
+  "scope": "Training analysis only. Membership flags cover named pools only, never evidence of independence.",
+  "admitted": 284,
+  "rejected": {
+    "duplicate": 30
+  },
+  "by_source": {
+    "v4_picture_rebus": 103,
+    "v5_original": 181
+  },
+  "last_stage_membership": {
+    "p305t,gen2_a,mb": 87,
+    "none": 190,
+    "p305t,gen2_a": 4,
+    "gen2_a,mb": 3
+  },
+  "sha": "ece56d0f731e098f5f0ad6935ff44fa07317896cf349db6969fbe94b725f52e1",
+  "reference": "d699ba64edb3052c7d14d5b3d331a75a3701e7073e63ca3a3f102e4695a5085f",
+  "bytes": 4647887
+}

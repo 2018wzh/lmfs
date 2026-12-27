@@ -1,0 +1,587 @@
+{
+  "task": "W9-G2_arc_shared_deadline",
+  "split": "dev",
+  "total": 56,
+  "deadline_s": 4.0,
+  "submit_margin_ms": 0.0,
+  "fast_correct": 9,
+  "fast_acc": 0.160714,
+  "final_correct": 19,
+  "final_acc": 0.339286,
+  "cpu_solved": 9,
+  "prog_solved": 2,
+  "d4_rescues": 1,
+  "timeouts": 41,
+  "answer_ready_p50_ms": 463.25,
+  "answer_ready_p95_ms": 1880.71,
+  "verify_finished_p50_ms": 4000.82,
+  "verify_finished_p95_ms": 4001.83,
+  "cancel_completed_p50_ms": 0.01,
+  "cancel_completed_p95_ms": 0.01,
+  "peak_gpu0_mib": 35888,
+  "elapsed_s": 187.3,
+  "per_card": [
+    {
+      "id": "bank-01-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 30.24,
+      "verify_finished_ms": 491.27,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-01-02",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.76,
+      "verify_finished_ms": 400.92,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-03-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.64,
+      "verify_finished_ms": 512.49,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-03-02",
+      "fast_ok": true,
+      "final_ok": false,
+      "source": "arc_d4_vote_4",
+      "timeout": true,
+      "answer_ready_ms": 462.62,
+      "verify_finished_ms": 4001.46,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-06-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_program_search",
+      "timeout": false,
+      "answer_ready_ms": 467.15,
+      "verify_finished_ms": 1538.65,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-06-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 460.26,
+      "verify_finished_ms": 4001.26,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-08-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.54,
+      "verify_finished_ms": 462.33,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-08-02",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.43,
+      "verify_finished_ms": 401.75,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-11-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1880.71,
+      "verify_finished_ms": 4000.88,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-11-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 469.74,
+      "verify_finished_ms": 4000.48,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-12-01",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 463.89,
+      "verify_finished_ms": 4000.81,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-12-02",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 464.91,
+      "verify_finished_ms": 4002.4,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-18-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_program_search",
+      "timeout": false,
+      "answer_ready_ms": 181.48,
+      "verify_finished_ms": 2056.74,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-18-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1966.34,
+      "verify_finished_ms": 4000.52,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-19-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1668.45,
+      "verify_finished_ms": 4001.53,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-19-02",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_d4_vote_2",
+      "timeout": false,
+      "answer_ready_ms": 406.85,
+      "verify_finished_ms": 3966.19,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-20-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 253.74,
+      "verify_finished_ms": 4000.9,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-20-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1425.19,
+      "verify_finished_ms": 4000.46,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-22-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 2023.33,
+      "verify_finished_ms": 4000.47,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-22-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 553.88,
+      "verify_finished_ms": 4001.13,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-23-01",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1072.1,
+      "verify_finished_ms": 4001.83,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-23-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 175.17,
+      "verify_finished_ms": 4000.84,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-24-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1434.46,
+      "verify_finished_ms": 4000.7,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-24-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1437.71,
+      "verify_finished_ms": 4000.71,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-25-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 459.47,
+      "verify_finished_ms": 4001.38,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-25-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1454.41,
+      "verify_finished_ms": 4001.22,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-26-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.47,
+      "verify_finished_ms": 180.36,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-26-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 303.46,
+      "verify_finished_ms": 4000.9,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-27-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 299.87,
+      "verify_finished_ms": 4000.97,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-27-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_4",
+      "timeout": true,
+      "answer_ready_ms": 209.44,
+      "verify_finished_ms": 4001.11,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-30-01",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 137.46,
+      "verify_finished_ms": 4000.53,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-30-02",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1411.72,
+      "verify_finished_ms": 4000.43,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-31-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1445.62,
+      "verify_finished_ms": 4000.93,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-31-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 289.59,
+      "verify_finished_ms": 4000.75,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-32-01",
+      "fast_ok": true,
+      "final_ok": true,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 926.48,
+      "verify_finished_ms": 4001.34,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-32-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1867.7,
+      "verify_finished_ms": 4000.84,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-35-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1442.67,
+      "verify_finished_ms": 4000.52,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-35-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1553.12,
+      "verify_finished_ms": 4001.33,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-37-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1100.57,
+      "verify_finished_ms": 4001.32,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-37-02",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 4.47,
+      "verify_finished_ms": 113.54,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-38-01",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 1.52,
+      "verify_finished_ms": 698.34,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-38-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 551.99,
+      "verify_finished_ms": 4001.38,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-40-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1434.3,
+      "verify_finished_ms": 4000.83,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-40-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_4",
+      "timeout": true,
+      "answer_ready_ms": 119.22,
+      "verify_finished_ms": 4001.21,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-42-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": false,
+      "answer_ready_ms": 207.9,
+      "verify_finished_ms": 3959.36,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-42-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 283.94,
+      "verify_finished_ms": 4001.29,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-43-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_4",
+      "timeout": true,
+      "answer_ready_ms": 205.69,
+      "verify_finished_ms": 4000.53,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-43-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1185.19,
+      "verify_finished_ms": 4001.37,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-45-01",
+      "fast_ok": true,
+      "final_ok": false,
+      "source": "arc_d4_vote_4",
+      "timeout": true,
+      "answer_ready_ms": 140.85,
+      "verify_finished_ms": 4000.91,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-45-02",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_cpu_solver",
+      "timeout": false,
+      "answer_ready_ms": 4.04,
+      "verify_finished_ms": 374.79,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-46-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1429.52,
+      "verify_finished_ms": 4001.2,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-46-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_1",
+      "timeout": false,
+      "answer_ready_ms": 223.63,
+      "verify_finished_ms": 3962.24,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-47-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1260.43,
+      "verify_finished_ms": 4002.24,
+      "cancel_completed_ms": 0.01
+    },
+    {
+      "id": "bank-47-02",
+      "fast_ok": false,
+      "final_ok": true,
+      "source": "arc_d4_vote_2",
+      "timeout": true,
+      "answer_ready_ms": 493.23,
+      "verify_finished_ms": 4000.64,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-49-01",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_d4_vote_2",
+      "timeout": false,
+      "answer_ready_ms": 240.82,
+      "verify_finished_ms": 3962.98,
+      "cancel_completed_ms": 0.0
+    },
+    {
+      "id": "bank-49-02",
+      "fast_ok": false,
+      "final_ok": false,
+      "source": "arc_fast_grid",
+      "timeout": true,
+      "answer_ready_ms": 1429.45,
+      "verify_finished_ms": 4001.13,
+      "cancel_completed_ms": 0.01
+    }
+  ],
+  "calib_requests": 0,
+  "locked_holdout_requests": 0
+}

@@ -1,0 +1,17 @@
+{
+  "tag": "m0",
+  "n": 1024,
+  "kinds": {
+    "poem": 245,
+    "cast": 86,
+    "picture": 75,
+    "riddle": 50,
+    "math": 326,
+    "arc": 112,
+    "object": 40,
+    "code": 90
+  },
+  "images": 486,
+  "switched": 315,
+  "sha256": "e8116729b6004dba3d46129ab5ea8be97996c58dc6078f7b6cf3b2d25a9308e0"
+}

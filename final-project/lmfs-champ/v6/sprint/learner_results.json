@@ -1,0 +1,86 @@
+{
+  "scope": "Fresh 96 variants in known templates. Student-only, no replay training, no selection on diagnostic labels.",
+  "images": 96,
+  "pairs": 48,
+  "labels_sha256": "6580249bab26f8807a07b1035139458f3f787a9d3074266b76915625a20acb36",
+  "predictions_sha256": {
+    "ma": "447e214e4bc580888f6083f5be6ee7b3931ce3b0594c0d8c03973488ffb62e33",
+    "mb": "1e13cb55b6218792a72d97ce84863279063fd86ce9bfad8b0455f77cf56ffee7"
+  },
+  "arms": {
+    "ma_direct": {
+      "correct": 12,
+      "by_family": {
+        "percent": 3,
+        "stack": 0,
+        "route": 0,
+        "angular": 9
+      },
+      "valid": 96,
+      "both_correct": 2,
+      "mean_tokens": 3.43,
+      "finish": {
+        "stop": 96
+      }
+    },
+    "ma_program": {
+      "correct": 25,
+      "by_family": {
+        "percent": 1,
+        "stack": 0,
+        "route": 0,
+        "angular": 24
+      },
+      "valid": 62,
+      "both_correct": 12,
+      "mean_tokens": 63.06,
+      "finish": {
+        "stop": 74,
+        "length": 22
+      }
+    },
+    "mb_direct": {
+      "correct": 11,
+      "by_family": {
+        "percent": 3,
+        "stack": 0,
+        "route": 0,
+        "angular": 8
+      },
+      "valid": 96,
+      "both_correct": 2,
+      "mean_tokens": 3.42,
+      "finish": {
+        "stop": 96
+      }
+    },
+    "mb_program": {
+      "correct": 50,
+      "by_family": {
+        "percent": 2,
+        "stack": 24,
+        "route": 0,
+        "angular": 24
+      },
+      "valid": 67,
+      "both_correct": 24,
+      "mean_tokens": 83.85,
+      "finish": {
+        "stop": 72,
+        "length": 24
+      }
+    }
+  },
+  "paired": {
+    "direct": {
+      "only_compact": 1,
+      "only_teacher": 0,
+      "both": 11
+    },
+    "program": {
+      "only_compact": 1,
+      "only_teacher": 26,
+      "both": 24
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "alignment": {
+    "archive": 187,
+    "boundary": 388,
+    "finish_reason": {
+      "length": 42,
+      "stop": 322
+    },
+    "q4_text": 259,
+    "replay": 129,
+    "teacher_hashes_matched": 364
+  },
+  "archive_plus_teacher": {
+    "both_pass": 1114,
+    "both_pass_distinct_ast": 1095,
+    "tasks": 298,
+    "tasks_2plus": 256,
+    "tasks_2plus_distinct_ast": 250
+  },
+  "baseline": {
+    "both_pass_train_distinct_ast": 327,
+    "proposal_fails_train": 23,
+    "proposal_passes_train": 340,
+    "proposal_truncated_in_teacher_prompt": 0,
+    "proposal_unusable": 1,
+    "reference_passes_train": 364
+  },
+  "dedup_boundary_plus_teacher": {
+    "conflicting_inputs": 0,
+    "joint": 1330,
+    "rows_changed": 73,
+    "same_input_across_batches": 83,
+    "separate": 1413
+  },
+  "inputs_sha256": {
+    "boundary": "38647ad54bdcf1093d4c7d660d7aae3fb9c39c60d16ef9888aa7be5c8a0205a8",
+    "pool": "66da0475e09d3829d44053f488bcf062d8f6fa7e218c8c74c5ac768207ee3076",
+    "q4_text": "ec9160bb15be2f00b9b72a80fa5a55bedab65d85b3a53bd74f3f1723601075c1",
+    "replay": "67e45a17b889982bced7ee779c9bece5f5868aff96483584c88628f53fdfd798",
+    "teacher": "64055b89942bb7da40eaf536e6ec65de5973d590f9dc2dee7b221c47523359db"
+  },
+  "known_failures": {
+    "both": 12,
+    "boundary_only": 2,
+    "teacher_only": 6,
+    "union": 20
+  },
+  "notes": [
+    "All pools are evaluated on the 364 shared IDs after excluding original training inputs.",
+    "Boundary is the raw historical batch. Archive is the historical verified subset.",
+    "Both pass requires both programs to pass all original training probes and the proposed assertion.",
+    "Distinct AST does not establish semantic independence. Novelty is keyed by training ID and call input.",
+    "Failure detection requires a runnable proposal failing training probes and a passing reference.",
+    "A disagreement between two previously passing programs is unadjudicated.",
+    "Dedup isolates batch merging under the same eligibility rules, not a historical score rerun.",
+    "Index references are one-based JSONL rows and lines within the teacher tests field."
+  ],
+  "pools": {
+    "archive": {
+      "both_pass": 574,
+      "both_pass_distinct_ast": 567,
+      "both_pass_tasks": 183,
+      "both_pass_tasks_2plus": 179,
+      "filtered": 574,
+      "known_failure_detecting_tests": 0,
+      "known_failure_tasks_detected": 0,
+      "passing_pair_disagreement_tasks": 0,
+      "passing_pair_disagreements": 0,
+      "raw_assert_lines": 598,
+      "reference_pass": 574
+    },
+    "boundary": {
+      "both_pass": 618,
+      "both_pass_distinct_ast": 606,
+      "both_pass_tasks": 227,
+      "both_pass_tasks_2plus": 179,
+      "filtered": 714,
+      "known_failure_detecting_tests": 32,
+      "known_failure_tasks_detected": 14,
+      "passing_pair_disagreement_tasks": 0,
+      "passing_pair_disagreements": 0,
+      "raw_assert_lines": 1322,
+      "reference_pass": 670
+    },
+    "teacher": {
+      "both_pass": 607,
+      "both_pass_distinct_ast": 593,
+      "both_pass_tasks": 280,
+      "both_pass_tasks_2plus": 224,
+      "filtered": 699,
+      "known_failure_detecting_tests": 36,
+      "known_failure_tasks_detected": 18,
+      "novel_distinct_ast_inputs": 528,
+      "novel_distinct_ast_new_tasks": 106,
+      "novel_distinct_ast_tasks": 264,
+      "novel_distinct_ast_tasks_2plus": 188,
+      "novel_inputs": 540,
+      "novel_tasks": 271,
+      "overlap_archive_inputs": 67,
+      "passing_pair_disagreement_tasks": 0,
+      "passing_pair_disagreements": 0,
+      "raw_assert_lines": 1034,
+      "reference_pass": 662
+    }
+  },
+  "runtime_sha256": {
+    "harness.code_codet": "6a9fa8d3cbaf11d41aa451ce57ca4ca0a0d65f364c4cf2b46aa4613900543829",
+    "harness.sandbox": "359fb27e777c8812752fe9b1afbbda65567581f9d2d67264c9f5f5b45fa5d3a8"
+  },
+  "scope": "train only, fixed Qwen4 outputs, CPU runtime sandbox, no model calls",
+  "teacher_filter_drops": {
+    "duplicate_input": 249,
+    "exact_float_equality": 49,
+    "nonliteral_test": 1,
+    "not_eq_compare": 11,
+    "syntax_error": 25
+  }
+}

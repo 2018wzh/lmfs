@@ -1,0 +1,13 @@
+{
+  "admitted": {
+    "arc": 177,
+    "math": 100
+  },
+  "n": 192,
+  "kinds": {
+    "arc": 96,
+    "math": 96
+  },
+  "sha256": "d7bd14e86b54399e710a9c371a7a598ef9080aa1928dea0d30234ae78b327f1a",
+  "regime": "only_synthetic_and_legacy_training_no_poems"
+}

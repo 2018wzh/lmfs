@@ -1,0 +1,1731 @@
+{
+  "dev_count": 448,
+  "bank_count": 28,
+  "raw_bank_hash_mismatch": 28,
+  "by_field": {
+    "prompt_raw": 122,
+    "prompt_normalized": 122,
+    "image_encoded": 122,
+    "image_bytes": 122,
+    "image_pixels": 122,
+    "hint_raw": 43,
+    "hint_normalized": 43,
+    "reference_raw": 111,
+    "reference_normalized": 111
+  },
+  "by_kind": {
+    "arc": {
+      "total": 56,
+      "prompt_raw": 10,
+      "prompt_normalized": 10,
+      "reference_raw": 10,
+      "reference_normalized": 10,
+      "image_encoded": 10,
+      "image_bytes": 10,
+      "image_pixels": 10
+    },
+    "picture": {
+      "total": 56,
+      "prompt_raw": 56,
+      "prompt_normalized": 56,
+      "image_encoded": 56,
+      "image_bytes": 56,
+      "image_pixels": 56,
+      "hint_raw": 43,
+      "hint_normalized": 43,
+      "reference_raw": 45,
+      "reference_normalized": 45
+    },
+    "poem": {
+      "total": 56
+    },
+    "riddle": {
+      "total": 56
+    },
+    "math": {
+      "total": 56
+    },
+    "code": {
+      "total": 56
+    },
+    "cast": {
+      "total": 56,
+      "prompt_raw": 56,
+      "prompt_normalized": 56,
+      "reference_raw": 56,
+      "reference_normalized": 56,
+      "image_encoded": 56,
+      "image_bytes": 56,
+      "image_pixels": 56
+    },
+    "object": {
+      "total": 56
+    }
+  },
+  "diffs": [
+    {
+      "id": "bank-01-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-01-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-01-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-01-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-03-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-03-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-03-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-03-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-06-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-06-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-06-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-06-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-08-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-08-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-08-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-08-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-11-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-11-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-11-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-11-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-12-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-12-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-12-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-12-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-18-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-18-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-18-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-18-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-19-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-19-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-19-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-19-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-20-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-20-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-20-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-20-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-22-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-22-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-22-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-22-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-23-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-23-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-23-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-23-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-24-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-24-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-24-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-24-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-25-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-25-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-25-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-25-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-26-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-26-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-26-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-26-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-27-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-27-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-27-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-27-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-30-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-30-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-30-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-30-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-31-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-31-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-31-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-31-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-32-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-32-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-32-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-32-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-35-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-35-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-35-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-35-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-37-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-37-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-37-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-37-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-38-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-38-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-38-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-38-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-40-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-40-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-40-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-40-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-42-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-42-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-42-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-42-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-01",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-02",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-43-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-01",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-02",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-45-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-01",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-02",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-46-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-01",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-02",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-47-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-01",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-02",
+      "kind": "arc",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-03",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-04",
+      "kind": "picture",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "hint_raw",
+        "hint_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-13",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    },
+    {
+      "id": "bank-49-14",
+      "kind": "cast",
+      "changed_fields": [
+        "prompt_raw",
+        "prompt_normalized",
+        "reference_raw",
+        "reference_normalized",
+        "image_encoded",
+        "image_bytes",
+        "image_pixels"
+      ]
+    }
+  ],
+  "integrity": {
+    "dev": 448,
+    "calib": 192,
+    "locked_holdout": 192,
+    "official_dev": 18
+  },
+  "calib_and_holdout": "Frozen hashes verified for every file; no body or reference exposed",
+  "comparison_method": {
+    "prompt_hint": "NFKC and whitespace collapse; raw hashes also compared",
+    "reference": "NFKC and whitespace collapse; code compares AST including all test assertions",
+    "tests": "All 56 code references byte-identical, proving code and assertions identical. Cross-Python ast.dump formatting differences ignored when raw reference hashes match.",
+    "image": "data URI byte hashes plus decoded RGB SHA256"
+  },
+  "semantic_different_cards": 122
+}

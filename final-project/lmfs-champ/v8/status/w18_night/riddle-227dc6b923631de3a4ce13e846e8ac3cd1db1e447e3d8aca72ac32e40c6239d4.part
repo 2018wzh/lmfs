@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场开演前，观众陆续入场。检票员说：“有票才能进。”小明没带票，却大摇大摆走了进去，为什么？\n只输出最简答案。","target":"他是演员","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n舞台上正演一场火灾戏，火光冲天，观众却一点也不害怕，为什么？\n只输出最简答案。","target":"那是灯光效果","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里正在演出，突然全场灯灭了，观众却齐声叫好，为什么？\n只输出最简答案。","target":"戏里正好缺这一幕","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台，化妆师给演员画了满脸皱纹，演员却越来越年轻，为什么？\n只输出最简答案。","target":"他在演老角色","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场的幕布拉开了又合上，反复好几次，观众却始终坐着不动，为什么？\n只输出最简答案。","target":"那是开幕前的彩排","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口贴着“今日客满”，可里面还有空座位，为什么？\n只输出最简答案。","target":"空座是给演员留的","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里掌声雷动，演员却鞠躬道歉，为什么？\n只输出最简答案。","target":"演出出了差错","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场的钟停了，演出却照常准时开始，为什么？\n只输出最简答案。","target":"开演看的是场记的提示","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场里有人在哭，散场后却笑着说好看，为什么？\n只输出最简答案。","target":"他被剧情感动了","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场卖爆米花的地方排着长队，可没人买爆米花，为什么？\n只输出最简答案。","target":"他们在排上厕所的队","meta":{"family":"synthetic"}}

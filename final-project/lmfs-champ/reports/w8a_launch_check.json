@@ -1,0 +1,97 @@
+{
+  "job": "W8-A-Launch",
+  "status": "running",
+  "checked_at_utc": "2026-12-22T08:32:28Z",
+  "checked_at_cst": "2026-12-22 16:32:28 CST",
+  "host": "target5090",
+  "script_sync": {
+    "train/train_lora.py": {
+      "sha256": "54260cedd9aa9a36fe72f65f5870a22b362fa3ee191c912fe8f9a669c33f59f6",
+      "match": true
+    },
+    "train/clean_v1_dataset.py": {
+      "sha256": "df350c6c5a574eef78d41234188fdea8d772c15779fe011507d1d6d974088115",
+      "match": true
+    }
+  },
+  "dataset_materialization": {
+    "out_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean",
+    "report_local": "D:\\Workspace\\lmfs\\lmfs-champ\\reports\\w8a_v1_clean_materialized.json",
+    "total_input": 12000,
+    "total_kept": 11851,
+    "total_dropped": 149,
+    "dropped_rule_counts": {
+      "code_hits_set_pos_template": 126,
+      "math_blind_int_truncation": 23
+    },
+    "validation_error_count": 0,
+    "leakage_error_count": 0,
+    "images_copied": 5077,
+    "jsonl_files": [
+      "arc.jsonl",
+      "cast.jsonl",
+      "code.jsonl",
+      "math.jsonl",
+      "object.jsonl",
+      "picture.jsonl",
+      "poem.jsonl",
+      "riddle.jsonl"
+    ]
+  },
+  "pre_launch_checks": {
+    "gpu_4_used_mib": 2,
+    "gpu_5_used_mib": 2,
+    "gpu_4_5_processes": 0,
+    "disk_free_gb": 777,
+    "run_dir_existed": false
+  },
+  "training": {
+    "run_dir": "/data/lmfs2026/wzhgjz/final_project/runs/w8a_v15_clean_lr7e5",
+    "pid": 1621625,
+    "launched_at_utc": "2026-12-22T08:30:19Z",
+    "model": "/data/lmfs2026/base-models/Qwen3.5-4B-Base",
+    "data": "/data/lmfs2026/wzhgjz/final_project/datasets/v1_clean",
+    "mode": "v1",
+    "lr": 7e-5,
+    "grad_accum": 8,
+    "epochs": 2,
+    "max_length": 8192,
+    "save_steps": 100,
+    "save_total_limit": 4,
+    "cuda_visible_devices": "4,5"
+  },
+  "monitor_snapshot": {
+    "num_logged_steps": 41,
+    "last_step": 41,
+    "steps_1_25_count": 25,
+    "all_finite_loss_grad_norm": true,
+    "all_no_sync_microsteps_eq_7": true,
+    "step1_loss": 1.6906376145780087,
+    "step1_grad_norm": 10.818981170654297,
+    "step1_seconds": 7.425720311002806,
+    "avg_sec_steps_2_25": 2.72,
+    "avg_sec_steps_2_to_last": 2.642,
+    "avg_loss_1_5": 1.8296,
+    "avg_loss_21_25": 1.1871,
+    "avg_loss_last5": 0.8666,
+    "max_grad_norm_all": 24.7277,
+    "total_tokens_logged": 79115,
+    "gpu_4_vram_mib": "17026 / 32607",
+    "gpu_5_vram_mib": "16694 / 32607",
+    "gpu_4_power_w": 180.56,
+    "gpu_5_power_w": 218.71,
+    "eta_ep1_step": 741,
+    "eta_ep1_minutes_remaining": 30.8,
+    "eta_ep1_cst": "2026-12-22 17:03:17 CST",
+    "eta_ep2_step": 1482,
+    "eta_ep2_minutes_remaining": 63.4,
+    "eta_ep2_cst": "2026-12-22 17:35:54 CST"
+  },
+  "rtx3090x2_ping": {
+    "attempted": true,
+    "retries": 0,
+    "success": false,
+    "exit_code": 255,
+    "stderr": "Connection closed by 49.52.27.63 port 22"
+  }
+}

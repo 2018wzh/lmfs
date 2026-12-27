@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中藏一木，木上又生一木，两木相叠是什么字？\n只输出最简答案。","target":"林","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林深处有块石头，石上长出一棵小树，石与木组合是什么字？\n只输出最简答案。","target":"枯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山间一条小路弯曲如弓，弓旁有林木掩映，弓与木合起来是什么字？\n只输出最简答案。","target":"弧","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林里一只小鸟停在枝头，鸟与木相依是什么字？\n只输出最简答案。","target":"枭","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山中有个洞穴，洞口长满青草，草在穴上是什么字？\n只输出最简答案。","target":"荣","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林小屋里点着一盏灯，火在室内是什么字？\n只输出最简答案。","target":"灾","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山路上有个小土堆，土上长草是什么字？\n只输出最简答案。","target":"崖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n山林中砍下一段木头，木旁有刀是什么字？\n只输出最简答案。","target":"析","meta":{"family":"synthetic"}}

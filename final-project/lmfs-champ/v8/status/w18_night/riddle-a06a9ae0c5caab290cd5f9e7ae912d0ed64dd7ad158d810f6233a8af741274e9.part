@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n推车进店先拿它，装满东西才回家；四轮小车来回跑，猜超市用品。\n只输出最简答案。","target":"购物车","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n收银台前嘀一声，白色纸卷吐出单；买完东西要拿它，猜一种纸条。\n只输出最简答案。","target":"小票","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n生鲜区里装满水，鱼儿游来又游去；透明方箱立在那里，猜一种容器。\n只输出最简答案。","target":"鱼缸","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n水果摊上一片黄，弯弯像月挂枝上；剥开皮来甜又软，猜一种水果。\n只输出最简答案。","target":"香蕉","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n货架上面一排排，白白胖胖像砖块；煮饭煮面都靠它，猜一种粮食。\n只输出最简答案。","target":"米","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n冷柜里面冰冰凉，一盒一盒排成行；牛奶酸奶都爱住，猜一种电器。\n只输出最简答案。","target":"冰箱","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n收银台边站一人，扫码收钱笑盈盈；顾客排队等着他，猜一种职业。\n只输出最简答案。","target":"收银员","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n买菜回家拎着它，两根带子手中拿；装得满满沉甸甸，猜一种袋子。\n只输出最简答案。","target":"购物袋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n超市门口一扇门，推推拉拉进又出；玻璃透明看得见，猜一种门。\n只输出最简答案。","target":"玻璃门","meta":{"family":"synthetic"}}

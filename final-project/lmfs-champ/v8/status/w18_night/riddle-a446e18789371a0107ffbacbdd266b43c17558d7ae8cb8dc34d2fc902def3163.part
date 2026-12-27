@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场107号座，有人手持一卷书，边看边流泪，打一物\n只输出最简答案。","target":"剧本","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n舞台灯光未亮时，观众席中传来轻声细语，打一物\n只输出最简答案。","target":"耳语","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场后台角落里，一件衣裳穿又脱，演完戏便归箱中，打一物\n只输出最简答案。","target":"戏服","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场门口张贴着，画中人物会说话，看完才知故事完，打一物\n只输出最简答案。","target":"海报","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场107排，一排小灯亮起来，指引归途方向明，打一物\n只输出最简答案。","target":"地灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场座椅扶手上，两个圆孔排排坐，喝口清水润喉咙，打一物\n只输出最简答案。","target":"杯托","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场幕布拉开前，一块木板立中央，写满今日演什么，打一物\n只输出最简答案。","target":"水牌","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场二楼栏杆边，有人俯身往下看，手中举着望远镜，打一物\n只输出最简答案。","target":"包厢","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场散场人走后，满地纸屑谁来收，一把扫帚来回走，打一物\n只输出最简答案。","target":"清洁","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n剧场107号门，推开进去黑漆漆，坐定才见光荧荧，打一物\n只输出最简答案。","target":"影厅","meta":{"family":"synthetic"}}

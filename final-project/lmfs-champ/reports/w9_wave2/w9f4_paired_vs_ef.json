@@ -1,0 +1,102 @@
+{
+  "Adaptive-EF": {
+    "label": "Adaptive-EF",
+    "n": 192,
+    "W": 32,
+    "L": 26,
+    "U": 134,
+    "win_rate": 0.1667,
+    "loss_rate": 0.1354,
+    "unres_rate": 0.6979,
+    "mean_net": 0.7812,
+    "loss_with_zero_guesses": 10,
+    "inappropriate_count": 18,
+    "total_answered_q": 1230,
+    "inappropriate_rate": 0.0146,
+    "avg_turn_wall_ms": 499.24,
+    "scoring_errors": 0,
+    "leakage_errors": 0,
+    "by_opponent": {
+      "asker": {
+        "n": 96,
+        "W": 22,
+        "L": 2,
+        "U": 72,
+        "mean_net": 5.2083,
+        "lwzg": 1
+      },
+      "guesser": {
+        "n": 96,
+        "W": 10,
+        "L": 24,
+        "U": 62,
+        "mean_net": -3.6458,
+        "lwzg": 9
+      }
+    }
+  },
+  "Entropy-first": {
+    "label": "Entropy-first",
+    "n": 192,
+    "W": 26,
+    "L": 34,
+    "U": 132,
+    "win_rate": 0.1354,
+    "loss_rate": 0.1771,
+    "unres_rate": 0.6875,
+    "mean_net": -1.0417,
+    "loss_with_zero_guesses": 28,
+    "inappropriate_count": 25,
+    "total_answered_q": 1462,
+    "inappropriate_rate": 0.0171,
+    "avg_turn_wall_ms": 415.64,
+    "scoring_errors": 0,
+    "leakage_errors": 0,
+    "by_opponent": {
+      "asker": {
+        "n": 96,
+        "W": 23,
+        "L": 4,
+        "U": 69,
+        "mean_net": 4.9479,
+        "lwzg": 0
+      },
+      "guesser": {
+        "n": 96,
+        "W": 3,
+        "L": 30,
+        "U": 63,
+        "mean_net": -7.0312,
+        "lwzg": 28
+      }
+    }
+  },
+  "paired_AEF_minus_EF": {
+    "pairs": 192,
+    "targets": 48,
+    "mean_delta": 1.8229,
+    "ci95_lo": 0.5208,
+    "ci95_hi": 3.2552,
+    "n_boot": 2000,
+    "seed": 42,
+    "better": 26,
+    "worse": 14,
+    "ties": 152,
+    "by_opponent": {
+      "asker": {
+        "pairs": 96,
+        "mean_delta": 0.2604,
+        "better": 12,
+        "worse": 11,
+        "ties": 73
+      },
+      "guesser": {
+        "pairs": 96,
+        "mean_delta": 3.3854,
+        "better": 14,
+        "worse": 3,
+        "ties": 79
+      }
+    }
+  }
+}

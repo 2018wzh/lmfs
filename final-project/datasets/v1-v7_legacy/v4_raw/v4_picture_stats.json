@@ -1,0 +1,31 @@
+{
+  "factory": "synth_v4_picture_rebus",
+  "tried": 257,
+  "matched": 153,
+  "emitted_rows": 203,
+  "solvability_rate": 0.5953,
+  "elapsed_s": 72.27,
+  "archetype_rates": {
+    "city_compass_puzzle": {
+      "tried": 41,
+      "matched": 26,
+      "rate": 0.6341
+    },
+    "layout_typo_idiom": {
+      "tried": 71,
+      "matched": 42,
+      "rate": 0.5915
+    },
+    "number_equation_idiom": {
+      "tried": 71,
+      "matched": 53,
+      "rate": 0.7465
+    },
+    "xiehouyu_panel": {
+      "tried": 74,
+      "matched": 32,
+      "rate": 0.4324
+    }
+  },
+  "output": "v4_picture_rebus.jsonl"
+}

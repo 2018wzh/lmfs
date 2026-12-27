@@ -1,0 +1,359 @@
+{
+  "code": {
+    "total_rows": 900,
+    "prefix_counts": {
+      "[CODE]": 700,
+      "[TEST]": 200
+    },
+    "hits_set_pos_count": 126,
+    "hits_set_pos_fraction": 0.14,
+    "syntax_errors": 0,
+    "unique_ast_skeletons": 656,
+    "total_ast_parsed": 700,
+    "top5_skeleton_share": 0.0386,
+    "top15_skeletons": [
+      {
+        "count": 6,
+        "fraction": 0.0086,
+        "example": "def mask_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n\n    return \"\".join(\"#\" if i in hits else c for i,c in enumerate(s))"
+      },
+      {
+        "count": 6,
+        "fraction": 0.0086,
+        "example": "def gaps_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n\n    return [b-a-1 for a,b in zip(pos,pos[1:])]"
+      },
+      {
+        "count": 6,
+        "fraction": 0.0086,
+        "example": "def compress_hex(s):\n    pos=[i for i,c in enumerate(s) if c in \"0123456789abcdef\"]\n    hits=set(pos)\n\n    return \"\".join(c for i,c in enumerate(s) if i not in hits or i-1 not in hits)"
+      },
+      {
+        "count": 5,
+        "fraction": 0.0071,
+        "example": "def runs_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n    runs=[]\n    for i in pos:\n        if i-1 in hits: runs[-1]+=s[i]\n        else: runs.append(s[i])\n    return runs"
+      },
+      {
+        "count": 4,
+        "fraction": 0.0057,
+        "example": "def count_runs_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n\n    return sum(i-1 not in hits for i in hits)"
+      },
+      {
+        "count": 4,
+        "fraction": 0.0057,
+        "example": "def first_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n\n    return min(hits,default=-1)"
+      },
+      {
+        "count": 4,
+        "fraction": 0.0057,
+        "example": "def reverse_numbers(s):\n    pos=[i for i,c in enumerate(s) if c in \"0123456789\"]\n    hits=set(pos)\n    rev=iter(s[i] for i in reversed(pos))\n    return \"\".join(next(rev) if i in hits else c for i,c in enumerate(s))"
+      },
+      {
+        "count": 4,
+        "fraction": 0.0057,
+        "example": "def rotate_hex(s):\n    pos=[i for i,c in enumerate(s) if c in \"0123456789abcdef\"]\n    hits=set(pos)\n    rot=iter(s[i] for i in pos[-1:]+pos[:-1])\n    return \"\".join(next(rot) if i in hits else c for i,c in enumerate(s))"
+      },
+      {
+        "count": 3,
+        "fraction": 0.0043,
+        "example": "def split_case(s):\n    pos=[i for i,c in enumerate(s) if c in \"aeiou\"]\n    hits=set(pos)\n    fields=[]\n    start=0\n    for i in pos:\n        fields.append(s[start:i])\n        start=i+1\n    fields.append(s[start:])\n    return fields"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def positions_by_last(a, lo, hi):\n    rows=[]\n    for i,x in enumerate(a):\n        v=abs(x)%10\n        if lo<=v<=hi:\n            rows.append((i,x))\n    return [i for i,x in rows]"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def count_runs_space(s):\n    pos=[i for i,c in enumerate(s) if c==\" \"]\n    hits=set(pos)\n\n    return sum(i-1 not in hits for i in hits)"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def take_by_offset(a, lo, hi):\n    rows=[]\n    for i,x in enumerate(a):\n        v=x-i\n        if lo<=v<=hi:\n            rows.append((i,x))\n    return [x for i,x in rows]"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def compress_space(s):\n    pos=[i for i,c in enumerate(s) if c==\" \"]\n    hits=set(pos)\n\n    return \"\".join(c for i,c in enumerate(s) if i not in hits or i-1 not in hits)"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def positions_by_raw(a, lo, hi):\n    rows=[]\n    for i,x in enumerate(a):\n        v=x\n        if lo<=v<=hi:\n            rows.append((i,x))\n    return [i for i,x in rows]"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0029,
+        "example": "def reverse_space(s):\n    pos=[i for i,c in enumerate(s) if c==\" \"]\n    hits=set(pos)\n    rev=iter(s[i] for i in reversed(pos))\n    return \"\".join(next(rev) if i in hits else c for i,c in enumerate(s))"
+      }
+    ]
+  },
+  "math": {
+    "total_rows": 1500,
+    "prefix_counts": {
+      "[MATH]": 500,
+      "[CALC]": 600,
+      "[CHOICE]": 400
+    },
+    "calc_count": 600,
+    "print_int_count": 0,
+    "int_result_count": 23,
+    "round_call_count": 23,
+    "floor_div_count": 35,
+    "calc_syntax_errors": 0,
+    "undefined_mean_count": 0,
+    "calc_char_len_median": 104.0,
+    "calc_char_len_mean": 101.4,
+    "calc_tok_approx_median": 46.0
+  },
+  "arc": {
+    "total_rows": 1700,
+    "prefix_counts": {
+      "[PROGRAM]": 800,
+      "[GRID]": 900
+    },
+    "program_count": 800,
+    "def_first_and_second_count": 800,
+    "double_flip_heuristic_count": 2,
+    "identity_like_count": 0,
+    "program_syntax_errors": 0,
+    "unique_ast_skeletons": 754,
+    "top10_skeletons": [
+      {
+        "count": 5,
+        "fraction": 0.0063,
+        "example": "def transform(grid):\n    def first(g):\n        a=[x for r in g for x in r if x]\n        if not a:return g\n        m=max(a.count(x) for x in set(a))\n        return [[x if x and a.count(x)==m else 0 for x in r] for r in g]\n    def second(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n "
+      },
+      {
+        "count": 3,
+        "fraction": 0.0037,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n        for i in range(h):\n            for j in range(w):\n                if not g[i][j]:continue\n                y,x=i+(1),j+(1)\n                while 0<=y<h and 0<=x<w and not g[y][x]:\n               "
+      },
+      {
+        "count": 3,
+        "fraction": 0.0037,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        groups=[]\n        seen=set()\n        for a in range(h):\n            for b in range(w):\n                if not g[a][b] or (a,b) in seen:continue\n                group=[(a,b)]\n                seen.add((a,b))\n                fo"
+      },
+      {
+        "count": 3,
+        "fraction": 0.0037,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n        for i in range(h):\n            for j in range(w):\n                if not g[i][j]:continue\n                y,x=i+(1),j+(1)\n                while 0<=y<h and 0<=x<w and not g[y][x]:\n               "
+      },
+      {
+        "count": 3,
+        "fraction": 0.0037,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n        for i in range(h):\n            for j in range(w):\n                if not g[i][j]:continue\n                y,x=i+(1),j+(0)\n                while 0<=y<h and 0<=x<w and not g[y][x]:\n               "
+      },
+      {
+        "count": 2,
+        "fraction": 0.0025,
+        "example": "def transform(grid):\n    def first(g):\n        a=[x for r in g for x in r if x]\n        if not a:return g\n        m=max(a.count(x) for x in set(a))\n        return [[x if x and a.count(x)==m else 0 for x in r] for r in g]\n    def second(g):\n        return [r[::-1] if i%2 else r[:] for i,r in enumerat"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0025,
+        "example": "def transform(grid):\n    def first(g):\n        out=[r[:] for r in g]\n        for i,r in enumerate(g):\n            pos=[j for j,v in enumerate(r) if v]\n            for l,t in zip(pos,pos[1:]):\n                a,b=r[l],r[t]\n                if a==b:out[i][l+1:t]=[a]*(t-l-1)\n        return out\n    def s"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0025,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n        for i in range(h):\n            for j in range(w):\n                if not g[i][j]:continue\n                y,x=i+(0),j+(1)\n                while 0<=y<h and 0<=x<w and not g[y][x]:\n               "
+      },
+      {
+        "count": 2,
+        "fraction": 0.0025,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        groups=[]\n        seen=set()\n        for a in range(h):\n            for b in range(w):\n                if not g[a][b] or (a,b) in seen:continue\n                group=[(a,b)]\n                seen.add((a,b))\n                fo"
+      },
+      {
+        "count": 2,
+        "fraction": 0.0025,
+        "example": "def transform(grid):\n    def first(g):\n        h,w=len(g),len(g[0])\n        out=[r[:] for r in g]\n        for i in range(h):\n            for j in range(w):\n                if not g[i][j]:continue\n                y,x=i+(1),j+(1)\n                while 0<=y<h and 0<=x<w and not g[y][x]:\n               "
+      }
+    ]
+  },
+  "cast": {
+    "total_rows": 2600,
+    "prefix_counts": {
+      "[CAST]": 2600
+    },
+    "answer_letter_distribution": {
+      "A": 289,
+      "B": 289,
+      "C": 289,
+      "D": 289,
+      "E": 289,
+      "F": 289,
+      "G": 288,
+      "H": 289,
+      "I": 289
+    },
+    "unique_images": 2600,
+    "unique_answer_names": 574,
+    "unique_candidate_names": 691,
+    "top20_candidate_names": [
+      [
+        "乌迪尔",
+        90
+      ],
+      [
+        "宝宝丁",
+        89
+      ],
+      [
+        "双弹瓦斯",
+        88
+      ],
+      [
+        "迷唇娃",
+        88
+      ],
+      [
+        "怪力",
+        88
+      ],
+      [
+        "图图犬",
+        87
+      ],
+      [
+        "卡兹克",
+        79
+      ],
+      [
+        "宝石海星",
+        79
+      ],
+      [
+        "煤炭龟",
+        79
+      ],
+      [
+        "豪力",
+        78
+      ],
+      [
+        "蛋蛋",
+        77
+      ],
+      [
+        "盾甲茧",
+        75
+      ],
+      [
+        "风速狗",
+        74
+      ],
+      [
+        "巨翅飞鱼",
+        74
+      ],
+      [
+        "脱壳忍者",
+        74
+      ],
+      [
+        "奥莉安娜",
+        73
+      ],
+      [
+        "雷公",
+        71
+      ],
+      [
+        "沼跃鱼",
+        70
+      ],
+      [
+        "胡地",
+        70
+      ],
+      [
+        "哥达鸭",
+        69
+      ]
+    ],
+    "top20_answer_names": [
+      [
+        "德莱厄斯",
+        5
+      ],
+      [
+        "双弹瓦斯",
+        5
+      ],
+      [
+        "萨菲罗斯",
+        5
+      ],
+      [
+        "化石盔",
+        5
+      ],
+      [
+        "科加斯",
+        5
+      ],
+      [
+        "黛安娜",
+        5
+      ],
+      [
+        "艾翁",
+        5
+      ],
+      [
+        "熊宝宝",
+        5
+      ],
+      [
+        "大钳蟹",
+        5
+      ],
+      [
+        "大狼犬",
+        5
+      ],
+      [
+        "正电拍拍",
+        5
+      ],
+      [
+        "熔岩虫",
+        5
+      ],
+      [
+        "卡莉丝塔",
+        5
+      ],
+      [
+        "蚊香泳士",
+        5
+      ],
+      [
+        "跳跳猪",
+        5
+      ],
+      [
+        "赛娜",
+        5
+      ],
+      [
+        "慎",
+        5
+      ],
+      [
+        "火球鼠",
+        5
+      ],
+      [
+        "波比",
+        5
+      ],
+      [
+        "沙基拉斯",
+        5
+      ]
+    ]
+  }
+}

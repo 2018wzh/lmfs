@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西越洗越脏，不洗有人吃，洗了却没人吃？\n只输出最简答案。","target":"水","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里有一个东西，天天被人切，自己却从不喊疼，它是什么？\n只输出最简答案。","target":"砧板","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么锅不能煮饭，却每天都要被端上桌？\n只输出最简答案。","target":"火锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么刀切东西不用力，却能把东西分开？\n只输出最简答案。","target":"剪刀","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西放在厨房里，肚子是空的，肚子满了反而要往外倒？\n只输出最简答案。","target":"垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么蛋不能吃，却天天在厨房里转？\n只输出最简答案。","target":"陀螺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n厨房里什么门永远关不上？\n只输出最简答案。","target":"冰箱门","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西不用嘴却能吹气，越吹越热？\n只输出最简答案。","target":"吹风机","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么碗天天装水，却从来没人喝？\n只输出最简答案。","target":"鱼缸","meta":{"family":"synthetic"}}

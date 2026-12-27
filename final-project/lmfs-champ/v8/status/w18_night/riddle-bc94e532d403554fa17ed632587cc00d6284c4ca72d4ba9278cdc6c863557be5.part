@@ -1,0 +1,8 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在农场里每天早晨第一个“起床”，却从不睁眼？\n只输出最简答案。","target":"公鸡","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫用它浇地时它是水，收工后它却成了火，是什么？\n只输出最简答案。","target":"辣椒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里的钟表坏了，农夫却照常知道时间，他靠什么？\n只输出最简答案。","target":"太阳","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在农场里被踩得越多，反而越干净？\n只输出最简答案。","target":"拖把","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场主每天都要给它“理发”，它却越理越长，是什么？\n只输出最简答案。","target":"羊毛（剪羊毛）","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n什么东西在农场里白天睡觉、晚上工作，还从不领工资？\n只输出最简答案。","target":"猫头鹰","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农场里有一物，人人都说它“脾气好”，可谁碰它都会被扎，是什么？\n只输出最简答案。","target":"刺猬","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n农夫把一样东西放在田里，它不吃不喝却越长越高，是什么？\n只输出最简答案。","target":"庄稼","meta":{"family":"synthetic"}}

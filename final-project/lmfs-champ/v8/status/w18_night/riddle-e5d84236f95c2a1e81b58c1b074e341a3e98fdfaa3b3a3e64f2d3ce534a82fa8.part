@@ -1,0 +1,9 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，桌上摆着一盏灯，灯下写着一本书。书页翻动时，灯影摇曳，仿佛在问：这盏灯的谜底是什么？提示：一种照明工具，谐音“灯”字相关。\n只输出最简答案。","target":"台灯","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，书架上放着一个精致的盒子，盒子里装着笔墨纸砚。这个盒子谐音一个表示“文房四宝”所在之处的词。\n只输出最简答案。","target":"文具盒","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，窗台上放着一盆植物，叶子细长，四季常青。它的名字谐音一个表示“长久”的词。\n只输出最简答案。","target":"万年青","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，书桌旁挂着一幅画，画中是一匹奔跑的马。这幅画的名称谐音一个表示“立刻成功”的成语。\n只输出最简答案。","target":"马到成功","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，抽屉里放着一把尺子，用来测量长度。尺子的名字谐音一个表示“正直”的词。\n只输出最简答案。","target":"直尺","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，桌上放着一个闹钟，滴答滴答响个不停。闹钟的名字谐音一个表示“时间”的词。\n只输出最简答案。","target":"时钟","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，墙角放着一个垃圾桶，里面装着废纸。垃圾桶的名字谐音一个表示“容纳废物”的词。\n只输出最简答案。","target":"废纸篓","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，书桌上放着一支笔，笔尖细长，用来写字。这支笔的名字谐音一个表示“锋利”的词。\n只输出最简答案。","target":"钢笔","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n书房编号157，书架上放着一本字典，用来查字。字典的名字谐音一个表示“典范”的词。\n只输出最简答案。","target":"辞典","meta":{"family":"synthetic"}}

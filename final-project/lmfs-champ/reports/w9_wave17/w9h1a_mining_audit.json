@@ -1,0 +1,38 @@
+{
+  "task": "W9-H1a V3 Code/Test/Math GPU4 Miner",
+  "base_model_path": "/data/lmfs2026/base-models/Qwen3.5-4B-Base",
+  "v25_model_path": "/data/lmfs2026/wzhgjz/final_project/runs/w8_v25_full_lr8e5_poem15/merged_ep2_s080",
+  "dataset_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/w8_v25_full",
+  "out_dir": "/data/lmfs2026/wzhgjz/final_project/datasets/v3_raw",
+  "dropped_leakage": {
+    "code": 0,
+    "math_calc_sample": 0,
+    "poem": 0,
+    "arc": 0
+  },
+  "v25_greedy_total": 2900,
+  "v25_greedy_pass": 2842,
+  "v25_greedy_pass_rate": 0.98,
+  "base_greedy_total": 1058,
+  "base_greedy_pass": 345,
+  "base_greedy_pass_rate": 0.3261,
+  "base_greedy_on_v25_fail_total": 58,
+  "base_greedy_on_v25_fail_pass": 14,
+  "base_rescue_count": 24,
+  "v25_self_rescue_count": 56,
+  "diverse_ast_count": 572,
+  "code_rft_total": 652,
+  "code_test_count": 400,
+  "math_calc_greedy_total": 1000,
+  "math_calc_greedy_pass": 872,
+  "math_calc_greedy_pass_rate": 0.872,
+  "math_calc_self_rescue_count": 43,
+  "math_calc_count": 500,
+  "poem_protect_count": 400,
+  "arc_prog_count": 200,
+  "elapsed_s": {
+    "v25_phase": 226.53,
+    "base_phase": 236.25,
+    "harvest_phase": 2.54
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "teacher": "Qwen4-35B-A3B KF4",
+  "feature_hash": "40352ac81feab64551ec744cde636294a56c87a125ee807ea02eb04d3b7e30dd",
+  "student_vision": [
+    8,
+    16
+  ],
+  "student_text": [
+    16,
+    29
+  ],
+  "teacher_text": [
+    20,
+    36
+  ],
+  "teacher_vision": [
+    13,
+    27
+  ],
+  "mix": {
+    "visual": 0.15,
+    "language": 0.12
+  },
+  "target_identity": "fd332b0cec1914ceb16a5455556f59a724a5f1bb5ee2825d75c70c3ca117d668",
+  "teacher_grad": false,
+  "probe_gradient": {
+    "language": 0.03545822203159332,
+    "visual": 0.3701575696468353
+  },
+  "objective": "centered relation cosine",
+  "anchors": 421,
+  "before": {
+    "visual": {
+      "n": 24,
+      "mean": 0.4935253635048866
+    },
+    "language": {
+      "n": 24,
+      "mean": 0.04569260527690252
+    }
+  },
+  "after": {
+    "visual": {
+      "n": 24,
+      "mean": 0.4868634454905987
+    },
+    "language": {
+      "n": 24,
+      "mean": 0.0452896219988664
+    }
+  },
+  "rows": {
+    "language": 421,
+    "visual": 347
+  },
+  "steps": 96,
+  "sums": {
+    "ce": 115.51488932760867,
+    "language": 16.922913938760757,
+    "visual": 185.29436883330345
+  }
+}

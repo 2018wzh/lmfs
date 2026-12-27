@@ -1,0 +1,7 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n校园食堂排队时，阿姨舀起一勺说“快接着”，我端碗纳闷：她要接的是哪一样厨房用具的谐音？\n只输出最简答案。","target":"锅","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n早读课同桌把拼音本上的“gē”故意读错成“gè”，老师笑说他多了一横，这多出的一横像哪件文具的谐音？\n只输出最简答案。","target":"棍","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n体育课跑八百米,有人喊“再跑一圈”,我喘着气回他“跑不动啦”,这里的“不动”谐音像哪件校园常见的固定设施？\n只输出最简答案。","target":"布告栏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n自习课上，前桌递来一张纸条写着“借你一块”，我以为是橡皮，他却说是“能擦去错误”的东西——按谐音，其实是哪件清洁用具？\n只输出最简答案。","target":"肥皂","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n校医室量体温，医生说“三十七度二”，我旁边同学听成“山石崎岖啊”，这个误听中的“崎岖”谐音像校园里哪种地形？\n只输出最简答案。","target":"操场","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n放学路上同学说“天好蓝”，我回他“蓝得透明”，这个“蓝”字谐音像校园里哪件用来装东西的日常物件？\n只输出最简答案。","target":"篮子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n图书馆还书时，管理员说“书要按时还”，我误听成“输要按时完”，这个“输”谐音对应哪项校园活动的结果？\n只输出最简答案。","target":"考试","meta":{"family":"synthetic"}}

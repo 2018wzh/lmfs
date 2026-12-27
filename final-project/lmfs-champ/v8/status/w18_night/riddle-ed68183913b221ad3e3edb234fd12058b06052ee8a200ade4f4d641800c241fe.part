@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园里，小猴把游客给的香蕉皮随手扔在地上，管理员却夸它有素质，为什么？\n只输出最简答案。","target":"它扔进了垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的河马一天要泡很长时间的澡，可它从不用肥皂，为什么？\n只输出最简答案。","target":"它只在水中降温","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的鹦鹉学人说话学得很快，可有一句话它永远学不会，是哪句？\n只输出最简答案。","target":"它自己的名字","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的长颈鹿脖子最长，可它最怕照什么？\n只输出最简答案。","target":"哈哈镜","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的熊猫每天只吃竹子，却从不担心营养不良，为什么？\n只输出最简答案。","target":"它有饲养员配餐","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的大象耳朵很大，可它最受不了什么声音？\n只输出最简答案。","target":"自己的呼噜声","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的孔雀开屏最漂亮，可它最怕遇到什么天气？\n只输出最简答案。","target":"下雨天","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的袋鼠有个育儿袋，可它最怕袋子里装什么？\n只输出最简答案。","target":"自己的宝宝太胖","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的企鹅站在冰上从不觉得冷，为什么？\n只输出最简答案。","target":"它穿着羽绒服","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n动物园的猴子最爱模仿游客，可有一种动作它从来不学，是什么？\n只输出最简答案。","target":"掏钱包","meta":{"family":"synthetic"}}

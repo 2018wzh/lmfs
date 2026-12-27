@@ -1,0 +1,10 @@
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园长椅上坐着三个人，一位老奶奶、一位老爷爷和一个小孩，但长椅上只有两个座位，这是为什么？\n只输出最简答案。","target":"小孩坐在老奶奶腿上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的湖里有一条鱼，它游到岸边又游回去，为什么岸上的人都说它没动？\n只输出最简答案。","target":"那是雕塑","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有一棵树，树上没有叶子也没有果子，为什么大家都说它很茂盛？\n只输出最简答案。","target":"那是路牌上的树","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的草坪上立着一块牌子写着“请勿踩踏”，可每天都有无数人踩上去，为什么没人违规？\n只输出最简答案。","target":"那是牌子的影子","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的垃圾桶满得溢出来了，却没人来倒，为什么？\n只输出最简答案。","target":"那是装饰用的假垃圾桶","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有两个人在下棋，围观的人越来越多，最后棋盘上却一个子都没有，为什么？\n只输出最简答案。","target":"他们在下盲棋","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的喷泉一天到晚都在喷水，可水池里的水从来不溢出来，为什么？\n只输出最简答案。","target":"水在循环使用","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里有个小孩一直在哭，妈妈却笑着说“再哭一会儿”，为什么？\n只输出最简答案。","target":"他在练习哭演戏","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园的小路上有个人一直原地踏步，走了半天没前进，为什么？\n只输出最简答案。","target":"他在跑步机上","meta":{"family":"synthetic"}}
+{"kind":"riddle","prefix":"[RIDDLE]","prompt":"[RIDDLE]\n公园里的钟楼指针停在了十二点，可每天中午人们都靠它知道时间，为什么？\n只输出最简答案。","target":"它只在中午准","meta":{"family":"synthetic"}}

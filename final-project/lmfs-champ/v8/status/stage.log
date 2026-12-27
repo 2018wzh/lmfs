@@ -1,0 +1,12 @@
+verified local tokenizer.json
+verified L40 tokenizer.json
+verified local tokenizer_config.json
+verified L40 tokenizer_config.json
+verified local processor_config.json
+verified L40 processor_config.json
+verified local chat_template.jinja
+verified L40 chat_template.jinja
+verified local adapter_config.json
+verified L40 adapter_config.json
+verified local mb_adapter_bf16.safetensors.zst
+verified L40 mb_adapter_bf16.safetensors.zst

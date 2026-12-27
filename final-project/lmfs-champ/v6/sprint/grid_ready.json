@@ -1,0 +1,16 @@
+{
+  "readable": {
+    "dataset": "34742e9820f4def2e8c20a639bbc1c24c0736b881f6017280e54a355ed85a261",
+    "examples": 768,
+    "supervised": 30691,
+    "math_supervised": 12763,
+    "max_length": 1056
+  },
+  "matrix": {
+    "dataset": "41ef641c4c4f15fde50e4676f7930f79e90807f2b5433afbdc9eee3b25fcd929",
+    "examples": 768,
+    "supervised": 37980,
+    "math_supervised": 20052,
+    "max_length": 1056
+  }
+}
