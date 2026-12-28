@@ -1,0 +1,521 @@
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38] 
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38]        █     █     █▄   ▄█
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.35.0
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38]   █▄█▀ █     █     █     █  model   /ai/lmfs2026/gjzwzh/v8/base_mb
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:38] 
+(APIServer pid=3536107) INFO 12-28 14:50:53 [startup.py:96] non-default args: {'model_tag': '/ai/lmfs2026/gjzwzh/v8/base_mb', 'lora_modules': [LoRAModulePath(name='pic3', path='/ai/lmfs2026/gjzwzh/v8/loras/picture_v3_delta_r128', base_model_name=None, is_3d_lora_weight=False), LoRAModulePath(name='cast-v8', path='/ai/lmfs2026/gjzwzh/v8/loras/cast_kl_siglip', base_model_name=None, is_3d_lora_weight=False)], 'chat_template': '/ai/lmfs2026/gjzwzh/v8/runtime_v10/serving/raw_image_template.jinja', 'chat_template_content_format': 'openai', 'host': '127.0.0.1', 'port': 28635, 'model': '/ai/lmfs2026/gjzwzh/v8/base_mb', 'dtype': 'bfloat16', 'max_model_len': 8192, 'logprobs_mode': 'processed_logprobs', 'gpu_memory_utilization': 0.21, 'enable_prefix_caching': False, 'limit_mm_per_prompt': {'image': 2, 'video': 0}, 'mm_processor_cache_gb': 0.0, 'enable_lora': True, 'max_loras': 4, 'max_lora_rank': 128, 'max_num_batched_tokens': 4096, 'max_num_seqs': 8}
+(APIServer pid=3536107) INFO 12-28 14:50:53 [model.py:788] Resolved architecture: Qwen3_5ForConditionalGeneration
+(APIServer pid=3536107) INFO 12-28 14:50:53 [model.py:2434] Using max model len 8192
+(APIServer pid=3536107) INFO 12-28 14:51:19 [scheduler.py:394] Chunked prefill is enabled with max_num_batched_tokens=4096.
+(APIServer pid=3536107) INFO 12-28 14:51:19 [vllm.py:936] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(APIServer pid=3536107) INFO 12-28 14:51:19 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+(APIServer pid=3536107) INFO 12-28 14:51:19 [compilation.py:446] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=3536107) WARNING 12-28 14:51:31 [encoder_cache_manager.py:456] Raising encoder_cache_size from 4096 to 16384 tokens so one image item fits.
+(APIServer pid=3536107) INFO 12-28 14:51:31 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+(APIServer pid=3536107) INFO 12-28 14:51:31 [base.py:333] Multi-modal warmup completed in 0.581s
+(EngineCore pid=3540417) INFO 12-28 14:52:00 [core.py:156] Initializing a V1 LLM engine (v0.35.0) with config: model='/ai/lmfs2026/gjzwzh/v8/base_mb', speculative_config=None, tokenizer='/ai/lmfs2026/gjzwzh/v8/base_mb', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=None, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=/ai/lmfs2026/gjzwzh/v8/base_mb, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [4096], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': True, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16], 'max_prefill_cudagraph_capture_tokens': 16, 'decode_cudagraph_capture_request_sizes': [1, 2, 4, 8], 'max_decode_cudagraph_capture_requests': 8, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 16, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native']), enable_flashinfer_autotune=True, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+(EngineCore pid=3540417) INFO 12-28 14:52:05 [parallel_state.py:1981] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_1c88c101dd2446639065196148abb6f8 backend=nccl
+(EngineCore pid=3540417) INFO 12-28 14:52:05 [parallel_state.py:2461] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+(EngineCore pid=3540417) INFO 12-28 14:52:06 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+(EngineCore pid=3540417) INFO 12-28 14:52:06 [model_runner.py:421] Loading model from scratch...
+(EngineCore pid=3540417) INFO 12-28 14:52:13 [qwen_gdn_linear_attn.py:405] Using Triton/FLA GDN prefill kernel (requested=auto, head_k_dim=128).
+(EngineCore pid=3540417) INFO 12-28 14:52:13 [flash_attn.py:1201] Using FlashAttention version 2
+(EngineCore pid=3540417) INFO 12-28 14:52:13 [base_loader.py:149] Initializing model took 7.390075 seconds
+(EngineCore pid=3540417) INFO 12-28 14:52:13 [weight_utils.py:1090] Filesystem type for checkpoints: FUSE.GLUSTERFS. Checkpoint size: 8.46 GiB. Available RAM: 298.41 GiB.
+(EngineCore pid=3540417) INFO 12-28 14:52:13 [weight_utils.py:1113] Auto-prefetch is disabled because the filesystem (FUSE.GLUSTERFS) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:27<00:00, 27.45s/it]
+Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:27<00:00, 27.45s/it]
+
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [default_loader.py:572] Loading weights took 27.81 seconds
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [utils.py:415] Backends selected for Qwen3_5ForConditionalGeneration (/ai/lmfs2026/gjzwzh/v8/base_mb):
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [utils.py:415]   layer     | count | backend                  | modules
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [utils.py:415]   attention |    32 | FLASH_ATTN               | visual.blocks.[0-23].attn.attn, language_model.model.layers.[3-31 (8)].self_attn.attn
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [utils.py:415]   attention |    24 | GDN_ATTN                 | language_model.model.layers.[0-30 (24)].linear_attn
+(EngineCore pid=3540417) INFO 12-28 14:52:41 [utils.py:415]   linear    |   275 | unquantized [w=bfloat16] | visual.merger.{linear_fc1,linear_fc2}, visual.blocks.[0-23].attn.{qkv,proj}, visual.blocks.[0-23].mlp.{linear_fc1,linear_fc2}, language_model.model.embed_tokens, language_model.model.layers.[0-30 (24)].linear_attn.{conv1d,in_proj_qkvz,in_proj_ba,out_proj}, language_model.model.layers.[0-31].mlp.{gate_up_proj,down_proj}, language_model.model.layers.[3-31 (8)].self_attn.{qkv_proj,o_proj}
+(EngineCore pid=3540417) INFO 12-28 14:52:42 [punica_selector.py:20] Using PunicaWrapperGPU.
+(EngineCore pid=3540417) INFO 12-28 14:52:42 [model_manager.py:251] Qwen3_5ForConditionalGeneration supports adding LoRA to the tower modules. If needed, please set `enable_tower_connector_lora=True`.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.merger.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.merger.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.0.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.0.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.0.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.0.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.1.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.1.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.1.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.1.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.2.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.2.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.2.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.2.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.3.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.3.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.3.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.3.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.4.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.4.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.4.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.4.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.5.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.5.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.5.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.5.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.6.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.6.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.6.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.6.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.7.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.7.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.7.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.7.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.8.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.8.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.8.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.8.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.9.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.9.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.9.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.9.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.10.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.10.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.10.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.10.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.11.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.11.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.11.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.11.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.12.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.12.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.12.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.12.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.13.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.13.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.13.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.13.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.14.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.14.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.14.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.14.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.15.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.15.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.15.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.15.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.16.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.16.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.16.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.16.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.17.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.17.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.17.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.17.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.18.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.18.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.18.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.18.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.19.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.19.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.19.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.19.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.20.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.20.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.20.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.20.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.21.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.21.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.21.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.21.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.22.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.22.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.22.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.22.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.23.attn.qkv will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.23.attn.proj will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.23.mlp.linear_fc1 will be ignored.
+(EngineCore pid=3540417) WARNING 12-28 14:52:42 [model_manager.py:546] Regarding Qwen3_5ForConditionalGeneration, no matching PunicaWrapper is found; visual.blocks.23.mlp.linear_fc2 will be ignored.
+(EngineCore pid=3540417) INFO 12-28 14:52:42 [model_runner.py:461] Model loading took 10.82 GiB memory and 35.852934 seconds
+(EngineCore pid=3540417) INFO 12-28 14:52:43 [topk_topp_sampler.py:119] Using FlashInfer for top-p & top-k sampling.
+(EngineCore pid=3540417) INFO 12-28 14:52:43 [interface.py:1206] Setting attention block size to 576 tokens to ensure that attention page size is >= mamba page size.
+(EngineCore pid=3540417) INFO 12-28 14:52:43 [interface.py:1233] Padding mamba page size by 9.92% to ensure that mamba page size and attention page size are exactly equal.
+(EngineCore pid=3540417) INFO 12-28 14:52:43 [utils.py:428] Using LBNHC KV cache layout.
+(EngineCore pid=3540417) WARNING 12-28 14:52:45 [encoder_cache_manager.py:456] Raising encoder_cache_size from 4096 to 16384 tokens so one image item fits.
+(EngineCore pid=3540417) INFO 12-28 14:52:45 [encoder_runner.py:133] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 1 image items of the maximum feature size.
+(EngineCore pid=3540417) INFO 12-28 14:52:50 [encoder_runner.py:176] Encoder cache can hold 16384 tokens of image embeddings across requests (0.08 GiB, taken from the KV cache).
+(EngineCore pid=3540417) WARNING 12-28 14:52:57 [utils.py:287] Using default LoRA kernel configs
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [gpu_worker.py:866] Available KV cache memory: 4.13 GiB
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [kv_cache_utils.py:908] kv cache group sizes (8192, 8192, 8192, 576)
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [kv_cache_utils.py:909] kv lcm block sizes 73728
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [kernel_warmup.py:298] JIT kernel warmup starting.
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [kernel_warmup.py:308] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [qwen_triton_warmup.py:408] Warming up Qwen GDN Triton kernels for model_type=qwen3_5_text.
+(EngineCore pid=3540417) INFO 12-28 14:52:58 [qwen_vl_triton_warmup.py:57] Warmed position embedding and vision rotary kernels on grids=[(1, 16, 16), (1, 16, 2), (1, 2, 16), (1, 2, 2)].
+(EngineCore pid=3540417) INFO 12-28 14:53:00 [breakable_cudagraph.py:302] Breakable CUDA graph enabled
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/10 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  10%|█         | 1/10 [00:00<00:01,  8.11it/s]Capturing CUDA graphs (PIECEWISE):  20%|██        | 2/10 [00:00<00:03,  2.17it/s]Capturing CUDA graphs (PIECEWISE):  40%|████      | 4/10 [00:01<00:01,  4.04it/s]Capturing CUDA graphs (PIECEWISE):  60%|██████    | 6/10 [00:01<00:00,  5.36it/s]Capturing CUDA graphs (PIECEWISE):  80%|████████  | 8/10 [00:01<00:00,  4.80it/s]Capturing CUDA graphs (PIECEWISE):  90%|█████████ | 9/10 [00:02<00:00,  4.57it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 10/10 [00:02<00:00,  4.92it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 10/10 [00:02<00:00,  4.57it/s]
+Capturing CUDA graphs (FULL):   0%|          | 0/8 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  12%|█▎        | 1/8 [00:00<00:00,  9.73it/s]Capturing CUDA graphs (FULL):  25%|██▌       | 2/8 [00:00<00:00,  8.25it/s]Capturing CUDA graphs (FULL):  50%|█████     | 4/8 [00:00<00:00,  8.84it/s]Capturing CUDA graphs (FULL):  75%|███████▌  | 6/8 [00:00<00:00,  9.09it/s]Capturing CUDA graphs (FULL): 100%|██████████| 8/8 [00:00<00:00,  9.19it/s]Capturing CUDA graphs (FULL): 100%|██████████| 8/8 [00:00<00:00,  9.08it/s]
+(EngineCore pid=3540417) INFO 12-28 14:53:03 [model_runner.py:1247] Graph capturing finished in 4 secs, took 0.14 GiB
+(EngineCore pid=3540417) INFO 12-28 14:53:03 [gpu_worker.py:1237] Free memory on device (27.85/79.25 GiB) on startup. Desired GPU memory utilization is (0.21, 16.64 GiB). Actual usage is 10.92 GiB for consumed memory (weights + non-torch), 1.59 GiB for peak activation, and 0.14 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=4123078554` (3.84 GiB) to fit into requested memory, or `--kv-cache-memory=16160232960` (15.05 GiB) to fully utilize gpu memory. Current kv cache memory in use is 4.13 GiB.
+(EngineCore pid=3540417) INFO 12-28 14:53:14 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [extensible_kv_cache.py:710] Memory after warmup: 16.76 GiB free, 0.03 GiB committed to the KV cache, 1.59 GiB kept for transient activations (1.59 GiB allocated at peak, 1.09 GiB of torch reservation growth); 226 KV cache blocks (3.97 GiB) fit within the requested 16.64 GiB. Torch may reserve up to 23.24 GiB.
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [kv_cache_utils.py:1218] GPU KV cache size: 102,855 tokens, Maximum concurrency for 8,192 tokens per request: 12.56x
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [extensible_kv_cache.py:546] Extended KV cache to 226 blocks (3.98 GiB).
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [core.py:452] init engine (profile, create kv cache, warmup model) took 32.36 s
+(EngineCore pid=3540417) WARNING 12-28 14:53:15 [encoder_cache_manager.py:456] Raising encoder_cache_size from 4096 to 16384 tokens so one image item fits.
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [vllm.py:936] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [kernel.py:601] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'], fused_add_rms_norm=['vllm_c', 'native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+(EngineCore pid=3540417) INFO 12-28 14:53:15 [compilation.py:446] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=3536107) INFO 12-28 14:53:15 [entry.py:135] Supported tasks: ['generate']
+(APIServer pid=3536107) INFO 12-28 14:53:17 [factories.py:109] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+(APIServer pid=3536107) INFO 12-28 14:53:19 [serving.py:229] Loaded new LoRA adapter: name 'pic3', path '/ai/lmfs2026/gjzwzh/v8/loras/picture_v3_delta_r128'
+(APIServer pid=3536107) INFO 12-28 14:53:22 [serving.py:229] Loaded new LoRA adapter: name 'cast-v8', path '/ai/lmfs2026/gjzwzh/v8/loras/cast_kl_siglip'
+(APIServer pid=3536107) INFO 12-28 14:53:22 [entry.py:139] Starting vLLM server on http://127.0.0.1:28635
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:189] Available routes are:
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /openapi.json, Methods: HEAD, GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /docs, Methods: HEAD, GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /docs/oauth2-redirect, Methods: HEAD, GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /redoc, Methods: HEAD, GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /load, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /version, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /kv_event_sources, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /health, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /health_generate, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /metrics, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /tokenize, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /detokenize, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/models, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/systemone, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/decisions, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /ping, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /ping, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /invocations, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/responses, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/completions, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/messages, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /generative_scoring, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /is_scaling_elastic_ep, Methods: POST
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/chat/completions/render, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/messages/render, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/completions/render, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/responses/render, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/chat/completions/derender, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /v1/completions/derender, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /inference/v1/generate, Methods: POST (disabled)
+(APIServer pid=3536107) INFO 12-28 14:53:22 [launcher.py:199] Route: /inference/v1/abort_requests, Methods: POST (disabled)
+INFO:     Started server process [3536107]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:53356 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39520 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37406 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57810 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57818 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57822 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57838 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57832 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57842 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57850 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57864 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57874 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57876 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57890 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57898 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57912 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57918 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57928 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57932 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57940 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57956 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 14:58:23 [loggers.py:347] Engine 000: Avg prompt throughput: 1035.2 tokens/s, Avg generation throughput: 34.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 20 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 14:58:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:44050 - "POST /v1/completions HTTP/1.1" 200 OK
+(EngineCore pid=3540417) WARNING 12-28 14:59:06 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _fused_gdn_gated_rms_norm_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+INFO:     127.0.0.1:44750 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44760 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44742 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 14:59:13 [loggers.py:347] Engine 000: Avg prompt throughput: 128.0 tokens/s, Avg generation throughput: 26.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:54658 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) WARNING 12-28 14:59:18 [input_processor.py:305] vLLM has deprecated support for supporting different tokenizers for different LoRAs. By default, vLLM uses base model's tokenizer. If you are using a LoRA with its own tokenizer, consider specifying `--tokenizer [lora_path]` to use the LoRA tokenizer.
+(EngineCore pid=3540417) WARNING 12-28 14:59:18 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _lora_shrink_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+INFO:     127.0.0.1:54660 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54668 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54674 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 14:59:23 [loggers.py:347] Engine 000: Avg prompt throughput: 96.3 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+(EngineCore pid=3540417) WARNING 12-28 14:59:24 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _fill_logprob_token_ids_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+(EngineCore pid=3540417) WARNING 12-28 14:59:24 [jit_monitor.py:143] Triton kernel JIT compilation during inference: _topk_log_softmax_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.
+INFO:     127.0.0.1:54682 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54682 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 14:59:33 [loggers.py:347] Engine 000: Avg prompt throughput: 113.0 tokens/s, Avg generation throughput: 7.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 14:59:43 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:42438 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42450 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 14:59:53 [loggers.py:347] Engine 000: Avg prompt throughput: 29.3 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:42462 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42470 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42482 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:00:03 [loggers.py:347] Engine 000: Avg prompt throughput: 124.0 tokens/s, Avg generation throughput: 4.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:00:13 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:50856 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34642 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34662 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34658 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34628 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34676 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34688 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34704 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34716 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34726 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34712 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34716 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:00:23 [loggers.py:347] Engine 000: Avg prompt throughput: 137.4 tokens/s, Avg generation throughput: 28.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 12 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:00:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:36518 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:00:43 [loggers.py:347] Engine 000: Avg prompt throughput: 4.8 tokens/s, Avg generation throughput: 0.4 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:36520 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40636 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:00:53 [loggers.py:347] Engine 000: Avg prompt throughput: 9.5 tokens/s, Avg generation throughput: 0.6 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:40648 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35120 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:01:03 [loggers.py:347] Engine 000: Avg prompt throughput: 17.7 tokens/s, Avg generation throughput: 0.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:35132 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:01:13 [loggers.py:347] Engine 000: Avg prompt throughput: 16.6 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:51620 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55476 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:01:23 [loggers.py:347] Engine 000: Avg prompt throughput: 56.3 tokens/s, Avg generation throughput: 0.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:56824 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:01:33 [loggers.py:347] Engine 000: Avg prompt throughput: 46.8 tokens/s, Avg generation throughput: 10.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 2.2%
+INFO:     127.0.0.1:58770 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58792 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58808 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58810 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58786 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58818 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58824 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58830 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:01:43 [loggers.py:347] Engine 000: Avg prompt throughput: 434.6 tokens/s, Avg generation throughput: 100.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 10 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:01:53 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53670 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:02:23 [loggers.py:347] Engine 000: Avg prompt throughput: 33.1 tokens/s, Avg generation throughput: 28.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53680 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53690 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50102 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50122 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50130 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50144 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50152 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:02:33 [loggers.py:347] Engine 000: Avg prompt throughput: 311.6 tokens/s, Avg generation throughput: 149.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 9 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:02:43 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:44510 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44508 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44504 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:03:43 [loggers.py:347] Engine 000: Avg prompt throughput: 56.7 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:54044 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54056 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:03:53 [loggers.py:347] Engine 000: Avg prompt throughput: 57.9 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:54056 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54044 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:04:03 [loggers.py:347] Engine 000: Avg prompt throughput: 58.2 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53044 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53056 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:04:13 [loggers.py:347] Engine 000: Avg prompt throughput: 59.4 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:39972 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:04:23 [loggers.py:347] Engine 000: Avg prompt throughput: 4.6 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:04:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:48828 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:05:03 [loggers.py:347] Engine 000: Avg prompt throughput: 6.5 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:39402 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:05:13 [loggers.py:347] Engine 000: Avg prompt throughput: 8.4 tokens/s, Avg generation throughput: 3.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:05:23 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:42996 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:05:53 [loggers.py:347] Engine 000: Avg prompt throughput: 4.6 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:06:03 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:35456 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:06:13 [loggers.py:347] Engine 000: Avg prompt throughput: 6.5 tokens/s, Avg generation throughput: 4.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:06:23 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:36938 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:06:43 [loggers.py:347] Engine 000: Avg prompt throughput: 12.0 tokens/s, Avg generation throughput: 4.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:06:53 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:50654 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:07:13 [loggers.py:347] Engine 000: Avg prompt throughput: 17.4 tokens/s, Avg generation throughput: 4.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:07:23 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:50670 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:07:33 [loggers.py:347] Engine 000: Avg prompt throughput: 22.7 tokens/s, Avg generation throughput: 4.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:07:43 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:45606 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35932 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36074 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35486 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35490 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35496 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35514 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35500 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35518 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35524 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35532 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35546 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35558 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35560 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35574 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35590 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35594 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35610 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35612 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35620 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35622 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35630 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:17:33 [loggers.py:347] Engine 000: Avg prompt throughput: 531.2 tokens/s, Avg generation throughput: 101.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 20 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:17:43 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:58882 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:17:53 [loggers.py:347] Engine 000: Avg prompt throughput: 55.2 tokens/s, Avg generation throughput: 4.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:43660 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45104 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45114 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45096 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45126 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45136 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45124 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45146 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45152 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45166 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45172 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45180 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45188 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45192 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45208 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45214 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45218 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45222 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45224 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45232 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:03 [loggers.py:347] Engine 000: Avg prompt throughput: 864.2 tokens/s, Avg generation throughput: 88.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 16 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:48086 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:13 [loggers.py:347] Engine 000: Avg prompt throughput: 240.1 tokens/s, Avg generation throughput: 17.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:48090 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48106 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48114 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48118 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48118 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:23 [loggers.py:347] Engine 000: Avg prompt throughput: 180.0 tokens/s, Avg generation throughput: 3.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:54732 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46920 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:33 [loggers.py:347] Engine 000: Avg prompt throughput: 13.5 tokens/s, Avg generation throughput: 0.4 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:55852 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:43 [loggers.py:347] Engine 000: Avg prompt throughput: 27.0 tokens/s, Avg generation throughput: 0.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:55860 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55872 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55888 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48000 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48000 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48000 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:18:53 [loggers.py:347] Engine 000: Avg prompt throughput: 104.6 tokens/s, Avg generation throughput: 24.1 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 5 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53962 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:19:03 [loggers.py:347] Engine 000: Avg prompt throughput: 13.3 tokens/s, Avg generation throughput: 3.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53980 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53972 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54004 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54008 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54016 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54024 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54034 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54030 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49348 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:19:13 [loggers.py:347] Engine 000: Avg prompt throughput: 132.0 tokens/s, Avg generation throughput: 39.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 13 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:49356 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49356 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:19:23 [loggers.py:347] Engine 000: Avg prompt throughput: 19.8 tokens/s, Avg generation throughput: 0.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:19:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:53250 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:20:23 [loggers.py:347] Engine 000: Avg prompt throughput: 58.4 tokens/s, Avg generation throughput: 1.4 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 4 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:20:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:41536 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41542 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:20:53 [loggers.py:347] Engine 000: Avg prompt throughput: 56.6 tokens/s, Avg generation throughput: 0.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:21:03 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:57032 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47032 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:21:13 [loggers.py:347] Engine 000: Avg prompt throughput: 70.9 tokens/s, Avg generation throughput: 0.4 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:47032 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44068 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44078 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44070 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44088 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44064 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44094 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44108 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44116 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:21:23 [loggers.py:347] Engine 000: Avg prompt throughput: 389.4 tokens/s, Avg generation throughput: 111.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 10 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:21:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:34966 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:03 [loggers.py:347] Engine 000: Avg prompt throughput: 53.8 tokens/s, Avg generation throughput: 5.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 2.2%
+INFO:     127.0.0.1:42076 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42094 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42088 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42078 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42068 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42104 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42112 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42118 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42130 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:13 [loggers.py:347] Engine 000: Avg prompt throughput: 497.6 tokens/s, Avg generation throughput: 119.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 10 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:59608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:23 [loggers.py:347] Engine 000: Avg prompt throughput: 60.3 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:59608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59608 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:33 [loggers.py:347] Engine 000: Avg prompt throughput: 182.7 tokens/s, Avg generation throughput: 0.9 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 9 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:57260 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57266 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:43 [loggers.py:347] Engine 000: Avg prompt throughput: 63.3 tokens/s, Avg generation throughput: 0.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:57282 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:22:53 [loggers.py:347] Engine 000: Avg prompt throughput: 5.2 tokens/s, Avg generation throughput: 0.8 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:47118 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:03 [loggers.py:347] Engine 000: Avg prompt throughput: 8.4 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:40518 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40528 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:13 [loggers.py:347] Engine 000: Avg prompt throughput: 19.9 tokens/s, Avg generation throughput: 1.4 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:38822 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:23 [loggers.py:347] Engine 000: Avg prompt throughput: 13.0 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:38838 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51232 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:33 [loggers.py:347] Engine 000: Avg prompt throughput: 20.1 tokens/s, Avg generation throughput: 1.5 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:48076 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:43 [loggers.py:347] Engine 000: Avg prompt throughput: 8.4 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:44854 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:23:53 [loggers.py:347] Engine 000: Avg prompt throughput: 10.7 tokens/s, Avg generation throughput: 0.7 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:24:03 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:58420 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58424 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:24:13 [loggers.py:347] Engine 000: Avg prompt throughput: 23.5 tokens/s, Avg generation throughput: 1.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+INFO:     127.0.0.1:58438 - "POST /v1/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "POST /v1/completions HTTP/1.1" 200 OK
+(APIServer pid=3536107) INFO 12-28 15:24:23 [loggers.py:347] Engine 000: Avg prompt throughput: 27.7 tokens/s, Avg generation throughput: 1.3 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.0%
+(APIServer pid=3536107) INFO 12-28 15:24:33 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 0.0%

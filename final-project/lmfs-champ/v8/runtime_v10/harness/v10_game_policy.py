@@ -173,9 +173,13 @@ def history(state):
 
 
 async def object_action(session, state):
-    public = json.dumps(list(history(state)), ensure_ascii=False).replace("<", r"\u003c")
+    hist = list(history(state))
+    public = json.dumps(hist, ensure_ascii=False).replace("<", r"\u003c")
+    wrong_guesses = {v.strip() for v, act in hist if act == "wrong" and v}
+    asked_qs = {v.strip() for v, act in hist if act in ("yes", "no", "inappropriate") and v}
+    has_yes = any(act == "yes" for _, act in hist)
 
-    async def generate(instruction, pattern):
+    async def generate(instruction, pattern, max_tokens=48):
         prompt = (
             "<|im_start|>user\n二十问猜物品。以下是已裁定的公开记录："
             + public
@@ -184,25 +188,40 @@ async def object_action(session, state):
             + "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
         )
         result = await session.call_generate(
-            GenerationRequest(prompt, native=True, max_tokens=96, regex=pattern)
+            GenerationRequest(prompt, native=True, max_tokens=max_tokens, regex=pattern)
         )
         return result.text.strip() if result else ""
 
-    top = await generate(
-        "仅输出最可能的一个物品名、竖线和它正确的概率（0到1的小数）。",
-        r"[^|\n\r]{1,48}\|(0\.[0-9]{1,5}|1\.0|0|1)",
-    )
-    name, _, prob = top.partition("|")
-    try:
-        p = float(prob)
-    except ValueError:
-        return None
-    if not name.strip() or not 0 <= p <= 1:
-        return None
-    if guess(state["number"] - 1, p, lead(state), state["turn"]):
-        return "answer", name.strip()
+    turn = int(state.get("turn") or 1)
+    can_guess = turn >= 19 or has_yes or len(hist) >= 2
+    if can_guess:
+        excl = (
+            ("（禁止再猜：" + "、".join(sorted(wrong_guesses)) + "）")
+            if wrong_guesses
+            else ""
+        )
+        top = await generate(
+            f"仅输出最可能的一个简短中文物品名（不含标点和解释）、竖线和正确概率（0到1小数，如：苹果|0.85）{excl}。",
+            r"[\u4e00-\u9fffA-Za-z0-9]{1,10}\|(0\.[0-9]{1,2}|1\.0|0|1)",
+            max_tokens=32,
+        )
+        name, _, prob = top.partition("|")
+        name = name.strip()
+        try:
+            p = float(prob)
+        except ValueError:
+            return None
+        if not name or not 0 <= p <= 1:
+            return None
+        if name not in wrong_guesses and guess(state["number"] - 1, p, lead(state), turn):
+            return "answer", name
+
     question = await generate(
-        "只提出一个未问过的是非问题，让是与否的概率尽量相等。", r"[^？?\n\r]{1,80}？"
+        "只提出一个简短、未问过的是非问题（以中文问号结尾，不要解释），让是与否的概率尽量相等。",
+        r"[^？?。！!\n\r]{3,30}？",
+        max_tokens=48,
     )
+    if question.endswith("？") and question not in asked_qs:
+        return "ask", question
     if question.endswith(("?", "？")):
         return "ask", question
