@@ -1,0 +1,38 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand*\HyPL@Entry[1]{}
+\HyPL@Entry{0<</S/D>>}
+\@writefile{toc}{\contentsline {section}{\numberline {1}摘要}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}系统架构、技术路线与迭代演进}{1}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}与常规方案的架构差异}{1}{subsection.2.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces 系统三层解耦架构。服务端采用单卡 A800 GPU 0、独立 \texttt  {vLLM 0.35.0}（BF16、CUDA Graph、\texttt  {--gpu-memory-utilization 0.21}、\texttt  {--max-num-seqs 8}、\texttt  {--max-model-len 8192}、关闭前缀缓存与视觉缓存）。状态变更时触发异步流取消（实测排空 117--127 ms）。}}{1}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:arch}{{1}{1}{系统三层解耦架构。服务端采用单卡 A800 GPU 0、独立 \texttt {vLLM 0.35.0}（BF16、CUDA Graph、\texttt {--gpu-memory-utilization 0.21}、\texttt {--max-num-seqs 8}、\texttt {--max-model-len 8192}、关闭前缀缓存与视觉缓存）。状态变更时触发异步流取消（实测排空 117--127 ms）。}{figure.caption.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}V1$\to $V10 工程演进与 A800 吞吐实测}{1}{subsection.2.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces (a) V1--V10 在 Official Dev 28 上的加权得分演进及 W67 合规清零后的纯模型回补轨迹；(b) 官方 A800 80GB 上 BF16 + Multi-LoRA 的 Batch 解码速率与最大首字延迟（TTFT）曲线，\texttt  {B$\ge $12} 出现明显排队悬崖。}}{1}{figure.caption.2}\protected@file@percent }
+\newlabel{fig:evo}{{2}{1}{(a) V1--V10 在 Official Dev 28 上的加权得分演进及 W67 合规清零后的纯模型回补轨迹；(b) 官方 A800 80GB 上 BF16 + Multi-LoRA 的 Batch 解码速率与最大首字延迟（TTFT）曲线，\texttt {B$\ge $12} 出现明显排队悬崖。}{figure.caption.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}数据集构造、针对性增强与防泄露控制}{2}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}多任务训练集构成与三类定向增强}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces 多任务基础训练集构成（19,985 条，含图像 8,750 条）}}{2}{table.caption.3}\protected@file@percent }
+\newlabel{tab:data}{{1}{2}{多任务基础训练集构成（19,985 条，含图像 8,750 条）}{table.caption.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}自动化校验、结构化去重与独立外部压测集}{2}{subsection.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}共享主模型与双专项适配器训练细节}{2}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}共享主模型 MB：多任务 SFT + 可验证 RFT + 保守合并}{2}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}专项适配器：\texttt  {pic3} 跨基座 SVD 迁移与 \texttt  {cast-v8} 全图蒸馏}{2}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}最终生产版分题型推理与复核机制}{2}{section.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}ARC 网格：纯模型程序生成优先 + 16 视图 Deep TTA}{2}{subsection.5.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces ARC 未得到全示例通过程序时的 Deep TTA 推理流程（完全基于 4B 模型与受限沙箱）。}}{3}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:arc}{{3}{3}{ARC 未得到全示例通过程序时的 Deep TTA 推理流程（完全基于 4B 模型与受限沙箱）。}{figure.caption.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}编程：Diverse CodeT 行为聚类 + 深度调试（CDD）}{3}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}数学、诗经、图谜/谜语、九宫格与 20Q 细节}{3}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}博弈论自适应抢答与资源控制（P2 策略）}{3}{section.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}统一评测、外部消融与实机验证}{3}{section.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}5 模型 $\times $ 多档位 Dev 28 对比与帕累托分析}{3}{subsection.7.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces (a) 5 模型代表档位在 Official Dev 28 上的 7 科严格准确率雷达图；(b) 终答 P95 延迟与 Strict 总分的帕累托前沿，绿色阴影标示 10 秒普通题实时安全区。}}{4}{figure.caption.5}\protected@file@percent }
+\newlabel{fig:radar}{{4}{4}{(a) 5 模型代表档位在 Official Dev 28 上的 7 科严格准确率雷达图；(b) 终答 P95 延迟与 Strict 总分的帕累托前沿，绿色阴影标示 10 秒普通题实时安全区。}{figure.caption.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces 5 模型多档位 Official Dev 28 统一实测成绩（各科格内为 Strict 正确数/56；V10 Final 满足 Strict=Clean）}}{4}{table.caption.6}\protected@file@percent }
+\newlabel{tab:bench}{{2}{4}{5 模型多档位 Official Dev 28 统一实测成绩（各科格内为 Strict 正确数/56；V10 Final 满足 Strict=Clean）}{table.caption.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}200 题外部压测消融与官方 Arena 实机结果}{4}{subsection.7.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces External Stress-200 配对消融结果（L40 GPU 1，官方 \texttt  {ev.grade} 与沙箱，Calib=0, Holdout=0）}}{4}{table.caption.7}\protected@file@percent }
+\newlabel{tab:stress}{{3}{4}{External Stress-200 配对消融结果（L40 GPU 1，官方 \texttt {ev.grade} 与沙箱，Calib=0, Holdout=0）}{table.caption.7}{}}
+\gdef \@abspage@last{4}

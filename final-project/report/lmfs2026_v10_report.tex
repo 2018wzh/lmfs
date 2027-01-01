@@ -1,0 +1,238 @@
+\documentclass[9.5pt,a4paper]{ctexart}
+\usepackage[top=1.40cm,bottom=1.45cm,left=1.60cm,right=1.60cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,multirow,colortbl}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{hyperref}
+
+\definecolor{navy}{HTML}{162E51}
+\definecolor{subblue}{HTML}{EEF3F8}
+\definecolor{rowalt}{HTML}{F7F9FC}
+\definecolor{accent}{HTML}{B91C1C}
+
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy}
+\pagestyle{plain}
+
+\linespread{1.07}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{1.0pt}
+\setlist[itemize]{leftmargin=1.5em,itemsep=0.8pt,topsep=1.5pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.7em,itemsep=0.8pt,topsep=1.5pt,parsep=0pt}
+
+\titleformat{\section}{\normalsize\bfseries\color{navy}}{\thesection}{0.45em}{}
+\titlespacing{\section}{0pt}{5pt}{2pt}
+\titleformat{\subsection}{\small\bfseries\color{navy}}{\thesubsection}{0.4em}{}
+\titlespacing{\subsection}{0pt}{3.5pt}{1.5pt}
+
+\captionsetup{font=footnotesize,skip=2pt}
+\setlength{\textfloatsep}{4pt}
+\setlength{\intextsep}{4pt}
+
+\begin{document}
+
+% ==================== TITLE ====================
+\begin{center}
+  {\Large\bfseries\color{navy} 实时多模态答题智能体技术报告}\\[3pt]
+  {\small\bfseries 汪子昊 \quad 高嘉泽}\\[1pt]
+  {\scriptsize\color{gray} LMFS 2026 Final Project \textbar{} 生产版本：V10 Final（W88/W94/W103，Qwen3.5-4B-Base，BF16，单卡 A800 显存 15.9--17.3 GB）}
+\end{center}
+\vspace{-5pt}
+
+% ==================== 1. ABSTRACT ====================
+\section{摘要}
+实时多模态竞赛要求模型在 5--30 秒单题时限与 20 GB 显存约束下，完成八类跨模态理解、程序推理及对抗决策任务。本项目基于 \textbf{Qwen3.5-4B-Base}，历经十个版本（V1$\to$V10，103 轮隔离实验）构建了完全依赖模型推理的实时智能体（无外部 CPU 规则求解器、无 20Q 预设词表、无对手回合后台推理）。系统采用“\textbf{共享融合底座 MB + 2 个轻量专家适配器（\texttt{pic3}、\texttt{cast-v8}）+ 吞吐约束下的分题型可执行复核 + P2 自适应博弈控制}”路线。在 28 套固定开发题（392 道计分题，官方 \texttt{ev.grade} 严格判分，\texttt{Calib=0, Holdout=0}）上，最终生产版单并发得分由原版 4B 的 58.39 提升至 \textbf{106.43/160}（W88 冻结版 106.96，Strict 与 Clean 一致），终答 P95 耗时 \textbf{5.35 秒}，峰值显存 \textbf{15.9--17.3 GB}；《诗经》达 52/56（92.9\%），高于所有对比基线模型与档位。在独立构造的 200 题外部压测集上，系统完成了 5 个封存 LoRA 的淘汰与编程深度调试模块（CDD，+4.5 pp，$p=0.049$）的统计显著性验证。在官方 Arena 实机测试中，对 DeepSeek Flash 基线取得 100:50 与 75:75 两场结果，全程 0 超时、0 断线。
+
+% ==================== 2. ARCHITECTURE & DIFFERENTIATION ====================
+\section{系统架构、技术路线与迭代演进}
+\subsection{与常规方案的架构差异}
+常规多模态竞赛方案通常存在三类瓶颈：（1）按八类题型分别挂载独立 LoRA，导致显存开销上升、切换延迟波动及小样本过拟合；（2）依赖自由文本长思维链（Thinking ON），在 Dev 28 上 P95 延迟达 50--62 秒，超出 10 秒普通题作答上限，或转而引入启发式规则求解器带来合规风险；（3）采用固定抢答或启发式求助策略，在分差变化时产生较高决策遗憾。本项目采取了五项差异化设计：（1）\textbf{1 强融合底座 + 2 净增专家 LoRA}，通过跨基座截断 SVD 迁移与全图蒸馏压缩适配器数量，原生 BF16 即满足 $<20$ GB 约束；（2）\textbf{硬件吞吐驱动的可执行复核}，以实测 A800 吞吐曲线约束并发与 token 预算，用沙箱程序校验、多视图 TTA 和温度归一化重排替代自由长 CoT；（3）\textbf{主动合规审计与纯模型化}，在 W67 审查中移除所有 CPU ARC 规则、20Q 固定词表与后台推理；（4）\textbf{终局效用与动态规划博弈控制}，将 28,000 局红蓝对抗最坏遗憾由 30.90 pp 降至 1.20 pp；（5）\textbf{外部 200 题压测与实盘轨迹闭环}，以 McNemar 检验决定模块去留并依据实时 Trace 快速修复线上格式缺陷。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={rectangle,rounded corners=2.5pt,draw=navy,fill=subblue,text width=3.35cm,align=center,minimum height=0.82cm,font=\scriptsize},
+  arr/.style={-{Stealth[length=1.8mm]},thick,color=navy}
+]
+\node[box] (s1) {\textbf{1. 裁判状态与合规门控}\\解析题面/图像/剩余时间\\对手回合严格 0 模型调用};
+\node[box,right=0.42cm of s1] (s2) {\textbf{2. 极简多 LoRA 路由}\\Picture/Riddle $\to$ \texttt{pic3}\\Cast $\to$ \texttt{cast-v8}；其余 $\to$ MB};
+\node[box,right=0.42cm of s2] (s3) {\textbf{3. 分题型可执行复核}\\4.3s 预览预算 + 保留首答\\程序验证 / TTA / 重排 / CDD};
+\node[box,right=0.42cm of s3] (s4) {\textbf{4. P2 博弈控制器}\\正态终局效用抢答\\DP 求助 / 动态 20Q 停止};
+\draw[arr] (s1)--(s2);
+\draw[arr] (s2)--(s3);
+\draw[arr] (s3)--(s4);
+\end{tikzpicture}
+\caption{系统三层解耦架构。服务端采用单卡 A800 GPU 0、独立 \texttt{vLLM 0.35.0}（BF16、CUDA Graph、\texttt{--gpu-memory-utilization 0.21}、\texttt{--max-num-seqs 8}、\texttt{--max-model-len 8192}、关闭前缀缓存与视觉缓存）。状态变更时触发异步流取消（实测排空 117--127 ms）。}
+\label{fig:arch}
+\end{figure}
+
+\subsection{V1$\to$V10 工程演进与 A800 吞吐实测}
+项目演进分为四阶段（图~\ref{fig:evo}a）：V1--V5 建立 52 套隔离题库与多任务 SFT/RFT 管线（Dev 28 达 90.36）；V6--V9 引入《诗经》305 篇全集训练（P305T）、Multi-LoRA 路由与多路搜索，得分升至 112.14，但 W67 内部合规审计发现旧版 ARC CPU 规则求解器、20Q 30 物体表及数学视觉规则存在合规风险；V9 Clean（W68）将全部风险组件物理移除（基线回落至 104.73）；V10（W73--W103）通过 A800 吞吐曲线调优（图~\ref{fig:evo}b）、纯模型 ARC Deep TTA、P2 博弈策略、生产开关清理（40+ 实验开关收束为 9 行启动脚本）及 200 题压测解封 CDD，在严格纯模型条件下将单并发成绩恢复至 106.43--106.96。如图~\ref{fig:evo}b 所示，A800 上并发 $B\in\{1,4,8\}$ 时单路解码速率为 136.9/127.4/119.5 tok/s（最大 TTFT 137--466 ms），在 4.3 秒预览窗口内可稳定产出 408--513 tokens；$B\ge 12$ 时 TTFT 骤增至 4.65--4.79 秒，故生产上限锁定为 \texttt{max-num-seqs=8}。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figs/fig_evo_tps.png}
+\caption{(a) V1--V10 在 Official Dev 28 上的加权得分演进及 W67 合规清零后的纯模型回补轨迹；(b) 官方 A800 80GB 上 BF16 + Multi-LoRA 的 Batch 解码速率与最大首字延迟（TTFT）曲线，\texttt{B$\ge$12} 出现明显排队悬崖。}
+\label{fig:evo}
+\end{figure}
+
+\clearpage
+% ==================== 3. DATA ====================
+\section{数据集构造、针对性增强与防泄露控制}
+\subsection{多任务训练集构成与三类定向增强}
+训练记录采用统一 JSONL 格式，包含题型、提示、可选图像、目标输出及仅用于离线审计的来源与断言字段。初始 12,000 条样本经清洗保留 11,985 条，补充 8,000 条针对性样本，形成 \textbf{19,985 条基础训练集}（含图像样本 8,750 条，表~\ref{tab:data}）。针对 4B 模型的典型失分模式，设计三类数据增强：（1）\textbf{最小对照与反例构造}：编程题固定函数签名，仅变更边界条件或字符集（如 ASCII 与全 Unicode 替换），以区分性断言交叉校验；ARC 构造排除错误假设的反例，强化多示例联合归纳。（2）\textbf{多视图与同图双目标监督}：角色立绘等比缩放至统一画布，随机组合揭格位置并优先选取同作品角色作为干扰项；视觉数学增补 450 组同图配对样本，分别监督直接数值与 Python 计算程序。（3）\textbf{多轮 20Q 交互模拟}：为 336 个训练目标整理 10 条可判定是非属性，按问答与错猜记录动态更新候选集，候选较多时监督均衡划分提问，唯一定位时监督物品名称。
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{多任务基础训练集构成（19,985 条，含图像 8,750 条）}
+\label{tab:data}
+\renewcommand{\arraystretch}{1.06}
+\begin{tabularx}{\textwidth}{>{\bfseries}p{1.9cm} r X >{\bfseries}p{1.9cm} r X}
+\rowcolor{navy} \textcolor{white}{题型} & \textcolor{white}{\textbf{样本数}} & \textcolor{white}{\textbf{主要来源与构造方式}} & \textcolor{white}{题型} & \textcolor{white}{\textbf{样本数}} & \textcolor{white}{\textbf{主要来源与构造方式}} \\
+ARC 网格 & 2,785 & ARC-AGI-2 训练集、组内合成变换规则 & 数学 & 3,100 & Geometry3K、TabMWP 及自制几何/图表 \\
+\rowcolor{rowalt} 图谜 & 1,650 & 公开成语图谜、Flickr8k、Oxford-IIIT Pet & 编程 & 3,100 & 组内 Python 函数题、边界用例与断言 \\
+诗经 & 2,100 & chinese-poetry《诗经》305 篇原文 & 九宫格角色 & 4,000 & 公开立绘、多揭格遮挡与候选换序 \\
+\rowcolor{rowalt} 脑筋急转弯 & 2,050 & BiRdQA、CC-Riddle 及组内改写命题 & 猜物品 & 1,200 & 自建属性表模拟的多轮 20Q 交互记录 \\
+\end{tabularx}
+\end{table}
+
+\subsection{自动化校验、结构化去重与独立外部压测集}
+所有可验证任务入库前均经自动校验：编程通过断言测试，数学经程序执行与独立复算核对，ARC 变换程序须逐格复现全部训练示例输出。去重采用结构化归一化而非简单字符串匹配：ARC 对网格做 $D_4$ 旋转/镜像及颜色归一化查重（剔除 15 条同源/重合样本，其中 12 条与评测输入重合）；编程按抽象语法树（AST）归一化去重；角色按原图哈希与身份筛查。自建 52 套题库严格划分为\textbf{开发集 28 套 / 校准集 12 套 / 留出集 12 套}，全流程强制隔离（\texttt{Calib=0, Holdout=0}）。为克服 Dev 28 单科仅 56 题的统计方差，另独立构造与 Dev 零重叠的 \textbf{External Stress-200}：\texttt{ARC-200}（16 类网格变换规则，200/200 规则校验通过）与 \texttt{Code-200}（10 类边界算法题 $\times$ 20，200/200 通过官方沙箱 \texttt{ev.grade} 校验）。
+
+% ==================== 4. TRAINING ====================
+\section{共享主模型与双专项适配器训练细节}
+\subsection{共享主模型 MB：多任务 SFT + 可验证 RFT + 保守合并}
+以 Qwen3.5-4B-Base 为初始化，先在基础训练集上执行多任务 SFT（仅对目标词元计算任务加权交叉熵损失），随后分阶段强化四项能力：（1）\textbf{边界区分}：以最小对照反例微调编程题意判别；（2）\textbf{拒绝采样微调（RFT）}：对编程题多路采样，经官方沙箱断言筛选并按题面与 AST 去重，混入全科回放样本；（3）\textbf{《诗经》全集记忆}：305 篇各配 4 类任务共 1,220 条，混入 828 条全科回放；（4）\textbf{视觉数学程序蒸馏}：由 Qwen4 教师生成计算程序，成对校验结果与条件变化，保留 84 对题图共 168 段程序并配 600 条回放。合并 LoRA 增量 $\Delta W$ 至基座 $W_0$ 时仅写入 80\%，以抑制多任务干扰：
+\begin{equation}
+  W_{\mathrm{MB}} = W_0 + 0.80 \times \Delta W
+\end{equation}
+
+\subsection{专项适配器：\texttt{pic3} 跨基座 SVD 迁移与 \texttt{cast-v8} 全图蒸馏}
+\begin{itemize}
+  \item \textbf{\texttt{pic3}（图谜与脑筋急转弯共用）}：冻结已完成《诗经》全集训练的 P305T 权重，用 1,369 条样本训练 rank=32 适配器得到图谜模型 $W_{\mathrm{pic}}$。为在不重训的前提下部署至共享底座 MB，我们在 200 个核心线性层权重矩阵上计算精确差值 $\Delta W^{(l)} = W_{\mathrm{pic}}^{(l)} - W_{\mathrm{MB}}^{(l)}$，再通过截断奇异值分解（SVD）以 \textbf{rank=128 低秩近似}构造 LoRA 增量挂载于 MB，将图谜严格得分由 36/56 提升至 45/56（+9 题）。
+  \item \textbf{\texttt{cast-v8}（九宫格角色识别）}：基于 2,400 条遮挡样本训练 rank=32 适配器。比赛推理时学生仅接收裁判揭开的局部区域，训练期则引入完整立绘教师的软概率分布与 SigLIP 图块相似度作为双路蒸馏监督（温度 $T=1.5$）：
+  \begin{equation}
+    \mathcal{L} = \mathcal{L}_{\mathrm{CE}} + 0.5\,T^2 \mathcal{L}_{\mathrm{KL}}\!\left(p_T(\text{全图}) \,\|\, p_S(\text{遮挡})\right) + 0.10\,\mathcal{L}_{\mathrm{pair}}
+  \end{equation}
+  其中 $\mathcal{L}_{\mathrm{pair}}$ 为学生与 SigLIP 对两块可见区域相似度打分的均方误差。教师与 SigLIP 仅参与离线训练，线上无额外推理开销。
+\end{itemize}
+
+% ==================== 5. INFERENCE ====================
+\section{最终生产版分题型推理与复核机制}
+最终生产代码（W94/W103）已移除全部 40 余项历史实验开关，收敛为 35 个核心运行时文件。所有求解器遵循“\textbf{首答兜底 + 剩余预算结构化复核}”范式，保证超时截断时仍有合法输出，在 Dev 28 上实现 \textbf{Strict 与 Clean 零分差}。
+
+\subsection{ARC 网格：纯模型程序生成优先 + 16 视图 Deep TTA}
+移除全部 CPU 规则求解器后，求解器先保留一次直接网格预测，再从“通用变换、颜色对称、简洁实现”三个提示视角并行生成 Python 变换函数（$k=3$）。候选代码经 AST 静态合规检查（限制为 19 个白名单标准库，禁止私有属性与 I/O）后在受限子进程（256 MB 内存上限）运行，\textbf{仅逐格匹配全部训练示例的程序}参与测试输入计票。若无全示例通过程序，则启动\textbf{深度测试时增强（Deep TTA）}（图~\ref{fig:arc}）：常规构造至多 8 个 $D_4$ 几何视图与 6 个颜色置换视图（固定背景色 0）；进入己方作答阶段后，安全余量 $\ge 5.5$ 秒扩展至 \textbf{16 视图}，3.5--5.5 秒采用 \textbf{12 视图}，各视图预测均逆变换回原坐标与调色板后按整图一致性投票，弱证据时回退保留首答。该机制在 Dev 28 上将纯 4B ARC 由 12/56 提升至 15/56（+3/-0）。
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={rectangle,rounded corners=2.2pt,draw=navy,fill=subblue,text width=2.95cm,align=center,minimum height=0.66cm,font=\scriptsize},
+  arr/.style={-{Stealth[length=1.7mm]},thick,color=navy}
+]
+\node[box] (a1) {\textbf{同步视图变换}\\示例与测试同施 $D_4$/变色};
+\node[box,right=0.45cm of a1] (a2) {\textbf{并行视图推理}\\按余量选 12/16 视图};
+\node[box,right=0.45cm of a2] (a3) {\textbf{逆变换空间对齐}\\还原原始方向与颜色};
+\node[box,right=0.45cm of a3] (a4) {\textbf{整图一致计票}\\弱证据回退首答};
+\draw[arr] (a1)--(a2)--(a3)--(a4);
+\end{tikzpicture}
+\caption{ARC 未得到全示例通过程序时的 Deep TTA 推理流程（完全基于 4B 模型与受限沙箱）。}
+\label{fig:arc}
+\end{figure}
+
+\subsection{编程：Diverse CodeT 行为聚类 + 深度调试（CDD）}
+若首答通过题面全部公开断言则直接返回；否则 \textbf{Diverse CodeT} 并行生成至多 6 份多样候选实现与 3 组自测用例（覆盖常规输入、边界条件与易错分支），自动剔除同输入产生冲突预期结果的自测。求解器按“公开测 + 自测”执行向量对候选聚类，优先选择无运行异常、通过全部公开断言且自测加权支持度最高的等价类。在 30 秒代码答题窗口内，若仍有剩余预算（上限 29.7 秒）且尚未达成完全一致，则触发 \textbf{Code Deep Debug（CDD，\texttt{deep\_debug}）}：将失败断言与错误轨迹反馈给模型进行定向修复，并实施\textbf{严格单调替换准则}——仅当新实现通过率严格高于当前最优候选且通过 AST 校验时才替换，避免修复引入回归。
+
+\subsection{数学、诗经、图谜/谜语、九宫格与 20Q 细节}
+\begin{itemize}
+  \item \textbf{视觉数学}：保留首答，同时从“直接求解、几何单位、坐标分块、辨认所求量”四路并行生成 Python 程序（采样温度 $0, 0.2, 0.4, 0.6$，上限 448 tokens，以 \texttt{result} 返回数值）。合并同值结果后按\textbf{不同 AST 结构数}计票，防止同构代码重复投票；若候选仍有冲突，模型在原图 9 个 55\% 重叠局部窗口中选取 1 个放大复看（预算上限 3.9 秒），合法新值可替换旧候选。
+  \item \textbf{《诗经》}：先定位缺字位置与篇名，按原顺序生成缺失汉字再由程序按位拼回全文；回忆前文类题结合可见诗句与参数记忆按字数及遮挡位置筛选候选，Dev 28 达 52/56（92.9\%）。
+  \item \textbf{图谜与脑筋急转弯}：路由至 \texttt{pic3}；先核对字数与首字提示，出现双候选分歧时交换选项顺序复评，仅当备选在两次顺序中概率均领先 $\ge 0.20$（图谜）或 $\ge 0.25$（脑筋急转弯）时替换首答。
+  \item \textbf{九宫格角色}：路由至 \texttt{cast-v8}；选格优先中心格，次选边格与角格。推理采用 3 种候选顺序并以温度 $T=2.395$ 对标签 logit 做 softmax 归一化，还原姓名、排除已判错项后取均值。若三次首选不一致、最高均概率 $<0.60$ 且已揭 2--3 格，则按揭格顺序拼接放大可见图块再做 3 序评分，合并 6 组概率取均值。
+  \item \textbf{20Q 猜物品（纯模型动态阈值 + 正则约束）}：无固定词表，仅以裁判确认的公开历史为上下文。设当前题号 $i\in\{15,16\}$、领先分差 $m$、共享轮次 $t$，动态猜测阈值（百分点）为：
+  \begin{equation}
+    \tau(i,m,t) = \max\!\Big(15,\; 55 + \Delta_{\mathrm{score}}(i,m) - 4\max(0, t-9)\Big)
+  \end{equation}
+  其中 $m\ge 25$ 时 $\Delta_{\mathrm{score}}=+8$，末题落后或第 15 题落后 $\ge 25$ 分时 $\Delta_{\mathrm{score}}=-12$，$t\ge 19$ 强制猜答。为消除 4B 模型在自由文本下的复读与解释泄漏，生产版对猜答强制施加引导正则 \texttt{[\textbackslash u4e00-\textbackslash u9fffA-Za-z0-9]\{1,10\}}\allowbreak\texttt{\textbackslash|(0\textbackslash.[0-9]\{1,2\}|1\textbackslash.0|0|1)}，对提问施加单句正则 \texttt{[\textasciicircum ？?。！!\textbackslash n\textbackslash r]\{3,30\}？}，并自动过滤历史已判错物品名及在无 \texttt{yes} 线索前优先提问。
+\end{itemize}
+
+% ==================== 6. GAME POLICY ====================
+\section{博弈论自适应抢答与资源控制（P2 策略）}
+\textbf{抢答决策}：根据当前题号 $i$、领先分差 $m$ 与后续题分值 $v_j$，以正态分布近似剩余赛程分差波动与终局胜率效用：
+\begin{equation}
+  \sigma = 0.9 \sqrt{\sum_{j=i+1}^{16} v_j^2}, \qquad U(m) = \Phi\!\left(\frac{m}{\sigma}\right)
+\end{equation}
+前 14 题分别计算“主动抢答”（计入首答得分、答错 $-5$ 分与对方补答收益）与“等待”的预期终局效用，仅当前者更高时抢答。在 7 类对手 $\times$ 500 对换座共 \textbf{28,000 局红蓝模拟（W75）} 中，P2 策略将最坏遗憾由直接抢答基线（P0，30.90 pp）和静态阈值（P1，24.00 pp）降至 \textbf{1.20 pp}，对保守与诱导型对手胜率达 97.6\% 与 97.4\%。
+
+\textbf{求助与时序控制}：每局 2 次免费求助视为有限资源，以动态规划计算自第 $i$ 题起余 $k$ 次免费机会的未来期望收益 $F(i,k)$，边际保留成本为 $C(i,k) = F(i+1,k) - F(i+1,k-1)$（用尽后门槛为 5 分）；仅当扣除对手继承风险后的净收益超过 $C(i,k)$ 时触发求助。数学求助转为四选一后，若至少两段不同结构程序唯一支持同一选项，则将该选项权重乘以 2.5 重新归一化。回环验证（3 场 48 题）实测抢答 P95 延迟为 \textbf{1.04--1.21 ms}，26 个对手回合区间新增推理请求严格为 \textbf{0}。
+
+% ==================== 7. EXPERIMENTS ====================
+\section{统一评测、外部消融与实机验证}
+\subsection{5 模型 \texorpdfstring{$\times$}{x} 多档位 Dev 28 对比与帕累托分析}
+我们在同一 Official Dev 28（392 道计分题，原始未遮罩图像，官方 \texttt{ev.grade} Strict 及统一 Clean 双口径）上评测了 5 个模型共 10 余个档位（表~\ref{tab:bench} 与图~\ref{fig:radar}）。结果表明：（1）相对原版 Qwen3.5-4B-Base（58.39），V10 Final 单并发严格得分提升至 \textbf{106.43（+48.04 分，+82.3\%）}，在 Strict 口径下超过无思考 \texttt{ecnu-plus}（93.93）及开启思考的 \texttt{Qwen4-35B-Q4}（102.68），其中《诗经》52/56 居全部测试配置之首；（2）云端 Thinking ON 档位虽达 126--145 分，但 P95 延迟为 50.2--62.2 秒，超出 10 秒普通题上限，而我方 4B 在 10 秒实时区内处于速度--精度帕累托前沿（图~\ref{fig:radar}b）；（3）在 2$\times$2 受控对照中，同等开启 Thinking 时未量化 BF16（\texttt{ecnu-plus} 126.43--127.32）显著高于 Q4 Uncensored（102.68），且双方 784 条输出安全拒答数均为 0，表明此前 Q4 领先主要源于思考算力差异（20.4 万 vs 0 思考 tokens）与代码围栏提取口径差异。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.98\textwidth]{figs/fig_radar_pareto.png}
+\caption{(a) 5 模型代表档位在 Official Dev 28 上的 7 科严格准确率雷达图；(b) 终答 P95 延迟与 Strict 总分的帕累托前沿，绿色阴影标示 10 秒普通题实时安全区。}
+\label{fig:radar}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{5 模型多档位 Official Dev 28 统一实测成绩（各科格内为 Strict 正确数/56；V10 Final 满足 Strict=Clean）}
+\label{tab:bench}
+\renewcommand{\arraystretch}{1.07}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrccr}
+\rowcolor{navy} \textcolor{white}{\textbf{模型}} & \textcolor{white}{\textbf{档位}} & \textcolor{white}{\textbf{ARC}} & \textcolor{white}{\textbf{Pic}} & \textcolor{white}{\textbf{Poem}} & \textcolor{white}{\textbf{Rid}} & \textcolor{white}{\textbf{Math}} & \textcolor{white}{\textbf{Code}} & \textcolor{white}{\textbf{Cast}} & \textcolor{white}{\textbf{Strict/160}} & \textcolor{white}{\textbf{Clean/160}} & \textcolor{white}{\textbf{P95}} \\
+ecnu-max {\tiny(DS-V4.1-F)} & Thinking ON & 48 & 56 & 44 & 44 & 55 & 53 & 53 & 145.00 & 145.54 & 50.6s \\
+ecnu-max {\tiny(DS-V4.1-F)} & Thinking OFF & 18 & 53 & 40 & 39 & 31 & 41 & 56 & 116.61 & 122.50 & --- \\
+\rowcolor{rowalt} ecnu-plus {\tiny(35B BF16)} & Thinking High / Low & 33/36 & 53/53 & 39/40 & 31/31 & 55/56 & 47/41 & 50/51 & 127.32/126.43 & 130.89/131.79 & 62.2/50.2s \\
+\rowcolor{rowalt} ecnu-plus {\tiny(35B BF16)} & Thinking OFF & 10 & 41 & 26 & 29 & 16 & 44 & 50 & 93.93 & 99.64 & --- \\
+Qwen4-35B-Q4 {\tiny(Uncens.)} & ON / OFF {\tiny(原图Cast)} & 22/5 & 52/41 & 37/27 & 30/30 & 52/11 & 13/26 & 50/50 & 102.68/81.43 & 124.82/100.54 & 14.9s* \\
+\hline
+\rowcolor{subblue} \textbf{V10 Final (Ours 4B)} & \textbf{W94 生产 c=1} & \textbf{15} & \textbf{45} & \textbf{52} & \textbf{30} & \textbf{33} & \textbf{50} & \textbf{32} & \textbf{106.43} & \textbf{106.43} & \textbf{5.35s} \\
+V10 Final (Ours 4B) & W94 生产 c=4 / Direct & 15/11 & 45/39 & 50/47 & 30/31 & 33/16 & 48/0 & 32/35 & 104.64/70.18 & 104.64/70.18 & 7.56/3.24s \\
+\rowcolor{rowalt} Qwen3.5-4B-Base & Direct / 原始模板 & 8/5 & 31/23 & 10/1 & 22/6 & 0/25 & 46/45 & 34/24 & 68.21/58.39 & 84.11/--- & 8.88s \\
+\end{tabular}%
+}
+\end{table}
+\vspace{-2pt}
+\noindent{\scriptsize *注：35B-Q4 ON 的 14.9s 为 ARC 单科 P95；W88 冻结版同种子单并发为 106.96/160（P95 5.96s），W97 清理生产版为 106.43/160（P95 5.35s）。}
+
+\subsection{200 题外部压测消融与官方 Arena 实机结果}
+在独立 \texttt{ARC-200} 与 \texttt{Code-200} 上对 5 个封存 LoRA 及两项推理扩展进行了 2,000 题次配对消融（表~\ref{tab:stress}）。所有 5 个封存 ARC/Code LoRA 与 \texttt{ARC\_PROG\_REPAIR} 均未产生统计显著收益，印证了保留极简双 LoRA 架构的合理性；\textbf{CDD（\texttt{deep\_debug}）} 在 \texttt{base\_mb} 上取得 \textbf{+13/$-$4（+4.5 pp，McNemar $p=0.049$）}、10 类算法 0 倒退，在 \texttt{code\_gpt\_v9} 上亦复现 +12/$-$2（$p=0.013$），P95 仅增 1.67 秒（14.79s $\ll$ 30s 代码时限），因此正式纳入生产（W103，双端 54/54 \texttt{pytest} 与 48/48 SHA-256 校验通过）。
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{External Stress-200 配对消融结果（L40 GPU 1，官方 \texttt{ev.grade} 与沙箱，Calib=0, Holdout=0）}
+\label{tab:stress}
+\renewcommand{\arraystretch}{1.07}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrccl}
+\rowcolor{navy} \textcolor{white}{\textbf{基准}} & \textcolor{white}{\textbf{候选配置}} & \textcolor{white}{\textbf{正确/200}} & \textcolor{white}{\textbf{准确率}} & \textcolor{white}{\textbf{vs 基线}} & \textcolor{white}{\textbf{McNemar $p$}} & \textcolor{white}{\textbf{P95}} & \textcolor{white}{\textbf{结论}} \\
+ARC-200 & \textbf{W94 基线 (\texttt{base\_mb})} & \textbf{88} & \textbf{44.0\%} & --- & --- & 9.59s & \textbf{保留} \\
+ARC-200 & \texttt{arc\_gpt\_v9\_xl} / \texttt{arc\_pure\_v10} & 91 / 88 & 45.5\% / 44.0\% & +3 / 0 & 0.607 / 1.000 & --- & 不启用（不显著） \\
+\rowcolor{rowalt} ARC-200 & \texttt{ARC\_REPAIR} / \texttt{grid\_v10} / \texttt{strong\_v9} & 87 / 83 / 80 & 43.5\%--40.0\% & $-$1 / $-$5 / $-$8 & $\ge$0.115 & --- & 不启用（无增益/下降） \\
+\hline
+Code-200 & W94 基线 (\texttt{base\_mb}) & 119 & 59.5\% & --- & --- & 13.12s & 基线 \\
+\rowcolor{subblue} \textbf{Code-200} & \textbf{\texttt{base\_mb} + CDD (\texttt{deep\_debug})} & \textbf{128} & \textbf{64.0\%} & \textbf{+13/$-$4 (+9)} & \textbf{0.0490} & \textbf{14.79s} & \textbf{纳入生产} \\
+Code-200 & \texttt{code\_gpt\_v9} / \texttt{code\_gpt\_v9}+CDD & 113 / 123 & 56.5\% / 61.5\% & $-$6 / +4 & 0.238 / 0.503 & --- & 不启用（低于 MB+CDD） \\
+\end{tabular}%
+}
+\end{table}
+
+\textbf{实机对战验证}：在官方 Arena 16 题评测中，我方 4B 智能体对阵 DeepSeek Flash 基线两场取得 100:50（W82，两道 20Q 分别于第 13、15 轮命中）与 75:75（W94，Q16 命中），官方 \texttt{verify\_match.py} 校验 0 投递错误、0 超时、0 断线，单卡显存峰值 16.4--17.0 GB。在 12 月 28 日多轮正式赛中，系统录得 80:-10 等胜场，并依据 \texttt{LMFS\_TRACE\_DIR} 轨迹日志定位到 20Q 宽松正则导致的输出污染，完成正则收紧与错答去重热修后，后续场次未再出现格式异常，验证了整套训练、推理与博弈系统的工程鲁棒性。
+
+\end{document}
